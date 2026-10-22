@@ -1,0 +1,168 @@
+{
+  "$defs": {
+    "AudioLimits": {
+      "additionalProperties": false,
+      "properties": {
+        "max_bytes": {
+          "default": 104857600,
+          "exclusiveMinimum": 0,
+          "title": "Max Bytes",
+          "type": "integer"
+        },
+        "max_duration_seconds": {
+          "default": 3600.0,
+          "exclusiveMinimum": 0,
+          "title": "Max Duration Seconds",
+          "type": "number"
+        },
+        "max_channels": {
+          "default": 2,
+          "maximum": 8,
+          "minimum": 1,
+          "title": "Max Channels",
+          "type": "integer"
+        },
+        "max_sample_rate": {
+          "default": 192000,
+          "minimum": 8000,
+          "title": "Max Sample Rate",
+          "type": "integer"
+        }
+      },
+      "title": "AudioLimits",
+      "type": "object"
+    },
+    "InferenceConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "language": {
+          "default": "fa",
+          "title": "Language",
+          "type": "string"
+        },
+        "device": {
+          "default": "cpu",
+          "enum": [
+            "cpu",
+            "cuda"
+          ],
+          "title": "Device",
+          "type": "string"
+        },
+        "timestamps": {
+          "default": "segment",
+          "enum": [
+            "none",
+            "segment",
+            "word"
+          ],
+          "title": "Timestamps",
+          "type": "string"
+        },
+        "vad": {
+          "default": false,
+          "title": "Vad",
+          "type": "boolean"
+        },
+        "diarization": {
+          "default": false,
+          "title": "Diarization",
+          "type": "boolean"
+        },
+        "beam_size": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Beam Size"
+        }
+      },
+      "title": "InferenceConfig",
+      "type": "object"
+    },
+    "LongAudioConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "chunk_seconds": {
+          "default": 20.0,
+          "exclusiveMinimum": 0,
+          "maximum": 30,
+          "title": "Chunk Seconds",
+          "type": "number"
+        },
+        "max_chunks": {
+          "default": 360,
+          "maximum": 10000,
+          "minimum": 1,
+          "title": "Max Chunks",
+          "type": "integer"
+        }
+      },
+      "title": "LongAudioConfig",
+      "type": "object"
+    },
+    "WhisperConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "model_directory": {
+          "format": "path",
+          "title": "Model Directory",
+          "type": "string"
+        }
+      },
+      "title": "WhisperConfig",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "audio": {
+      "$ref": "#/$defs/AudioLimits",
+      "default": {
+        "max_bytes": 104857600,
+        "max_duration_seconds": 3600.0,
+        "max_channels": 2,
+        "max_sample_rate": 192000
+      }
+    },
+    "inference": {
+      "$ref": "#/$defs/InferenceConfig",
+      "default": {
+        "language": "fa",
+        "device": "cpu",
+        "timestamps": "segment",
+        "vad": false,
+        "diarization": false,
+        "beam_size": null
+      }
+    },
+    "whisper": {
+      "$ref": "#/$defs/WhisperConfig",
+      "default": {
+        "model_directory": "models\\whisper-large-v3"
+      }
+    },
+    "long_audio": {
+      "$ref": "#/$defs/LongAudioConfig",
+      "default": {
+        "chunk_seconds": 20.0,
+        "max_chunks": 360
+      }
+    },
+    "max_concurrent_jobs": {
+      "default": 1,
+      "maximum": 8,
+      "minimum": 1,
+      "title": "Max Concurrent Jobs",
+      "type": "integer"
+    }
+  },
+  "title": "AppConfig",
+  "type": "object"
+}

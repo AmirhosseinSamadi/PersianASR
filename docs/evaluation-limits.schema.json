@@ -1,0 +1,43 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "max_input_bytes": {
+      "default": 52428800,
+      "exclusiveMinimum": 0,
+      "title": "Max Input Bytes",
+      "type": "integer"
+    },
+    "max_samples": {
+      "default": 10000,
+      "exclusiveMinimum": 0,
+      "title": "Max Samples",
+      "type": "integer"
+    },
+    "max_text_characters": {
+      "default": 20000,
+      "exclusiveMinimum": 0,
+      "title": "Max Text Characters",
+      "type": "integer"
+    },
+    "max_edit_cells": {
+      "default": 2000000,
+      "exclusiveMinimum": 0,
+      "title": "Max Edit Cells",
+      "type": "integer"
+    },
+    "max_total_edit_cells": {
+      "default": 100000000,
+      "exclusiveMinimum": 0,
+      "title": "Max Total Edit Cells",
+      "type": "integer"
+    },
+    "max_word_errors": {
+      "default": 100000,
+      "exclusiveMinimum": 0,
+      "title": "Max Word Errors",
+      "type": "integer"
+    }
+  },
+  "title": "EvaluationLimits",
+  "type": "object"
+}

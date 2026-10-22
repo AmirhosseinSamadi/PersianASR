@@ -1,0 +1,169 @@
+{
+  "$defs": {
+    "AudioInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "duration_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Seconds",
+          "type": "number"
+        },
+        "sample_rate": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "channels": {
+          "exclusiveMinimum": 0,
+          "title": "Channels",
+          "type": "integer"
+        },
+        "sample_width_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Width Bytes",
+          "type": "integer"
+        },
+        "frames": {
+          "exclusiveMinimum": 0,
+          "title": "Frames",
+          "type": "integer"
+        },
+        "size_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Size Bytes",
+          "type": "integer"
+        },
+        "encoding": {
+          "const": "PCM_WAV",
+          "default": "PCM_WAV",
+          "title": "Encoding",
+          "type": "string"
+        }
+      },
+      "required": [
+        "duration_seconds",
+        "sample_rate",
+        "channels",
+        "sample_width_bytes",
+        "frames",
+        "size_bytes"
+      ],
+      "title": "AudioInfo",
+      "type": "object"
+    },
+    "ChannelStatistics": {
+      "additionalProperties": false,
+      "properties": {
+        "channel_index": {
+          "minimum": 0,
+          "title": "Channel Index",
+          "type": "integer"
+        },
+        "sample_count": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Count",
+          "type": "integer"
+        },
+        "peak": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Peak",
+          "type": "number"
+        },
+        "rms": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Rms",
+          "type": "number"
+        },
+        "rms_dbfs": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rms Dbfs"
+        },
+        "dc_offset": {
+          "maximum": 1,
+          "minimum": -1,
+          "title": "Dc Offset",
+          "type": "number"
+        },
+        "full_scale_samples": {
+          "minimum": 0,
+          "title": "Full Scale Samples",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "channel_index",
+        "sample_count",
+        "peak",
+        "rms",
+        "rms_dbfs",
+        "dc_offset",
+        "full_scale_samples"
+      ],
+      "title": "ChannelStatistics",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "file_name": {
+      "title": "File Name",
+      "type": "string"
+    },
+    "sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Sha256",
+      "type": "string"
+    },
+    "audio": {
+      "$ref": "#/$defs/AudioInfo"
+    },
+    "digital_silence": {
+      "title": "Digital Silence",
+      "type": "boolean"
+    },
+    "channels": {
+      "items": {
+        "$ref": "#/$defs/ChannelStatistics"
+      },
+      "title": "Channels",
+      "type": "array"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Warnings",
+      "type": "array"
+    },
+    "numpy_version": {
+      "title": "Numpy Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "file_name",
+    "sha256",
+    "audio",
+    "digital_silence",
+    "channels",
+    "warnings",
+    "numpy_version"
+  ],
+  "title": "AudioInspection",
+  "type": "object"
+}

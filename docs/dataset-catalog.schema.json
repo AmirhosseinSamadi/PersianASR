@@ -1,0 +1,104 @@
+{
+  "$defs": {
+    "CatalogSample": {
+      "additionalProperties": false,
+      "properties": {
+        "sample_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Sample Id",
+          "type": "string"
+        },
+        "audio_source": {
+          "minLength": 1,
+          "title": "Audio Source",
+          "type": "string"
+        },
+        "reference": {
+          "title": "Reference",
+          "type": "string"
+        },
+        "split": {
+          "minLength": 1,
+          "title": "Split",
+          "type": "string"
+        },
+        "domain": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Domain"
+        }
+      },
+      "required": [
+        "sample_id",
+        "audio_source",
+        "reference",
+        "split"
+      ],
+      "title": "CatalogSample",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "dataset": {
+      "minLength": 1,
+      "title": "Dataset",
+      "type": "string"
+    },
+    "dataset_version": {
+      "minLength": 1,
+      "title": "Dataset Version",
+      "type": "string"
+    },
+    "data_kind": {
+      "enum": [
+        "recordings",
+        "synthetic-fixture",
+        "unknown"
+      ],
+      "title": "Data Kind",
+      "type": "string"
+    },
+    "license": {
+      "minLength": 1,
+      "title": "License",
+      "type": "string"
+    },
+    "usage_basis": {
+      "minLength": 1,
+      "title": "Usage Basis",
+      "type": "string"
+    },
+    "samples": {
+      "items": {
+        "$ref": "#/$defs/CatalogSample"
+      },
+      "title": "Samples",
+      "type": "array"
+    }
+  },
+  "required": [
+    "dataset",
+    "dataset_version",
+    "data_kind",
+    "license",
+    "usage_basis",
+    "samples"
+  ],
+  "title": "DatasetCatalog",
+  "type": "object"
+}

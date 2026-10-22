@@ -1,0 +1,80 @@
+{
+  "$defs": {
+    "AudioLimits": {
+      "additionalProperties": false,
+      "properties": {
+        "max_bytes": {
+          "default": 104857600,
+          "exclusiveMinimum": 0,
+          "title": "Max Bytes",
+          "type": "integer"
+        },
+        "max_duration_seconds": {
+          "default": 3600.0,
+          "exclusiveMinimum": 0,
+          "title": "Max Duration Seconds",
+          "type": "number"
+        },
+        "max_channels": {
+          "default": 2,
+          "maximum": 8,
+          "minimum": 1,
+          "title": "Max Channels",
+          "type": "integer"
+        },
+        "max_sample_rate": {
+          "default": 192000,
+          "minimum": 8000,
+          "title": "Max Sample Rate",
+          "type": "integer"
+        }
+      },
+      "title": "AudioLimits",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "max_input_bytes": {
+      "default": 10485760,
+      "exclusiveMinimum": 0,
+      "title": "Max Input Bytes",
+      "type": "integer"
+    },
+    "max_samples": {
+      "default": 10000,
+      "exclusiveMinimum": 0,
+      "title": "Max Samples",
+      "type": "integer"
+    },
+    "max_text_characters": {
+      "default": 20000,
+      "exclusiveMinimum": 0,
+      "title": "Max Text Characters",
+      "type": "integer"
+    },
+    "max_total_audio_bytes": {
+      "default": 536870912,
+      "exclusiveMinimum": 0,
+      "title": "Max Total Audio Bytes",
+      "type": "integer"
+    },
+    "max_findings": {
+      "default": 10000,
+      "exclusiveMinimum": 0,
+      "title": "Max Findings",
+      "type": "integer"
+    },
+    "audio": {
+      "$ref": "#/$defs/AudioLimits",
+      "default": {
+        "max_bytes": 104857600,
+        "max_duration_seconds": 3600.0,
+        "max_channels": 2,
+        "max_sample_rate": 192000
+      }
+    }
+  },
+  "title": "DatasetLimits",
+  "type": "object"
+}

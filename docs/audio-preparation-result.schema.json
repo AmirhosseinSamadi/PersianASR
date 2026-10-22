@@ -1,0 +1,222 @@
+{
+  "$defs": {
+    "AudioInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "duration_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Seconds",
+          "type": "number"
+        },
+        "sample_rate": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "channels": {
+          "exclusiveMinimum": 0,
+          "title": "Channels",
+          "type": "integer"
+        },
+        "sample_width_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Width Bytes",
+          "type": "integer"
+        },
+        "frames": {
+          "exclusiveMinimum": 0,
+          "title": "Frames",
+          "type": "integer"
+        },
+        "size_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Size Bytes",
+          "type": "integer"
+        },
+        "encoding": {
+          "const": "PCM_WAV",
+          "default": "PCM_WAV",
+          "title": "Encoding",
+          "type": "string"
+        }
+      },
+      "required": [
+        "duration_seconds",
+        "sample_rate",
+        "channels",
+        "sample_width_bytes",
+        "frames",
+        "size_bytes"
+      ],
+      "title": "AudioInfo",
+      "type": "object"
+    },
+    "SourceAudioInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "file_name": {
+          "title": "File Name",
+          "type": "string"
+        },
+        "size_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Size Bytes",
+          "type": "integer"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "container": {
+          "minLength": 1,
+          "title": "Container",
+          "type": "string"
+        },
+        "codec": {
+          "minLength": 1,
+          "title": "Codec",
+          "type": "string"
+        },
+        "duration_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Seconds",
+          "type": "number"
+        },
+        "duration_source": {
+          "enum": [
+            "pcm-frames",
+            "ffprobe-metadata"
+          ],
+          "title": "Duration Source",
+          "type": "string"
+        },
+        "sample_rate": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "channels": {
+          "exclusiveMinimum": 0,
+          "title": "Channels",
+          "type": "integer"
+        },
+        "sample_width_bytes": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sample Width Bytes"
+        },
+        "stream_index": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Stream Index",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "file_name",
+        "size_bytes",
+        "sha256",
+        "container",
+        "codec",
+        "duration_seconds",
+        "duration_source",
+        "sample_rate",
+        "channels"
+      ],
+      "title": "SourceAudioInfo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceAudioInfo"
+    },
+    "output": {
+      "$ref": "#/$defs/AudioInfo"
+    },
+    "output_sha256": {
+      "title": "Output Sha256",
+      "type": "string"
+    },
+    "engine": {
+      "enum": [
+        "native",
+        "ffmpeg"
+      ],
+      "title": "Engine",
+      "type": "string"
+    },
+    "target_sample_rate": {
+      "title": "Target Sample Rate",
+      "type": "integer"
+    },
+    "downmix_method": {
+      "title": "Downmix Method",
+      "type": "string"
+    },
+    "resampler": {
+      "title": "Resampler",
+      "type": "string"
+    },
+    "quantization": {
+      "title": "Quantization",
+      "type": "string"
+    },
+    "pre_quantization_full_scale_excess_samples": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Pre Quantization Full Scale Excess Samples"
+    },
+    "runtime_versions": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Runtime Versions",
+      "type": "array"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Warnings",
+      "type": "array"
+    }
+  },
+  "required": [
+    "source",
+    "output",
+    "output_sha256",
+    "engine",
+    "target_sample_rate",
+    "downmix_method",
+    "resampler",
+    "quantization",
+    "pre_quantization_full_scale_excess_samples",
+    "runtime_versions",
+    "warnings"
+  ],
+  "title": "PreparationResult",
+  "type": "object"
+}

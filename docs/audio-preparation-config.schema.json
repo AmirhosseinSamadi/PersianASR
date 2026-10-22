@@ -1,0 +1,83 @@
+{
+  "$defs": {
+    "AudioLimits": {
+      "additionalProperties": false,
+      "properties": {
+        "max_bytes": {
+          "default": 104857600,
+          "exclusiveMinimum": 0,
+          "title": "Max Bytes",
+          "type": "integer"
+        },
+        "max_duration_seconds": {
+          "default": 3600.0,
+          "exclusiveMinimum": 0,
+          "title": "Max Duration Seconds",
+          "type": "number"
+        },
+        "max_channels": {
+          "default": 2,
+          "maximum": 8,
+          "minimum": 1,
+          "title": "Max Channels",
+          "type": "integer"
+        },
+        "max_sample_rate": {
+          "default": 192000,
+          "minimum": 8000,
+          "title": "Max Sample Rate",
+          "type": "integer"
+        }
+      },
+      "title": "AudioLimits",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "input_limits": {
+      "$ref": "#/$defs/AudioLimits",
+      "default": {
+        "max_bytes": 104857600,
+        "max_duration_seconds": 3600.0,
+        "max_channels": 2,
+        "max_sample_rate": 192000
+      }
+    },
+    "target_sample_rate": {
+      "default": 16000,
+      "enum": [
+        8000,
+        16000,
+        22050,
+        24000,
+        44100,
+        48000
+      ],
+      "title": "Target Sample Rate",
+      "type": "integer"
+    },
+    "max_output_bytes": {
+      "default": 104857600,
+      "exclusiveMinimum": 44,
+      "title": "Max Output Bytes",
+      "type": "integer"
+    },
+    "probe_timeout_seconds": {
+      "default": 10.0,
+      "exclusiveMinimum": 0,
+      "maximum": 60,
+      "title": "Probe Timeout Seconds",
+      "type": "number"
+    },
+    "conversion_timeout_seconds": {
+      "default": 120.0,
+      "exclusiveMinimum": 0,
+      "maximum": 3600,
+      "title": "Conversion Timeout Seconds",
+      "type": "number"
+    }
+  },
+  "title": "PreparationConfig",
+  "type": "object"
+}

@@ -1,0 +1,14 @@
+{
+  "audio": {
+    "max_bytes": 104857600,
+    "max_duration_seconds": 30.0,
+    "max_channels": 2,
+    "max_sample_rate": 192000
+  },
+  "inference": {
+    "language": "fa", "device": "cpu", "timestamps": "segment",
+    "vad": false, "diarization": false, "beam_size": 1
+  },
+  "whisper": {"model_directory": "models/whisper-large-v3"},
+  "max_concurrent_jobs": 1
+}
