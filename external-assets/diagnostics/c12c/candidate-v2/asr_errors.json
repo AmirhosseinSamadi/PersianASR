@@ -1,0 +1,199 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "خلاصهٔ استنادی؛ طبقه‌بندی خودکار نیازمند بازبینی انسانی است.\nمصوبهٔ قطعیِ مورد توافق طبقه‌بند و قواعد استخراج نشد؛ یافته‌ها را بازبینی کنید.\nموضوع مطرح‌شده: «بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست.»\nموضوع مطرح‌شده: «رقم بودجه را تأیید نکردیم.»\nیافته‌های مبهم یا مورد اختلاف در بخش یافته‌ها حفظ شده‌اند؛ تأیید نشده‌اند.",
+    "main_topics": [
+      {
+        "text": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "رقم بودجه را تأیید نکردیم.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "رقم بودجه را تأیید نکردیم."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [],
+    "action_items": [],
+    "warnings": [
+      "needs_review — طبقه‌بندی محلی و قواعد، تأیید معنایی یا انسانی نیستند.",
+      "خلاصه از نقل‌قول‌های منبع ساخته شده است؛ خطاهای ASR اصلاح یا تأیید نشده‌اند."
+    ],
+    "findings": [
+      {
+        "text": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-82f3e9c695dc6b8d1b11",
+        "kind": "proposal",
+        "verification": "requires_human_review",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+        "model_kind": "proposal",
+        "superseded_by": []
+      },
+      {
+        "text": "رقم بودجه را تأیید نکردیم.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "رقم بودجه را تأیید نکردیم."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-db77fd01af957221a498",
+        "kind": "discussion",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "discussion",
+        "superseded_by": []
+      }
+    ]
+  },
+  "case": "asr_errors",
+  "source": {
+    "job_id": "264c1872-2396-58b0-8df8-75a29cdae248",
+    "transcript_id": "264c1872-2396-58b0-8df8-75a29cdae248",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "رقم بودجه را تأیید نکردیم.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 768,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\c12c\\candidate-v2\\native",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128,
+    "max_regions_per_batch": 32,
+    "batches_per_process": 1,
+    "pipeline": "evidence_first"
+  },
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "44968abf85e3cb184d2d7a8dfd06648d3d86b8334dc7be84465e839b4433abbc",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 5.7649999998975545,
+    "preparation_seconds": 0.0,
+    "native_seconds": 0.8129999998491257,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "input_tokens": 348,
+        "native_seconds": 0.8129999998491257,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 348,
+            "prompt_ms": 240.737,
+            "prompt_per_token_ms": 0.6917729885057471,
+            "prompt_per_second": 1445.5609233312703,
+            "predicted_n": 30,
+            "predicted_ms": 560.848,
+            "predicted_per_token_ms": 19.33958620689655,
+            "predicted_per_second": 51.70741448663453
+          },
+          "tokens_evaluated": 348,
+          "truncated": false
+        },
+        "schema_sha256": "45fa16a2b75d853f194144354676574c50dc3d6e163f96092309236332c3523c",
+        "raw": {
+          "labels": {
+            "r1": "proposal",
+            "r2": "discussion"
+          },
+          "topic_ids": [
+            "r1",
+            "r2"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 1,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2935349248,
+        "peak_private_bytes": 3722838016,
+        "minimum_system_available_bytes": 2257301504,
+        "ram_sample_count": 15,
+        "gpu_sample_count": 14,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2935349248,
+    "peak_private_bytes": 3722838016,
+    "minimum_system_available_bytes": 2257301504,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "prompt_evaluation_seconds": 0.240737,
+    "token_generation_seconds": 0.5608479999999999,
+    "generated_tokens": 30,
+    "total_seconds": 7.046000000089407
+  },
+  "elapsed_seconds": 7.046000000089407,
+  "independent_human_review": "pending"
+}

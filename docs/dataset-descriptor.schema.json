@@ -1,0 +1,74 @@
+{
+  "additionalProperties": false,
+  "description": "Portable identity/provenance sidecar already emitted by build_dataset.",
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "dataset": {
+      "minLength": 1,
+      "title": "Dataset",
+      "type": "string"
+    },
+    "dataset_version": {
+      "minLength": 1,
+      "title": "Dataset Version",
+      "type": "string"
+    },
+    "data_kind": {
+      "enum": [
+        "recordings",
+        "synthetic-fixture",
+        "unknown"
+      ],
+      "title": "Data Kind",
+      "type": "string"
+    },
+    "license": {
+      "minLength": 1,
+      "title": "License",
+      "type": "string"
+    },
+    "usage_basis": {
+      "minLength": 1,
+      "title": "Usage Basis",
+      "type": "string"
+    },
+    "declarations_verified": {
+      "default": false,
+      "title": "Declarations Verified",
+      "type": "boolean"
+    },
+    "catalog_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Catalog Sha256",
+      "type": "string"
+    },
+    "manifest_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Manifest Sha256",
+      "type": "string"
+    },
+    "provenance": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Provenance",
+      "type": "object"
+    }
+  },
+  "required": [
+    "dataset",
+    "dataset_version",
+    "data_kind",
+    "license",
+    "usage_basis",
+    "catalog_sha256",
+    "manifest_sha256"
+  ],
+  "title": "DatasetDescriptor",
+  "type": "object"
+}

@@ -1,0 +1,293 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "تصمیم گرفته شد که نسخهٔ آزمایشی شنبه منتشر شود.\nعلی تعیین کرد که گزارش آزمون تا جمعه آماده شود.",
+    "main_topics": [
+      {
+        "text": "انتشار نسخهٔ آزمایشی",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "آماده سازی گزارش آزمون",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "action_items": [
+      {
+        "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": "علی",
+        "due_date": "جمعه"
+      }
+    ],
+    "warnings": [
+      "needs_review — طبقه‌بندی محلی و قواعد، تأیید معنایی یا انسانی نیستند.",
+      "خلاصه از نقل‌قول‌های منبع ساخته شده است؛ خطاهای ASR اصلاح یا تأیید نشده‌اند.",
+      "نثر پیشنهادی با کنترل خودکار ساخته شد؛ تأیید مستقل انسانی نیست.",
+      "رم آزاد کمتر از ۲ گیبی‌بایت بود؛ پذیرش منابع رد است و تولید عادی باید غیرفعال بماند."
+    ],
+    "findings": [
+      {
+        "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-82f3e9c695dc6b8d1b11",
+        "kind": "decision",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "decision",
+        "superseded_by": []
+      },
+      {
+        "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": "علی",
+        "due_date": "جمعه",
+        "finding_id": "f-db77fd01af957221a498",
+        "kind": "task",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "task",
+        "superseded_by": []
+      }
+    ],
+    "summary_evidence": [
+      {
+        "text": "تصمیم گرفته شد که نسخهٔ آزمایشی شنبه منتشر شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "علی تعیین کرد که گزارش آزمون تا جمعه آماده شود.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "synthesis_status": "draft"
+  },
+  "case": "short",
+  "source": {
+    "job_id": "aad99914-83c5-5d28-ac59-ee689bbd6b4b",
+    "transcript_id": "aad99914-83c5-5d28-ac59-ee689bbd6b4b",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "metrics": {
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 460,
+          "output_budget": 1024,
+          "seconds": 3.6869999999180436,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 460,
+              "prompt_ms": 336.188,
+              "prompt_per_token_ms": 0.7308434782608696,
+              "prompt_per_second": 1368.2820326721953,
+              "predicted_n": 175,
+              "predicted_ms": 3324.469,
+              "predicted_per_token_ms": 19.10614367816092,
+              "predicted_per_second": 52.33918559625612
+            },
+            "tokens_evaluated": 460,
+            "truncated": false
+          },
+          "raw": {
+            "topics": [
+              {
+                "text": "انتشار نسخهٔ آزمایشی",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "آماده سازی گزارش آزمون",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "تصمیم گرفته شد که نسخهٔ آزمایشی شنبه منتشر شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "علی تعیین کرد که گزارش آزمون تا جمعه آماده شود.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 490,
+          "output_budget": 512,
+          "seconds": 1.422000000020489,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 490,
+              "prompt_ms": 314.285,
+              "prompt_per_token_ms": 0.6413979591836735,
+              "prompt_per_second": 1559.094452487392,
+              "predicted_n": 51,
+              "predicted_ms": 1042.671,
+              "predicted_per_token_ms": 20.85342,
+              "predicted_per_second": 47.95376489803591
+            },
+            "tokens_evaluated": 490,
+            "truncated": false
+          },
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "s0": "supported",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 5.187999999849126,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ],
+        "g1": [
+          "r2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1214709760,
+        1207529472
+      ],
+      "resource_gate_passed": false
+    },
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 3030282240,
+    "peak_private_bytes": 3801399296,
+    "minimum_system_available_bytes": 1095565312,
+    "ram_sample_count": 68,
+    "gpu_sample_count": 68,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks.",
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ]
+  },
+  "elapsed_seconds": 19.905999999959022,
+  "replayed_classifications": true,
+  "memory_before": {
+    "physical_total": 16952647680,
+    "available": 3947302912,
+    "physical_load_percent": 76,
+    "commit_limit": 23981465600,
+    "commit_available": 5044662272,
+    "commit_used": 18936803328
+  },
+  "memory_after": {
+    "physical_total": 16952647680,
+    "available": 4084666368,
+    "physical_load_percent": 75,
+    "commit_limit": 23981465600,
+    "commit_available": 5022875648,
+    "commit_used": 18958589952
+  },
+  "system_memory": {
+    "samples": 180,
+    "available_min": 1095565312,
+    "available_max": 4073414656,
+    "working_set_peak": null,
+    "private_peak": null,
+    "parent_working_set_peak": 41349120,
+    "physical_load_peak_percent": 93
+  },
+  "independent_human_review": "pending"
+}

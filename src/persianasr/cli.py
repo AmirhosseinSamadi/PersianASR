@@ -17,7 +17,7 @@ from persianasr.doctor import environment_json
 from persianasr.errors import PersianASRError
 from persianasr.evaluation import cer, wer
 from persianasr.evaluation.datasets import DatasetLimits, audit_datasets, build_dataset
-from persianasr.evaluation.inputs import EvaluationLimits, strict_json
+from persianasr.evaluation.inputs import EvaluationLimits, read_bounded, strict_json
 from persianasr.evaluation.offline import evaluate
 from persianasr.exporters import write_exports
 from persianasr.pipeline import TranscriptionPipeline
@@ -31,10 +31,41 @@ def parser() -> argparse.ArgumentParser:
     commands = root.add_subparsers(dest="command", required=True)
     doctor = commands.add_parser("doctor", help="Inspect local environment without downloads")
     doctor.add_argument("--probe-torch", action="store_true")
+    doctor.add_argument("--probe-accelerated", action="store_true")
     studio = commands.add_parser("studio", help="Run local Persian Studio on 127.0.0.1")
     studio.add_argument("--config", type=Path)
+    studio.add_argument("--profile", help="Explicit execution profile (file-only unless --live)")
+    studio.add_argument(
+        "--live", action="store_true", help="Opt-in experimental live; requires --profile"
+    )
     studio.add_argument("--output", type=Path, default=Path("outputs/studio-data"))
     studio.add_argument("--port", type=int, default=8765)
+    studio.add_argument("--storage-limits", type=Path, help="Bounded Studio history/storage JSON")
+    benchmark = commands.add_parser(
+        "benchmark", help="Run/inspect/compare local reproducible experiments"
+    )
+    benchmark_actions = benchmark.add_subparsers(dest="action", required=True)
+    run = benchmark_actions.add_parser(
+        "run", help="Validate dataset, run selected backend, score saved raw text"
+    )
+    run.add_argument("--manifest", required=True, type=Path)
+    run.add_argument("--descriptor", type=Path, help="Default: dataset.json beside manifest")
+    run.add_argument("--config", required=True, type=Path, help="Versioned experiment JSON")
+    run.add_argument("--output", required=True, type=Path, help="New exclusive result directory")
+    report = benchmark_actions.add_parser(
+        "report", help="Read saved artifacts without inference or rewriting"
+    )
+    report.add_argument("--experiment", required=True, type=Path)
+    report.add_argument("--json", action="store_true")
+    comparison = benchmark_actions.add_parser(
+        "compare", help="Require compatible dataset/policy/evidence kind"
+    )
+    comparison.add_argument("--experiments", required=True, nargs="+", type=Path)
+    streaming = benchmark_actions.add_parser("stream", help="Paced PCM replay over local WebSocket")
+    streaming.add_argument("--input", required=True, type=Path)
+    streaming.add_argument("--output", required=True, type=Path)
+    streaming.add_argument("--config", required=True, type=Path)
+    streaming.add_argument("--reference-file", type=Path)
     models = commands.add_parser("models")
     actions = models.add_subparsers(dest="action", required=True)
     for name in ("list", "plan", "prepare", "verify"):
@@ -117,12 +148,99 @@ def main(argv: list[str] | None = None) -> int:
     )
     try:
         if args.command == "doctor":
-            print(environment_json(args.probe_torch))
+            if args.probe_accelerated:
+                from persianasr.accelerator_diagnostics import inspect_accelerator
+
+                print(json.dumps(inspect_accelerator(), indent=2))
+            else:
+                print(environment_json(args.probe_torch))
+        elif args.command == "benchmark":
+            if args.action == "stream":
+                from persianasr.evaluation.streaming import run_stream_benchmark
+
+                value = run_stream_benchmark(
+                    args.input,
+                    args.output,
+                    AppConfig.from_file(args.config),
+                    reference=read_bounded(args.reference_file, 100000).decode("utf-8")
+                    if args.reference_file
+                    else None,
+                )
+                print(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False))
+                return 0 if value["status"] == "complete" else 3
+            from persianasr.evaluation.benchmark import run_benchmark
+            from persianasr.evaluation.experiment import (
+                ExperimentConfig,
+                compare_experiments,
+                read_experiment,
+                read_json,
+                render_summary,
+            )
+
+            if args.action == "run":
+                configuration = ExperimentConfig.model_validate_json(
+                    json.dumps(read_json(args.config), allow_nan=False)
+                )
+                try:
+                    result = run_benchmark(
+                        args.manifest,
+                        args.descriptor or args.manifest.with_name("dataset.json"),
+                        args.output,
+                        configuration,
+                        progress=lambda done, total: print(
+                            f"Completed {done}/{total} samples", file=sys.stderr
+                        ),
+                    )
+                except KeyboardInterrupt:
+                    print(
+                        "Benchmark interrupted; inspect state and sample journal. No final score.",
+                        file=sys.stderr,
+                    )
+                    return 130
+                print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
+                return 0 if result["status"] == "complete" else 3
+            if args.action == "report":
+                result = read_experiment(args.experiment)
+                print(
+                    json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False)
+                    if args.json
+                    else render_summary(result)
+                )
+                return 0 if result["status"] == "complete" else 3
+            print(
+                json.dumps(
+                    compare_experiments(tuple(args.experiments)),
+                    ensure_ascii=False,
+                    indent=2,
+                    allow_nan=False,
+                )
+            )
         elif args.command == "studio":
             from persianasr.studio import serve
 
             config = AppConfig.from_file(args.config) if args.config else AppConfig()
-            serve(config, args.output, args.port)
+            if args.live and not args.profile:
+                raise ValueError("--live requires an explicit --profile")
+            if args.profile:
+                from persianasr.profiles import live_profile_config, profile_config
+
+                config = (live_profile_config if args.live else profile_config)(
+                    config, args.profile
+                )
+            from persianasr.studio_storage import StudioLimits
+
+            limits = (
+                StudioLimits.model_validate_json(
+                    json.dumps(
+                        strict_json(
+                            read_bounded(args.storage_limits, 1024 * 1024).decode("utf-8-sig")
+                        )
+                    )
+                )
+                if args.storage_limits
+                else StudioLimits()
+            )
+            serve(config, args.output, args.port, limits)
         elif args.command == "dataset":
             limits = (
                 DatasetLimits.model_validate_json(
@@ -179,20 +297,23 @@ def main(argv: list[str] | None = None) -> int:
             config = AppConfig.from_file(args.config) if args.config else AppConfig()
             directory = config.whisper.model_directory
             if args.action == "list":
-                payload = default_registry(config.max_concurrent_jobs, config.whisper).list()
+                payload = default_registry(
+                    config.max_concurrent_jobs, config.whisper, config.faster_whisper
+                ).list()
             elif args.action == "plan":
                 payload = download_plan(directory)
             else:
                 manifest = (
                     prepare(directory, approved=args.approve_download)
                     if args.action == "prepare"
-                    else verify_assets(directory, hashes=True)
+                    else verify_assets(directory, hashes=True, trusted=True)
                 )
                 payload = {
                     "model_id": manifest["model_id"],
                     "revision": manifest["revision"],
                     "directory": str(directory.resolve()),
                     "verified": True,
+                    "verification": manifest["verification"],
                 }
             print(json.dumps(payload, indent=2))
         elif args.command == "evaluate":
@@ -253,7 +374,9 @@ def main(argv: list[str] | None = None) -> int:
             )
         else:
             config = AppConfig.from_file(args.config) if args.config else AppConfig()
-            registry = default_registry(config.max_concurrent_jobs, config.whisper)
+            registry = default_registry(
+                config.max_concurrent_jobs, config.whisper, config.faster_whisper
+            )
             try:
                 long_result = None
                 if args.long_audio:

@@ -1,0 +1,212 @@
+{
+  "id": "no_decisions",
+  "title": "بدون تصمیم",
+  "source": [
+    {
+      "id": "r1",
+      "text": "شاید بهتر باشد سرور را عوض کنیم.",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "r2",
+      "text": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+      "start": null,
+      "end": null
+    }
+  ],
+  "report": {
+    "executive_summary": "خلاصهٔ استنادی؛ طبقه‌بندی خودکار نیازمند بازبینی انسانی است.\nمصوبهٔ قطعیِ مورد توافق طبقه‌بند و قواعد استخراج نشد؛ یافته‌ها را بازبینی کنید.\nیافته‌های مبهم یا مورد اختلاف در بخش یافته‌ها حفظ شده‌اند؛ تأیید نشده‌اند.",
+    "main_topics": [],
+    "decisions": [],
+    "action_items": [],
+    "warnings": [
+      "needs_review — طبقه‌بندی محلی و قواعد، تأیید معنایی یا انسانی نیستند.",
+      "خلاصه از نقل‌قول‌های منبع ساخته شده است؛ خطاهای ASR اصلاح یا تأیید نشده‌اند."
+    ],
+    "findings": [
+      {
+        "text": "شاید بهتر باشد سرور را عوض کنیم.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "شاید بهتر باشد سرور را عوض کنیم."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-82f3e9c695dc6b8d1b11",
+        "kind": "proposal",
+        "verification": "requires_human_review",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+        "model_kind": "proposal",
+        "superseded_by": []
+      },
+      {
+        "text": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-db77fd01af957221a498",
+        "kind": "no_decision",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "no_decision",
+        "superseded_by": []
+      }
+    ]
+  },
+  "reference_decisions": [],
+  "reference_actions": [],
+  "reference_summary": "گزینهٔ تعویض سرور مطرح شد و تصمیمی گرفته نشد.",
+  "raw_classifier_calls": [
+    {
+      "source_ids": [
+        "r1",
+        "r2"
+      ],
+      "source_slot_map": {
+        "s0": "r1",
+        "s1": "r2"
+      },
+      "input_tokens": 352,
+      "output_token_estimate_with_margin": 75,
+      "native_seconds": 0.7660000000614673,
+      "completion": {
+        "stop_type": "eos",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 352,
+          "prompt_ms": 251.701,
+          "prompt_per_token_ms": 0.7150596590909091,
+          "prompt_per_second": 1398.484710032936,
+          "predicted_n": 25,
+          "predicted_ms": 498.474,
+          "predicted_per_token_ms": 20.76975,
+          "predicted_per_second": 48.146944474536284
+        },
+        "tokens_evaluated": 352,
+        "truncated": false
+      },
+      "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+      "raw": {
+        "labels": {
+          "s0": "proposal",
+          "s1": "no_decision"
+        },
+        "topic_ids": []
+      }
+    }
+  ],
+  "origin": "آزمون ساختگی؛ حاشیه‌نویسی مرجع هنوز تأیید مستقل نشده است.",
+  "analysis_input": {
+    "job_id": "c34c08dd-8fb7-502c-abb5-e7152bc26508",
+    "transcript_id": "c34c08dd-8fb7-502c-abb5-e7152bc26508",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "شاید بهتر باشد سرور را عوض کنیم.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "baseline_metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "db9acefdc6f22a86acf60a0dcdef0c99c29ed83517d6665d015038999e2c7610",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 5.780999999959022,
+    "preparation_seconds": 0.0,
+    "native_seconds": 0.7660000000614673,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "source_slot_map": {
+          "s0": "r1",
+          "s1": "r2"
+        },
+        "input_tokens": 352,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.7660000000614673,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 352,
+            "prompt_ms": 251.701,
+            "prompt_per_token_ms": 0.7150596590909091,
+            "prompt_per_second": 1398.484710032936,
+            "predicted_n": 25,
+            "predicted_ms": 498.474,
+            "predicted_per_token_ms": 20.76975,
+            "predicted_per_second": 48.146944474536284
+          },
+          "tokens_evaluated": 352,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "proposal",
+            "s1": "no_decision"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 1,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2935005184,
+        "peak_private_bytes": 3722584064,
+        "minimum_system_available_bytes": 2416447488,
+        "ram_sample_count": 15,
+        "gpu_sample_count": 15,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2935005184,
+    "peak_private_bytes": 3722584064,
+    "minimum_system_available_bytes": 2416447488,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "reconciliation_seconds": 0.0,
+    "summary_and_report_render_seconds": 0.0,
+    "evidence_validation_seconds": 0.0,
+    "prompt_evaluation_seconds": 0.251701,
+    "token_generation_seconds": 0.498474,
+    "generated_tokens": 25,
+    "total_seconds": 7.7649999998975545
+  }
+}

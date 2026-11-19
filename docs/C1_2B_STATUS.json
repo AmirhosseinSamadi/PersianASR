@@ -1,0 +1,735 @@
+{
+  "phase": "C1.2B",
+  "date": "2026-11-12",
+  "disposition": "isolated technical demonstration; production semantic and representative-resource acceptance withheld",
+  "production_generation_enabled_by_default": false,
+  "normal_production_configuration_changed": false,
+  "external_llm_api_used": false,
+  "system_dependencies_installed": false,
+  "live_or_diarization_implementation_changed": false,
+  "downloads": [
+    {
+      "repository": "Qwen/Qwen3-4B-GGUF",
+      "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+      "file": "Qwen3-4B-Q4_K_M.gguf",
+      "bytes": 2497280256,
+      "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf",
+      "license": "Apache-2.0",
+      "verified": true
+    },
+    {
+      "role": "cpu",
+      "file": "llama-b12244-bin-win-cpu-x64.zip",
+      "bytes": 24930349,
+      "sha256": "318f11fadcbc3a86541ec55d9930cc76646c6b8d2ff18798c8477e9ff0dc452a",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12244/llama-b12244-bin-win-cpu-x64.zip",
+      "verified": true
+    },
+    {
+      "role": "cuda",
+      "file": "llama-b12244-bin-win-cuda-12.4-x64.zip",
+      "bytes": 288964428,
+      "sha256": "16eef900b8e952a11c6c654ce9a48e7be124067bdc480acca01cfd581aa122ab",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12244/llama-b12244-bin-win-cuda-12.4-x64.zip",
+      "verified": true
+    },
+    {
+      "role": "cuda_dlls",
+      "file": "cudart-llama-bin-win-cuda-12.4-x64.zip",
+      "bytes": 391443627,
+      "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12244/cudart-llama-bin-win-cuda-12.4-x64.zip",
+      "verified": true
+    }
+  ],
+  "runtime": {
+    "tag": "b12244",
+    "commit": "d5bbcd1f31dba754f716a26c3a4784502a6b9ede",
+    "native_version": "0.9.0-dev build 12244 commit d5bbcd1f3",
+    "prerelease": true,
+    "server_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "hashed_native_files": 108,
+    "cpu_native_inference_demonstrated": true,
+    "cuda_native_inference_demonstrated": true
+  },
+  "operating_profile": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1536,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128,
+    "max_regions_per_batch": 8,
+    "batches_per_process": 1
+  },
+  "gpu": {
+    "name": "NVIDIA RTX 3050 Laptop GPU",
+    "vram_mib": 4096,
+    "driver": "566.26",
+    "observed_layer_placement": "37/37 reported model layers on CUDA; CPU mapped/host work remains",
+    "sampled_real_asr_report_peak_mib": 3063.0
+  },
+  "native_evaluation": {
+    "final_prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+    "final_prompt_seven_short_cases_completed": true,
+    "final_prompt_long_case": "completed; 31 recycled native processes",
+    "independent_human_review": "pending",
+    "semantic_accuracy_scores": null,
+    "quality_accepted": false,
+    "known_failures": [
+      "Final short-case structured decision omitted",
+      "Final short-case action text mismatches its otherwise valid quote/owner/deadline",
+      "Final multi-topic structured decision and action omitted",
+      "Real-audio draft overstates capability confirmation",
+      "Revised decisions retained without reliable global supersession resolution",
+      "Final unaligned-case structured decision omitted",
+      "Final long-case terminal decision omitted; training-task quote attached to purchase-stop action text and null owner"
+    ],
+    "final_prompt_all_eight_completed": true,
+    "all_eight_structural_evidence_valid": true,
+    "terminal_decision_and_action_regions_retained": false,
+    "final_long_metrics": {
+      "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+      "batch_schema_sha256": [
+        "a7ed4662e63310d5478a9a0394ff2873eb9e8de076244b0ea06b09295ff3eaa6",
+        "acc1efe1e3c39bdbcdf246d5908b3fd0558c9aa661e2a7db21cee94327d9e370",
+        "958fe042b191991a966fcfcf5da86d6024f6495e45f55c408d473324852989fa",
+        "f94919890df7c6c965d686278abd5c1624d6205e6f35c88039f7df5cf4f36d1b",
+        "fa1da772fe622c07ab6987f982f754abcae878190bcca4ec09e822e2b689bea1",
+        "d07386c5a782d4e52691347aa46e71724585bca602203a44c0fb22e0f9ec4e1f",
+        "9b9f298bb8e62590ba3433c673f8408b4e2c07b26f6447f35f8b5c1facd0e0c0",
+        "a8ffeeee9f22f5b3064e50e07a9de2dbeeabc502f5b1d7b775a11acd1d5182ef",
+        "9187d1401a0da6285837bc0e3364abddf1f9cec87c5d7ed4704428f9244fa6d8",
+        "7897d6427fd6d3d724caec17daa23b78efdc545ffea0641058c7824cf23404e8",
+        "be4464379f8f26fa373056c9ffe0a461884d4b1faf67d40e51e80bf8a5dd1fe0",
+        "ae2dd5eca79b551b377e9b17c54887bbbf47d988689f5c8787f82af38d0dcd81",
+        "927493d685bedd7a22c57da9ccf1fe3dc0d44241d25c41def8cf06396c4e13c0",
+        "cdc0a40dcf817eca12900076faa03b78165594cc774e6064752c25281c75014d",
+        "70ee6e06401627c81fb2d282299e16f895b3605bea826b7bb31b42153e103246",
+        "c11a5c9306a22aab95c7779e48c942b499bb3b10fdfda68186bf672988bd50c7",
+        "4335b3ae7e187e0026235a419010281d03c2fd04025bccd6573f90c13f932850",
+        "4ab5350245a5cf805072eb4cda902d148388ec20116a3aef894ea758eb7df1f3",
+        "9d5465f1bbc15408982eaa2ea283093cd4f5c90fbf3a16de6544ba2b2386830f",
+        "33866b29dba22d7b1f9ddef8ad979ebdadbc5fe728aa666dc9734315280b8733",
+        "4acd6d27e15c778923952ab8e72fb04c6e241113bb5ce0259df1c5a607419faa",
+        "aad89de6db8ef2301bff082fde518b947ec704381f44a4993f946d7bfb359227",
+        "e95a088372bee0e999838c6ef948dac8abce028a79928cb86f3674e193f2fccd",
+        "c2213061ff32a798345b9ab04cd1e7f72099c11a3eff7311ee29dd7ae66a93e9",
+        "20997fc5d7ce5fef497192205940b42f0cc65e1f852f19c8100dafc1a0e5e2d9",
+        "618410b0358efdeb7e4e6ede68eee475481fdffddcb58c3756eafd0388c06fbd",
+        "9af141a95826607fe6821bfbcb341ee6738fde460d5f46e849216c8b99633f1d",
+        "043f523a6493ccc0ea836da27b048cc7f119880baa9ae73895c42e26770eeb71",
+        "cb6990dda63aa9bbce1b5068bb4625839d5e6df4ffcaf1c1e28c87605362195c",
+        "9b3ed8fb6665bde6007e30604974befecc01cf162d3e7eae23b6ce3b339e9431",
+        "8a65ce5eeb870b8858018bf1454864b9977bc7b52d4885a568a96f22e449de9d"
+      ],
+      "postprocess_revision": "c12b-literal-1",
+      "load_seconds": 217.785000000149,
+      "analysis_seconds": 465.1369999998715,
+      "batch_input_tokens": [
+        1491,
+        1505,
+        1507,
+        1507,
+        1507,
+        1507,
+        1507,
+        1507,
+        1507,
+        1507,
+        1507,
+        1507,
+        1517,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1523,
+        1128
+      ],
+      "batches": 31,
+      "peak_gpu_mib": 3063.0,
+      "peak_ram_bytes": 2950832128,
+      "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+      "peak_private_bytes": 3738882048,
+      "minimum_system_available_bytes": 573304832,
+      "runtime_process_count": 31,
+      "resource_cycles": [
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2938523648,
+          "peak_private_bytes": 3732488192,
+          "minimum_system_available_bytes": 573304832,
+          "ram_sample_count": 86,
+          "gpu_sample_count": 85,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936512512,
+          "peak_private_bytes": 3723071488,
+          "minimum_system_available_bytes": 1677099008,
+          "ram_sample_count": 79,
+          "gpu_sample_count": 78,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2940764160,
+          "peak_private_bytes": 3727740928,
+          "minimum_system_available_bytes": 1365757952,
+          "ram_sample_count": 78,
+          "gpu_sample_count": 78,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2940751872,
+          "peak_private_bytes": 3723108352,
+          "minimum_system_available_bytes": 1334132736,
+          "ram_sample_count": 81,
+          "gpu_sample_count": 81,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2948665344,
+          "peak_private_bytes": 3738365952,
+          "minimum_system_available_bytes": 1228754944,
+          "ram_sample_count": 90,
+          "gpu_sample_count": 89,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2944897024,
+          "peak_private_bytes": 3733577728,
+          "minimum_system_available_bytes": 1232596992,
+          "ram_sample_count": 80,
+          "gpu_sample_count": 79,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2938314752,
+          "peak_private_bytes": 3731447808,
+          "minimum_system_available_bytes": 1356222464,
+          "ram_sample_count": 99,
+          "gpu_sample_count": 99,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2938638336,
+          "peak_private_bytes": 3733532672,
+          "minimum_system_available_bytes": 1004789760,
+          "ram_sample_count": 101,
+          "gpu_sample_count": 99,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2945937408,
+          "peak_private_bytes": 3736510464,
+          "minimum_system_available_bytes": 1095282688,
+          "ram_sample_count": 95,
+          "gpu_sample_count": 95,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936545280,
+          "peak_private_bytes": 3724918784,
+          "minimum_system_available_bytes": 1252679680,
+          "ram_sample_count": 96,
+          "gpu_sample_count": 96,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2947555328,
+          "peak_private_bytes": 3738435584,
+          "minimum_system_available_bytes": 1370468352,
+          "ram_sample_count": 82,
+          "gpu_sample_count": 82,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2937249792,
+          "peak_private_bytes": 3723649024,
+          "minimum_system_available_bytes": 1336225792,
+          "ram_sample_count": 75,
+          "gpu_sample_count": 75,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2947260416,
+          "peak_private_bytes": 3735040000,
+          "minimum_system_available_bytes": 1189535744,
+          "ram_sample_count": 79,
+          "gpu_sample_count": 79,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2946465792,
+          "peak_private_bytes": 3737899008,
+          "minimum_system_available_bytes": 1288531968,
+          "ram_sample_count": 92,
+          "gpu_sample_count": 92,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2941104128,
+          "peak_private_bytes": 3731259392,
+          "minimum_system_available_bytes": 1736609792,
+          "ram_sample_count": 78,
+          "gpu_sample_count": 78,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2947682304,
+          "peak_private_bytes": 3737878528,
+          "minimum_system_available_bytes": 2014646272,
+          "ram_sample_count": 76,
+          "gpu_sample_count": 76,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2941124608,
+          "peak_private_bytes": 3731279872,
+          "minimum_system_available_bytes": 1937350656,
+          "ram_sample_count": 78,
+          "gpu_sample_count": 78,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2946248704,
+          "peak_private_bytes": 3734556672,
+          "minimum_system_available_bytes": 2009747456,
+          "ram_sample_count": 76,
+          "gpu_sample_count": 76,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2937135104,
+          "peak_private_bytes": 3722371072,
+          "minimum_system_available_bytes": 1950650368,
+          "ram_sample_count": 85,
+          "gpu_sample_count": 85,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2950828032,
+          "peak_private_bytes": 3738882048,
+          "minimum_system_available_bytes": 1923014656,
+          "ram_sample_count": 79,
+          "gpu_sample_count": 79,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2935275520,
+          "peak_private_bytes": 3723005952,
+          "minimum_system_available_bytes": 2032455680,
+          "ram_sample_count": 83,
+          "gpu_sample_count": 83,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936094720,
+          "peak_private_bytes": 3722895360,
+          "minimum_system_available_bytes": 2034188288,
+          "ram_sample_count": 80,
+          "gpu_sample_count": 79,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2940485632,
+          "peak_private_bytes": 3728556032,
+          "minimum_system_available_bytes": 2091892736,
+          "ram_sample_count": 78,
+          "gpu_sample_count": 78,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2935230464,
+          "peak_private_bytes": 3721998336,
+          "minimum_system_available_bytes": 2112962560,
+          "ram_sample_count": 82,
+          "gpu_sample_count": 82,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2940956672,
+          "peak_private_bytes": 3733475328,
+          "minimum_system_available_bytes": 1999974400,
+          "ram_sample_count": 79,
+          "gpu_sample_count": 79,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936061952,
+          "peak_private_bytes": 3722616832,
+          "minimum_system_available_bytes": 1441230848,
+          "ram_sample_count": 85,
+          "gpu_sample_count": 85,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2935705600,
+          "peak_private_bytes": 3724083200,
+          "minimum_system_available_bytes": 1841000448,
+          "ram_sample_count": 85,
+          "gpu_sample_count": 85,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2950832128,
+          "peak_private_bytes": 3738718208,
+          "minimum_system_available_bytes": 1760841728,
+          "ram_sample_count": 77,
+          "gpu_sample_count": 77,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2935545856,
+          "peak_private_bytes": 3722604544,
+          "minimum_system_available_bytes": 1637294080,
+          "ram_sample_count": 95,
+          "gpu_sample_count": 95,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2939830272,
+          "peak_private_bytes": 3731906560,
+          "minimum_system_available_bytes": 1864044544,
+          "ram_sample_count": 79,
+          "gpu_sample_count": 79,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2944352256,
+          "peak_private_bytes": 3721613312,
+          "minimum_system_available_bytes": 2046418944,
+          "ram_sample_count": 51,
+          "gpu_sample_count": 51,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        }
+      ],
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "last_completion": {
+        "stop_type": "eos",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1128,
+          "prompt_ms": 763.248,
+          "prompt_per_token_ms": 0.6766382978723404,
+          "prompt_per_second": 1477.8944720457832,
+          "predicted_n": 388,
+          "predicted_ms": 7723.703,
+          "predicted_per_token_ms": 19.95788888888889,
+          "predicted_per_second": 50.105499913707185
+        },
+        "tokens_evaluated": 1128,
+        "truncated": false
+      }
+    },
+    "final_long_elapsed_seconds": 684.0,
+    "case_counts_and_latency": [
+      {
+        "case": "short",
+        "status": "completed",
+        "elapsed_seconds": 16.265999999828637,
+        "decision_count": 0,
+        "action_count": 1,
+        "reference_decision_count": 1,
+        "reference_action_count": 1,
+        "decisions_empty_despite_reference": true,
+        "actions_empty_despite_reference": false
+      },
+      {
+        "case": "multi_topic",
+        "status": "completed",
+        "elapsed_seconds": 15.391000000061467,
+        "decision_count": 0,
+        "action_count": 0,
+        "reference_decision_count": 1,
+        "reference_action_count": 1,
+        "decisions_empty_despite_reference": true,
+        "actions_empty_despite_reference": true
+      },
+      {
+        "case": "no_decisions",
+        "status": "completed",
+        "elapsed_seconds": 14.077999999979511,
+        "decision_count": 0,
+        "action_count": 0,
+        "reference_decision_count": 0,
+        "reference_action_count": 0,
+        "decisions_empty_despite_reference": false,
+        "actions_empty_despite_reference": false
+      },
+      {
+        "case": "ambiguous",
+        "status": "completed",
+        "elapsed_seconds": 13.952999999979511,
+        "decision_count": 0,
+        "action_count": 0,
+        "reference_decision_count": 0,
+        "reference_action_count": 1,
+        "decisions_empty_despite_reference": false,
+        "actions_empty_despite_reference": true
+      },
+      {
+        "case": "revised",
+        "status": "completed",
+        "elapsed_seconds": 14.297000000020489,
+        "decision_count": 2,
+        "action_count": 0,
+        "reference_decision_count": 2,
+        "reference_action_count": 0,
+        "decisions_empty_despite_reference": false,
+        "actions_empty_despite_reference": false
+      },
+      {
+        "case": "asr_errors",
+        "status": "completed",
+        "elapsed_seconds": 13.672000000020489,
+        "decision_count": 0,
+        "action_count": 0,
+        "reference_decision_count": 0,
+        "reference_action_count": 0,
+        "decisions_empty_despite_reference": false,
+        "actions_empty_despite_reference": false
+      },
+      {
+        "case": "unaligned",
+        "status": "completed",
+        "elapsed_seconds": 9.718000000109896,
+        "decision_count": 0,
+        "action_count": 0,
+        "reference_decision_count": 1,
+        "reference_action_count": 0,
+        "decisions_empty_despite_reference": true,
+        "actions_empty_despite_reference": false
+      },
+      {
+        "case": "long",
+        "status": "completed",
+        "elapsed_seconds": 684.0,
+        "decision_count": 0,
+        "action_count": 1,
+        "reference_decision_count": 1,
+        "reference_action_count": 1,
+        "decisions_empty_despite_reference": true,
+        "actions_empty_despite_reference": false
+      }
+    ]
+  },
+  "real_audio": {
+    "job_id": "1e717152-4824-4705-92c2-afcf88c687b4",
+    "kind": "authorized Persian software-test recording; not a multi-speaker meeting",
+    "source_audio_sha256": "9053cbba7047109a09e06cab800833ef6c0406969e1d81f5490d58de803f7107",
+    "source_fingerprint": "c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb",
+    "source_files_unchanged": true,
+    "actual_asr": "faster-whisper/ctranslate2",
+    "asr_device": "cuda",
+    "asr_fallback_occurred": false,
+    "stored_asr_processing_seconds": 7.508826999925077,
+    "final_generation_reused_completed_real_asr_job": true,
+    "analysis_metrics": {
+      "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+      "batch_schema_sha256": [
+        "57ad4179037bf1cf54277adf5c2f64751b8f3ed41817c21198e9081855148469",
+        "ffc853e079848cb6ba54c98a812d9b4eea93dc0e68baeb1df234f45e09f5a4d7",
+        "b5b54089d25ecbd2a428e0dba247cbfa641070986899d2fdd69785e9a7cd1518"
+      ],
+      "postprocess_revision": "c12b-literal-1",
+      "load_seconds": 17.82799999997951,
+      "analysis_seconds": 38.98399999993853,
+      "batch_input_tokens": [
+        1859,
+        1713,
+        1794
+      ],
+      "batches": 3,
+      "peak_gpu_mib": 3063.0,
+      "peak_ram_bytes": 2950434816,
+      "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+      "peak_private_bytes": 3737972736,
+      "minimum_system_available_bytes": 2513530880,
+      "runtime_process_count": 3,
+      "resource_cycles": [
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2950434816,
+          "peak_private_bytes": 3727667200,
+          "minimum_system_available_bytes": 2513530880,
+          "ram_sample_count": 87,
+          "gpu_sample_count": 87,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2947497984,
+          "peak_private_bytes": 3737972736,
+          "minimum_system_available_bytes": 2529648640,
+          "ram_sample_count": 50,
+          "gpu_sample_count": 50,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936647680,
+          "peak_private_bytes": 3728969728,
+          "minimum_system_available_bytes": 2534719488,
+          "ram_sample_count": 80,
+          "gpu_sample_count": 80,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        }
+      ],
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "last_completion": {
+        "stop_type": "eos",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1794,
+          "prompt_ms": 1209.073,
+          "prompt_per_token_ms": 0.6739537346711261,
+          "prompt_per_second": 1483.7813763106114,
+          "predicted_n": 637,
+          "predicted_ms": 12804.27,
+          "predicted_per_token_ms": 20.1325,
+          "predicted_per_second": 49.6709300881659
+        },
+        "tokens_evaluated": 1794,
+        "truncated": false
+      }
+    },
+    "api_save_reload_and_cpu_restart": true
+  },
+  "browser": {
+    "status": "technical browser workflow passed",
+    "job_id": "1e717152-4824-4705-92c2-afcf88c687b4",
+    "report_id": "80318ec3-3104-4d9d-9e58-463552d44d58",
+    "revision": 3,
+    "review_status": "edited",
+    "editor": "Codex agent via visible Studio JSON editor and Save button",
+    "independent_human_review": "pending",
+    "manual_edit_save_reload": true,
+    "evidence_navigation_region": "r-03ff88258de4548b9ddb54f907324ee5",
+    "focused_editor": "segment-edit-20",
+    "source_fingerprint": "c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb",
+    "history_and_quote_validation": true,
+    "screenshots": [
+      "browser-acceptance.jpg",
+      "browser-report.jpg"
+    ]
+  },
+  "reports": {
+    "raw_ai_draft": "D:\\PersianASR\\external-assets\\diagnostics\\first-real-report.json",
+    "agent_edited_revision3": "D:\\PersianASR\\external-assets\\diagnostics\\edited-report.json",
+    "human_approved": false
+  },
+  "regression": {
+    "python": {
+      "passed": 588,
+      "deselected": 11,
+      "seconds": 54.31,
+      "log": "D:\\PersianASR\\external-assets\\diagnostics\\python-regression.txt"
+    },
+    "javascript": {
+      "passed": 124,
+      "failed": 0,
+      "log": "D:\\PersianASR\\external-assets\\diagnostics\\javascript-regression.txt"
+    },
+    "cpu_environment": {
+      "passed": 93,
+      "log": "D:\\PersianASR\\external-assets\\diagnostics\\cpu-rollback-regression.txt"
+    },
+    "ruff_lint": "passed",
+    "ruff_format_files": 104,
+    "git_diff_check": "passed"
+  },
+  "limits": [
+    "Synthetic evaluation cases are not a representative meeting dataset",
+    "Real audio is a single-speaker software test, not a genuine meeting",
+    "Citation integrity is not semantic support",
+    "Process recycling is required for observed bounded memory in this pinned runtime",
+    "No-mmap and continuous-server low-headroom profiles rejected",
+    "Memory is sampled, not an exact peak guarantee"
+  ],
+  "next_steps": [
+    "Independent Persian review and correction of factual/modality and extraction errors",
+    "Representative authorized meeting audio acceptance",
+    "Revalidate latest prompt/guards, consolidation, resource safety and CPU rollback before production opt-in",
+    "Demonstrate >=2 GiB available system RAM throughout representative desktop-load acceptance before production activation"
+  ],
+  "report": "D:/PersianASR/docs/C1_2B_NATIVE_ACCEPTANCE.md",
+  "industrial_demo_resource_acceptance": false,
+  "resource_acceptance_reason": "Final recycled long run sampled minimum available system RAM 573304832 bytes, below proposed 2 GiB; GPU peak 3063 MiB remained within 3584 MiB guard.",
+  "isolated_studio": {
+    "url": "http://127.0.0.1:18792/",
+    "http_check": "200 after reopening for saved-report review",
+    "models_loaded_for_http_check": false,
+    "normal_configuration_opt_in_changed": false
+  }
+}

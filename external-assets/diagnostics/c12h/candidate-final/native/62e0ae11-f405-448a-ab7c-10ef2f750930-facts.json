@@ -1,0 +1,424 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "843007f751d29c7d64e6615d349c02ffb654a4d8f9356b71caae981fe6fb906c",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 5.860000000000582,
+    "preparation_seconds": 0.0,
+    "native_seconds": 13.172999999995227,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "h0",
+          "h1"
+        ],
+        "source_slot_map": {
+          "s0": "h0",
+          "s1": "h1"
+        },
+        "input_tokens": 353,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.875,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 353,
+            "prompt_ms": 246.736,
+            "prompt_per_token_ms": 0.6989688385269122,
+            "prompt_per_second": 1430.6789442967383,
+            "predicted_n": 30,
+            "predicted_ms": 602.135,
+            "predicted_per_token_ms": 20.763275862068966,
+            "predicted_per_second": 48.161957036212804
+          },
+          "tokens_evaluated": 353,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "decision",
+            "s1": "revision"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 5,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 776130560,
+        "peak_private_bytes": 4039057408,
+        "minimum_system_available_bytes": 4176982016,
+        "ram_sample_count": 76,
+        "gpu_sample_count": 76,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 776130560,
+    "peak_private_bytes": 4039057408,
+    "minimum_system_available_bytes": 4176982016,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 1017,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد آزمایش سه‌شنبه باشد.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "ابتدا تصویب کردیم آزمایش شنبه باشد.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "تصمیمی که اولیا آزمایش را شنبه باشد، اکنون لغو شده است.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "در حال حاضر تصویب شده است که آزمایش سه‌شنبه انجام شود.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 4.75,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1017,
+              "prompt_ms": 675.712,
+              "prompt_per_token_ms": 0.664416912487709,
+              "prompt_per_second": 1505.0790869482855,
+              "predicted_n": 204,
+              "predicted_ms": 4054.318,
+              "predicted_per_token_ms": 19.97200985221675,
+              "predicted_per_second": 50.07007343775204
+            },
+            "tokens_evaluated": 1017,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 775,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "contradicted",
+              "s0": "contradicted",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 1.4839999999967404,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 775,
+              "prompt_ms": 539.629,
+              "prompt_per_token_ms": 0.6962954838709677,
+              "prompt_per_second": 1436.1718884641114,
+              "predicted_n": 44,
+              "predicted_ms": 918.561,
+              "predicted_per_token_ms": 21.361883720930233,
+              "predicted_per_second": 46.81235105779584
+            },
+            "tokens_evaluated": 775,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 1107,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد آزمایش سه‌شنبه باشد.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "ابتدا تصویب کردیم آزمایش شنبه باشد.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد آزمایش سه‌شنبه باشد.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "ابتدا تصویب کردیم آزمایش شنبه باشد.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 4.656999999991967,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1107,
+              "prompt_ms": 749.945,
+              "prompt_per_token_ms": 0.6774570912375791,
+              "prompt_per_second": 1476.108247938182,
+              "predicted_n": 195,
+              "predicted_ms": 3876.037,
+              "predicted_per_token_ms": 19.979572164948454,
+              "predicted_per_second": 50.05112180301684
+            },
+            "tokens_evaluated": 1107,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 766,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "insufficient",
+              "s0": "supported",
+              "s1": "insufficient"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 1.4070000000065193,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 766,
+              "prompt_ms": 506.906,
+              "prompt_per_token_ms": 0.661757180156658,
+              "prompt_per_second": 1511.1282959759797,
+              "predicted_n": 42,
+              "predicted_ms": 875.969,
+              "predicted_per_token_ms": 21.36509756097561,
+              "predicted_per_second": 46.805309320306996
+            },
+            "tokens_evaluated": 766,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "local conservative audit rejected candidate: t1@g0=insufficient; s1@g0=insufficient critical_coverage=True"
+      ],
+      "rejected_attempts": [
+        "local conservative audit rejected candidate: t1@g0=contradicted; s0@g0=contradicted critical_coverage=True",
+        "local conservative audit rejected candidate: t1@g0=insufficient; s1@g0=insufficient critical_coverage=True"
+      ],
+      "validation_records": [
+        {
+          "attempt": 1,
+          "claims": [
+            {
+              "id": "t0",
+              "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد آزمایش سه‌شنبه باشد.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t1",
+              "text": "ابتدا تصویب کردیم آزمایش شنبه باشد.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s0",
+              "text": "تصمیمی که اولیا آزمایش را شنبه باشد، اکنون لغو شده است.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s1",
+              "text": "در حال حاضر تصویب شده است که آزمایش سه‌شنبه انجام شود.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            }
+          ],
+          "identical_topic_titles_merged": 0,
+          "errors": [],
+          "audit": {
+            "claims": {
+              "t0": "supported",
+              "t1": "contradicted",
+              "s0": "contradicted",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          }
+        },
+        {
+          "attempt": 2,
+          "claims": [
+            {
+              "id": "t0",
+              "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد آزمایش سه‌شنبه باشد.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t1",
+              "text": "ابتدا تصویب کردیم آزمایش شنبه باشد.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s0",
+              "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد آزمایش سه‌شنبه باشد.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s1",
+              "text": "ابتدا تصویب کردیم آزمایش شنبه باشد.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            }
+          ],
+          "identical_topic_titles_merged": 0,
+          "errors": [],
+          "audit": {
+            "claims": {
+              "t0": "supported",
+              "t1": "insufficient",
+              "s0": "supported",
+              "s1": "insufficient"
+            },
+            "critical_coverage": true
+          }
+        }
+      ],
+      "seconds": 12.422000000005937,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "h0"
+        ],
+        "g1": [
+          "h1"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        4222050304,
+        4220321792,
+        4207476736,
+        4211884032
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 2.718928,
+    "token_generation_seconds": 10.32702,
+    "generated_tokens": 515,
+    "total_seconds": 19.953999999997905,
+    "synthesis_seconds": 12.422000000005937
+  },
+  "findings": [
+    {
+      "text": "ابتدا تصویب کردیم آزمایش شنبه باشد.",
+      "evidence": [
+        {
+          "region_id": "h0",
+          "quote": "ابتدا تصویب کردیم آزمایش شنبه باشد."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db87cee52504ca5732ba",
+      "kind": "decision",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "decision",
+      "superseded_by": [
+        "f-33112ee14ee469c3eb52"
+      ]
+    },
+    {
+      "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد آزمایش سه‌شنبه باشد.",
+      "evidence": [
+        {
+          "region_id": "h1",
+          "quote": "تصمیم قبلی لغو شد؛ اکنون تصویب شد آزمایش سه‌شنبه باشد."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-33112ee14ee469c3eb52",
+      "kind": "revision",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "revision",
+      "superseded_by": []
+    }
+  ]
+}

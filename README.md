@@ -1,237 +1,229 @@
-# PersianASR — 0.8 development preview
+# PersianASR — v0.9.0 GPU & Live Transcription Preview
 
-New in 0.8: **redesigned Persian Studio with microphone recording**. Separate recording/upload tabs,
-native-rate mono PCM WAV capture, level meter, timer, playback/audio download and optional automatic
-transcription after stop. Text appears after local processing finishes, not live while speaking.
-Microphone permission and a browser with AudioWorklet are required. Actual microphone/visual browser
-verification remains pending; 12 JavaScript DSP/lifecycle/UI-flow checks use simulated devices/DOM.
-See `docs/STUDIO.md` for limits, startup and the remaining browser acceptance check.
+**Core Recovery A1:** opt-in GPU file profiles are available with
+`start-studio.cmd --profile small-gpu-strict` or `--profile turbo-gpu-strict`.
+The no-argument CPU launch remains unchanged; file profiles keep live disabled.
+See [A1 startup, profile, provenance and rollback instructions](docs/CORE_RECOVERY_A1.md).
 
-New: **local Persian Studio** for PCM WAV upload, installed-model selection, short/long processing,
-actual chunk progress, text editing and export downloads. Start with `start-studio.cmd` on this
-prepared Windows machine, then open the printed `http://127.0.0.1:8765` URL. See `docs/STUDIO.md`.
-The real HTTP upload/inference/download path passed; browser visual/edit/download interaction
-verification remains pending because the tool browser could not reach localhost and rejected
-the file-URL preview. No public hosting or model download is involved.
+**A2 experimental live:** add `--live` to an explicit accelerated profile;
+see [launch, recovery behavior and measured acceptance](docs/LIVE_A2.md).
+Live is disabled unless explicitly requested.
+
+**Phase 8 (2026-11-03): transcript workspace implemented and validated.** Original-audio seeking/highlighting, segment edits preserving timestamps, title/history search/sort and guarded SRT/WebVTT exports reuse the existing draft store. 434 Python,86 JavaScript and2 native CUDA/VAD checks pass; browser checks cover desktop/mobile, save/reload and subtitle downloads. Defaults are unchanged; live remains experimental and the Phase7 continuous-speech blocker remains. See the [workspace report](docs/V0.9.0_TRANSCRIPT_WORKSPACE_PHASE8.md).
+
+**Phase 7 (2026-11-03): continuous-speech production readiness FAIL; Turbo live remains EXPERIMENTAL.** A full thirty-minute paced CUDA session with pauses passes (RTF .4405, WER 30.80%, sampled peak 1205 MiB, queue 20/32, exact audio accounting and exit 0). An actual 51.61 s browser microphone session also passed. Forced continuous-speech prototypes were rejected for accuracy regression and incomplete native word alignment; the existing policy/defaults are preserved. See the [Phase 7 report](docs/V0.9.0_CONTINUOUS_STREAMING_PHASE7.md) for passing, failing and unverified gates. Earlier phase summaries below are historical.
+
+**Phase 6 (2026-11-03): Turbo/int8_float16/beam5 is the recommended experimental hybrid live profile.** Original streaming WER is 28.13% (10/10 complete); local held-out offline WER is 37.16% versus Small 63.03%. A five-minute paced run passes at RTF .4443. Production defaults remain unchanged; gapless speech and thirty-minute Turbo acceptance remain open. See the [accuracy report](docs/V0.9.0_PERSIAN_ASR_ACCURACY_PHASE6.md).
+
+**Phase 5 (2026-11-01): optional hybrid utterance finalization is EXPERIMENTAL.**
+It completed 10/10 original recordings and actual five-/thirty-minute paced CUDA
+sessions, with sample/hash accounting and clean exits. Pilot WER is 61.16% versus
+the legacy failure-inclusive 71.43%; model quality and gapless-speech limits remain.
+See the [hybrid report](docs/V0.9.0_HYBRID_STREAMING_PHASE5.md). The legacy policy,
+production model and streaming-disabled defaults remain unchanged.
+
+**Phase 4 status (2026-11-01): streaming stability remains blocked.** Reproduced
+failures and rejected policy prototypes are documented in the
+[stability recovery report](docs/V0.9.0_STREAMING_STABILITY_PHASE4.md).
+Long-session acceptance is not established; production defaults remain unchanged.
+
+
+v0.9.0 adds an optional local faster-whisper engine, explicit CUDA/CPU selection and
+fallback, bounded WebSocket microphone streaming, Silero VAD, stable/partial text,
+and measured replay benchmarks. Existing large-v3 CPU, recording, upload, history,
+drafts and exports remain the defaults. Live mode is opt-in.
+
+**Native GPU file acceptance passed on 2026-10-31:** RTX 3050 Small/int8_float16
+completed the 11.22s clip without fallback or OOM (warm 0.399s, RTF .0356, sampled
+peak 469 MiB). See [Phase 2 evidence](docs/V0.9.0_GPU_RECOVERY_PHASE2.md).
+**GPU live acceptance remains FAIL / experimental (2026-11-01):** paced CUDA
+inference works, but prefix conflicts interrupt sessions and the long-source
+attempts stopped after about 55 seconds. Audio retention and native shutdown were
+fixed; production defaults are unchanged. See the
+[Phase 3 streaming report](docs/V0.9.0_GPU_STREAMING_PHASE3.md).
+On the 10-recording pilot, small CPU int8 was faster (RTF .17)
+but less accurate (58.04% WER versus 26.34% for large-v3). A real short adaptive live
+replay completed at RTF .80; first partial was 4.16s. See the complete measurements
+and limitations before selecting the new model.
+
+- [v0.9.0 release notes](docs/V0.9.0_RELEASE_NOTES.md)
+- [Windows GPU and model setup](docs/GPU_SETUP.md)
+- [Streaming architecture](docs/STREAMING_ARCHITECTURE.md) and [protocol](docs/WEBSOCKET_PROTOCOL.md)
+- [Benchmark evidence](docs/V0.9.0_BENCHMARK.md) and [engineering report](docs/V0.9.0_ENGINEERING_REPORT.md)
 
 ```powershell
-.\start-studio.cmd
-# Or:
-.\.venv312\Scripts\persianasr.exe studio --config configs/whisper-long-cpu.json
+# After installing the streaming dependencies and preparing the pinned local bundle:
+python -m persianasr studio --config configs/studio-live-auto.json
 ```
 
-New: explicit **long PCM WAV transcription** with frame-exact nonoverlapping chunks, global
-segment timestamps, indexed failures and a per-chunk provenance sidecar. A real local 36-second
-composite passed the new CLI path (20+16 seconds) with TXT/JSON/SRT exports. Fixed cuts can split
-words and lose context; this is not an hour-long accuracy/performance validation.
-See `docs/LONG_AUDIO.md` and `outputs/long-audio-smoke-v06/REPORT.md`.
+The earlier workspace milestone is retained below for context.
+
+v0.8.5 adds a cohesive Persian Studio, review-first recording, WAV drag-and-drop, dated history
+at every screen size, retained-audio playback beside the editor, clear save/export feedback and
+accessible keyboard navigation. Genuine Whisper file upload, editing, conflicts and downloads
+were rechecked in the browser. The user confirmed microphone recording before this session;
+**independent physical-device acceptance of the redesigned interface remains a manual gate.**
+Start with the [v0.8.5 Windows checklist](docs/V0.8.5_ACCEPTANCE.md) and
+[engineering report](docs/V0.8.5_ENGINEERING_REPORT.md).
+
+A local Persian speech processing and evaluation platform, with local pretrained ASR
+adapters (**Whisper large-v3** and opt-in **faster-whisper**) and an explicitly simulated backend. This is a development preview,
+not a validated general-purpose Persian ASR product or a newly trained model.
+
+## Current capabilities
+
+| Component | Implemented | Limitations |
+|---|---|---|
+| Engine | Validated PCM WAV, lazy model lifecycle, CPU float32 Whisper plus optional CTranslate2 CUDA/CPU quantization and word timestamps | Small/int8_float16 short-file GPU acceptance verified; diarization unsupported |
+| Live | Dedicated PCM worklet, VAD, bounded authenticated socket, stable/partial text, stop/drain/save | Experimental; measured browser microphone and 30-minute Turbo session with pauses pass; gapless speech without a safe VAD boundary remains unsupported |
+| Studio | Persian RTL workspace, input-device selection, review-first recording, WAV picker/drop, retained-audio review, persistent history/drafts, safe-boundary cancel, retry/delete, original/edited exports | One active job; cooperative cancellation; PCM WAV only; no mid-inference resume; independent physical-device retest pending |
+| Long audio | Explicit fixed nonoverlapping chunks, global segment times, provenance sidecar | Experimental; no VAD, context carry, overlap reconciliation or checkpoints |
+| Text Core | Persian Unicode/orthographic normalization, preserved raw text | No semantic spelling correction or language-model post-editing |
+| Lab tools | Dataset bundles/audits, manifest-driven pipeline benchmarks, raw/normalized WER/CER, measured RTF, provenance and compatible result comparison | Multiple local engines and paced live replay; no broad Persian accuracy certification |
+| Export | UTF-8 TXT/JSON; SRT when complete model alignment exists | Whole-text edits do not align/rewrite subtitles |
+
+Historical experiments and limitations are in [docs/HISTORY.md](docs/HISTORY.md) and the named pilot
+reports. Historical test counts and timing/accuracy figures are distinct from new v0.8.2 runs.
+Model weights, datasets, local experiment outputs and Python environments are not distributed with
+source. The included `examples/sample.wav` is a generated tone, not Persian speech.
+
+Current Studio changes, restart instructions and validation limits: [docs/STUDIO_RELIABILITY.md](docs/STUDIO_RELIABILITY.md).
+
+For the benchmark runner, configurations, failure policy, timing boundaries and reproduction commands,
+see [docs/BENCHMARK.md](docs/BENCHMARK.md). The v0.8.2 engineering report is
+[docs/BENCHMARK_ENGINE_REPORT.md](docs/BENCHMARK_ENGINE_REPORT.md).
+
+## Python and installation
+
+The reference environment is **CPython 3.12**. Core metadata allows 3.10–3.13, but other versions
+are not certified by this milestone. Optional NumPy/SciPy CPU pins target Python 3.12; they do not
+establish Python 3.13 compatibility. Python 3.9 is unsupported. Git and Node are only needed for
+repository/JavaScript checks. Optional FFmpeg/ffprobe are separate system tools.
+
+Fresh Windows lightweight setup (does not install ASR libraries or download weights):
 
 ```powershell
-.\.venv312\Scripts\persianasr.exe transcribe --backend openai/whisper-large-v3 --long-audio --config configs/whisper-long-cpu.json --input 'C:\audio\recording.wav' --output outputs/my-long-recording
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements-dev.lock
+.venv\Scripts\python.exe -m pip install --no-build-isolation -e ".[dev]"
+.venv\Scripts\python.exe -m pip check
 ```
 
-0.5.1 fixes a real timestamp precision bug: the same 14.04 s token boundary represented as
-14.040000000000001 no longer incorrectly suppresses SRT. Real overshoots remain invalid.
-See `docs/PILOT_ERROR_REVIEW.md` for replay evidence, eight diagnostic scoring views and the
-local listening worksheet. Manual reference/boundary listening remains pending.
+On Linux use `python3.12 -m venv .venv` and `.venv/bin/python` for the corresponding commands.
+Do not use `--system-site-packages` for a clean verification. On this prepared computer `.venv312`
+is an existing development environment; it is not included in the repository or required by fresh
+installs. `start-studio.cmd` checks `.venv-verify`, `.venv312`, then `.venv`. Set
+`PERSIANASR_PYTHON` to an explicit interpreter to override selection; an invalid or incompatible
+choice fails visibly without silent fallback. The launcher verifies Python 3.12, installed package
+metadata, pinned Whisper dependencies, `pip check`, configuration and local model availability.
+It does not install packages, recreate environments or download weights. The ordinary CLI remains
+available for lightweight development without the launcher's reference CPU-ASR prerequisites.
 
-The subsequent three-clip decoding/gain diagnostic completed nine real runs. Beam 5 did not fix
-the selected spelling errors and took 2.59x the generation time in this single trial; +20 dB on
-two quiet clips did not improve their scores. Defaults remain unchanged. See
-`docs/DECODING_DIAGNOSTIC.md`; these hand-selected diagnostics do not replace the ten-sample pilot.
-
-A tested local Python foundation with an optional, local-only Whisper large-v3 adapter.
-**Whisper large-v3 now has a completed ten-sample scored Persian pilot on this computer.**
-Against published FLEURS references, conservative-normalized WER is 26.34% and CER 7.16% on
-146.16 seconds of audio. This tiny nonrandom read-speech subset does not establish general Persian
-accuracy. See `docs/FIRST_SCORED_PILOT.md` for policies, measured CPU times and the timestamp warning.
-The earlier single-recording integration smoke is retained in `docs/REAL_INFERENCE_SMOKE.md`.
-The user subsequently authorized the download. Publisher SHA-256 and project bundle checks passed.
-See `docs/MODEL_DOWNLOAD_STATUS.md`. Source ZIPs do not include model weights or the environment.
-No speech datasets, frontend or external inference are included.
-
-Implemented: strict versioned schemas, bounded PCM WAV decoding, capability checks, lazy registry
-and inference locks, raw/display/edited separation, Persian normalization policies, UTF-8 TXT/JSON/SRT,
-WER/CER counts and corpus aggregation, RTF utility, environment inspection, JSON configuration and CLI.
-
-New in 0.2: pinned local Whisper loading, model-asset checksum validation, explicit download approval,
-PCM-to-float32/downmix/resampling, actual generation-call timing, runtime/settings provenance and
-honest handling of incomplete model timestamps. See `docs/MILESTONE_2_PROGRESS.md` for verified status.
-
-New in 0.3: **offline evaluation of saved text**, strict JSONL manifests and prediction provenance,
-raw/normalized corpus and domain scores, word-error traces, confusion counts, CSV/JSON/Markdown
-reports, optional local audio verification and bounded resource use. No model or network is used.
-See `docs/OFFLINE_EVALUATION.md` for formats and limitations.
-
-New in 0.4: **local audio inspection and preparation**. Inspect per-channel signal levels and exact
-digital silence, then explicitly convert PCM WAV to mono/16-bit/16 kHz with source/output provenance.
-The native route is tested. FFmpeg support is optional; its binaries are absent and real compressed
-codec integration is still unverified. See `docs/AUDIO_PREPARATION.md`.
-
-New in 0.5: **local dataset bundles and overlap audits**. Build a portable reference manifest with
-checksummed WAV copies; audit multiple manifests for file/PCM duplicates, colliding IDs and metadata
-mismatches. Cross-split repeated text is a review warning. No model or extra dependency is needed.
-See `docs/DATASET_TOOLS.md`; structural checks do not certify training independence or usage rights.
+For the reference CPU ASR installation, use a separate fresh Python 3.12 environment, install
+`requirements-whisper-cpu.lock` **instead of** the lightweight lock, then install the project:
 
 ```powershell
-.\.venv312\Scripts\persianasr.exe dataset build --catalog examples/dataset-catalog.json --output outputs/my-dataset
-.\.venv312\Scripts\persianasr.exe dataset audit --manifests outputs/my-dataset/manifest.jsonl --output outputs/my-dataset-audit
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements-whisper-cpu.lock
+.venv\Scripts\python.exe -m pip install --no-build-isolation -e ".[dev,whisper]"
+.venv\Scripts\python.exe -m pip check
 ```
 
+These are pinned package lists, not hash-locked supply-chain attestations. The optional list uses
+the official PyTorch CPU index. Safetensors is consistently 0.7.0. Transformers remains 4.57.6 for
+compatibility and has documented residual vulnerabilities: read [SECURITY.md](SECURITY.md) before
+using model bundles. A newer major runtime has not been certified here.
+
+## Model preparation and trust
+
+Run CLI commands from the repository root so relative config/model paths resolve correctly.
+Only `models prepare --approve-download` may download the pinned ~3.1 GB model bundle:
+
 ```powershell
-.\.venv312\Scripts\persianasr.exe audio inspect --input examples/sample.wav
-.\.venv312\Scripts\persianasr.exe audio prepare --input examples/sample.wav --output outputs/my-audio
+.venv\Scripts\persianasr.exe doctor
+.venv\Scripts\persianasr.exe models list
+.venv\Scripts\persianasr.exe models plan --config configs/whisper-cpu.json
+# Requires your explicit authorization of the weight download:
+.venv\Scripts\persianasr.exe models prepare --config configs/whisper-cpu.json --approve-download
+.venv\Scripts\persianasr.exe models verify --config configs/whisper-cpu.json
 ```
 
+Model: `openai/whisper-large-v3`, revision `06f233fe06e710322aca913c1bc4249a0d71fce1`.
+There is no fallback model/device. Loading verifies actual bytes against the local manifest and
+independent project-reviewed pinned-repository digests, and rejects extra root loader files.
+`verification.integrity` describes byte integrity; `provenance` is the manifest's claim;
+`trusted_reference` reports the independent comparison. `publisher_signature_verified` is **false**:
+repository HTTPS/LFS metadata is not a cryptographic publisher signature. See
+[docs/MODEL_ASSET_TRUST.md](docs/MODEL_ASSET_TRUST.md). Verification/inference do not download assets.
+
+## CLI and Studio
+
 ```powershell
-.\.venv312\Scripts\persianasr.exe evaluate --manifest examples/evaluation/manifest.jsonl --predictions examples/evaluation/predictions.json --output outputs/my-evaluation --allow-synthetic
+.venv\Scripts\persianasr.exe transcribe --backend mock --input examples/sample.wav --output outputs/mock-demo
+.venv\Scripts\persianasr.exe transcribe --backend openai/whisper-large-v3 --config configs/whisper-cpu.json --input your-persian.wav --output outputs/real
+.venv\Scripts\persianasr.exe transcribe --backend openai/whisper-large-v3 --long-audio --config configs/whisper-long-cpu.json --input long-persian.wav --output outputs/long
+.venv\Scripts\persianasr.exe audio inspect --input examples/sample.wav
+.venv\Scripts\persianasr.exe audio prepare --input examples/sample.wav --output outputs/prepared
+.venv\Scripts\persianasr.exe dataset build --catalog examples/dataset-catalog.json --output outputs/dataset
+.venv\Scripts\persianasr.exe dataset audit --manifests outputs/dataset/manifest.jsonl --output outputs/audit
+.venv\Scripts\persianasr.exe evaluate --manifest examples/evaluation/manifest.jsonl --predictions examples/evaluation/predictions.json --output outputs/evaluation --allow-synthetic
+.venv\Scripts\persianasr.exe benchmark run --manifest examples/benchmark-manifest.jsonl --descriptor examples/benchmark-dataset.json --config configs/benchmark-mock.json --output outputs/benchmark-demo
+.venv\Scripts\persianasr.exe benchmark report --experiment outputs/benchmark-demo
+.venv\Scripts\persianasr.exe studio --config configs/whisper-long-cpu.json --output outputs/studio-data --port 8765
 ```
 
-The included fixture is explicitly synthetic and tests arithmetic only. Use a new output directory
-each run. This advances evaluation tooling; real-inference and multi-model benchmark acceptance
-criteria remain unmet. Nothing in this command downloads weights or uploads data.
+Use a new output location for each run. Windows shortcut: `start-studio.cmd`. Open the printed
+`http://127.0.0.1:8765` URL and keep the terminal open. Audio and text stay local; uploads/results
+remain on disk. Microphone permission is required, with text produced **after** recording and model
+processing, not live. See [docs/STUDIO.md](docs/STUDIO.md) for capture/storage limits.
 
-## Use the prepared environment on this computer
+The mock is explicitly labeled SIMULATED and recognizes no speech. Synthetic evaluation checks
+scoring arithmetic only. Model availability, successful text generation, optional alignment and
+reference-based ASR quality are separate claims. With incomplete/invalid model timestamps, text
+and warnings remain; default CLI omits SRT. Explicit SRT requests fail. No timestamps are invented
+by the legacy adapter. Accelerated timestamps can be bounded to the last real sample; incomplete coverage is withheld with a warning. For `timestamps: "none"`, explicitly request `--formats txt json` when needed.
+Studio automatically selects short processing for <=30 seconds and long processing above it,
+including ordinary browser recordings. See [B1 automatic processing](docs/B1_AUTO_AUDIO.md) for
+actual byte/duration budgets and acceptance evidence.
+New Studio jobs preserve validated timed regions and visible untimed text in a versioned
+sidecar. See [B2 transcript regions](docs/B2_TRANSCRIPT_REGIONS.md) for editing, safe exports
+and backward compatibility.
+Studio long-file jobs commit validated chunk checkpoints and support explicit compatible
+retry in a new job. See [B3 durable audio recovery](docs/B3_DURABLE_AUDIO.md) for identity
+rules, partial results, cancellation, quotas and crash/restart acceptance.
+Short Whisper calls accept <=30 seconds. Long mode is experimental fixed-boundary orchestration;
+see [docs/LONG_AUDIO.md](docs/LONG_AUDIO.md). Compressed formats require optional FFmpeg preparation.
 
-Open PowerShell in this repository. The prepared Python is `.venv312\Scripts\python.exe`.
+## Verification
 
 ```powershell
-# Work files stay in the parent task's work directory; avoids sandbox TEMP restrictions.
-New-Item -ItemType Directory -Force ..\..\work\temp | Out-Null
-$env:TEMP = (Resolve-Path ..\..\work\temp).Path
-$env:TMP = $env:TEMP
-$env:PATH = "$PWD\.venv312\Scripts;$env:PATH"
-
-python -m pip install -e ".[dev]"
 python -m pytest -q
-# Optional library-only checks; never download model weights:
-python -m pytest -q -m runtime
 python -m ruff check src tests scripts
 python -m ruff format --check src tests scripts
 python -m pip check
-persianasr doctor
-persianasr models list
-persianasr models plan --config configs/whisper-cpu.json
-python scripts\make_sample.py
-persianasr transcribe --backend mock --input examples\sample.wav --output outputs\demo
-persianasr metrics --reference "سلام دنیا" --prediction "سلام"
-```
-
-The last metrics example yields WER 0.5 (one deletion, two reference words), not model accuracy.
-Exports use generated UUID filenames and conspicuous simulation labels. Digital silence gives empty
-text and empty SRT; this mock check is not speech activity detection. Default configuration is in
-`configs/default.json`; supply it using `transcribe --config configs/default.json`.
-With `timestamps: "none"`, select `--formats txt json`; SRT cannot invent missing intervals.
-Unsupported devices/features and malformed files exit with code 2 and a readable error.
-
-Default exports are TXT/JSON plus SRT when complete timestamps exist. If a real model returns
-incomplete/invalid timestamps, raw text is retained, a warning is returned and default SRT is omitted.
-Explicitly requesting SRT without alignment fails. No timestamp is guessed or clamped.
-
-## Optional real-inference setup (checkpoint now prepared on this computer)
-
-`models list`, `models plan`, `models verify` and `transcribe` never download weights.
-The CPU adapter accepts at most 30 seconds and uses float32, Persian transcription and configurable
-beam search. Word alignment, CUDA, VAD and long recording segmentation are not enabled.
-Use `configs/whisper-cpu.json` to validate the short-audio limit before loading a model.
-
-Optional runtime dependencies are separate from the lightweight core:
-
-Use Python **3.12** for this pinned optional environment (the version actually tested here).
-The NumPy/SciPy pins do not provide a Python 3.13 environment; the core's broader Python range
-does not assert compatibility of every optional inference extra.
-
-```powershell
-# CPU PyTorch comes from the official CPU index; this installs a library, not a checkpoint.
-python -m pip install "torch==2.8.0+cpu" --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -e ".[dev,whisper]"
+node --test tests/studio_recorder.test.cjs tests/studio_drafts.test.cjs tests/studio_live.test.cjs
+python -m pip wheel --no-deps --no-build-isolation --wheel-dir dist .
+python scripts/check_wheel.py dist/persianasr-0.9.0-py3-none-any.whl
+# Optional library-only mechanics, with runtime installed; never downloads weights:
 python -m pytest -q -m runtime
-```
-
-For a fresh installation, after explicitly authorizing a checkpoint download, the following command downloads
-only the pinned large-v3 Safetensors bundle (approximately 3.1 GB weights plus processor assets):
-
-```powershell
-persianasr models prepare --config configs/whisper-cpu.json --approve-download
-persianasr models verify --config configs/whisper-cpu.json
-persianasr transcribe --backend openai/whisper-large-v3 --config configs/whisper-cpu.json --input "your-persian.wav" --output outputs/real
-```
-
-The checkpoint ID is `openai/whisper-large-v3`, revision
-`06f233fe06e710322aca913c1bc4249a0d71fce1`. There is no tiny/turbo fallback. The adapter reads a
-prepared local directory, verifies hashes, and calls named Transformers classes with
-`local_files_only=True`. It does not upload audio. One public CPU run is now recorded in
-`docs/REAL_INFERENCE_SMOKE.md`; representative latency and Persian accuracy remain unmeasured.
-
-An opt-in real test requires a legitimate short Persian recording and previously prepared weights:
-
-```powershell
-$env:PERSIANASR_REAL_AUDIO = 'C:\path\to\consented-persian.wav'
+# Optional real speech smoke, using existing assets and legitimate short Persian WAV:
+$env:PERSIANASR_REAL_AUDIO = 'D:\audio\consented-persian.wav'
 $env:PERSIANASR_REAL_CONFIG = 'configs/whisper-cpu.json'
 python -m pytest -q -m real_model
 ```
 
-Without the recording variable this test skips with a concrete reason. Default pytest excludes both
-`runtime` and `real_model` markers. The optional random-weight smoke uses a tiny untrained network;
-it tests Torch/Transformers mechanics only and cannot validate speech recognition.
+Use the selected environment's Python (activate it or use its full path). Default pytest excludes
+`runtime`, `real_model`, `media_tools` and `gpu`; missing optional prerequisites skip explicitly. A random
+untrained model smoke tests runtime mechanics, not speech accuracy. Ordinary CI uses Python 3.12,
+lightweight tests, Node recorder checks, lint/format and wheel inspection; it installs no ASR model.
+CI's actual hosted run remains unverified until the workflow runs on a remote repository.
 
-## Fresh installation
+Observed v0.8.1 commands, installation/build results and remaining risks are recorded in
+[docs/FOUNDATION_STABILIZATION.md](docs/FOUNDATION_STABILIZATION.md).
+The benchmark runner (v0.8.2) and draft/history recovery (v0.8.3) are implemented. Advanced
+long-audio boundaries/checkpoints remain deferred. v0.8.5 implements focused UI/UX refinement;
+see the v0.8.5 report for evidence and remaining acceptance gates.
 
-Use CPython 3.10–3.13 (tested here: 3.12.14). The system's default Python 3.9 is too old.
-Select a supported interpreter explicitly; no global environment modification is needed.
-
-```powershell
-# Replace the executable with your installed Python 3.12 path.
-& 'C:\path\to\Python312\python.exe' -m venv .venv
-.venv\Scripts\python.exe -m pip install -e ".[dev]"
-.venv\Scripts\python.exe -m pytest -q
-.venv\Scripts\persianasr.exe doctor
-```
-
-On Linux: `python3.12 -m venv .venv`, activate `.venv/bin/activate`, then use the same Python/CLI
-commands. Linux and other Python versions have not been executed in this session.
-For the exact tested dependency set, install `-r requirements-dev.lock` before the editable install.
-The lock records Python packages, not CUDA or system codecs. No Torch/NeMo dependency is needed.
-
-`requirements-dev.lock` preserves the M1 lightweight environment. Optional runtime versions are
-pinned separately in the `whisper` extra; do not interpret the core lock as a complete ASR environment.
-`requirements-whisper-cpu.lock` records the complete optional environment actually tested here,
-including the official PyTorch CPU index. Current default suite: 266 passed, 9 optional tests
-deselected. The last optional runtime check (0.2) passed 6 tests; the real-model test skipped without
-a supplied Persian recording. Actual FFmpeg tests skipped because the tools are absent. Optional
-inference code was not changed in 0.3/0.4/0.5. Those test runs preceded the subsequently authorized
-checkpoint download and first real speech execution; see `docs/REAL_INFERENCE_SMOKE.md`.
-
-## Meaningful repository structure
-
-```text
-pyproject.toml                 package, pinned direct dependencies and CLI
-requirements-dev.lock         complete observed dependency versions
-configs/default.json          explicit conservative limits and inference settings
-src/persianasr/
-  schemas/                    immutable, strict result and capability contracts
-  audio/                      validated bounded PCM WAV decoding
-  backends/                   abstract interface and labeled mock
-  registry/                   lazy lifecycle, failure quarantine, inference locks
-  pipeline/                   shared decode/infer/normalize workflow
-  text/                       independent display/evaluation policies
-  evaluation/                 manifests, offline reports, edit counts/alignment and RTF
-  exporters/                  TXT, JSON and SRT
-  config.py, doctor.py, cli.py configuration and local entry points
-tests/unit/                   normalization, decoding, schemas, metrics, registry
-tests/integration/            mock pipeline, CLI, exports and failures
-scripts/make_sample.py        reproducible original tone fixture
-examples/                     tone WAV and provenance
-docs/                         environment, architecture, models and research protocol
-```
-
-## Status and next step
-
-See `docs/IMPLEMENTATION_REPORT.md` for the required A–G report and exact validation evidence,
-`docs/ENVIRONMENT_REPORT.md` for hardware constraints, and `docs/MODEL_SELECTION.md` for cited
-model revisions and compatibility caveats. Git is initialized locally; no remote, commit, or push
-has been created. Generated outputs, weights, private audio, environments and secrets are ignored.
-
-M2 remains incomplete until an approved checkpoint and consented short Persian speech run through
-the actual adapter. Schema 1.1 adds runtime/decoding provenance; the reader still accepts schema 1.0.
-Studio/Lab UI, API, VAD, segmentation and diarization are deliberately deferred.
+For v0.9.0 scope, acceptance and remaining GPU/live gates, see [the engineering report](docs/V0.9.0_ENGINEERING_REPORT.md).
+#   P e r s i a n A S R  
+ 

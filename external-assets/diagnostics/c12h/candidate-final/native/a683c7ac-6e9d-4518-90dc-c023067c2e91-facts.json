@@ -1,0 +1,282 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "e105a00212df060383aa8e31d18382445c9f61faa6690584e63b210cac7e360c",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 5.64100000000326,
+    "preparation_seconds": 0.0,
+    "native_seconds": 5.812999999994645,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "source_slot_map": {
+          "s0": "r1",
+          "s1": "r2"
+        },
+        "input_tokens": 344,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.875,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 344,
+            "prompt_ms": 241.068,
+            "prompt_per_token_ms": 0.7007790697674419,
+            "prompt_per_second": 1426.983257835963,
+            "predicted_n": 31,
+            "predicted_ms": 609.788,
+            "predicted_per_token_ms": 20.326266666666665,
+            "predicted_per_second": 49.197425990672166
+          },
+          "tokens_evaluated": 344,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "task",
+            "s1": "uncertain"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 769536000,
+        "peak_private_bytes": 4050157568,
+        "minimum_system_available_bytes": 4013776896,
+        "ram_sample_count": 41,
+        "gpu_sample_count": 40,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 769536000,
+    "peak_private_bytes": 4050157568,
+    "minimum_system_available_bytes": 4013776896,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 1001,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "گزارش فروش آماده شود",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "انجام کارکننده مبهم است",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "گزارش فروش به طور مطلوبی آماده شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "نام انجام‌دهنده این کار مبهم است.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.6569999999919673,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1001,
+              "prompt_ms": 651.743,
+              "prompt_per_token_ms": 0.6510919080919081,
+              "prompt_per_second": 1535.881474753085,
+              "predicted_n": 153,
+              "predicted_ms": 2980.859,
+              "predicted_per_token_ms": 19.61091447368421,
+              "predicted_per_second": 50.992012705062535
+            },
+            "tokens_evaluated": 1001,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 681,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "s0": "supported",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 1.2810000000026776,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 681,
+              "prompt_ms": 444.342,
+              "prompt_per_token_ms": 0.6524845814977973,
+              "prompt_per_second": 1532.6032650525945,
+              "predicted_n": 40,
+              "predicted_ms": 802.902,
+              "predicted_per_token_ms": 20.58723076923077,
+              "predicted_per_second": 48.5737985457752
+            },
+            "tokens_evaluated": 681,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "validation_records": [
+        {
+          "attempt": 1,
+          "claims": [
+            {
+              "id": "t0",
+              "text": "گزارش فروش آماده شود",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t1",
+              "text": "انجام کارکننده مبهم است",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s0",
+              "text": "گزارش فروش به طور مطلوبی آماده شود.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s1",
+              "text": "نام انجام‌دهنده این کار مبهم است.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            }
+          ],
+          "identical_topic_titles_merged": 0,
+          "errors": [],
+          "audit": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "s0": "supported",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          }
+        }
+      ],
+      "seconds": 5.014999999999418,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ],
+        "g1": [
+          "r2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        4054048768,
+        4045430784
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 1.337153,
+    "token_generation_seconds": 4.393549,
+    "generated_tokens": 224,
+    "total_seconds": 12.328999999997905,
+    "synthesis_seconds": 5.014999999999418
+  },
+  "findings": [
+    {
+      "text": "لازم است گزارش فروش آماده شود.",
+      "evidence": [
+        {
+          "region_id": "r1",
+          "quote": "لازم است گزارش فروش آماده شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-82f3e9c695dc6b8d1b11",
+      "kind": "task",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "task",
+      "superseded_by": []
+    },
+    {
+      "text": "نمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+      "evidence": [
+        {
+          "region_id": "r2",
+          "quote": "نمی‌دانیم چه کسی این کار را انجام می‌دهد."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db77fd01af957221a498",
+      "kind": "uncertain",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+      "model_kind": "uncertain",
+      "superseded_by": []
+    }
+  ]
+}

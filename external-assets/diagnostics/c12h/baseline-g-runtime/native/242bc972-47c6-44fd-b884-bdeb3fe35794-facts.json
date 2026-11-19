@@ -1,0 +1,258 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "3e75c9768f6afecd693aa93dbe6d130e39d78ee91b851c542f9f47e6e6629f91",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 5.6560000000026776,
+    "preparation_seconds": 0.0,
+    "native_seconds": 8.280999999988126,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "h0",
+          "h1"
+        ],
+        "source_slot_map": {
+          "s0": "h0",
+          "s1": "h1"
+        },
+        "input_tokens": 355,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.8589999999967404,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 355,
+            "prompt_ms": 250.523,
+            "prompt_per_token_ms": 0.7056985915492958,
+            "prompt_per_second": 1417.035561605122,
+            "predicted_n": 30,
+            "predicted_ms": 587.526,
+            "predicted_per_token_ms": 20.25951724137931,
+            "predicted_per_second": 49.35951770645044
+          },
+          "tokens_evaluated": 355,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "task",
+            "s1": "decision"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 774217728,
+        "peak_private_bytes": 4053995520,
+        "minimum_system_available_bytes": 3921674240,
+        "ram_sample_count": 53,
+        "gpu_sample_count": 53,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 774217728,
+    "peak_private_bytes": 4053995520,
+    "minimum_system_available_bytes": 3921674240,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 653,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "آماده سازی صورت جلسه",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "تایید بازبینی",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "مینا تعیین کرد که صورت جلسه تا دوشنبه آماده شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": " تصویب شد که بازبینی چهارشنبه انجام شود.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.6409999999887077,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 653,
+              "prompt_ms": 440.989,
+              "prompt_per_token_ms": 0.6753277182235834,
+              "prompt_per_second": 1480.7625587032785,
+              "predicted_n": 164,
+              "predicted_ms": 3173.65,
+              "predicted_per_token_ms": 19.470245398773006,
+              "predicted_per_second": 51.36042096639516
+            },
+            "tokens_evaluated": 653,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 716,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "آماده سازی صورت جلسه",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "تایید اجرای بازبینی",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "مینا تعیین کرد که تا دوشنبه صورت جلسه را آماده کند.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": " تصویب شد که چهارشنبه بازبینی انجام شود.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.7810000000026776,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 716,
+              "prompt_ms": 483.703,
+              "prompt_per_token_ms": 0.6755628491620111,
+              "prompt_per_second": 1480.2471764698587,
+              "predicted_n": 169,
+              "predicted_ms": 3273.302,
+              "predicted_per_token_ms": 19.483940476190476,
+              "predicted_per_second": 51.324320212433804
+            },
+            "tokens_evaluated": 716,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "self-commitment changed into deciding/delegation; retain named person as doer"
+      ],
+      "rejected_attempts": [
+        "self-commitment changed into deciding/delegation; retain named person as doer",
+        "self-commitment changed into deciding/delegation; retain named person as doer"
+      ],
+      "seconds": 7.5,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "h0"
+        ],
+        "g1": [
+          "h1"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        3928838144,
+        3965140992
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 1.175215,
+    "token_generation_seconds": 7.034478,
+    "generated_tokens": 363,
+    "total_seconds": 14.812000000005355,
+    "synthesis_seconds": 7.5
+  },
+  "findings": [
+    {
+      "text": "مینا گفت من صورت‌جلسه را تا دوشنبه آماده می‌کنم.",
+      "evidence": [
+        {
+          "region_id": "h0",
+          "quote": "مینا گفت من صورت‌جلسه را تا دوشنبه آماده می‌کنم."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": "مینا",
+      "due_date": "دوشنبه",
+      "finding_id": "f-db87cee52504ca5732ba",
+      "kind": "task",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "task",
+      "superseded_by": []
+    },
+    {
+      "text": "تصویب شد بازبینی چهارشنبه انجام شود.",
+      "evidence": [
+        {
+          "region_id": "h1",
+          "quote": "تصویب شد بازبینی چهارشنبه انجام شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-33112ee14ee469c3eb52",
+      "kind": "decision",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "decision",
+      "superseded_by": []
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "cb1613d1f7155460ced90ddd9c6aa26fcb9b6c824f96661a8b23c981de4e31a4",
+    "source_region_count": 3,
+    "covered_source_region_count": 3,
+    "load_seconds": 5.812999999994645,
+    "preparation_seconds": 0.0,
+    "native_seconds": 11.935999999986961,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "h0",
+          "h1",
+          "h2"
+        ],
+        "source_slot_map": {
+          "s0": "h0",
+          "s1": "h1",
+          "s2": "h2"
+        },
+        "input_tokens": 406,
+        "output_token_estimate_with_margin": 93,
+        "native_seconds": 1.312999999994645,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 406,
+            "prompt_ms": 291.576,
+            "prompt_per_token_ms": 0.7181674876847292,
+            "prompt_per_second": 1392.4328476966555,
+            "predicted_n": 51,
+            "predicted_ms": 988.381,
+            "predicted_per_token_ms": 19.76762,
+            "predicted_per_second": 50.58777940895263
+          },
+          "tokens_evaluated": 406,
+          "truncated": false
+        },
+        "schema_sha256": "58d9216c5c53d5d6b946db8c6226489c6e0b76fa00430de50db7065f77e027b7",
+        "raw": {
+          "labels": {
+            "s0": "discussion",
+            "s1": "discussion",
+            "s2": "discussion"
+          },
+          "topic_ids": [
+            "s0",
+            "s1",
+            "s2"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 4,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 766840832,
+        "peak_private_bytes": 4039639040,
+        "minimum_system_available_bytes": 3630145536,
+        "ram_sample_count": 71,
+        "gpu_sample_count": 71,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 766840832,
+    "peak_private_bytes": 4039639040,
+    "minimum_system_available_bytes": 3630145536,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 713,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "محدودیت مدت",
+                "ids": [
+                  "g0",
+                  "g2"
+                ]
+              },
+              {
+                "text": "محدودیت حجم فایل",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "محدودیت مدت در جلسه متناقض است و هنوز بررسی نشده است.",
+                "ids": [
+                  "g0",
+                  "g2"
+                ]
+              },
+              {
+                "text": "محدودیت حجم فایل ۸۰ مگابایت است.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.6089999999967404,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 713,
+              "prompt_ms": 482.264,
+              "prompt_per_token_ms": 0.6763870967741935,
+              "prompt_per_second": 1478.443342235788,
+              "predicted_n": 159,
+              "predicted_ms": 3116.056,
+              "predicted_per_token_ms": 19.72187341772152,
+              "predicted_per_second": 50.70512211590549
+            },
+            "tokens_evaluated": 713,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 569,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "s0": "contradicted",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 1.4679999999934807,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 569,
+              "prompt_ms": 375.779,
+              "prompt_per_token_ms": 0.6604200351493849,
+              "prompt_per_second": 1514.1878604179585,
+              "predicted_n": 53,
+              "predicted_ms": 1085.526,
+              "predicted_per_token_ms": 20.875500000000002,
+              "predicted_per_second": 47.903044238461355
+            },
+            "tokens_evaluated": 569,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 755,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "محدودیت مدت",
+                "ids": [
+                  "g0",
+                  "g2"
+                ]
+              },
+              {
+                "text": "محدودیت حجم فایل",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تایید ناکافی از سوی ایالتی",
+                "ids": [
+                  "g0",
+                  "g1",
+                  "g2"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "محدودیت مدت متناقض است و هنوز بررسی نشده.",
+                "ids": [
+                  "g0",
+                  "g2"
+                ]
+              },
+              {
+                "text": "محدودیت حجم فایل ۸۰ مگابایت است.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تایید ناکافی از سوی ایالتی به این دلیل ایجاد شده است.",
+                "ids": [
+                  "g0",
+                  "g1",
+                  "g2"
+                ]
+              }
+            ]
+          },
+          "seconds": 5.5460000000020955,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 755,
+              "prompt_ms": 501.137,
+              "prompt_per_token_ms": 0.6637576158940397,
+              "prompt_per_second": 1506.5740506089153,
+              "predicted_n": 253,
+              "predicted_ms": 5017.175,
+              "predicted_per_token_ms": 19.909424603174603,
+              "predicted_per_second": 50.22746864520372
+            },
+            "tokens_evaluated": 755,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "topic IDs repeated across topics; partition the evidence"
+      ],
+      "rejected_attempts": [
+        "local conservative audit rejected candidate",
+        "topic IDs repeated across topics; partition the evidence"
+      ],
+      "seconds": 10.718000000008033,
+      "input_unit_count": 3,
+      "unit_sources": {
+        "g0": [
+          "h0"
+        ],
+        "g1": [
+          "h1"
+        ],
+        "g2": [
+          "h2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        3815194624,
+        3823812608,
+        3758669824
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 1.650756,
+    "token_generation_seconds": 10.207138,
+    "generated_tokens": 516,
+    "total_seconds": 18.656000000002678,
+    "synthesis_seconds": 10.718000000008033
+  },
+  "findings": [
+    {
+      "text": "سقف ضبط ۷۲۰۰ ثانیه اعلام شد، اما در جملهٔ بعد حدود ۱۲ دقیقه گفته شد.",
+      "evidence": [
+        {
+          "region_id": "h0",
+          "quote": "سقف ضبط ۷۲۰۰ ثانیه اعلام شد، اما در جملهٔ بعد حدود ۱۲ دقیقه گفته شد."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db87cee52504ca5732ba",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    },
+    {
+      "text": "محدودیت حجم فایل ۸۰ مگابایت است.",
+      "evidence": [
+        {
+          "region_id": "h1",
+          "quote": "محدودیت حجم فایل ۸۰ مگابایت است."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-33112ee14ee469c3eb52",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    },
+    {
+      "text": "مقدار مدت متناقض است و هنوز بررسی نشده.",
+      "evidence": [
+        {
+          "region_id": "h2",
+          "quote": "مقدار مدت متناقض است و هنوز بررسی نشده."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-f998fe06afa0cfbe73e0",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    }
+  ]
+}

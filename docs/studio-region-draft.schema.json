@@ -1,0 +1,66 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "maxLength": 1000000,
+      "title": "Text",
+      "type": "string"
+    },
+    "revision": {
+      "minimum": 0,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Title"
+    },
+    "region_texts": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Region Texts"
+    },
+    "schema_version": {
+      "const": "persianasr-region-draft-1.0",
+      "default": "persianasr-region-draft-1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "transcript_id": {
+      "format": "uuid",
+      "title": "Transcript Id",
+      "type": "string"
+    },
+    "updated_at": {
+      "title": "Updated At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "text",
+    "revision",
+    "transcript_id",
+    "updated_at"
+  ],
+  "title": "RegionDraft",
+  "type": "object"
+}

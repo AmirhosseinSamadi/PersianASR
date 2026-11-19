@@ -1,0 +1,21 @@
+{
+  "faster_whisper": {
+    "enabled": true,
+    "model_size": "large-v3-turbo",
+    "model_directory": "models/faster-whisper-large-v3-turbo",
+    "experimental_turbo": true,
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "allow_cpu_fallback": false
+  },
+  "streaming": {
+    "enabled": true,
+    "measure_timings": true,
+    "policy": "hybrid_utterance_finalization",
+    "backend": "faster-whisper/large-v3-turbo",
+    "beam_size": 5
+  },
+  "inference": {
+    "beam_size": 5
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "c3d977515cf242961a91cf1264115cee4aa536f3c038de12bcf1d425761163ac",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 6.125,
+    "preparation_seconds": 0.0,
+    "native_seconds": 4.937999999849126,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "p0"
+        ],
+        "source_slot_map": {
+          "s0": "p0"
+        },
+        "input_tokens": 304,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.625,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 304,
+            "prompt_ms": 215.041,
+            "prompt_per_token_ms": 0.7073717105263158,
+            "prompt_per_second": 1413.683902139592,
+            "predicted_n": 18,
+            "predicted_ms": 374.954,
+            "predicted_per_token_ms": 22.056117647058823,
+            "predicted_per_second": 45.33889490444161
+          },
+          "tokens_evaluated": 304,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "no_decision"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2985283584,
+        "peak_private_bytes": 3770552320,
+        "minimum_system_available_bytes": 1535643648,
+        "ram_sample_count": 37,
+        "gpu_sample_count": 37,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2985283584,
+    "peak_private_bytes": 3770552320,
+    "minimum_system_available_bytes": 1535643648,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 563,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تایید وضعیت مشکل",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "وضعیت حل شدن مشکل هنوز مورد تایید قرار نیست.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.1089999999385327,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 563,
+              "prompt_ms": 374.215,
+              "prompt_per_token_ms": 0.6646802841918295,
+              "prompt_per_second": 1504.4827171545771,
+              "predicted_n": 85,
+              "predicted_ms": 1676.556,
+              "predicted_per_token_ms": 19.959,
+              "predicted_per_second": 50.10271055664111
+            },
+            "tokens_evaluated": 563,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 605,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تایید وضعیت حل مشکل",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "وضعیت حل مشکل هنوز مورد تایید قرار نیست.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.203999999910593,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 605,
+              "prompt_ms": 411.165,
+              "prompt_per_token_ms": 0.679611570247934,
+              "prompt_per_second": 1471.4287451509733,
+              "predicted_n": 85,
+              "predicted_ms": 1766.918,
+              "predicted_per_token_ms": 21.034738095238094,
+              "predicted_per_second": 47.54040651575229
+            },
+            "tokens_evaluated": 605,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "explicit uncertainty/condition lost"
+      ],
+      "rejected_attempts": [
+        "explicit uncertainty/condition lost",
+        "explicit uncertainty/condition lost"
+      ],
+      "seconds": 4.375,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "p0"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1778728960,
+        1734852608
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 1.000421,
+    "token_generation_seconds": 3.818428,
+    "generated_tokens": 188,
+    "total_seconds": 12.375,
+    "synthesis_seconds": 4.375
+  },
+  "findings": [
+    {
+      "text": "باید ببینیم مشکل حل شده یا نه.",
+      "evidence": [
+        {
+          "region_id": "p0",
+          "quote": "باید ببینیم مشکل حل شده یا نه."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-169b5b823c62b64ca7e5",
+      "kind": "uncertain",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source cue=uncertain; model=no_decision. Disagreement retained, not discarded.",
+      "model_kind": "no_decision",
+      "superseded_by": []
+    }
+  ]
+}

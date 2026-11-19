@@ -1,0 +1,338 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "5aa6fc4f1824f3586d684e8b494989d8f37846ab31f8e7cefd68a877bb22cc66",
+    "source_region_count": 3,
+    "covered_source_region_count": 3,
+    "load_seconds": 5.625,
+    "preparation_seconds": 0.0,
+    "native_seconds": 10.344000000011874,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "h0",
+          "h1",
+          "h2"
+        ],
+        "source_slot_map": {
+          "s0": "h0",
+          "s1": "h1",
+          "s2": "h2"
+        },
+        "input_tokens": 422,
+        "output_token_estimate_with_margin": 93,
+        "native_seconds": 0.9689999999973224,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 422,
+            "prompt_ms": 287.887,
+            "prompt_per_token_ms": 0.682196682464455,
+            "prompt_per_second": 1465.8529214587668,
+            "predicted_n": 33,
+            "predicted_ms": 657.529,
+            "predicted_per_token_ms": 20.54778125,
+            "predicted_per_second": 48.6670549892096
+          },
+          "tokens_evaluated": 422,
+          "truncated": false
+        },
+        "schema_sha256": "58d9216c5c53d5d6b946db8c6226489c6e0b76fa00430de50db7065f77e027b7",
+        "raw": {
+          "labels": {
+            "s0": "discussion",
+            "s1": "discussion",
+            "s2": "proposal"
+          },
+          "topic_ids": [
+            "s2"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 776237056,
+        "peak_private_bytes": 4050198528,
+        "minimum_system_available_bytes": 4153094144,
+        "ram_sample_count": 62,
+        "gpu_sample_count": 62,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 776237056,
+    "peak_private_bytes": 4050198528,
+    "minimum_system_available_bytes": 4153094144,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 1086,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "دو گزینهٔ ذخیره‌سازی و آموزش کاربران هنوز در حد پیشنهاد هستند.",
+                "ids": [
+                  "g2"
+                ]
+              },
+              {
+                "text": "گزارش شد پردازش GPU سریع‌تر بوده، اما این فقط گفتهٔ آزمایش‌کننده است.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "هدف این است که یک ضبط طولانی‌تر بررسی شود.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "دو گزینهٔ ذخیره‌سازی و آموزش کاربران هنوز در حد پیشنهاد هستند.",
+                "ids": [
+                  "g2"
+                ]
+              },
+              {
+                "text": "گزارش شد پردازش GPU سریع‌تر بوده، اما این فقط گفتهٔ آزمایش‌کننده است.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "هدف این است که یک ضبط طولانی‌تر بررسی شود.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 7.343000000008033,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1086,
+              "prompt_ms": 718.434,
+              "prompt_per_token_ms": 0.6615414364640884,
+              "prompt_per_second": 1511.6211092459434,
+              "predicted_n": 334,
+              "predicted_ms": 6605.263,
+              "predicted_per_token_ms": 19.835624624624625,
+              "predicted_per_second": 50.41434383460582
+            },
+            "tokens_evaluated": 1086,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 988,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "t2": "supported",
+              "s0": "supported",
+              "s1": "supported",
+              "s2": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 2.0320000000065193,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 988,
+              "prompt_ms": 666.343,
+              "prompt_per_token_ms": 0.6744362348178137,
+              "prompt_per_second": 1482.719860492269,
+              "predicted_n": 67,
+              "predicted_ms": 1356.535,
+              "predicted_per_token_ms": 20.553560606060607,
+              "predicted_per_second": 48.65337053596111
+            },
+            "tokens_evaluated": 988,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "validation_records": [
+        {
+          "attempt": 1,
+          "claims": [
+            {
+              "id": "t0",
+              "text": "دو گزینهٔ ذخیره‌سازی و آموزش کاربران هنوز در حد پیشنهاد هستند.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t1",
+              "text": "گزارش شد پردازش GPU سریع‌تر بوده، اما این فقط گفتهٔ آزمایش‌کننده است.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t2",
+              "text": "هدف این است که یک ضبط طولانی‌تر بررسی شود.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s0",
+              "text": "دو گزینهٔ ذخیره‌سازی و آموزش کاربران هنوز در حد پیشنهاد هستند.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s1",
+              "text": "گزارش شد پردازش GPU سریع‌تر بوده، اما این فقط گفتهٔ آزمایش‌کننده است.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s2",
+              "text": "هدف این است که یک ضبط طولانی‌تر بررسی شود.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            }
+          ],
+          "identical_topic_titles_merged": 0,
+          "errors": [],
+          "audit": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "t2": "supported",
+              "s0": "supported",
+              "s1": "supported",
+              "s2": "supported"
+            },
+            "critical_coverage": true
+          }
+        }
+      ],
+      "seconds": 9.468999999997322,
+      "input_unit_count": 3,
+      "unit_sources": {
+        "g0": [
+          "h0"
+        ],
+        "g1": [
+          "h1"
+        ],
+        "g2": [
+          "h2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        4157796352,
+        4164587520
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 1.672664,
+    "token_generation_seconds": 8.619327,
+    "generated_tokens": 434,
+    "total_seconds": 16.85899999999674,
+    "synthesis_seconds": 9.468999999997322
+  },
+  "findings": [
+    {
+      "text": "گزارش شد پردازش GPU سریع‌تر بوده، اما این فقط گفتهٔ آزمایش‌کننده است.",
+      "evidence": [
+        {
+          "region_id": "h0",
+          "quote": "گزارش شد پردازش GPU سریع‌تر بوده، اما این فقط گفتهٔ آزمایش‌کننده است."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db87cee52504ca5732ba",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    },
+    {
+      "text": "هدف این است که یک ضبط طولانی‌تر بررسی شود.",
+      "evidence": [
+        {
+          "region_id": "h1",
+          "quote": "هدف این است که یک ضبط طولانی‌تر بررسی شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-33112ee14ee469c3eb52",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    },
+    {
+      "text": "دو گزینهٔ ذخیره‌سازی و آموزش کاربران هنوز در حد پیشنهاد هستند.",
+      "evidence": [
+        {
+          "region_id": "h2",
+          "quote": "دو گزینهٔ ذخیره‌سازی و آموزش کاربران هنوز در حد پیشنهاد هستند."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-f998fe06afa0cfbe73e0",
+      "kind": "proposal",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+      "model_kind": "proposal",
+      "superseded_by": []
+    }
+  ]
+}

@@ -9,11 +9,58 @@ import pytest
 
 from persianasr.audio import decode
 from persianasr.audio.waveform import to_mono_float32
+from persianasr.backends import BackendOutput
+from persianasr.backends.mock import MockBackend
 from persianasr.backends.whisper_assets import MODEL_ID
 from persianasr.config import AppConfig
 from persianasr.exporters import write_exports
 from persianasr.pipeline import TranscriptionPipeline
-from persianasr.registry import default_registry
+from persianasr.registry import ModelRegistry, default_registry
+
+
+def check_alignment_and_export(result, directory, timestamps):
+    """Shared smoke assertion: absent alignment is valid; present timing must be valid."""
+    formats = ("txt", "json")
+    if result.segments:
+        previous = 0.0
+        for segment in result.segments:
+            assert previous <= segment.start < segment.end <= result.audio.duration_seconds
+            previous = segment.end
+        formats += ("srt",)
+    elif timestamps != "none" and result.raw_text:
+        assert any("without alignment" in warning for warning in result.warnings)
+    paths = write_exports(result, directory, formats)
+    assert bool(result.segments) == any(path.suffix == ".srt" for path in paths)
+    return paths
+
+
+@pytest.mark.parametrize("timestamps", ["none", "segment"])
+def test_text_only_smoke_contract(wav_factory, tmp_path, timestamps):
+    """Regression for the real-test assertions, using explicitly simulated backend output."""
+    from persianasr.config import InferenceConfig
+    from persianasr.errors import CapabilityError
+    from persianasr.exporters import render
+
+    class TextOnly(MockBackend):
+        def transcribe(self, audio, config):
+            return BackendOutput(
+                raw_text="سلام دنیا",
+                warnings=("Model timestamps invalid; text retained without alignment.",)
+                if config.timestamps != "none"
+                else (),
+            )
+
+    registry = ModelRegistry()
+    registry.register("mock", TextOnly)
+    result = TranscriptionPipeline(
+        registry, AppConfig(inference=InferenceConfig(timestamps=timestamps))
+    ).transcribe(wav_factory(), "mock")
+    assert result.model.simulated
+    assert result.raw_text == "سلام دنیا"
+    paths = check_alignment_and_export(result, tmp_path / "unaligned", timestamps)
+    assert {p.suffix for p in paths} == {".txt", ".json"}
+    with pytest.raises(CapabilityError, match="none were returned"):
+        render(result, "srt")
 
 
 @pytest.mark.runtime
@@ -128,9 +175,9 @@ def test_real_persian_recording(tmp_path):
         assert not result.model.simulated
         assert result.model.runtime_version
         assert any("\u0600" <= letter <= "\u06ff" for letter in result.raw_text)
-        assert result.segments, "The supplied speech did not yield complete model timestamps"
         assert result.processing.precision == "float32"
         assert result.processing.execution is not None
-        write_exports(result, tmp_path / "real-result")
+        # Text success is independent of alignment. This smoke has no reference/quality metric.
+        check_alignment_and_export(result, tmp_path / "real-result", config.inference.timestamps)
     finally:
         registry.unload(MODEL_ID)

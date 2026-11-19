@@ -1,0 +1,101 @@
+[
+  {
+    "case": "ambiguous",
+    "synthesis_status": "fallback_needs_review",
+    "reasons": [
+      "unsupported person/assignment; duplicate topics",
+      "unsupported person/assignment; duplicate topics"
+    ],
+    "all_native_synthesis_calls_completed": true,
+    "resource_acceptance_passed": false,
+    "fallback_trigger": "model/validation rejection",
+    "resource_triggered_fallback": false
+  },
+  {
+    "case": "asr_errors",
+    "synthesis_status": "fallback_needs_review",
+    "reasons": [
+      "new numerical value: 30000000; ambiguous numerical alternatives omitted",
+      "new numerical value: 30000000,70000000; explicit uncertainty/condition lost; unsupported person/assignment; ambiguous numerical alternatives omitted"
+    ],
+    "all_native_synthesis_calls_completed": true,
+    "resource_acceptance_passed": false,
+    "fallback_trigger": "model/validation rejection",
+    "resource_triggered_fallback": false
+  },
+  {
+    "case": "long",
+    "synthesis_status": "fallback_needs_review",
+    "reasons": [
+      "self-commitment weakened into an announcement without a personal doer; topic coverage incomplete",
+      "topic coverage incomplete"
+    ],
+    "all_native_synthesis_calls_completed": true,
+    "resource_acceptance_passed": false,
+    "fallback_trigger": "model/validation rejection",
+    "resource_triggered_fallback": false
+  },
+  {
+    "case": "multi_topic",
+    "synthesis_status": "fallback_needs_review",
+    "reasons": [
+      "temporary decision qualifier lost; self-commitment changed into deciding/delegation; retain named person as doer; topic coverage incomplete",
+      "unsupported person/assignment; temporary decision qualifier lost; topic coverage incomplete"
+    ],
+    "all_native_synthesis_calls_completed": true,
+    "resource_acceptance_passed": false,
+    "fallback_trigger": "model/validation rejection",
+    "resource_triggered_fallback": false
+  },
+  {
+    "case": "no_decisions",
+    "synthesis_status": "draft",
+    "reasons": [],
+    "all_native_synthesis_calls_completed": true,
+    "resource_acceptance_passed": false,
+    "fallback_trigger": null,
+    "resource_triggered_fallback": false
+  },
+  {
+    "case": "real_asr",
+    "synthesis_status": "fallback_needs_review",
+    "reasons": [
+      "topic IDs repeated across topics; partition the evidence; duplicate topics; explicit uncertainty/condition lost; duplicate sentences; topic coverage incomplete; ambiguous numerical alternatives omitted",
+      "non-Persian script corruption; topic IDs repeated across topics; partition the evidence; duplicate topics; explicit uncertainty/condition lost"
+    ],
+    "all_native_synthesis_calls_completed": true,
+    "resource_acceptance_passed": false,
+    "fallback_trigger": "model/validation rejection",
+    "resource_triggered_fallback": false
+  },
+  {
+    "case": "revised",
+    "synthesis_status": "draft",
+    "reasons": [],
+    "all_native_synthesis_calls_completed": true,
+    "resource_acceptance_passed": false,
+    "fallback_trigger": null,
+    "resource_triggered_fallback": false
+  },
+  {
+    "case": "short",
+    "synthesis_status": "fallback_needs_review",
+    "reasons": [
+      "self-commitment changed into deciding/delegation; retain named person as doer",
+      "self-commitment changed into deciding/delegation; retain named person as doer"
+    ],
+    "all_native_synthesis_calls_completed": true,
+    "resource_acceptance_passed": false,
+    "fallback_trigger": "model/validation rejection",
+    "resource_triggered_fallback": false
+  },
+  {
+    "case": "unaligned",
+    "synthesis_status": "draft",
+    "reasons": [],
+    "all_native_synthesis_calls_completed": true,
+    "resource_acceptance_passed": false,
+    "fallback_trigger": null,
+    "resource_triggered_fallback": false
+  }
+]

@@ -1,0 +1,190 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "6c9e5974e0865b9a6079ab47a4cde46673e066b81586838af6ec894888ea3f96",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 6.23399999999674,
+    "preparation_seconds": 0.0,
+    "native_seconds": 3.7810000000026776,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1"
+        ],
+        "source_slot_map": {
+          "s0": "r1"
+        },
+        "input_tokens": 306,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.625,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 306,
+            "prompt_ms": 217.377,
+            "prompt_per_token_ms": 0.7103823529411765,
+            "prompt_per_second": 1407.6926261748024,
+            "predicted_n": 17,
+            "predicted_ms": 377.039,
+            "predicted_per_token_ms": 23.5649375,
+            "predicted_per_second": 42.43592837876188
+          },
+          "tokens_evaluated": 306,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "decision"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 767401984,
+        "peak_private_bytes": 4048547840,
+        "minimum_system_available_bytes": 3726401536,
+        "ram_sample_count": 32,
+        "gpu_sample_count": 32,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 767401984,
+    "peak_private_bytes": 4048547840,
+    "minimum_system_available_bytes": 3726401536,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 567,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تایید جلسهٔ بعد",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "جلسهٔ بعد از این نشست تایید شد و اعلام شد که آنلاین برگزار خواهد شد.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.327999999994063,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 567,
+              "prompt_ms": 364.672,
+              "prompt_per_token_ms": 0.6431604938271606,
+              "prompt_per_second": 1554.821867321867,
+              "predicted_n": 100,
+              "predicted_ms": 1925.717,
+              "predicted_per_token_ms": 19.45168686868687,
+              "predicted_per_second": 51.4094230876084
+            },
+            "tokens_evaluated": 567,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 362,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "s0": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 0.8280000000086147,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 362,
+              "prompt_ms": 241.806,
+              "prompt_per_token_ms": 0.6679723756906077,
+              "prompt_per_second": 1497.067897405358,
+              "predicted_n": 26,
+              "predicted_ms": 574.445,
+              "predicted_per_token_ms": 22.977800000000002,
+              "predicted_per_second": 43.52026738852283
+            },
+            "tokens_evaluated": 362,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 3.1560000000026776,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        3736006656,
+        3736424448
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 0.823855,
+    "token_generation_seconds": 2.8772010000000003,
+    "generated_tokens": 143,
+    "total_seconds": 10.796000000002095,
+    "synthesis_seconds": 3.1560000000026776
+  },
+  "findings": [
+    {
+      "text": "تصویب شد جلسهٔ بعد آنلاین برگزار شود.",
+      "evidence": [
+        {
+          "region_id": "r1",
+          "quote": "تصویب شد جلسهٔ بعد آنلاین برگزار شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-82f3e9c695dc6b8d1b11",
+      "kind": "decision",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "decision",
+      "superseded_by": []
+    }
+  ]
+}

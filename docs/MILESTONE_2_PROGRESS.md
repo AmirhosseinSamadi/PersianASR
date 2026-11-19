@@ -1,5 +1,9 @@
 # Milestone 2 progress — local Whisper adapter
 
+Historical milestone log; its "current"/"latest" headings refer to their original dates.
+Use the repository README and `FOUNDATION_STABILIZATION.md` for v0.8.1 installation/current status,
+and `../SECURITY.md` for the retained runtime risks. This file is not a fresh installation guide.
+
 Scored-pilot update: ten real clips now have published-reference scores and preserved execution
 evidence; see `FIRST_SCORED_PILOT.md`. This is limited pilot evidence, not full production acceptance.
 

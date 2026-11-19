@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-03",
+  "timezone": "Asia/Tehran",
+  "acceptance": "PASS",
+  "scope": "Saved-transcript workspace only; live remains experimental and Phase7 continuous readiness FAIL unchanged",
+  "python_passed": 434,
+  "python_deselected": 11,
+  "javascript_passed": 86,
+  "native_cuda_vad_passed": 2,
+  "checks": {
+    "ruff": 0,
+    "format": 0,
+    "pip": 0,
+    "diff": 0,
+    "wheel": 0
+  },
+  "wheel_content_check": "PASS; final assets byte-identical",
+  "protected_source_hashes_unchanged": {
+    "configs/audio-preparation.json": "3d709fa3a7bd36eebed5e6816eb4d9b73ec5e310d1747f3aa9cb75e6a56de357",
+    "configs/benchmark-faster-cpu.json": "97104991b9c89cfde0f7672e4891667321efacbd24c6fd78fa964bac5dab6317",
+    "configs/benchmark-faster-cuda.json": "b7cb156360bed2119e1caf297d6ae67e7d3f2e50da81cdf09f9dfd20280b4b03",
+    "configs/benchmark-mock.json": "8f31b8349f5e3f84d608e1c8383f3e3d2fcd48844ebc7127979a12f2b1071667",
+    "configs/benchmark-whisper-cpu.json": "b9311f8ba439b2f0cc71578f299a7d1631385c43c231face585055a05a1d12ae",
+    "configs/dataset-limits.json": "b5a14607ec9f1e685902047ba7091de67af39218216ddf6cf9a24c8ed9ed66fe",
+    "configs/default.json": "e162db8ebb01aa9a721ab139f55b5a3c3010cf44ce5743fb499add666e218c41",
+    "configs/evaluation-limits.json": "2d80fcaab29727444dfc46792503a840630d70bac566f3029c25c51626c92b6d",
+    "configs/evaluation-normalization.json": "cdca113740661e7d591f29c9225d8d14f21b01707a9594999800805875a161bb",
+    "configs/studio-live-auto.json": "52b277b643a15917bac7cceaccc8a6a48bae5911f9c9ad9cc76a0fcd7c60ee5f",
+    "configs/studio-live-cpu.json": "63eec8743d8215c2716d7554dfb03f290a26f6d345ac62bacc59aa69e0832fa5",
+    "configs/studio-live-cuda-experimental.json": "fd4b848fd4709e98b4da1c042f487c9cff87bf7975f13734dd3c6f9dd4d4d350",
+    "configs/studio-live-existing-cpu.json": "c201ccc07d065ebb7a06e1e399df93f4105d6d2be025704d1cced86b504b3289",
+    "configs/studio-live-hybrid-cuda-experimental.json": "88cac0c83de9be3bc088b5bc2a17e083290ec64d734a18ebea26ea25b1be6534",
+    "configs/studio-live-hybrid-turbo-cuda-experimental.json": "eeeaf09724eae65d9ab78cd0fff752212cc5b64274d951937129b00013b1184f",
+    "configs/studio-storage-limits.json": "90fe3d4fe7d25045f8b9a31968cce14de5f397e90049f0198141ce3fa8e040cd",
+    "configs/whisper-cpu.json": "20ba067b8b56c8218f17e6b83486a6aee6bb1cecca3e77e843a14fe0c0842839",
+    "configs/whisper-long-cpu.json": "2fc0c8d52091b008d07c96d71d7e74a17e0c9c3ba24eabfe68bb3ad5e58231a9",
+    "src/persianasr/config.py": "67cd433e3278fd3a418e815e5d875e13f20fe3f43a0cdc6fa3a6b8db9a394aec",
+    "src/persianasr/hybrid_streaming.py": "03a2f2469ca59a98b8a297b4ba64f1b844775b05599e6e92723c8337c7382a1e",
+    "src/persianasr/studio_stream.py": "666f438ee27028e473e6533a6792b0e33740443e9a01185d9818668788b8f2b8",
+    "src/persianasr/live.js": "969f9433b86ab4fa5eb09076270999a2387f4ca706ff2a4dc602ac3d84273fee",
+    "src/persianasr/live-ui.js": "41a86c95523a3b3d609e4f4a3a268fd4fdfee80a2be1692f2476e7763b57144a"
+  },
+  "dependencies_unchanged": true,
+  "production_defaults_unchanged": true,
+  "database_migration": null,
+  "browser": {
+    "date": "2026-11-03",
+    "scope": "Actual IAB browser, isolated copied public Persian ASR results; no fresh microphone or long CUDA replay",
+    "segment_seek_and_play": "PASS; starts3.14s and9.25s observed",
+    "active_highlight": "PASS; proper row while playing, none while paused",
+    "speed_and_session_switch": "PASS;1.5x visible and actual playbackRate after source changes",
+    "follow_disable": "PASS",
+    "native_undo_redo": "PASS; typed suffix, native undo removed last character and redo restored it",
+    "title_and_segment_save_reload": "PASS",
+    "search_and_history_sort": "PASS",
+    "legacy_whole_text_subtitles_blocked": "PASS; SRT/VTT disabled, segment fields read-only, full text preserved",
+    "subtitle_downloads": "PASS; SRT and VTT downloaded via actual UI",
+    "existing_file_workflow": "PASS; examples/sample.wav, explicit mock backend, simulation label visible; not ASR quality evidence",
+    "keyboard_navigation": "PASS; ArrowDown focuses/selects next segment, Control+Enter toggles play/pause",
+    "rtl": true,
+    "viewports_tested": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        640
+      ]
+    ],
+    "horizontal_overflow": "None observed; element bounds and document width checked",
+    "browser_console_errors": [],
+    "screenshots": [
+      "workspace-desktop.png",
+      "workspace-active.png",
+      "workspace-mobile.png"
+    ]
+  },
+  "actual_downloads": {
+    "srt": {
+      "valid_utf8": true,
+      "cues": 2,
+      "original_intervals_preserved": true
+    },
+    "vtt": {
+      "valid_utf8": true,
+      "cues": 2,
+      "original_intervals_preserved": true
+    }
+  },
+  "original_copy_checks": [
+    {
+      "id": "4f859f2a-f64e-44c1-a5eb-41067a640d15",
+      "audio_result_original_exports_unchanged": true
+    },
+    {
+      "id": "9f29f130-ba63-4339-8ca5-64039a1e803f",
+      "audio_result_original_exports_unchanged": true
+    }
+  ],
+  "limits": [
+    "Segment timing is approximate ASR output, not independent acoustic alignment certification",
+    "Whole-text edits cannot be realigned or exported as edited subtitles",
+    "No fresh microphone or30-minute CUDA replay this UI phase",
+    "Native undo per field/page; no persistent undo, split/merge, word timing or full-history transcript search",
+    "No screen-reader certification; very large transcript DOM is not virtualized"
+  ]
+}

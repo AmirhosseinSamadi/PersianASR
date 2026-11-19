@@ -1,0 +1,190 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "8978a0c3c0a3df63673f0e9c3fb5f90d4e7e1fc72505db67b8beb9671223a0ac",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 6.0469999997876585,
+    "preparation_seconds": 0.0,
+    "native_seconds": 3.781999999890104,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "p0"
+        ],
+        "source_slot_map": {
+          "s0": "p0"
+        },
+        "input_tokens": 305,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.578999999910593,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 305,
+            "prompt_ms": 213.125,
+            "prompt_per_token_ms": 0.6987704918032787,
+            "prompt_per_second": 1431.08504398827,
+            "predicted_n": 17,
+            "predicted_ms": 349.306,
+            "predicted_per_token_ms": 21.831625,
+            "predicted_per_second": 45.80511070522694
+          },
+          "tokens_evaluated": 305,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "proposal"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 3080445952,
+        "peak_private_bytes": 3851755520,
+        "minimum_system_available_bytes": 1679958016,
+        "ram_sample_count": 31,
+        "gpu_sample_count": 31,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 3080445952,
+    "peak_private_bytes": 3851755520,
+    "minimum_system_available_bytes": 1679958016,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 564,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "بررسی میزبان دیگر",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "در مورد انتخاب میزبان دیگر ایده ای وجود دارد که نیاز به بررسی است.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.297000000020489,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 564,
+              "prompt_ms": 370.135,
+              "prompt_per_token_ms": 0.6562677304964539,
+              "prompt_per_second": 1523.768354789469,
+              "predicted_n": 98,
+              "predicted_ms": 1896.161,
+              "predicted_per_token_ms": 19.548051546391754,
+              "predicted_per_second": 51.15599361024723
+            },
+            "tokens_evaluated": 564,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 356,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "s0": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 0.9059999999590218,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 356,
+              "prompt_ms": 240.74,
+              "prompt_per_token_ms": 0.6762359550561798,
+              "prompt_per_second": 1478.7737808424026,
+              "predicted_n": 26,
+              "predicted_ms": 595.587,
+              "predicted_per_token_ms": 23.82348,
+              "predicted_per_second": 41.97539570205529
+            },
+            "tokens_evaluated": 356,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 3.280999999959022,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "p0"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1821405184,
+        1770901504
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 0.8240000000000001,
+    "token_generation_seconds": 2.841054,
+    "generated_tokens": 141,
+    "total_seconds": 11.109999999869615,
+    "synthesis_seconds": 3.280999999959022
+  },
+  "findings": [
+    {
+      "text": "شاید بهتر باشد میزبان دیگری بررسی شود.",
+      "evidence": [
+        {
+          "region_id": "p0",
+          "quote": "شاید بهتر باشد میزبان دیگری بررسی شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-169b5b823c62b64ca7e5",
+      "kind": "proposal",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+      "model_kind": "proposal",
+      "superseded_by": []
+    }
+  ]
+}

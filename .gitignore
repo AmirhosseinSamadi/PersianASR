@@ -1,21 +1,34 @@
-.venv*/
+# Python
 __pycache__/
-*.egg-info/
+*.py[cod]
+.venv/
+venv/
 .pytest_cache/
-.ruff_cache/
-build/
-dist/
-.test-temp/
+
+# Secrets
 .env
-outputs/
-data/
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local models
 models/
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Private data and generated outputs
+data/
+recordings/
+outputs/
+logs/
 *.wav
 *.mp3
-*.flac
-!examples/sample.wav
+*.mp4
 
-# Local transfer records and archived source bundles are not project source.
-/MIGRATION*.json
-/MIGRATION.md
-/releases/
+# System files
+.DS_Store
+Thumbs.db

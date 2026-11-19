@@ -1,0 +1,48 @@
+{
+  "status": "failed",
+  "error": "Requested GPU layer placement not confirmed by runtime",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\PersianASR\\scripts\\validate_meeting_native.py\", line 48, in run\n    content = analyze(provider, source)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\PersianASR\\src\\persianasr\\meeting.py\", line 199, in analyze\n    raw = provider.infer(source, prepared)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\PersianASR\\src\\persianasr\\meeting_local.py\", line 358, in infer\n    with self.runtime() as server:\n         ^^^^^^^^^^^^^^\n  File \"C:\\Users\\p Lenovo\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\contextlib.py\", line 137, in __enter__\n    return next(self.gen)\n           ^^^^^^^^^^^^^^\n  File \"D:\\PersianASR\\src\\persianasr\\meeting_local.py\", line 352, in runtime\n    with OwnedLlamaServer(self.config, self.cancel) as server:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\PersianASR\\src\\persianasr\\meeting_local.py\", line 224, in __enter__\n    raise ValueError(\"Requested GPU layer placement not confirmed by runtime\")\nValueError: Requested GPU layer placement not confirmed by runtime\n",
+  "case": "short",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 2048,
+    "output_tokens": 768,
+    "safety_tokens": 128,
+    "gpu_layers": 8,
+    "gpu_device": "CUDA0",
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 600.0,
+    "max_batches": 128
+  },
+  "elapsed_seconds": 7.640000000130385,
+  "source": {
+    "job_id": "b85bb858-a8fb-4074-adc6-6af63cf51243",
+    "transcript_id": "b85bb858-a8fb-4074-adc6-6af63cf51243",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

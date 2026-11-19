@@ -1,0 +1,68 @@
+{
+  "phase": "C1.2",
+  "status": "blocked; not complete",
+  "date": "2026-11-10",
+  "native_llm_executed": false,
+  "studio_real_generation_enabled": false,
+  "models_downloaded": false,
+  "dependencies_installed": false,
+  "selected_candidate": "Qwen/Qwen3-4B-GGUF Q4_K_M; provisional compatibility baseline",
+  "runtime_target": "Separately staged, digest-pinned Windows llama.cpp llama-server",
+  "execution_currently_supported": "explicit CPU only; GPU placement validation pending",
+  "local_observations": {
+    "gpu": "RTX 3050 Laptop",
+    "gpu_total_mib": 4096,
+    "gpu_used_mib_at_inspection": 0,
+    "ram_total_bytes": 16952647680,
+    "ram_available_bytes_at_inspection": 4682203136,
+    "transformers": "4.57.6",
+    "torch": "2.8.0+cpu",
+    "llama_cpp_python_installed": false,
+    "generation_weights_found_in_checked_locations": false,
+    "runtime_found_on_path": false
+  },
+  "acceptance": {
+    "real_persian_generation": "blocked",
+    "schema_evidence_contracts": "tested with fixtures",
+    "human_factual_review": "pending",
+    "native_identity_and_memory": "pending",
+    "report_persistence": "contract tested; native pending",
+    "repeatable_native_demo": "not run"
+  },
+  "evaluation": {
+    "synthetic_cases": 8,
+    "independent_reference_review": "pending",
+    "factual_correctness": null,
+    "topic_coverage": null,
+    "decision_precision": null,
+    "decision_recall": null,
+    "action_precision": null,
+    "action_recall": null,
+    "owner_accuracy": null,
+    "deadline_accuracy": null,
+    "semantic_citation_support_rate": null,
+    "unsupported_claim_rate": null,
+    "native_load_seconds": null,
+    "native_inference_seconds": null,
+    "peak_gpu_mib": null,
+    "peak_ram_bytes": null
+  },
+  "tests": {
+    "baseline_python_passed": 560,
+    "final_python_passed": 574,
+    "python_deselected": 11,
+    "final_python_seconds": 45.54,
+    "javascript_passed": 122,
+    "adapter_tests_passed": 13,
+    "ruff_lint": "passed",
+    "ruff_format": "96 files already formatted",
+    "note": "First final run: 573 passed, one existing busy-upload test had WinError 10053; full rerun passed. SHA streaming compatibility adjustment also passed all 13 adapter tests."
+  },
+  "blockers": [
+    "No approved local instruction-model weights or llama-server executable",
+    "Native template/tokenizer/structured output compatibility unverified",
+    "GPU offload rejected until verified, native peak instrumentation absent",
+    "Independent Persian reference review and real-output quality evaluation pending",
+    "Responsive Studio generation/progress/cancellation deferred until validated provider exists"
+  ]
+}

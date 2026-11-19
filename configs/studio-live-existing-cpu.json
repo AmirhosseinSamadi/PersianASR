@@ -1,0 +1,10 @@
+{
+  "inference": {
+    "beam_size": 1
+  },
+  "streaming": {
+    "enabled": true,
+    "backend": "openai/whisper-large-v3",
+    "max_session_seconds": 60
+  }
+}

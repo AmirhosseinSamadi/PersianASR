@@ -1,0 +1,3900 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "لازم است گزارش فروش آماده شود.\nنمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+    "main_topics": [
+      {
+        "text": "لازم است گزارش فروش آماده شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "لازم است گزارش فروش آماده شود."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "نمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "نمی‌دانیم چه کسی این کار را انجام می‌دهد."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [],
+    "action_items": [
+      {
+        "text": "لازم است گزارش فروش آماده شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "لازم است گزارش فروش آماده شود."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null
+      }
+    ],
+    "warnings": [
+      "needs_review — طبقه‌بندی محلی و قواعد، تأیید معنایی یا انسانی نیستند.",
+      "خلاصه از نقل‌قول‌های منبع ساخته شده است؛ خطاهای ASR اصلاح یا تأیید نشده‌اند.",
+      "خلاصهٔ محافظه‌کارانه حفظ شد؛ ترکیب پیشنهادی تأیید نشده است: unsupported person/assignment; duplicate topics"
+    ],
+    "findings": [
+      {
+        "text": "لازم است گزارش فروش آماده شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "لازم است گزارش فروش آماده شود."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-82f3e9c695dc6b8d1b11",
+        "kind": "task",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "task",
+        "superseded_by": []
+      },
+      {
+        "text": "نمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "نمی‌دانیم چه کسی این کار را انجام می‌دهد."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-db77fd01af957221a498",
+        "kind": "uncertain",
+        "verification": "requires_human_review",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+        "model_kind": "uncertain",
+        "superseded_by": []
+      }
+    ],
+    "summary_evidence": [],
+    "synthesis_status": "fallback_needs_review"
+  },
+  "case": "ambiguous",
+  "source": {
+    "job_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+    "transcript_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "لازم است گزارش فروش آماده شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "نمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "source_fingerprint": "e105a00212df060383aa8e31d18382445c9f61faa6690584e63b210cac7e360c",
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "e105a00212df060383aa8e31d18382445c9f61faa6690584e63b210cac7e360c",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 6.48399999999674,
+    "preparation_seconds": 0.0,
+    "native_seconds": 7.421000000016647,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "source_slot_map": {
+          "s0": "r1",
+          "s1": "r2"
+        },
+        "input_tokens": 344,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.8899999999994179,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 344,
+            "prompt_ms": 244.418,
+            "prompt_per_token_ms": 0.7105174418604652,
+            "prompt_per_second": 1407.4249850665663,
+            "predicted_n": 31,
+            "predicted_ms": 619.831,
+            "predicted_per_token_ms": 20.661033333333332,
+            "predicted_per_second": 48.400289756401335
+          },
+          "tokens_evaluated": 344,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "task",
+            "s1": "uncertain"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 766869504,
+        "peak_private_bytes": 4040957952,
+        "minimum_system_available_bytes": 3537395712,
+        "ram_sample_count": 52,
+        "gpu_sample_count": 51,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 766869504,
+    "peak_private_bytes": 4040957952,
+    "minimum_system_available_bytes": 3537395712,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 629,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصیص مسئولیت",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تخصیص مسئولیت",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "گزارش فروش باید آماده شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "میزان مسئولیت این کار را نمی‌دانیم.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.2030000000086147,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 629,
+              "prompt_ms": 405.621,
+              "prompt_per_token_ms": 0.644866454689984,
+              "prompt_per_second": 1550.7086664645074,
+              "predicted_n": 145,
+              "predicted_ms": 2783.22,
+              "predicted_per_token_ms": 19.327916666666667,
+              "predicted_per_second": 51.73863366891586
+            },
+            "tokens_evaluated": 629,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 676,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصيص مسئولیت",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تخصيص مسئولیت",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "گزارش فروش باید آماده شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "می‌دانیم که کسی این کار را انجام نمی‌دهد.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.3280000000086147,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 676,
+              "prompt_ms": 441.324,
+              "prompt_per_token_ms": 0.6528461538461539,
+              "prompt_per_second": 1531.7544479792623,
+              "predicted_n": 148,
+              "predicted_ms": 2862.083,
+              "predicted_per_token_ms": 19.469952380952382,
+              "predicted_per_second": 51.36119392763941
+            },
+            "tokens_evaluated": 676,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "unsupported person/assignment; duplicate topics"
+      ],
+      "rejected_attempts": [
+        "unsupported person/assignment; duplicate topics",
+        "unsupported person/assignment; duplicate topics"
+      ],
+      "seconds": 6.610000000000582,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ],
+        "g1": [
+          "r2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        3537395712,
+        3618451456
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 1.0913629999999999,
+    "token_generation_seconds": 6.265134,
+    "generated_tokens": 324,
+    "total_seconds": 14.797000000005937,
+    "synthesis_seconds": 6.610000000000582
+  },
+  "elapsed_seconds": 14.803040400001919,
+  "synthesis_sha256_at_import": "39e5dfde6f80d37b96e3befcb77928f5e7af5408390880c76280ba556b60e021",
+  "replayed_extraction": false,
+  "memory_before": {
+    "physical_total": 16952647680,
+    "available": 4394004480,
+    "physical_load_percent": 74,
+    "commit_limit": 23931969536,
+    "commit_available": 10121805824,
+    "commit_used": 13810163712
+  },
+  "memory_after": {
+    "physical_total": 16952647680,
+    "available": 4395675648,
+    "physical_load_percent": 74,
+    "commit_limit": 23931969536,
+    "commit_available": 10122039296,
+    "commit_used": 13809930240
+  },
+  "system_memory": {
+    "samples": 133,
+    "available_min": 3536945152,
+    "available_max": 4398338048,
+    "working_set_peak": 772878336,
+    "private_peak": 4050608128,
+    "parent_working_set_peak": 47288320,
+    "physical_load_peak_percent": 79
+  },
+  "events": [
+    {
+      "stage": "before_loading",
+      "time": 96173.3873131,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4394004480,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121805824,
+        "commit_used": 13810163712
+      },
+      "child": null
+    },
+    {
+      "stage": "integrity_and_startup",
+      "time": 96173.3877876,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4394078208,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121805824,
+        "commit_used": 13810163712
+      },
+      "child": null
+    },
+    {
+      "stage": "native_launch",
+      "time": 96177.6897469,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4407283712,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121609216,
+        "commit_used": 13810360320
+      },
+      "child": null
+    },
+    {
+      "stage": "model_ready",
+      "time": 96179.8482349,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3589050368,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6101405696,
+        "commit_used": 17830563840
+      },
+      "child": {
+        "working_set": 725921792,
+        "private": 4001779712,
+        "peak_working_set": 725921792,
+        "page_fault_count": 186859
+      }
+    },
+    {
+      "stage": "ready_checkpoint",
+      "time": 96179.8482852,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3589050368,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6101405696,
+        "commit_used": 17830563840
+      },
+      "child": {
+        "working_set": 725921792,
+        "private": 4001779712,
+        "peak_working_set": 725921792,
+        "page_fault_count": 186859
+      }
+    },
+    {
+      "stage": "classification_1_start",
+      "time": 96180.0653494,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3588972544,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6101848064,
+        "commit_used": 17830121472
+      },
+      "child": {
+        "working_set": 726175744,
+        "private": 4001890304,
+        "peak_working_set": 726175744,
+        "page_fault_count": 186921
+      }
+    },
+    {
+      "stage": "classification_1_end",
+      "time": 96180.9468508,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3614834688,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6056538112,
+        "commit_used": 17875431424
+      },
+      "child": {
+        "working_set": 765276160,
+        "private": 4039802880,
+        "peak_working_set": 780210176,
+        "page_fault_count": 211717
+      }
+    },
+    {
+      "stage": "classification_1_response_checkpoint",
+      "time": 96180.9469047,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3614834688,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6056538112,
+        "commit_used": 17875431424
+      },
+      "child": {
+        "working_set": 765276160,
+        "private": 4039802880,
+        "peak_working_set": 780210176,
+        "page_fault_count": 211717
+      }
+    },
+    {
+      "stage": "synthesis_2_start",
+      "time": 96180.9785921,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3614838784,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6056730624,
+        "commit_used": 17875238912
+      },
+      "child": {
+        "working_set": 765276160,
+        "private": 4039802880,
+        "peak_working_set": 780210176,
+        "page_fault_count": 211717
+      }
+    },
+    {
+      "stage": "synthesis_2_end",
+      "time": 96184.1841462,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618512896,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6077362176,
+        "commit_used": 17854607360
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "stage": "synthesis_2_response_checkpoint",
+      "time": 96184.1841961,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618512896,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6077362176,
+        "commit_used": 17854607360
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "stage": "synthesis_3_start",
+      "time": 96184.2334593,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618279424,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6077362176,
+        "commit_used": 17854607360
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "stage": "synthesis_3_end",
+      "time": 96187.5539034,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619356672,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080131072,
+        "commit_used": 17851838464
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "stage": "synthesis_3_response_checkpoint",
+      "time": 96187.5539514,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619356672,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080131072,
+        "commit_used": 17851838464
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "stage": "idle_before_cleanup",
+      "time": 96187.5611549,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619508224,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080131072,
+        "commit_used": 17851838464
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "stage": "acceptance_before_cleanup",
+      "time": 96188.0926103,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619643392,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6078828544,
+        "commit_used": 17853140992
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "stage": "native_cleaned_up",
+      "time": 96188.1891736,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4395700224,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122039296,
+        "commit_used": 13809930240
+      },
+      "child": {
+        "working_set": 36864,
+        "private": 81920,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261428
+      }
+    },
+    {
+      "stage": "after_inference_and_cleanup",
+      "time": 96188.1903535,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4395675648,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122039296,
+        "commit_used": 13809930240
+      },
+      "child": null
+    }
+  ],
+  "samples": [
+    {
+      "time": 96173.3872692,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4394004480,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121805824,
+        "commit_used": 13810163712
+      },
+      "parent": {
+        "working_set": 45182976,
+        "private": 33656832,
+        "peak_working_set": 46030848,
+        "page_fault_count": 1998918
+      },
+      "child": null
+    },
+    {
+      "time": 96173.4937405,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4392665088,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10118758400,
+        "commit_used": 13813211136
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2026983
+      },
+      "child": null
+    },
+    {
+      "time": 96173.6048353,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4393082880,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10119688192,
+        "commit_used": 13812281344
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34709504,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2056078
+      },
+      "child": null
+    },
+    {
+      "time": 96173.7168094,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4391968768,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10117648384,
+        "commit_used": 13814321152
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2085688
+      },
+      "child": null
+    },
+    {
+      "time": 96173.8257251,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4391436288,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10117648384,
+        "commit_used": 13814321152
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34713600,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2114527
+      },
+      "child": null
+    },
+    {
+      "time": 96173.937805,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4393312256,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10119897088,
+        "commit_used": 13812072448
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2144911
+      },
+      "child": null
+    },
+    {
+      "time": 96174.0498119,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4395200512,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10120970240,
+        "commit_used": 13810999296
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34709504,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2174521
+      },
+      "child": null
+    },
+    {
+      "time": 96174.1596313,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396236800,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121097216,
+        "commit_used": 13810872320
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34713600,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2203618
+      },
+      "child": null
+    },
+    {
+      "time": 96174.2706551,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396212224,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121756672,
+        "commit_used": 13810212864
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34713600,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2232971
+      },
+      "child": null
+    },
+    {
+      "time": 96174.3826343,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4395970560,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121773056,
+        "commit_used": 13810196480
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34713600,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2262840
+      },
+      "child": null
+    },
+    {
+      "time": 96174.4946337,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396269568,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121887744,
+        "commit_used": 13810081792
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34709504,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2293481
+      },
+      "child": null
+    },
+    {
+      "time": 96174.6068335,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396474368,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121887744,
+        "commit_used": 13810081792
+      },
+      "parent": {
+        "working_set": 46637056,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2324736
+      },
+      "child": null
+    },
+    {
+      "time": 96174.7186208,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4397785088,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121924608,
+        "commit_used": 13810044928
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34713600,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2355536
+      },
+      "child": null
+    },
+    {
+      "time": 96174.8286318,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4395966464,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10120871936,
+        "commit_used": 13811097600
+      },
+      "parent": {
+        "working_set": 47124480,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2386392
+      },
+      "child": null
+    },
+    {
+      "time": 96174.9405858,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4397109248,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121986048,
+        "commit_used": 13809983488
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34713600,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2417329
+      },
+      "child": null
+    },
+    {
+      "time": 96175.0516295,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396150784,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122022912,
+        "commit_used": 13809946624
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34713600,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2447714
+      },
+      "child": null
+    },
+    {
+      "time": 96175.1629048,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396089344,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121469952,
+        "commit_used": 13810499584
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34709504,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2477839
+      },
+      "child": null
+    },
+    {
+      "time": 96175.2738975,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4397174784,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121691136,
+        "commit_used": 13810278400
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34713600,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2507192
+      },
+      "child": null
+    },
+    {
+      "time": 96175.3860069,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396437504,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121646080,
+        "commit_used": 13810323456
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34709504,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2536287
+      },
+      "child": null
+    },
+    {
+      "time": 96175.4967994,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4397260800,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121596928,
+        "commit_used": 13810372608
+      },
+      "parent": {
+        "working_set": 46313472,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2565402
+      },
+      "child": null
+    },
+    {
+      "time": 96175.6089668,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4395941888,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10120429568,
+        "commit_used": 13811539968
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2595507
+      },
+      "child": null
+    },
+    {
+      "time": 96175.72046,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4387880960,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122571776,
+        "commit_used": 13809397760
+      },
+      "parent": {
+        "working_set": 45756416,
+        "private": 34779136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2627298
+      },
+      "child": null
+    },
+    {
+      "time": 96175.8298582,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4370509824,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10124668928,
+        "commit_used": 13807300608
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34709504,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2663472
+      },
+      "child": null
+    },
+    {
+      "time": 96175.9391773,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4370563072,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122350592,
+        "commit_used": 13809618944
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2691538
+      },
+      "child": null
+    },
+    {
+      "time": 96176.0506197,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4371501056,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122530816,
+        "commit_used": 13809438720
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2720377
+      },
+      "child": null
+    },
+    {
+      "time": 96176.161974,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4371492864,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10123571200,
+        "commit_used": 13808398336
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2748959
+      },
+      "child": null
+    },
+    {
+      "time": 96176.2725304,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4371742720,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10123431936,
+        "commit_used": 13808537600
+      },
+      "parent": {
+        "working_set": 46395392,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2777563
+      },
+      "child": null
+    },
+    {
+      "time": 96176.3841994,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4366675968,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10124488704,
+        "commit_used": 13807480832
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34709504,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2807408
+      },
+      "child": null
+    },
+    {
+      "time": 96176.4951828,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4369686528,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122432512,
+        "commit_used": 13809537024
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2847319
+      },
+      "child": null
+    },
+    {
+      "time": 96176.607197,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4366479360,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122551296,
+        "commit_used": 13809418240
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2874098
+      },
+      "child": null
+    },
+    {
+      "time": 96176.7191841,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4366942208,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10124042240,
+        "commit_used": 13807927296
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34709504,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2901133
+      },
+      "child": null
+    },
+    {
+      "time": 96176.8301303,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4398338048,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10123980800,
+        "commit_used": 13807988736
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34713600,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2927911
+      },
+      "child": null
+    },
+    {
+      "time": 96176.938487,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396003328,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10121170944,
+        "commit_used": 13810798592
+      },
+      "parent": {
+        "working_set": 47288320,
+        "private": 35766272,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2952630
+      },
+      "child": null
+    },
+    {
+      "time": 96177.0483278,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396359680,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122412032,
+        "commit_used": 13809557504
+      },
+      "parent": {
+        "working_set": 46235648,
+        "private": 34709504,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2980182
+      },
+      "child": null
+    },
+    {
+      "time": 96177.1589824,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4392751104,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10106277888,
+        "commit_used": 13825691648
+      },
+      "parent": {
+        "working_set": 45223936,
+        "private": 33751040,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984571
+      },
+      "child": null
+    },
+    {
+      "time": 96177.2690369,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4392894464,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10106888192,
+        "commit_used": 13825081344
+      },
+      "parent": {
+        "working_set": 45223936,
+        "private": 33751040,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984571
+      },
+      "child": null
+    },
+    {
+      "time": 96177.3810784,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4392636416,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10105827328,
+        "commit_used": 13826142208
+      },
+      "parent": {
+        "working_set": 45223936,
+        "private": 33751040,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984571
+      },
+      "child": null
+    },
+    {
+      "time": 96177.4931137,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4393295872,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10106499072,
+        "commit_used": 13825470464
+      },
+      "parent": {
+        "working_set": 45223936,
+        "private": 33751040,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984571
+      },
+      "child": null
+    },
+    {
+      "time": 96177.6038827,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4393177088,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10106568704,
+        "commit_used": 13825400832
+      },
+      "parent": {
+        "working_set": 45223936,
+        "private": 33751040,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984571
+      },
+      "child": null
+    },
+    {
+      "time": 96177.7153978,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4395290624,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10119475200,
+        "commit_used": 13812494336
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 2695168,
+        "private": 466944,
+        "peak_working_set": 2695168,
+        "page_fault_count": 696
+      }
+    },
+    {
+      "time": 96177.8257843,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4202430464,
+        "physical_load_percent": 75,
+        "commit_limit": 23931969536,
+        "commit_available": 9960759296,
+        "commit_used": 13971210240
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 178040832,
+        "private": 141717504,
+        "peak_working_set": 178085888,
+        "page_fault_count": 43868
+      }
+    },
+    {
+      "time": 96177.9353564,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4106702848,
+        "physical_load_percent": 75,
+        "commit_limit": 23931969536,
+        "commit_available": 9784078336,
+        "commit_used": 14147891200
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 283766784,
+        "private": 318160896,
+        "peak_working_set": 283766784,
+        "page_fault_count": 71353
+      }
+    },
+    {
+      "time": 96178.0464702,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4065521664,
+        "physical_load_percent": 76,
+        "commit_limit": 23931969536,
+        "commit_available": 9738743808,
+        "commit_used": 14193225728
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 330194944,
+        "private": 363651072,
+        "peak_working_set": 330194944,
+        "page_fault_count": 85097
+      }
+    },
+    {
+      "time": 96178.1578876,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3732611072,
+        "physical_load_percent": 77,
+        "commit_limit": 23931969536,
+        "commit_available": 6907031552,
+        "commit_used": 17024937984
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 660930560,
+        "private": 3191275520,
+        "peak_working_set": 660930560,
+        "page_fault_count": 167190
+      }
+    },
+    {
+      "time": 96178.2674255,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3722395648,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6903652352,
+        "commit_used": 17028317184
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661327872,
+        "private": 3191300096,
+        "peak_working_set": 661327872,
+        "page_fault_count": 167287
+      }
+    },
+    {
+      "time": 96178.3762934,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3717455872,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6903758848,
+        "commit_used": 17028210688
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661344256,
+        "private": 3191312384,
+        "peak_working_set": 661344256,
+        "page_fault_count": 167291
+      }
+    },
+    {
+      "time": 96178.4851611,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3706650624,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6906499072,
+        "commit_used": 17025470464
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661360640,
+        "private": 3191328768,
+        "peak_working_set": 661360640,
+        "page_fault_count": 167295
+      }
+    },
+    {
+      "time": 96178.5947034,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3692781568,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6904053760,
+        "commit_used": 17027915776
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661377024,
+        "private": 3191345152,
+        "peak_working_set": 661377024,
+        "page_fault_count": 167299
+      }
+    },
+    {
+      "time": 96178.7066077,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3696402432,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6909575168,
+        "commit_used": 17022394368
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661417984,
+        "private": 3191394304,
+        "peak_working_set": 661417984,
+        "page_fault_count": 167309
+      }
+    },
+    {
+      "time": 96178.8152149,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3686342656,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6904938496,
+        "commit_used": 17027031040
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661430272,
+        "private": 3191406592,
+        "peak_working_set": 661430272,
+        "page_fault_count": 167312
+      }
+    },
+    {
+      "time": 96178.9236879,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3662090240,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6907006976,
+        "commit_used": 17024962560
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661450752,
+        "private": 3191422976,
+        "peak_working_set": 661450752,
+        "page_fault_count": 167317
+      }
+    },
+    {
+      "time": 96179.0357193,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3656826880,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6912344064,
+        "commit_used": 17019625472
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661450752,
+        "private": 3191422976,
+        "peak_working_set": 661450752,
+        "page_fault_count": 167317
+      }
+    },
+    {
+      "time": 96179.1462546,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3647574016,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6912409600,
+        "commit_used": 17019559936
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661450752,
+        "private": 3191422976,
+        "peak_working_set": 661450752,
+        "page_fault_count": 167317
+      }
+    },
+    {
+      "time": 96179.2554263,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3605303296,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6908960768,
+        "commit_used": 17023008768
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661450752,
+        "private": 3191422976,
+        "peak_working_set": 661450752,
+        "page_fault_count": 167317
+      }
+    },
+    {
+      "time": 96179.3633937,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3579899904,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6911365120,
+        "commit_used": 17020604416
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661450752,
+        "private": 3191422976,
+        "peak_working_set": 661450752,
+        "page_fault_count": 167317
+      }
+    },
+    {
+      "time": 96179.4719627,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3545014272,
+        "physical_load_percent": 79,
+        "commit_limit": 23931969536,
+        "commit_available": 6911815680,
+        "commit_used": 17020153856
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 661450752,
+        "private": 3191422976,
+        "peak_working_set": 661450752,
+        "page_fault_count": 167317
+      }
+    },
+    {
+      "time": 96179.5797342,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3656556544,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6917111808,
+        "commit_used": 17014857728
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 657272832,
+        "private": 3187220480,
+        "peak_working_set": 661454848,
+        "page_fault_count": 167321
+      }
+    },
+    {
+      "time": 96179.6910795,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3649925120,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6223351808,
+        "commit_used": 17708617728
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 664625152,
+        "private": 3880976384,
+        "peak_working_set": 664625152,
+        "page_fault_count": 171796
+      }
+    },
+    {
+      "time": 96179.7999563,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3589083136,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6100758528,
+        "commit_used": 17831211008
+      },
+      "parent": {
+        "working_set": 45232128,
+        "private": 33755136,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2984585
+      },
+      "child": {
+        "working_set": 725659648,
+        "private": 4001636352,
+        "peak_working_set": 725659648,
+        "page_fault_count": 186794
+      }
+    },
+    {
+      "time": 96179.9084315,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3588968448,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6101585920,
+        "commit_used": 17830383616
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 726081536,
+        "private": 4001804288,
+        "peak_working_set": 726081536,
+        "page_fault_count": 186898
+      }
+    },
+    {
+      "time": 96180.0170106,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3588972544,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6101585920,
+        "commit_used": 17830383616
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 726175744,
+        "private": 4001890304,
+        "peak_working_set": 726175744,
+        "page_fault_count": 186921
+      }
+    },
+    {
+      "time": 96180.1271401,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3563048960,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6079328256,
+        "commit_used": 17852641280
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 749420544,
+        "private": 4023074816,
+        "peak_working_set": 749420544,
+        "page_fault_count": 192622
+      }
+    },
+    {
+      "time": 96180.2368539,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3563048960,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6074753024,
+        "commit_used": 17857216512
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 754618368,
+        "private": 4028317696,
+        "peak_working_set": 754618368,
+        "page_fault_count": 193892
+      }
+    },
+    {
+      "time": 96180.3483417,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3555102720,
+        "physical_load_percent": 79,
+        "commit_limit": 23931969536,
+        "commit_available": 6057693184,
+        "commit_used": 17874276352
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 759156736,
+        "private": 4041035776,
+        "peak_working_set": 759156736,
+        "page_fault_count": 195005
+      }
+    },
+    {
+      "time": 96180.4603984,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3538915328,
+        "physical_load_percent": 79,
+        "commit_limit": 23931969536,
+        "commit_available": 6058278912,
+        "commit_used": 17873690624
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 764469248,
+        "private": 4039077888,
+        "peak_working_set": 779005952,
+        "page_fault_count": 199872
+      }
+    },
+    {
+      "time": 96180.5689089,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3538915328,
+        "physical_load_percent": 79,
+        "commit_limit": 23931969536,
+        "commit_available": 6058278912,
+        "commit_used": 17873690624
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 764469248,
+        "private": 4039077888,
+        "peak_working_set": 779005952,
+        "page_fault_count": 199872
+      }
+    },
+    {
+      "time": 96180.6766741,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3537321984,
+        "physical_load_percent": 79,
+        "commit_limit": 23931969536,
+        "commit_available": 6058717184,
+        "commit_used": 17873252352
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 763805696,
+        "private": 4037971968,
+        "peak_working_set": 780210176,
+        "page_fault_count": 203779
+      }
+    },
+    {
+      "time": 96180.7877735,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3536945152,
+        "physical_load_percent": 79,
+        "commit_limit": 23931969536,
+        "commit_available": 6056321024,
+        "commit_used": 17875648512
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 765489152,
+        "private": 4040015872,
+        "peak_working_set": 780210176,
+        "page_fault_count": 207800
+      }
+    },
+    {
+      "time": 96180.8989801,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3537285120,
+        "physical_load_percent": 79,
+        "commit_limit": 23931969536,
+        "commit_available": 6058393600,
+        "commit_used": 17873575936
+      },
+      "parent": {
+        "working_set": 44044288,
+        "private": 32284672,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2985446
+      },
+      "child": {
+        "working_set": 763990016,
+        "private": 4037971968,
+        "peak_working_set": 780210176,
+        "page_fault_count": 207800
+      }
+    },
+    {
+      "time": 96181.0076108,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3615305728,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6056452096,
+        "commit_used": 17875517440
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 763465728,
+        "private": 4037967872,
+        "peak_working_set": 780210176,
+        "page_fault_count": 211721
+      }
+    },
+    {
+      "time": 96181.1176893,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3615428608,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6052655104,
+        "commit_used": 17879314432
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 763465728,
+        "private": 4037967872,
+        "peak_working_set": 780210176,
+        "page_fault_count": 211721
+      }
+    },
+    {
+      "time": 96181.2272222,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3615428608,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6052683776,
+        "commit_used": 17879285760
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 763465728,
+        "private": 4037967872,
+        "peak_working_set": 780210176,
+        "page_fault_count": 211721
+      }
+    },
+    {
+      "time": 96181.3392144,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618295808,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6056878080,
+        "commit_used": 17875091456
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 763465728,
+        "private": 4037967872,
+        "peak_working_set": 780210176,
+        "page_fault_count": 211721
+      }
+    },
+    {
+      "time": 96181.4481797,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618164736,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6055038976,
+        "commit_used": 17876930560
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 765292544,
+        "private": 4039802880,
+        "peak_working_set": 780210176,
+        "page_fault_count": 212169
+      }
+    },
+    {
+      "time": 96181.5583081,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618164736,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6053957632,
+        "commit_used": 17878011904
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 765292544,
+        "private": 4039802880,
+        "peak_working_set": 780210176,
+        "page_fault_count": 212169
+      }
+    },
+    {
+      "time": 96181.6688579,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3615744000,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6055206912,
+        "commit_used": 17876762624
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 764096512,
+        "private": 4038574080,
+        "peak_working_set": 780406784,
+        "page_fault_count": 215897
+      }
+    },
+    {
+      "time": 96181.7808468,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617300480,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6058741760,
+        "commit_used": 17873227776
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 764096512,
+        "private": 4038574080,
+        "peak_working_set": 780406784,
+        "page_fault_count": 215897
+      }
+    },
+    {
+      "time": 96181.891838,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617370112,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6058741760,
+        "commit_used": 17873227776
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 764096512,
+        "private": 4038574080,
+        "peak_working_set": 780406784,
+        "page_fault_count": 215897
+      }
+    },
+    {
+      "time": 96182.0016513,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617370112,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6058741760,
+        "commit_used": 17873227776
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 764096512,
+        "private": 4038574080,
+        "peak_working_set": 780406784,
+        "page_fault_count": 215897
+      }
+    },
+    {
+      "time": 96182.1121681,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618299904,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6059708416,
+        "commit_used": 17872261120
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 764096512,
+        "private": 4038574080,
+        "peak_working_set": 780406784,
+        "page_fault_count": 215897
+      }
+    },
+    {
+      "time": 96182.2209634,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3620597760,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6062755840,
+        "commit_used": 17869213696
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 764096512,
+        "private": 4038574080,
+        "peak_working_set": 780406784,
+        "page_fault_count": 215897
+      }
+    },
+    {
+      "time": 96182.3330101,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3622289408,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6067798016,
+        "commit_used": 17864171520
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 764096512,
+        "private": 4038574080,
+        "peak_working_set": 780406784,
+        "page_fault_count": 215897
+      }
+    },
+    {
+      "time": 96182.4450359,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3622309888,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6067798016,
+        "commit_used": 17864171520
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 764096512,
+        "private": 4038574080,
+        "peak_working_set": 780406784,
+        "page_fault_count": 215897
+      }
+    },
+    {
+      "time": 96182.5570775,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3621163008,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6059155456,
+        "commit_used": 17872814080
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 770727936,
+        "private": 4048322560,
+        "peak_working_set": 780406784,
+        "page_fault_count": 217535
+      }
+    },
+    {
+      "time": 96182.6672272,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3624710144,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6057197568,
+        "commit_used": 17874771968
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 772878336,
+        "private": 4050608128,
+        "peak_working_set": 780918784,
+        "page_fault_count": 225233
+      }
+    },
+    {
+      "time": 96182.7771946,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3625033728,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6068998144,
+        "commit_used": 17862971392
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 765296640,
+        "private": 4039168000,
+        "peak_working_set": 781524992,
+        "page_fault_count": 230941
+      }
+    },
+    {
+      "time": 96182.8882245,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3624886272,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6067445760,
+        "commit_used": 17864523776
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4040388608,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96182.9992389,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3624886272,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6067445760,
+        "commit_used": 17864523776
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4040388608,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96183.1104117,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3624906752,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6067507200,
+        "commit_used": 17864462336
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4040388608,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96183.2205347,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3624906752,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6082646016,
+        "commit_used": 17849323520
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96183.3314272,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3616894976,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6081589248,
+        "commit_used": 17850380288
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96183.4435349,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617038336,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6081589248,
+        "commit_used": 17850380288
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96183.5536856,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617484800,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6081589248,
+        "commit_used": 17850380288
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96183.6638076,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617558528,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6081589248,
+        "commit_used": 17850380288
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96183.774548,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618222080,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080983040,
+        "commit_used": 17850986496
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96183.8833348,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618226176,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080995328,
+        "commit_used": 17850974208
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96183.9952075,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618217984,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080995328,
+        "commit_used": 17850974208
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96184.105435,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618590720,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6077857792,
+        "commit_used": 17854111744
+      },
+      "parent": {
+        "working_set": 44064768,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2986304
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96184.216172,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618570240,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6077362176,
+        "commit_used": 17854607360
+      },
+      "parent": {
+        "working_set": 44072960,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987157
+      },
+      "child": {
+        "working_set": 766488576,
+        "private": 4025221120,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96184.3247967,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3615973376,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6077214720,
+        "commit_used": 17854754816
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 764661760,
+        "private": 4023386112,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96184.4348829,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3620925440,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6077374464,
+        "commit_used": 17854595072
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 764661760,
+        "private": 4023386112,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96184.5456759,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3620814848,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6077374464,
+        "commit_used": 17854595072
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 764661760,
+        "private": 4023386112,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234817
+      }
+    },
+    {
+      "time": 96184.6567033,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3620786176,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6077374464,
+        "commit_used": 17854595072
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 764686336,
+        "private": 4023386112,
+        "peak_working_set": 781524992,
+        "page_fault_count": 234823
+      }
+    },
+    {
+      "time": 96184.7687146,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617382400,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6074802176,
+        "commit_used": 17857167360
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766521344,
+        "private": 4025831424,
+        "peak_working_set": 781524992,
+        "page_fault_count": 238874
+      }
+    },
+    {
+      "time": 96184.8804626,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617390592,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6074802176,
+        "commit_used": 17857167360
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766521344,
+        "private": 4025831424,
+        "peak_working_set": 781524992,
+        "page_fault_count": 238874
+      }
+    },
+    {
+      "time": 96184.9916009,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3616628736,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6075375616,
+        "commit_used": 17856593920
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766472192,
+        "private": 4025180160,
+        "peak_working_set": 781524992,
+        "page_fault_count": 242459
+      }
+    },
+    {
+      "time": 96185.1023945,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3616690176,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6075375616,
+        "commit_used": 17856593920
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766472192,
+        "private": 4025180160,
+        "peak_working_set": 781524992,
+        "page_fault_count": 242459
+      }
+    },
+    {
+      "time": 96185.2123937,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3616784384,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6074322944,
+        "commit_used": 17857646592
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766472192,
+        "private": 4025180160,
+        "peak_working_set": 781524992,
+        "page_fault_count": 242459
+      }
+    },
+    {
+      "time": 96185.3235913,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3613929472,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6073085952,
+        "commit_used": 17858883584
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766472192,
+        "private": 4025180160,
+        "peak_working_set": 781524992,
+        "page_fault_count": 242459
+      }
+    },
+    {
+      "time": 96185.4336117,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3618938880,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6078791680,
+        "commit_used": 17853177856
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766472192,
+        "private": 4025180160,
+        "peak_working_set": 781524992,
+        "page_fault_count": 242459
+      }
+    },
+    {
+      "time": 96185.5435233,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619512320,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6079021056,
+        "commit_used": 17852948480
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766472192,
+        "private": 4025180160,
+        "peak_working_set": 781524992,
+        "page_fault_count": 242459
+      }
+    },
+    {
+      "time": 96185.6550509,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619602432,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6079021056,
+        "commit_used": 17852948480
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766472192,
+        "private": 4025180160,
+        "peak_working_set": 781524992,
+        "page_fault_count": 242459
+      }
+    },
+    {
+      "time": 96185.7655445,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3620044800,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6079635456,
+        "commit_used": 17852334080
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766472192,
+        "private": 4025180160,
+        "peak_working_set": 781524992,
+        "page_fault_count": 242459
+      }
+    },
+    {
+      "time": 96185.8757962,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3621998592,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6079995904,
+        "commit_used": 17851973632
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766033920,
+        "private": 4024737792,
+        "peak_working_set": 781627392,
+        "page_fault_count": 246186
+      }
+    },
+    {
+      "time": 96185.9865988,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3623464960,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6079926272,
+        "commit_used": 17852043264
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 764895232,
+        "private": 4024266752,
+        "peak_working_set": 781627392,
+        "page_fault_count": 257358
+      }
+    },
+    {
+      "time": 96186.096537,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3623202816,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6078816256,
+        "commit_used": 17853153280
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96186.2054022,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3623305216,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6079197184,
+        "commit_used": 17852772352
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96186.3173011,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3612377088,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6079197184,
+        "commit_used": 17852772352
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96186.4292443,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617259520,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6079365120,
+        "commit_used": 17852604416
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96186.5390739,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617259520,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6076203008,
+        "commit_used": 17855766528
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96186.6504341,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617259520,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6076297216,
+        "commit_used": 17855672320
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96186.7612082,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617259520,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6076305408,
+        "commit_used": 17855664128
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96186.8706684,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617091584,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6075801600,
+        "commit_used": 17856167936
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96186.9827881,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617091584,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6075854848,
+        "commit_used": 17856114688
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96187.0934084,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617128448,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6075891712,
+        "commit_used": 17856077824
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96187.2035887,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3617128448,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6075891712,
+        "commit_used": 17856077824
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96187.3138971,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3612131328,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6076121088,
+        "commit_used": 17855848448
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96187.4258905,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619356672,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080131072,
+        "commit_used": 17851838464
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96187.5369027,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619356672,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080131072,
+        "commit_used": 17851838464
+      },
+      "parent": {
+        "working_set": 44077056,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2987158
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96187.6461179,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619078144,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080360448,
+        "commit_used": 17851609088
+      },
+      "parent": {
+        "working_set": 44081152,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2988861
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96187.7548509,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619213312,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080360448,
+        "commit_used": 17851609088
+      },
+      "parent": {
+        "working_set": 44081152,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2988861
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96187.8631569,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619536896,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080069632,
+        "commit_used": 17851899904
+      },
+      "parent": {
+        "working_set": 44081152,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2988861
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96187.9732572,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619553280,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080069632,
+        "commit_used": 17851899904
+      },
+      "parent": {
+        "working_set": 44081152,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2988861
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96188.0826239,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 3619762176,
+        "physical_load_percent": 78,
+        "commit_limit": 23931969536,
+        "commit_available": 6080069632,
+        "commit_used": 17851899904
+      },
+      "parent": {
+        "working_set": 44081152,
+        "private": 32567296,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2988861
+      },
+      "child": {
+        "working_set": 766869504,
+        "private": 4025712640,
+        "peak_working_set": 781627392,
+        "page_fault_count": 261426
+      }
+    },
+    {
+      "time": 96188.1921502,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4395675648,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122039296,
+        "commit_used": 13809930240
+      },
+      "parent": {
+        "working_set": 44040192,
+        "private": 32460800,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2989043
+      },
+      "child": null
+    },
+    {
+      "time": 96188.3011743,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4396163072,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10122436608,
+        "commit_used": 13809532928
+      },
+      "parent": {
+        "working_set": 44040192,
+        "private": 32460800,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2989043
+      },
+      "child": null
+    },
+    {
+      "time": 96188.4096767,
+      "system": {
+        "physical_total": 16952647680,
+        "available": 4399079424,
+        "physical_load_percent": 74,
+        "commit_limit": 23931969536,
+        "commit_available": 10125320192,
+        "commit_used": 13806649344
+      },
+      "parent": {
+        "working_set": 44040192,
+        "private": 32460800,
+        "peak_working_set": 47288320,
+        "page_fault_count": 2989043
+      },
+      "child": null
+    }
+  ],
+  "native_observations": [
+    {
+      "calls": [
+        {
+          "stage": "classification",
+          "index": 1,
+          "start": 96180.0653494,
+          "system_before": {
+            "physical_total": 16952647680,
+            "available": 3588972544,
+            "physical_load_percent": 78,
+            "commit_limit": 23931969536,
+            "commit_available": 6101848064,
+            "commit_used": 17830121472
+          },
+          "child_before": {
+            "working_set": 726175744,
+            "private": 4001890304,
+            "peak_working_set": 726175744,
+            "page_fault_count": 186921
+          },
+          "status": "completed",
+          "raw": {
+            "labels": {
+              "s0": "task",
+              "s1": "uncertain"
+            },
+            "topic_ids": [
+              "s0",
+              "s1"
+            ]
+          },
+          "end": 96180.9468508,
+          "seconds": 0.8815013999992516,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 344,
+              "prompt_ms": 244.418,
+              "prompt_per_token_ms": 0.7105174418604652,
+              "prompt_per_second": 1407.4249850665663,
+              "predicted_n": 31,
+              "predicted_ms": 619.831,
+              "predicted_per_token_ms": 20.661033333333332,
+              "predicted_per_second": 48.400289756401335
+            },
+            "tokens_evaluated": 344,
+            "truncated": false
+          },
+          "system_after": {
+            "physical_total": 16952647680,
+            "available": 3614834688,
+            "physical_load_percent": 78,
+            "commit_limit": 23931969536,
+            "commit_available": 6056538112,
+            "commit_used": 17875431424
+          },
+          "child_after": {
+            "working_set": 765276160,
+            "private": 4039802880,
+            "peak_working_set": 780210176,
+            "page_fault_count": 211717
+          },
+          "estimated_prompt_window": [
+            96180.0826018,
+            96180.3270198
+          ],
+          "estimated_generation_window": [
+            96180.3270198,
+            96180.9468508
+          ]
+        },
+        {
+          "stage": "synthesis",
+          "index": 2,
+          "start": 96180.9785921,
+          "system_before": {
+            "physical_total": 16952647680,
+            "available": 3614838784,
+            "physical_load_percent": 78,
+            "commit_limit": 23931969536,
+            "commit_available": 6056730624,
+            "commit_used": 17875238912
+          },
+          "child_before": {
+            "working_set": 765276160,
+            "private": 4039802880,
+            "peak_working_set": 780210176,
+            "page_fault_count": 211717
+          },
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصیص مسئولیت",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تخصیص مسئولیت",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "گزارش فروش باید آماده شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "میزان مسئولیت این کار را نمی‌دانیم.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "end": 96184.1841462,
+          "seconds": 3.2055541000008816,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 629,
+              "prompt_ms": 405.621,
+              "prompt_per_token_ms": 0.644866454689984,
+              "prompt_per_second": 1550.7086664645074,
+              "predicted_n": 145,
+              "predicted_ms": 2783.22,
+              "predicted_per_token_ms": 19.327916666666667,
+              "predicted_per_second": 51.73863366891586
+            },
+            "tokens_evaluated": 629,
+            "truncated": false
+          },
+          "system_after": {
+            "physical_total": 16952647680,
+            "available": 3618512896,
+            "physical_load_percent": 78,
+            "commit_limit": 23931969536,
+            "commit_available": 6077362176,
+            "commit_used": 17854607360
+          },
+          "child_after": {
+            "working_set": 766488576,
+            "private": 4025221120,
+            "peak_working_set": 781524992,
+            "page_fault_count": 234817
+          },
+          "estimated_prompt_window": [
+            96180.9953052,
+            96181.4009262
+          ],
+          "estimated_generation_window": [
+            96181.4009262,
+            96184.1841462
+          ]
+        },
+        {
+          "stage": "synthesis",
+          "index": 3,
+          "start": 96184.2334593,
+          "system_before": {
+            "physical_total": 16952647680,
+            "available": 3618279424,
+            "physical_load_percent": 78,
+            "commit_limit": 23931969536,
+            "commit_available": 6077362176,
+            "commit_used": 17854607360
+          },
+          "child_before": {
+            "working_set": 766488576,
+            "private": 4025221120,
+            "peak_working_set": 781524992,
+            "page_fault_count": 234817
+          },
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصيص مسئولیت",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تخصيص مسئولیت",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "گزارش فروش باید آماده شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "می‌دانیم که کسی این کار را انجام نمی‌دهد.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "end": 96187.5539034,
+          "seconds": 3.320444099997985,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 676,
+              "prompt_ms": 441.324,
+              "prompt_per_token_ms": 0.6528461538461539,
+              "prompt_per_second": 1531.7544479792623,
+              "predicted_n": 148,
+              "predicted_ms": 2862.083,
+              "predicted_per_token_ms": 19.469952380952382,
+              "predicted_per_second": 51.36119392763941
+            },
+            "tokens_evaluated": 676,
+            "truncated": false
+          },
+          "system_after": {
+            "physical_total": 16952647680,
+            "available": 3619356672,
+            "physical_load_percent": 78,
+            "commit_limit": 23931969536,
+            "commit_available": 6080131072,
+            "commit_used": 17851838464
+          },
+          "child_after": {
+            "working_set": 766869504,
+            "private": 4025712640,
+            "peak_working_set": 781627392,
+            "page_fault_count": 261426
+          },
+          "estimated_prompt_window": [
+            96184.2504964,
+            96184.6918204
+          ],
+          "estimated_generation_window": [
+            96184.6918204,
+            96187.5539034
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "stage": "ready_checkpoint",
+          "time": 96179.8560839,
+          "memory": {
+            "committed_virtual_by_type": {
+              "private": 3866202112,
+              "mapped": 5160960,
+              "image": 1353981952
+            },
+            "gguf_mapped_virtual_bytes": 0,
+            "gguf_resident_bytes": 0,
+            "unqueried_pages": 0,
+            "note": "Private commit overlaps working set. Mapping size is not resident RAM."
+          }
+        },
+        {
+          "stage": "idle_before_cleanup",
+          "time": 96187.5697743,
+          "memory": {
+            "committed_virtual_by_type": {
+              "private": 3890081792,
+              "mapped": 5160960,
+              "image": 1353981952
+            },
+            "gguf_mapped_virtual_bytes": 0,
+            "gguf_resident_bytes": 0,
+            "unqueried_pages": 0,
+            "note": "Private commit overlaps working set. Mapping size is not resident RAM."
+          }
+        }
+      ],
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ]
+    }
+  ],
+  "independent_human_review": "pending"
+}

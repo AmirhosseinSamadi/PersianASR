@@ -1,0 +1,258 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "e105a00212df060383aa8e31d18382445c9f61faa6690584e63b210cac7e360c",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 6.0469999997876585,
+    "preparation_seconds": 0.0,
+    "native_seconds": 7.374999999767169,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "source_slot_map": {
+          "s0": "r1",
+          "s1": "r2"
+        },
+        "input_tokens": 344,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.8599999998696148,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 344,
+            "prompt_ms": 240.377,
+            "prompt_per_token_ms": 0.6987703488372093,
+            "prompt_per_second": 1431.085336783469,
+            "predicted_n": 31,
+            "predicted_ms": 612.656,
+            "predicted_per_token_ms": 20.421866666666666,
+            "predicted_per_second": 48.96712021101565
+          },
+          "tokens_evaluated": 344,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "task",
+            "s1": "uncertain"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2991968256,
+        "peak_private_bytes": 3776618496,
+        "minimum_system_available_bytes": 1885560832,
+        "ram_sample_count": 48,
+        "gpu_sample_count": 48,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2991968256,
+    "peak_private_bytes": 3776618496,
+    "minimum_system_available_bytes": 1885560832,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 629,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصیص مسئولیت",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تخصیص مسئولیت",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "گزارش فروش باید آماده شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "میزان مسئولیت این کار را نمی‌دانیم.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.202999999979511,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 629,
+              "prompt_ms": 407.839,
+              "prompt_per_token_ms": 0.6483926868044515,
+              "prompt_per_second": 1542.2752605807684,
+              "predicted_n": 145,
+              "predicted_ms": 2770.009,
+              "predicted_per_token_ms": 19.236173611111113,
+              "predicted_per_second": 51.985390661185576
+            },
+            "tokens_evaluated": 629,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 676,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصيص مسئولیت",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تخصيص مسئولیت",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "گزارش فروش باید آماده شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "می‌دانیم که کسی این کار را انجام نمی‌دهد.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.3119999999180436,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 676,
+              "prompt_ms": 443.597,
+              "prompt_per_token_ms": 0.6562085798816568,
+              "prompt_per_second": 1523.9057072072173,
+              "predicted_n": 148,
+              "predicted_ms": 2851.185,
+              "predicted_per_token_ms": 19.39581632653061,
+              "predicted_per_second": 51.557510298349634
+            },
+            "tokens_evaluated": 676,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "unsupported person/assignment; duplicate topics"
+      ],
+      "rejected_attempts": [
+        "unsupported person/assignment; duplicate topics",
+        "unsupported person/assignment; duplicate topics"
+      ],
+      "seconds": 6.608999999938533,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ],
+        "g1": [
+          "r2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1941864448,
+        1894809600
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 1.091813,
+    "token_generation_seconds": 6.23385,
+    "generated_tokens": 324,
+    "total_seconds": 14.625,
+    "synthesis_seconds": 6.608999999938533
+  },
+  "findings": [
+    {
+      "text": "لازم است گزارش فروش آماده شود.",
+      "evidence": [
+        {
+          "region_id": "r1",
+          "quote": "لازم است گزارش فروش آماده شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-82f3e9c695dc6b8d1b11",
+      "kind": "task",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "task",
+      "superseded_by": []
+    },
+    {
+      "text": "نمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+      "evidence": [
+        {
+          "region_id": "r2",
+          "quote": "نمی‌دانیم چه کسی این کار را انجام می‌دهد."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db77fd01af957221a498",
+      "kind": "uncertain",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+      "model_kind": "uncertain",
+      "superseded_by": []
+    }
+  ]
+}

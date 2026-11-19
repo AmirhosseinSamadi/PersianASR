@@ -1,0 +1,329 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "انتشار دوشنبه از تصویع قبلی لغو شد. اکنون تصویع شده است که انتشار چهارشنبه باشد.",
+    "main_topics": [
+      {
+        "text": "تغییر تصویع انتشار",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "ابتدا تصویب کردیم انتشار دوشنبه باشد."
+          },
+          {
+            "region_id": "r2",
+            "quote": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "action_items": [],
+    "warnings": [
+      "needs_review — طبقه‌بندی محلی و قواعد، تأیید معنایی یا انسانی نیستند.",
+      "خلاصه از نقل‌قول‌های منبع ساخته شده است؛ خطاهای ASR اصلاح یا تأیید نشده‌اند.",
+      "تصمیم پیشین با عبارت صریح لغو پیوند خورد؛ سابقه و شاهد آن حفظ شد.",
+      "نثر پیشنهادی با کنترل خودکار ساخته شد؛ تأیید مستقل انسانی نیست.",
+      "رم آزاد کمتر از ۲ گیبی‌بایت بود؛ پذیرش منابع رد است و تولید عادی باید غیرفعال بماند.",
+      "حافظهٔ آزاد کمتر از ۲ گیبی‌بایت بود؛ معیار منابع نمایش صنعتی پاس نشده است."
+    ],
+    "findings": [
+      {
+        "text": "ابتدا تصویب کردیم انتشار دوشنبه باشد.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "ابتدا تصویب کردیم انتشار دوشنبه باشد."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-82f3e9c695dc6b8d1b11",
+        "kind": "decision",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "decision",
+        "superseded_by": [
+          "f-db77fd01af957221a498"
+        ]
+      },
+      {
+        "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-db77fd01af957221a498",
+        "kind": "revision",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "revision",
+        "superseded_by": []
+      }
+    ],
+    "summary_evidence": [
+      {
+        "text": "انتشار دوشنبه از تصویع قبلی لغو شد. اکنون تصویع شده است که انتشار چهارشنبه باشد.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "ابتدا تصویب کردیم انتشار دوشنبه باشد."
+          },
+          {
+            "region_id": "r2",
+            "quote": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "synthesis_status": "draft"
+  },
+  "case": "revised",
+  "source": {
+    "job_id": "20aafd88-7764-55b9-b7f2-b47153961d6b",
+    "transcript_id": "20aafd88-7764-55b9-b7f2-b47153961d6b",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "ابتدا تصویب کردیم انتشار دوشنبه باشد.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "5811cd38e630bef23586d3497514592893fb7f64ca7a16f2d8238d9651d53b58",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 6.484999999869615,
+    "preparation_seconds": 0.0,
+    "native_seconds": 4.859999999869615,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "source_slot_map": {
+          "s0": "r1",
+          "s1": "r2"
+        },
+        "input_tokens": 353,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.8599999998696148,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 353,
+            "prompt_ms": 256.217,
+            "prompt_per_token_ms": 0.725827195467422,
+            "prompt_per_second": 1377.7384014331603,
+            "predicted_n": 30,
+            "predicted_ms": 581.091,
+            "predicted_per_token_ms": 20.037620689655174,
+            "predicted_per_second": 49.906124858240794
+          },
+          "tokens_evaluated": 353,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "decision",
+            "s1": "revision"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 3103920128,
+        "peak_private_bytes": 3874963456,
+        "minimum_system_available_bytes": 1490595840,
+        "ram_sample_count": 37,
+        "gpu_sample_count": 36,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 3103920128,
+    "peak_private_bytes": 3874963456,
+    "minimum_system_available_bytes": 1490595840,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 638,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تغییر تصویع انتشار",
+                "ids": [
+                  "g0",
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "انتشار دوشنبه از تصویع قبلی لغو شد. اکنون تصویع شده است که انتشار چهارشنبه باشد.",
+                "ids": [
+                  "g0",
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.75,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 638,
+              "prompt_ms": 419.561,
+              "prompt_per_token_ms": 0.6576191222570532,
+              "prompt_per_second": 1520.6370468179837,
+              "predicted_n": 117,
+              "predicted_ms": 2287.024,
+              "predicted_per_token_ms": 19.715724137931034,
+              "predicted_per_second": 50.720936903154495
+            },
+            "tokens_evaluated": 638,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 449,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "s0": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 1.25,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 449,
+              "prompt_ms": 310.298,
+              "prompt_per_token_ms": 0.6910868596881959,
+              "prompt_per_second": 1446.9961134135572,
+              "predicted_n": 37,
+              "predicted_ms": 858.597,
+              "predicted_per_token_ms": 23.849916666666665,
+              "predicted_per_second": 41.92886767598769
+            },
+            "tokens_evaluated": 449,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 4.077999999979511,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ],
+        "g1": [
+          "r2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1784168448,
+        1704607744
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 0.986076,
+    "token_generation_seconds": 3.7267119999999996,
+    "generated_tokens": 184,
+    "total_seconds": 12.593999999808148,
+    "synthesis_seconds": 4.077999999979511
+  },
+  "elapsed_seconds": 12.983999999938533,
+  "replayed_classifications": false,
+  "memory_before": {
+    "physical_total": 16952647680,
+    "available": 4752502784,
+    "physical_load_percent": 71,
+    "commit_limit": 23981465600,
+    "commit_available": 4423643136,
+    "commit_used": 19557822464
+  },
+  "memory_after": {
+    "physical_total": 16952647680,
+    "available": 4787699712,
+    "physical_load_percent": 71,
+    "commit_limit": 23981465600,
+    "commit_available": 4998115328,
+    "commit_used": 18983350272
+  },
+  "system_memory": {
+    "samples": 116,
+    "available_min": 1490595840,
+    "available_max": 4783468544,
+    "working_set_peak": null,
+    "private_peak": null,
+    "parent_working_set_peak": 42438656,
+    "physical_load_peak_percent": 91
+  },
+  "independent_human_review": "pending"
+}

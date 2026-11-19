@@ -1,0 +1,635 @@
+{
+  "$defs": {
+    "AppConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "audio": {
+          "$ref": "#/$defs/AudioLimits",
+          "default": {
+            "max_bytes": 104857600,
+            "max_duration_seconds": 3600.0,
+            "max_channels": 2,
+            "max_sample_rate": 192000
+          }
+        },
+        "inference": {
+          "$ref": "#/$defs/InferenceConfig",
+          "default": {
+            "language": "fa",
+            "device": "cpu",
+            "timestamps": "segment",
+            "vad": false,
+            "diarization": false,
+            "beam_size": null
+          }
+        },
+        "whisper": {
+          "$ref": "#/$defs/WhisperConfig",
+          "default": {
+            "model_directory": "models\\whisper-large-v3"
+          }
+        },
+        "faster_whisper": {
+          "$ref": "#/$defs/FasterWhisperConfig",
+          "default": {
+            "enabled": false,
+            "model_size": "small",
+            "model_directory": "models\\faster-whisper-small",
+            "device": "auto",
+            "compute_type": "auto",
+            "allow_cpu_fallback": true,
+            "experimental_medium": false,
+            "cpu_threads": 4,
+            "experimental_turbo": false
+          }
+        },
+        "streaming": {
+          "$ref": "#/$defs/StreamingConfig",
+          "default": {
+            "enabled": false,
+            "backend": "faster-whisper/small",
+            "max_session_seconds": 1800,
+            "queue_frames": 32,
+            "inference_interval_ms": 800,
+            "adaptive_scheduling": true,
+            "context_seconds": 10,
+            "speech_threshold": 0.5,
+            "min_speech_ms": 160,
+            "min_silence_ms": 600,
+            "pre_speech_ms": 320,
+            "post_speech_ms": 160,
+            "beam_size": 1,
+            "policy": "local_agreement",
+            "hybrid_window_seconds": 24,
+            "hybrid_overlap_ms": 800
+          }
+        },
+        "long_audio": {
+          "$ref": "#/$defs/LongAudioConfig",
+          "default": {
+            "chunk_seconds": 20.0,
+            "max_chunks": 360
+          }
+        },
+        "max_concurrent_jobs": {
+          "default": 1,
+          "maximum": 8,
+          "minimum": 1,
+          "title": "Max Concurrent Jobs",
+          "type": "integer"
+        }
+      },
+      "title": "AppConfig",
+      "type": "object"
+    },
+    "AudioLimits": {
+      "additionalProperties": false,
+      "properties": {
+        "max_bytes": {
+          "default": 104857600,
+          "exclusiveMinimum": 0,
+          "title": "Max Bytes",
+          "type": "integer"
+        },
+        "max_duration_seconds": {
+          "default": 3600.0,
+          "exclusiveMinimum": 0,
+          "title": "Max Duration Seconds",
+          "type": "number"
+        },
+        "max_channels": {
+          "default": 2,
+          "maximum": 8,
+          "minimum": 1,
+          "title": "Max Channels",
+          "type": "integer"
+        },
+        "max_sample_rate": {
+          "default": 192000,
+          "minimum": 8000,
+          "title": "Max Sample Rate",
+          "type": "integer"
+        }
+      },
+      "title": "AudioLimits",
+      "type": "object"
+    },
+    "EvaluationLimits": {
+      "additionalProperties": false,
+      "properties": {
+        "max_input_bytes": {
+          "default": 52428800,
+          "exclusiveMinimum": 0,
+          "title": "Max Input Bytes",
+          "type": "integer"
+        },
+        "max_samples": {
+          "default": 10000,
+          "exclusiveMinimum": 0,
+          "title": "Max Samples",
+          "type": "integer"
+        },
+        "max_text_characters": {
+          "default": 20000,
+          "exclusiveMinimum": 0,
+          "title": "Max Text Characters",
+          "type": "integer"
+        },
+        "max_edit_cells": {
+          "default": 2000000,
+          "exclusiveMinimum": 0,
+          "title": "Max Edit Cells",
+          "type": "integer"
+        },
+        "max_total_edit_cells": {
+          "default": 100000000,
+          "exclusiveMinimum": 0,
+          "title": "Max Total Edit Cells",
+          "type": "integer"
+        },
+        "max_word_errors": {
+          "default": 100000,
+          "exclusiveMinimum": 0,
+          "title": "Max Word Errors",
+          "type": "integer"
+        }
+      },
+      "title": "EvaluationLimits",
+      "type": "object"
+    },
+    "FasterWhisperConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "default": false,
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "model_size": {
+          "default": "small",
+          "enum": [
+            "base",
+            "small",
+            "medium",
+            "large-v3-turbo"
+          ],
+          "title": "Model Size",
+          "type": "string"
+        },
+        "model_directory": {
+          "format": "path",
+          "title": "Model Directory",
+          "type": "string"
+        },
+        "device": {
+          "default": "auto",
+          "enum": [
+            "auto",
+            "cpu",
+            "cuda"
+          ],
+          "title": "Device",
+          "type": "string"
+        },
+        "compute_type": {
+          "default": "auto",
+          "enum": [
+            "auto",
+            "int8_float16",
+            "float16",
+            "float32",
+            "int8"
+          ],
+          "title": "Compute Type",
+          "type": "string"
+        },
+        "allow_cpu_fallback": {
+          "default": true,
+          "title": "Allow Cpu Fallback",
+          "type": "boolean"
+        },
+        "experimental_medium": {
+          "default": false,
+          "title": "Experimental Medium",
+          "type": "boolean"
+        },
+        "cpu_threads": {
+          "default": 4,
+          "maximum": 64,
+          "minimum": 1,
+          "title": "Cpu Threads",
+          "type": "integer"
+        },
+        "experimental_turbo": {
+          "default": false,
+          "title": "Experimental Turbo",
+          "type": "boolean"
+        }
+      },
+      "title": "FasterWhisperConfig",
+      "type": "object"
+    },
+    "InferenceConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "language": {
+          "default": "fa",
+          "title": "Language",
+          "type": "string"
+        },
+        "device": {
+          "default": "cpu",
+          "enum": [
+            "cpu",
+            "cuda"
+          ],
+          "title": "Device",
+          "type": "string"
+        },
+        "timestamps": {
+          "default": "segment",
+          "enum": [
+            "none",
+            "segment",
+            "word"
+          ],
+          "title": "Timestamps",
+          "type": "string"
+        },
+        "vad": {
+          "default": false,
+          "title": "Vad",
+          "type": "boolean"
+        },
+        "diarization": {
+          "default": false,
+          "title": "Diarization",
+          "type": "boolean"
+        },
+        "beam_size": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Beam Size"
+        }
+      },
+      "title": "InferenceConfig",
+      "type": "object"
+    },
+    "LongAudioConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "chunk_seconds": {
+          "default": 20.0,
+          "exclusiveMinimum": 0,
+          "maximum": 30,
+          "title": "Chunk Seconds",
+          "type": "number"
+        },
+        "max_chunks": {
+          "default": 360,
+          "maximum": 10000,
+          "minimum": 1,
+          "title": "Max Chunks",
+          "type": "integer"
+        }
+      },
+      "title": "LongAudioConfig",
+      "type": "object"
+    },
+    "NormalizationPolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "unicode_form": {
+          "default": "NFC",
+          "enum": [
+            "NFC",
+            "NFKC"
+          ],
+          "title": "Unicode Form",
+          "type": "string"
+        },
+        "digits": {
+          "default": "preserve",
+          "enum": [
+            "preserve",
+            "persian",
+            "latin"
+          ],
+          "title": "Digits",
+          "type": "string"
+        },
+        "zwnj": {
+          "default": "preserve",
+          "enum": [
+            "preserve",
+            "space",
+            "remove"
+          ],
+          "title": "Zwnj",
+          "type": "string"
+        },
+        "punctuation_spacing": {
+          "default": true,
+          "title": "Punctuation Spacing",
+          "type": "boolean"
+        },
+        "strip_punctuation": {
+          "default": false,
+          "title": "Strip Punctuation",
+          "type": "boolean"
+        }
+      },
+      "title": "NormalizationPolicy",
+      "type": "object"
+    },
+    "StreamingConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "default": false,
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "backend": {
+          "default": "faster-whisper/small",
+          "title": "Backend",
+          "type": "string"
+        },
+        "max_session_seconds": {
+          "default": 1800,
+          "maximum": 3600,
+          "minimum": 1,
+          "title": "Max Session Seconds",
+          "type": "integer"
+        },
+        "queue_frames": {
+          "default": 32,
+          "maximum": 100,
+          "minimum": 2,
+          "title": "Queue Frames",
+          "type": "integer"
+        },
+        "inference_interval_ms": {
+          "default": 800,
+          "maximum": 2000,
+          "minimum": 500,
+          "title": "Inference Interval Ms",
+          "type": "integer"
+        },
+        "adaptive_scheduling": {
+          "default": true,
+          "title": "Adaptive Scheduling",
+          "type": "boolean"
+        },
+        "context_seconds": {
+          "default": 10,
+          "maximum": 12,
+          "minimum": 6,
+          "title": "Context Seconds",
+          "type": "integer"
+        },
+        "speech_threshold": {
+          "default": 0.5,
+          "exclusiveMaximum": 1,
+          "exclusiveMinimum": 0,
+          "title": "Speech Threshold",
+          "type": "number"
+        },
+        "min_speech_ms": {
+          "default": 160,
+          "maximum": 1000,
+          "minimum": 32,
+          "title": "Min Speech Ms",
+          "type": "integer"
+        },
+        "min_silence_ms": {
+          "default": 600,
+          "maximum": 2000,
+          "minimum": 64,
+          "title": "Min Silence Ms",
+          "type": "integer"
+        },
+        "pre_speech_ms": {
+          "default": 320,
+          "maximum": 1000,
+          "minimum": 32,
+          "title": "Pre Speech Ms",
+          "type": "integer"
+        },
+        "post_speech_ms": {
+          "default": 160,
+          "maximum": 1000,
+          "minimum": 32,
+          "title": "Post Speech Ms",
+          "type": "integer"
+        },
+        "beam_size": {
+          "default": 1,
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Beam Size",
+          "type": "integer"
+        },
+        "policy": {
+          "default": "local_agreement",
+          "enum": [
+            "local_agreement",
+            "hybrid_utterance_finalization"
+          ],
+          "title": "Policy",
+          "type": "string"
+        },
+        "hybrid_window_seconds": {
+          "default": 24,
+          "maximum": 30,
+          "minimum": 6,
+          "title": "Hybrid Window Seconds",
+          "type": "integer"
+        },
+        "hybrid_overlap_ms": {
+          "default": 800,
+          "maximum": 2000,
+          "minimum": 160,
+          "title": "Hybrid Overlap Ms",
+          "type": "integer"
+        }
+      },
+      "title": "StreamingConfig",
+      "type": "object"
+    },
+    "WhisperConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "model_directory": {
+          "format": "path",
+          "title": "Model Directory",
+          "type": "string"
+        }
+      },
+      "title": "WhisperConfig",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "benchmark-config-1.0",
+      "default": "benchmark-config-1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "backend": {
+      "minLength": 1,
+      "title": "Backend",
+      "type": "string"
+    },
+    "expected_model_revision": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Expected Model Revision"
+    },
+    "expected_manifest_sha256": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Expected Manifest Sha256"
+    },
+    "allow_simulated": {
+      "default": false,
+      "title": "Allow Simulated",
+      "type": "boolean"
+    },
+    "seed": {
+      "default": 0,
+      "maximum": 4294967295,
+      "minimum": 0,
+      "title": "Seed",
+      "type": "integer"
+    },
+    "torch_threads": {
+      "default": 4,
+      "maximum": 256,
+      "minimum": 1,
+      "title": "Torch Threads",
+      "type": "integer"
+    },
+    "torch_interop_threads": {
+      "default": 1,
+      "maximum": 256,
+      "minimum": 1,
+      "title": "Torch Interop Threads",
+      "type": "integer"
+    },
+    "deterministic_algorithms": {
+      "default": false,
+      "title": "Deterministic Algorithms",
+      "type": "boolean"
+    },
+    "pipeline": {
+      "$ref": "#/$defs/AppConfig",
+      "default": {
+        "audio": {
+          "max_bytes": 104857600,
+          "max_channels": 2,
+          "max_duration_seconds": 30.0,
+          "max_sample_rate": 192000
+        },
+        "inference": {
+          "beam_size": 1,
+          "device": "cpu",
+          "diarization": false,
+          "language": "fa",
+          "timestamps": "segment",
+          "vad": false
+        },
+        "whisper": {
+          "model_directory": "models\\whisper-large-v3"
+        },
+        "faster_whisper": {
+          "allow_cpu_fallback": true,
+          "compute_type": "auto",
+          "cpu_threads": 4,
+          "device": "auto",
+          "enabled": false,
+          "experimental_medium": false,
+          "model_directory": "models\\faster-whisper-small",
+          "model_size": "small"
+        },
+        "streaming": {
+          "adaptive_scheduling": true,
+          "backend": "faster-whisper/small",
+          "beam_size": 1,
+          "context_seconds": 10,
+          "enabled": false,
+          "inference_interval_ms": 800,
+          "max_session_seconds": 1800,
+          "min_silence_ms": 600,
+          "min_speech_ms": 160,
+          "post_speech_ms": 160,
+          "pre_speech_ms": 320,
+          "queue_frames": 32,
+          "speech_threshold": 0.5
+        },
+        "long_audio": {
+          "chunk_seconds": 20.0,
+          "max_chunks": 360
+        },
+        "max_concurrent_jobs": 1
+      }
+    },
+    "normalization": {
+      "$ref": "#/$defs/NormalizationPolicy",
+      "default": {
+        "unicode_form": "NFC",
+        "digits": "preserve",
+        "zwnj": "preserve",
+        "punctuation_spacing": false,
+        "strip_punctuation": false
+      }
+    },
+    "evaluation_limits": {
+      "$ref": "#/$defs/EvaluationLimits",
+      "default": {
+        "max_input_bytes": 52428800,
+        "max_samples": 10000,
+        "max_text_characters": 20000,
+        "max_edit_cells": 2000000,
+        "max_total_edit_cells": 100000000,
+        "max_word_errors": 100000
+      }
+    },
+    "max_total_audio_bytes": {
+      "default": 536870912,
+      "exclusiveMinimum": 0,
+      "title": "Max Total Audio Bytes",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "backend"
+  ],
+  "title": "ExperimentConfig",
+  "type": "object"
+}

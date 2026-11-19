@@ -1,0 +1,171 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "در جلسه، بودجهٔ آزمایش ده میلیون تومان اعلام شد. خرید تجهیزات به دلیل تصویب، فعلاً متوقف شد. همچنین، سara اعلام کرد که برنامهٔ آموزش را می‌نویسد، اما موعد آن مشخص نیست.",
+    "main_topics": [
+      {
+        "text": "بودجهٔ آزمایش ده میلیون تومان است.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "بودجهٔ آزمایش ده میلیون تومان است."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "تصویب شد خرید تجهیزات فعلاً متوقف شود.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "تصویب شد خرید تجهیزات فعلاً متوقف شود."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است.",
+        "evidence": [
+          {
+            "region_id": "r3",
+            "quote": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "بودجهٔ آزمایش ده میلیون تومان است.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "بودجهٔ آزمایش ده میلیون تومان است."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "تصویب شد خرید تجهیزات فعلاً متوقف شود.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "تصویب شد خرید تجهیزات فعلاً متوقف شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "action_items": [
+      {
+        "text": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است.",
+        "evidence": [
+          {
+            "region_id": "r3",
+            "quote": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null
+      }
+    ],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است."
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "35722031213b25f2c1e5ff8bcc9fef39db33df315b9311aaa340d7963fa46c4a",
+    "batch_schema_sha256": [
+      "7399cf52ec4d7931690f92b2c715c3cf472d1bb6ce8a9cfc82ebe356ade9f408"
+    ],
+    "load_seconds": 8.5,
+    "analysis_seconds": 14.796999999787658,
+    "batch_input_tokens": [
+      1074
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2941878272,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks.",
+    "peak_private_bytes": 3732279296,
+    "minimum_system_available_bytes": 828555264,
+    "ram_sample_count": 92,
+    "gpu_sample_count": 91,
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1074,
+        "prompt_ms": 756.904,
+        "prompt_per_token_ms": 0.7047523277467411,
+        "prompt_per_second": 1418.9382008814857,
+        "predicted_n": 715,
+        "predicted_ms": 13919.984,
+        "predicted_per_token_ms": 19.495775910364145,
+        "predicted_per_second": 51.2931624059338
+      },
+      "tokens_evaluated": 1074,
+      "truncated": false
+    }
+  },
+  "case": "multi_topic",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1536,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128,
+    "max_regions_per_batch": 8
+  },
+  "elapsed_seconds": 24.406999999890104,
+  "source": {
+    "job_id": "440ce7dd-83bc-56a3-b879-c8d0dc011527",
+    "transcript_id": "440ce7dd-83bc-56a3-b879-c8d0dc011527",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "بودجهٔ آزمایش ده میلیون تومان است.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "تصویب شد خرید تجهیزات فعلاً متوقف شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r3",
+        "text": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

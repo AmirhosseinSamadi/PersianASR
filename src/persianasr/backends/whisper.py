@@ -30,6 +30,34 @@ def _canonical_token_time(value: float) -> float:
     return value
 
 
+def timestamp_candidates(decoded):
+    """Capture each model text region even when its timing payload is malformed."""
+    from persianasr.transcript import Candidate
+
+    offsets = decoded.get("offsets")
+    if not isinstance(offsets, (list, tuple)):
+        return ()
+    candidates = []
+    for offset in offsets:
+        if not isinstance(offset, dict) or not isinstance(offset.get("text"), str):
+            continue
+        pair = offset.get("timestamp")
+        if not isinstance(pair, (list, tuple)) or len(pair) != 2:
+            pair = (None, None)
+        candidate = Candidate.capture(offset["text"], *pair)
+        candidates.append(
+            candidate.model_copy(
+                update={
+                    "start": None
+                    if candidate.start is None
+                    else _canonical_token_time(candidate.start),
+                    "end": None if candidate.end is None else _canonical_token_time(candidate.end),
+                }
+            )
+        )
+    return tuple(candidates)
+
+
 def timestamp_segments(
     decoded: dict, duration: float
 ) -> tuple[tuple[Segment, ...], tuple[str, ...]]:
@@ -82,19 +110,23 @@ class WhisperBackend(ASRBackend):
     def load(self) -> None:
         if self._model is not None:
             return
-        verify_assets(self.settings.model_directory, hashes=True)
+        verify_assets(self.settings.model_directory, hashes=True, trusted=True)
         try:
             import torch
             from transformers import WhisperForConditionalGeneration, WhisperProcessor
 
             local = str(self.settings.model_directory.resolve())
-            # Named classes cannot select remote modeling code; all loading is explicitly offline.
-            self._processor = WhisperProcessor.from_pretrained(local, local_files_only=True)
+            # Trust is anchored before library loading. Named classes/offline flags alone are
+            # not a general security guarantee for affected Transformers versions (see SECURITY.md).
+            self._processor = WhisperProcessor.from_pretrained(
+                local, local_files_only=True, trust_remote_code=False
+            )
             self._model = (
                 WhisperForConditionalGeneration.from_pretrained(
                     local,
                     local_files_only=True,
                     use_safetensors=True,
+                    trust_remote_code=False,
                     dtype=torch.float32,
                 )
                 .to("cpu")
@@ -157,7 +189,9 @@ class WhisperBackend(ASRBackend):
             )
             raw = decoded["text"]
             segments, warnings = timestamp_segments(decoded, audio.metadata.duration_seconds)
+        candidates = () if config.timestamps == "none" else timestamp_candidates(decoded)
         return BackendOutput(
+            alignment_candidates=candidates,
             raw_text=raw,
             segments=segments,
             warnings=warnings,

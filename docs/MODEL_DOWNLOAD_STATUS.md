@@ -1,5 +1,10 @@
 # Local model preparation — 2026-10-21, Asia/Tehran
 
+Historical download record. In v0.8.1, runtime/CLI also compare every selected asset to packaged
+independent repository digests; see `MODEL_ASSET_TRUST.md`. The "publisher" hash below means the
+official repository's advertised digest, not a verified publisher signature. Current security
+limitations are in `../SECURITY.md`.
+
 Subsequent update: a real public Persian recording has now been transcribed; see
 `REAL_INFERENCE_SMOKE.md`. The no-inference statements below describe download-time evidence.
 

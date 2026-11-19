@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\PersianASR\scripts\accept_meeting_recovery.py", line 139, in <module>
+    main()
+  File "D:\PersianASR\scripts\accept_meeting_recovery.py", line 79, in main
+    assert task["status"] == "completed", task
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'status': 'failed', 'model': 'Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M', 'source_fingerprint': 'c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb', 'stage': 'failed', 'batch': 1, 'source_regions_done': 0, 'source_regions_total': 24, 'error': 'Model output/context limit reached; no partial report committed'}

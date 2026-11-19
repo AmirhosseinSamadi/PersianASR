@@ -1,0 +1,38 @@
+{
+  "schema_version": "accelerator-diagnostics-1.0",
+  "gpu": {
+    "available": false,
+    "error": "nvidia_smi_access_failed",
+    "devices": []
+  },
+  "versions": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.6.2",
+    "onnxruntime": "1.23.2",
+    "websockets": "15.0.1"
+  },
+  "cuda_device_count": 0,
+  "supported_compute_types": {
+    "cpu": [
+      "float32",
+      "int16",
+      "int8",
+      "int8_float32"
+    ]
+  },
+  "libraries": {
+    "cudart64_12.dll": {
+      "loadable": false,
+      "version": null
+    },
+    "cublas64_12.dll": {
+      "loadable": false,
+      "version": null
+    },
+    "cudnn64_9.dll": {
+      "loadable": true,
+      "version": null
+    }
+  },
+  "hardware_acceptance": "unverified"
+}

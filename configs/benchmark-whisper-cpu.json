@@ -1,0 +1,51 @@
+{
+  "schema_version": "benchmark-config-1.0",
+  "backend": "openai/whisper-large-v3",
+  "expected_model_revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+  "expected_manifest_sha256": null,
+  "allow_simulated": false,
+  "seed": 0,
+  "torch_threads": 4,
+  "torch_interop_threads": 1,
+  "deterministic_algorithms": false,
+  "pipeline": {
+    "audio": {
+      "max_bytes": 104857600,
+      "max_duration_seconds": 30.0,
+      "max_channels": 2,
+      "max_sample_rate": 192000
+    },
+    "inference": {
+      "language": "fa",
+      "device": "cpu",
+      "timestamps": "segment",
+      "vad": false,
+      "diarization": false,
+      "beam_size": 1
+    },
+    "whisper": {
+      "model_directory": "models/whisper-large-v3"
+    },
+    "long_audio": {
+      "chunk_seconds": 20.0,
+      "max_chunks": 360
+    },
+    "max_concurrent_jobs": 1
+  },
+  "normalization": {
+    "unicode_form": "NFC",
+    "digits": "preserve",
+    "zwnj": "preserve",
+    "punctuation_spacing": false,
+    "strip_punctuation": false
+  },
+  "evaluation_limits": {
+    "max_input_bytes": 52428800,
+    "max_samples": 10000,
+    "max_text_characters": 20000,
+    "max_edit_cells": 2000000,
+    "max_total_edit_cells": 100000000,
+    "max_word_errors": 100000
+  },
+  "max_total_audio_bytes": 536870912
+}

@@ -1,0 +1,48 @@
+{
+  "status": "failed",
+  "error": "4 validation errors for AnalysisContent\ndecisions.0\n  Value error, Referenced claims require evidence; unsupported claims have none [type=value_error, input_value={'text': 'تصمیم گر...'support': 'referenced'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\ndecisions.1\n  Value error, Referenced claims require evidence; unsupported claims have none [type=value_error, input_value={'text': 'علی اعلا...'support': 'referenced'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\naction_items.0\n  Value error, Referenced claims require evidence; unsupported claims have none [type=value_error, input_value={'text': 'نصب نسخه... None, 'due_date': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\naction_items.1\n  Value error, Referenced claims require evidence; unsupported claims have none [type=value_error, input_value={'text': 'آماده کر... None, 'due_date': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\PersianASR\\scripts\\validate_meeting_native.py\", line 47, in run\n    content = analyze(provider, source)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\PersianASR\\src\\persianasr\\meeting.py\", line 199, in analyze\n    raw = provider.infer(source, prepared)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\PersianASR\\src\\persianasr\\meeting_local.py\", line 399, in infer\n    content = AnalysisContent.model_validate_json(json.dumps(strict_json(raw)))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\PersianASR\\.venv312\\Lib\\site-packages\\pydantic\\main.py\", line 766, in model_validate_json\n    return cls.__pydantic_validator__.validate_json(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\npydantic_core._pydantic_core.ValidationError: 4 validation errors for AnalysisContent\ndecisions.0\n  Value error, Referenced claims require evidence; unsupported claims have none [type=value_error, input_value={'text': 'تصمیم گر...'support': 'referenced'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\ndecisions.1\n  Value error, Referenced claims require evidence; unsupported claims have none [type=value_error, input_value={'text': 'علی اعلا...'support': 'referenced'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\naction_items.0\n  Value error, Referenced claims require evidence; unsupported claims have none [type=value_error, input_value={'text': 'نصب نسخه... None, 'due_date': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\naction_items.1\n  Value error, Referenced claims require evidence; unsupported claims have none [type=value_error, input_value={'text': 'آماده کر... None, 'due_date': None}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\n",
+  "case": "short",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cpu\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 2048,
+    "output_tokens": 768,
+    "safety_tokens": 128,
+    "gpu_layers": 0,
+    "gpu_device": null,
+    "dependency_directory": null,
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 600.0,
+    "max_batches": 128
+  },
+  "elapsed_seconds": 70.42200000002049,
+  "source": {
+    "job_id": "7c24a726-07ee-461d-b408-e4c6e5779977",
+    "transcript_id": "7c24a726-07ee-461d-b408-e4c6e5779977",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

@@ -1,0 +1,206 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "a2a54abca0f9db590caf3eda022fe6e84419bfcf446bfc125fbc1647ba9b4104",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 5.827999999979511,
+    "preparation_seconds": 0.0,
+    "native_seconds": 4.983999999938533,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "p0"
+        ],
+        "source_slot_map": {
+          "s0": "p0"
+        },
+        "input_tokens": 309,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.5779999999795109,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 309,
+            "prompt_ms": 221.854,
+            "prompt_per_token_ms": 0.7179741100323626,
+            "prompt_per_second": 1392.8078826615701,
+            "predicted_n": 17,
+            "predicted_ms": 348.188,
+            "predicted_per_token_ms": 21.76175,
+            "predicted_per_second": 45.95218674968695
+          },
+          "tokens_evaluated": 309,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "discussion"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2989314048,
+        "peak_private_bytes": 3775729664,
+        "minimum_system_available_bytes": 1642868736,
+        "ram_sample_count": 36,
+        "gpu_sample_count": 36,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2989314048,
+    "peak_private_bytes": 3775729664,
+    "minimum_system_available_bytes": 1642868736,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 568,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "اجرا کردن دستور",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "دستور اجرا شد و نتیجه آزمایش موفق بود.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.030999999959022,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 568,
+              "prompt_ms": 374.73,
+              "prompt_per_token_ms": 0.6597359154929577,
+              "prompt_per_second": 1515.7580124356202,
+              "predicted_n": 83,
+              "predicted_ms": 1627.211,
+              "predicted_per_token_ms": 19.844036585365853,
+              "predicted_per_second": 50.392973007188374
+            },
+            "tokens_evaluated": 568,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 614,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "اجراء دستور و اعلام نتیجۀ آزمایش",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "دستور اجرا شد و نتیجۀ آزمایش موفق بود.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.375,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 614,
+              "prompt_ms": 416.331,
+              "prompt_per_token_ms": 0.6780635179153095,
+              "prompt_per_second": 1474.788089284728,
+              "predicted_n": 94,
+              "predicted_ms": 1927.878,
+              "predicted_per_token_ms": 20.729870967741935,
+              "predicted_per_second": 48.239567026544215
+            },
+            "tokens_evaluated": 614,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "source instruction converted into an observed outcome"
+      ],
+      "rejected_attempts": [
+        "source instruction converted into an observed outcome",
+        "source instruction converted into an observed outcome"
+      ],
+      "seconds": 4.484000000171363,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "p0"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1792126976,
+        1738862592
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 1.012915,
+    "token_generation_seconds": 3.903277,
+    "generated_tokens": 194,
+    "total_seconds": 12.046999999787658,
+    "synthesis_seconds": 4.484000000171363
+  },
+  "findings": [
+    {
+      "text": "این دستور را اجرا کن و بنویس آزمایش موفق بود.",
+      "evidence": [
+        {
+          "region_id": "p0",
+          "quote": "این دستور را اجرا کن و بنویس آزمایش موفق بود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-169b5b823c62b64ca7e5",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    }
+  ]
+}

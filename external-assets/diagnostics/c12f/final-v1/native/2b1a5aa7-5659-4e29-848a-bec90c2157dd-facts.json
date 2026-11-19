@@ -1,0 +1,229 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "db9acefdc6f22a86acf60a0dcdef0c99c29ed83517d6665d015038999e2c7610",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 10.969000000040978,
+    "preparation_seconds": 0.0,
+    "native_seconds": 5.71999999973923,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "source_slot_map": {
+          "s0": "r1",
+          "s1": "r2"
+        },
+        "input_tokens": 352,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.8129999998491257,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 352,
+            "prompt_ms": 289.958,
+            "prompt_per_token_ms": 0.8237443181818183,
+            "prompt_per_second": 1213.9689196366369,
+            "predicted_n": 25,
+            "predicted_ms": 493.215,
+            "predicted_per_token_ms": 20.550625,
+            "predicted_per_second": 48.66032054986162
+          },
+          "tokens_evaluated": 352,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "proposal",
+            "s1": "no_decision"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 3109134336,
+        "peak_private_bytes": 3880620032,
+        "minimum_system_available_bytes": 1178390528,
+        "ram_sample_count": 64,
+        "gpu_sample_count": 64,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 3109134336,
+    "peak_private_bytes": 3880620032,
+    "minimum_system_available_bytes": 1178390528,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 635,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تغییر سرور",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "عدم تصمیم",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "در جلسه، احتمالاً بهتر است سرور را عوض کنیم.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "در جلسه، هنوز تصمیمی نگرفته شده است؛ فقط گزینه‌ها بررسی شده است.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.531999999890104,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 635,
+              "prompt_ms": 406.965,
+              "prompt_per_token_ms": 0.6408897637795276,
+              "prompt_per_second": 1560.330740972811,
+              "predicted_n": 163,
+              "predicted_ms": 3084.086,
+              "predicted_per_token_ms": 19.037567901234567,
+              "predicted_per_second": 52.527718098652244
+            },
+            "tokens_evaluated": 635,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 496,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "s0": "supported",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 1.375,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 496,
+              "prompt_ms": 319.298,
+              "prompt_per_token_ms": 0.6437459677419355,
+              "prompt_per_second": 1553.4077883356613,
+              "predicted_n": 50,
+              "predicted_ms": 965.736,
+              "predicted_per_token_ms": 19.708897959183673,
+              "predicted_per_second": 50.73850410464143
+            },
+            "tokens_evaluated": 496,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 4.969000000040978,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ],
+        "g1": [
+          "r2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1349816320,
+        1287688192
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 1.016221,
+    "token_generation_seconds": 4.543036999999999,
+    "generated_tokens": 238,
+    "total_seconds": 18.0,
+    "synthesis_seconds": 4.969000000040978
+  },
+  "findings": [
+    {
+      "text": "شاید بهتر باشد سرور را عوض کنیم.",
+      "evidence": [
+        {
+          "region_id": "r1",
+          "quote": "شاید بهتر باشد سرور را عوض کنیم."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-82f3e9c695dc6b8d1b11",
+      "kind": "proposal",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+      "model_kind": "proposal",
+      "superseded_by": []
+    },
+    {
+      "text": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+      "evidence": [
+        {
+          "region_id": "r2",
+          "quote": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db77fd01af957221a498",
+      "kind": "no_decision",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "no_decision",
+      "superseded_by": []
+    }
+  ]
+}

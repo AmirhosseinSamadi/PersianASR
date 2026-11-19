@@ -1,0 +1,282 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "bc261c2be689470ad9caf89fe47ef789933b37ca8b1ead265c7d73063280b082",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 6.047000000005937,
+    "preparation_seconds": 0.0,
+    "native_seconds": 7.312000000005355,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "source_slot_map": {
+          "s0": "r1",
+          "s1": "r2"
+        },
+        "input_tokens": 358,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.875,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 358,
+            "prompt_ms": 245.588,
+            "prompt_per_token_ms": 0.6859999999999999,
+            "prompt_per_second": 1457.7259475218661,
+            "predicted_n": 30,
+            "predicted_ms": 583.393,
+            "predicted_per_token_ms": 20.117,
+            "predicted_per_second": 49.709201173137146
+          },
+          "tokens_evaluated": 358,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "decision",
+            "s1": "task"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 767025152,
+        "peak_private_bytes": 4050526208,
+        "minimum_system_available_bytes": 3765596160,
+        "ram_sample_count": 48,
+        "gpu_sample_count": 48,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 767025152,
+    "peak_private_bytes": 4050526208,
+    "minimum_system_available_bytes": 3765596160,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 1089,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "تصمیم گرفته شد که نسخهٔ آزمایشی در شنبه منتشر شود.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "علی اعلام کرد که گزارش آزمون را تا جمعه آماده می‌کند.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 4.812000000005355,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1089,
+              "prompt_ms": 711.424,
+              "prompt_per_token_ms": 0.6532819100091827,
+              "prompt_per_second": 1530.732727599856,
+              "predicted_n": 210,
+              "predicted_ms": 4092.275,
+              "predicted_per_token_ms": 19.580263157894738,
+              "predicted_per_second": 51.071836570122976
+            },
+            "tokens_evaluated": 1089,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 905,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "s0": "supported",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 1.625,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 905,
+              "prompt_ms": 596.611,
+              "prompt_per_token_ms": 0.6592386740331492,
+              "prompt_per_second": 1516.901297495353,
+              "predicted_n": 50,
+              "predicted_ms": 1011.02,
+              "predicted_per_token_ms": 20.633061224489797,
+              "predicted_per_second": 48.46590571897688
+            },
+            "tokens_evaluated": 905,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "validation_records": [
+        {
+          "attempt": 1,
+          "claims": [
+            {
+              "id": "t0",
+              "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t1",
+              "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s0",
+              "text": "تصمیم گرفته شد که نسخهٔ آزمایشی در شنبه منتشر شود.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s1",
+              "text": "علی اعلام کرد که گزارش آزمون را تا جمعه آماده می‌کند.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            }
+          ],
+          "identical_topic_titles_merged": 0,
+          "errors": [],
+          "audit": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "s0": "supported",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          }
+        }
+      ],
+      "seconds": 6.51600000000326,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ],
+        "g1": [
+          "r2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        3806400512,
+        3802988544
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 1.553623,
+    "token_generation_seconds": 5.686688,
+    "generated_tokens": 290,
+    "total_seconds": 14.26600000000326,
+    "synthesis_seconds": 6.51600000000326
+  },
+  "findings": [
+    {
+      "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+      "evidence": [
+        {
+          "region_id": "r1",
+          "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-82f3e9c695dc6b8d1b11",
+      "kind": "decision",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "decision",
+      "superseded_by": []
+    },
+    {
+      "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+      "evidence": [
+        {
+          "region_id": "r2",
+          "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": "علی",
+      "due_date": "جمعه",
+      "finding_id": "f-db77fd01af957221a498",
+      "kind": "task",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "task",
+      "superseded_by": []
+    }
+  ]
+}

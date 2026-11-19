@@ -1,0 +1,157 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "در جلسه، تصمیم گرفته شد که نسخهٔ آزمایشی شنبه منتشر شود. علی اعلام کرد که گزارش آزمون را تا جمعه آماده می‌کند.",
+    "main_topics": [
+      {
+        "text": "انتشار نسخهٔ آزمایشی",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "آماده کردن گزارش آزمون",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "action_items": [
+      {
+        "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": "علی",
+        "due_date": "جمعه"
+      }
+    ],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است."
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "35722031213b25f2c1e5ff8bcc9fef39db33df315b9311aaa340d7963fa46c4a",
+    "batch_schema_sha256": [
+      "174cf1b63201ee9efad825a688474f080c71676c77d7747b7e8f46edeb7d7bd9"
+    ],
+    "postprocess_revision": "c12b-literal-1",
+    "load_seconds": 4.827999999979511,
+    "analysis_seconds": 70.10900000017136,
+    "batch_input_tokens": [
+      1030
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 0.0,
+    "peak_ram_bytes": 3185872896,
+    "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+    "peak_private_bytes": 759291904,
+    "minimum_system_available_bytes": 2881392640,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 3185872896,
+        "peak_private_bytes": 759291904,
+        "minimum_system_available_bytes": 2881392640,
+        "ram_sample_count": 353,
+        "gpu_sample_count": 347,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "0",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1030,
+        "prompt_ms": 13323.341,
+        "prompt_per_token_ms": 12.935282524271845,
+        "prompt_per_second": 77.30793650031175,
+        "predicted_n": 501,
+        "predicted_ms": 56726.427,
+        "predicted_per_token_ms": 113.452854,
+        "predicted_per_second": 8.814233972465777
+      },
+      "tokens_evaluated": 1030,
+      "truncated": false
+    }
+  },
+  "case": "short",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cpu\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1536,
+    "safety_tokens": 128,
+    "gpu_layers": 0,
+    "gpu_device": null,
+    "mmap": true,
+    "repack": false,
+    "kv_offload": false,
+    "dependency_directory": null,
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 600.0,
+    "max_batches": 128,
+    "max_regions_per_batch": 8,
+    "batches_per_process": 1
+  },
+  "elapsed_seconds": 76.39000000013039,
+  "source": {
+    "job_id": "aad99914-83c5-5d28-ac59-ee689bbd6b4b",
+    "transcript_id": "aad99914-83c5-5d28-ac59-ee689bbd6b4b",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

@@ -1,0 +1,143 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "در جلسه، تصمیم گرفته شد که نسخهٔ آزمایشی در شنبه منتشر شود. علی اعلام کرد که گزارش آزمون را تا جمعه آماده می‌کند.",
+    "main_topics": [
+      {
+        "text": "منتشر شدن نسخهٔ آزمایشی",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "آماده شدن گزارش آزمون",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "منتشر شدن نسخهٔ آزمایشی",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "action_items": [
+      {
+        "text": "آماده شدن گزارش آزمون",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": "علی",
+        "due_date": "جمعه"
+      }
+    ],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است.",
+      "کار بدون مسئول و موعد که تکرار عین تصمیم بود حذف شد؛ تصمیم اصلی حفظ شده است.",
+      "عدم تأیید این ادعا توسط نفر مسئول"
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "25f7ac9417835ef497529a81e9bf33e6269ab518d7e5b675a524fffb4a719488",
+    "load_seconds": 6.75,
+    "analysis_seconds": 12.264999999897555,
+    "batch_input_tokens": [
+      879
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 2773.0,
+    "peak_ram_bytes": 2940383232,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks.",
+    "peak_private_bytes": 3426217984,
+    "minimum_system_available_bytes": 2699427840,
+    "ram_sample_count": 76,
+    "gpu_sample_count": 70,
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 879,
+        "prompt_ms": 585.12,
+        "prompt_per_token_ms": 0.6656655290102389,
+        "prompt_per_second": 1502.2559474979491,
+        "predicted_n": 601,
+        "predicted_ms": 11609.876,
+        "predicted_per_token_ms": 19.349793333333334,
+        "predicted_per_second": 51.680138530334
+      },
+      "tokens_evaluated": 879,
+      "truncated": false
+    }
+  },
+  "case": "short",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 2048,
+    "output_tokens": 768,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 600.0,
+    "max_batches": 128
+  },
+  "elapsed_seconds": 20.093000000109896,
+  "source": {
+    "job_id": "aad99914-83c5-5d28-ac59-ee689bbd6b4b",
+    "transcript_id": "aad99914-83c5-5d28-ac59-ee689bbd6b4b",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

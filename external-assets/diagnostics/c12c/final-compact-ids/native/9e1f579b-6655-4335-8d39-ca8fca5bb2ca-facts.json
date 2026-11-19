@@ -1,0 +1,126 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "bc261c2be689470ad9caf89fe47ef789933b37ca8b1ead265c7d73063280b082",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 6.3899999998975545,
+    "preparation_seconds": 0.0,
+    "native_seconds": 0.8589999999385327,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "source_slot_map": {
+          "s0": "r1",
+          "s1": "r2"
+        },
+        "input_tokens": 358,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.8589999999385327,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 358,
+            "prompt_ms": 243.621,
+            "prompt_per_token_ms": 0.6805055865921787,
+            "prompt_per_second": 1469.4956510317254,
+            "predicted_n": 30,
+            "predicted_ms": 578.364,
+            "predicted_per_token_ms": 19.94358620689655,
+            "predicted_per_second": 50.141433422550506
+          },
+          "tokens_evaluated": 358,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "decision",
+            "s1": "task"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 1,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2934571008,
+        "peak_private_bytes": 3721322496,
+        "minimum_system_available_bytes": 2343354368,
+        "ram_sample_count": 16,
+        "gpu_sample_count": 16,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2934571008,
+    "peak_private_bytes": 3721322496,
+    "minimum_system_available_bytes": 2343354368,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "reconciliation_seconds": 0.0,
+    "summary_and_report_render_seconds": 0.0,
+    "evidence_validation_seconds": 0.0,
+    "prompt_evaluation_seconds": 0.243621,
+    "token_generation_seconds": 0.578364,
+    "generated_tokens": 30,
+    "total_seconds": 8.514999999897555
+  },
+  "findings": [
+    {
+      "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+      "evidence": [
+        {
+          "region_id": "r1",
+          "quote": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-82f3e9c695dc6b8d1b11",
+      "kind": "decision",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "decision",
+      "superseded_by": []
+    },
+    {
+      "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+      "evidence": [
+        {
+          "region_id": "r2",
+          "quote": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": "علی",
+      "due_date": "جمعه",
+      "finding_id": "f-db77fd01af957221a498",
+      "kind": "task",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "task",
+      "superseded_by": []
+    }
+  ]
+}

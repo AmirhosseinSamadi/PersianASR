@@ -1,0 +1,5790 @@
+{
+  "schema_version": "gpu-live-phase3-1.0",
+  "date": "2026-11-01",
+  "gpu_streaming_acceptance": "FAIL",
+  "production_defaults_modified": false,
+  "dependencies_modified": [],
+  "hardware": {
+    "gpu": "RTX 3050 Laptop",
+    "vram_mib": 4096,
+    "driver": "566.26",
+    "driver_supported_cuda": "12.7",
+    "idle_free_mib": 3965
+  },
+  "runtime": {
+    "ctranslate2": "4.6.2",
+    "faster_whisper": "1.2.1",
+    "model": "Whisper Small",
+    "compute_type": "int8_float16",
+    "cpu_fallback_allowed": false
+  },
+  "baselines": {
+    "baseline-cpu-valid": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/baseline-cpu-valid",
+      "status": "complete",
+      "input_audio_seconds": 11.22,
+      "sent_audio_seconds": 11.22,
+      "processed_audio_seconds": 11.22,
+      "time_to_first_partial_ms": 4469.0,
+      "finalization_latency_ms": 813.0,
+      "inference_seconds": 7.537258800002746,
+      "streaming_rtf": 0.6717699465243089,
+      "peak_queue_depth": 27,
+      "accepted_frames": 113,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 5.113430599973071,
+      "native_checks": [
+        {
+          "device": "cpu",
+          "precision": "int8_float32",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 3,
+      "cold_first_decode_seconds": 2.238269500026945,
+      "warmup": null,
+      "time_to_first_final_ms": 12031.0,
+      "latency_ms": {
+        "p50": 2809.0,
+        "p95": 3196.0,
+        "observations": 3
+      },
+      "peak_vram_mib_sampled": 0,
+      "source_fingerprint": "cc9320f656ebf1b2cc427d51d6052e11e75396d99e2098cc641fd5517e83695a",
+      "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+      "final_segments": 1,
+      "persisted_pcm_samples": 179520
+    },
+    "baseline-cuda": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/baseline-cuda",
+      "status": "partial",
+      "input_audio_seconds": 11.22,
+      "sent_audio_seconds": 10.2,
+      "processed_audio_seconds": null,
+      "time_to_first_partial_ms": 2750.0,
+      "finalization_latency_ms": null,
+      "inference_seconds": null,
+      "streaming_rtf": null,
+      "peak_queue_depth": null,
+      "accepted_frames": null,
+      "rejected_frames": null,
+      "unaccounted_frames": null,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 1,
+      "errors": [
+        "ConnectionClosedOK",
+        "unstable_committed_prefix",
+        "local_processing_failed"
+      ],
+      "model_load_seconds": 5.539127900032327,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 11,
+      "cold_first_decode_seconds": 0.5398319999803789,
+      "warmup": null,
+      "time_to_first_final_ms": 4875.0,
+      "latency_ms": {
+        "p50": 508.9999999701977,
+        "p95": 1692.3999999999996,
+        "observations": 10
+      },
+      "peak_vram_mib_sampled": 469,
+      "source_fingerprint": "cc9320f656ebf1b2cc427d51d6052e11e75396d99e2098cc641fd5517e83695a",
+      "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+      "final_segments": 3,
+      "persisted_pcm_samples": 152000,
+      "error_events": [
+        {
+          "type": "session.error",
+          "code": "unstable_committed_prefix"
+        },
+        {
+          "type": "session.error",
+          "code": "local_processing_failed"
+        }
+      ]
+    },
+    "instrumented-cuda": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/instrumented-cuda",
+      "status": "complete",
+      "input_audio_seconds": 11.22,
+      "sent_audio_seconds": 11.22,
+      "processed_audio_seconds": 11.22,
+      "time_to_first_partial_ms": 2625.0,
+      "finalization_latency_ms": 0.0,
+      "inference_seconds": 3.750437000009697,
+      "streaming_rtf": 0.3342635472379409,
+      "peak_queue_depth": 7,
+      "accepted_frames": 113,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 5.441509899974335,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 11,
+      "cold_first_decode_seconds": 0.42126179998740554,
+      "warmup": null,
+      "time_to_first_final_ms": 4062.0,
+      "latency_ms": {
+        "p50": 503.00000005960464,
+        "p95": 1904.0000000596046,
+        "observations": 11
+      },
+      "peak_vram_mib_sampled": 431,
+      "source_fingerprint": "90c5dc4dc4294edd1c08e378f9556c537032dc18de0d44bbc807a9a53b1f2f4a",
+      "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+      "final_segments": 4,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 9.000000059604645,
+          "p95": 17.099999999999994,
+          "observations": 15
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 359.0,
+          "observations": 15
+        },
+        "inference": {
+          "p50": 328.0,
+          "p95": 426.5,
+          "observations": 15
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 15.0,
+          "observations": 15
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1470.0000000000002,
+          "p95": 1567.999999999999,
+          "observations": 4
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 378.00000005960464,
+        "p95": 510.0000000178814,
+        "observations": 7
+      },
+      "final_latency_ms": {
+        "p50": 1832.5000000298023,
+        "p95": 1941.8000000596046,
+        "observations": 4
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1448.999999999999,
+        "p95": 1448.999999999999,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.07700000004842877,
+        "max_context_samples": 130048,
+        "first_speech_sample": 23552,
+        "last_speech_sample": 141312
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 4
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 934.671875,
+        "peak_private_mib": 1976.92578125
+      },
+      "persisted_pcm_samples": 179520
+    },
+    "instrumented-cpu-after-fix": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/instrumented-cpu-after-fix",
+      "status": "complete",
+      "input_audio_seconds": 11.22,
+      "sent_audio_seconds": 11.22,
+      "processed_audio_seconds": 11.22,
+      "time_to_first_partial_ms": 4172.0,
+      "finalization_latency_ms": 2922.0,
+      "inference_seconds": 9.650551099970471,
+      "streaming_rtf": 0.8601204188921988,
+      "peak_queue_depth": 25,
+      "accepted_frames": 113,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 5.124137200007681,
+      "native_checks": [
+        {
+          "device": "cpu",
+          "precision": "int8_float32",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 4,
+      "cold_first_decode_seconds": 1.9680579000269063,
+      "warmup": null,
+      "time_to_first_final_ms": 11594.0,
+      "latency_ms": {
+        "p50": 2890.0000000596046,
+        "p95": 7980.200000047684,
+        "observations": 5
+      },
+      "peak_vram_mib_sampled": 0,
+      "source_fingerprint": "6cbc07f06ce32d8a529040e17b8c356f5a9ce6ad5430ed71bfb6af4d03c726c7",
+      "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+      "final_segments": 2,
+      "first_partial_after_detected_speech_ms": 2700.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 7.000000029802322,
+          "p95": 13.000000059604645,
+          "observations": 6
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 2110.0,
+          "observations": 6
+        },
+        "inference": {
+          "p50": 2500.0,
+          "p95": 2766.0,
+          "observations": 6
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 6
+        },
+        "persistence": {
+          "p50": 15.0,
+          "p95": 15.0,
+          "observations": 6
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 6
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 6
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 3200.0,
+          "p95": 5496.800000000001,
+          "observations": 2
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 2412.0000000596046,
+        "p95": 2842.2000000596045,
+        "observations": 3
+      },
+      "final_latency_ms": {
+        "p50": 6987.500000029802,
+        "p95": 8476.550000056624,
+        "observations": 2
+      },
+      "endpoint_finalization_ms": {
+        "p50": 5292.999999999999,
+        "p95": 5292.999999999999,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.09299999993527308,
+        "max_context_samples": 130048,
+        "first_speech_sample": 23552,
+        "last_speech_sample": 141312
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 2
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 851.765625,
+        "peak_private_mib": 1385.51953125
+      },
+      "persisted_pcm_samples": 179520
+    },
+    "warmed-cpu-after-fix": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/warmed-cpu-after-fix",
+      "status": "complete",
+      "input_audio_seconds": 11.22,
+      "sent_audio_seconds": 11.22,
+      "processed_audio_seconds": 11.22,
+      "time_to_first_partial_ms": 4141.0,
+      "finalization_latency_ms": 3046.0,
+      "inference_seconds": 9.829369799990673,
+      "streaming_rtf": 0.8760579144376713,
+      "peak_queue_depth": 25,
+      "accepted_frames": 113,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 5.263630600005854,
+      "native_checks": [
+        {
+          "device": "cpu",
+          "precision": "int8_float32",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 4,
+      "cold_first_decode_seconds": 1.9245942999841645,
+      "warmup": [
+        {
+          "wall_seconds": 2.8031303999596275,
+          "native_inference_seconds": 2.802388600015547,
+          "audio_seconds": 11.22,
+          "device": "cpu",
+          "precision": "int8"
+        },
+        {
+          "wall_seconds": 2.588471800030675,
+          "native_inference_seconds": 2.5879611000418663,
+          "audio_seconds": 11.22,
+          "device": "cpu",
+          "precision": "int8"
+        }
+      ],
+      "time_to_first_final_ms": 11422.0,
+      "latency_ms": {
+        "p50": 2654.0,
+        "p95": 6286.8,
+        "observations": 5
+      },
+      "peak_vram_mib_sampled": 0,
+      "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+      "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+      "final_segments": 2,
+      "first_partial_after_detected_speech_ms": 2669.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 13.0,
+          "p95": 16.0,
+          "observations": 6
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 1906.0,
+          "observations": 6
+        },
+        "inference": {
+          "p50": 2593.0,
+          "p95": 2828.0,
+          "observations": 6
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 6
+        },
+        "persistence": {
+          "p50": 8.0,
+          "p95": 16.0,
+          "observations": 6
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 6
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 12.0,
+          "observations": 6
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 2242.0,
+          "p95": 3676.6000000000004,
+          "observations": 2
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 2570.0,
+        "p95": 2645.6,
+        "observations": 3
+      },
+      "final_latency_ms": {
+        "p50": 5982.0,
+        "p95": 6439.2,
+        "observations": 2
+      },
+      "endpoint_finalization_ms": {
+        "p50": 5433.999999999999,
+        "p95": 5433.999999999999,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.045999999914783984,
+        "max_context_samples": 130048,
+        "first_speech_sample": 23552,
+        "last_speech_sample": 141312
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 2
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 908.16796875,
+        "peak_private_mib": 1472.0390625
+      },
+      "persisted_pcm_samples": 179520
+    },
+    "warmed-cuda-after-fix": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/warmed-cuda-after-fix",
+      "status": "complete",
+      "input_audio_seconds": 11.22,
+      "sent_audio_seconds": 11.22,
+      "processed_audio_seconds": 11.22,
+      "time_to_first_partial_ms": 2422.0,
+      "finalization_latency_ms": 16.0,
+      "inference_seconds": 3.855451199982781,
+      "streaming_rtf": 0.3436231016027434,
+      "peak_queue_depth": 8,
+      "accepted_frames": 113,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 5.387687599984929,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 11,
+      "cold_first_decode_seconds": 0.20860910002375022,
+      "warmup": [
+        {
+          "wall_seconds": 0.7115427000098862,
+          "native_inference_seconds": 0.7082743000355549,
+          "audio_seconds": 11.22,
+          "device": "cuda",
+          "precision": "int8_float16"
+        },
+        {
+          "wall_seconds": 0.4464956999872811,
+          "native_inference_seconds": 0.4458105999510735,
+          "audio_seconds": 11.22,
+          "device": "cuda",
+          "precision": "int8_float16"
+        }
+      ],
+      "time_to_first_final_ms": 4047.0,
+      "latency_ms": {
+        "p50": 541.0,
+        "p95": 1886.5000000298023,
+        "observations": 11
+      },
+      "peak_vram_mib_sampled": 469,
+      "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+      "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+      "final_segments": 4,
+      "first_partial_after_detected_speech_ms": 950.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 9.000000059604645,
+          "p95": 15.0,
+          "observations": 15
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 375.0,
+          "observations": 15
+        },
+        "inference": {
+          "p50": 297.0,
+          "p95": 485.0,
+          "observations": 15
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 15.0,
+          "observations": 15
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 4.799999999999983,
+          "observations": 15
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1470.0000000000002,
+          "p95": 1567.999999999999,
+          "observations": 4
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 347.00000005960464,
+        "p95": 580.2000000417232,
+        "observations": 7
+      },
+      "final_latency_ms": {
+        "p50": 1840.5000000298023,
+        "p95": 1914.850000050664,
+        "observations": 4
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1542.999999999999,
+        "p95": 1542.999999999999,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.1559999999590218,
+        "max_context_samples": 130048,
+        "first_speech_sample": 23552,
+        "last_speech_sample": 141312
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 4
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 936.53125,
+        "peak_private_mib": 2076.046875
+      },
+      "persisted_pcm_samples": 179520
+    }
+  },
+  "cases": {
+    "case-30minute": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/case-30minute",
+      "status": "partial",
+      "input_audio_seconds": 1800.0,
+      "sent_audio_seconds": 54.7,
+      "processed_audio_seconds": null,
+      "time_to_first_partial_ms": 4828.0,
+      "finalization_latency_ms": null,
+      "inference_seconds": null,
+      "streaming_rtf": null,
+      "peak_queue_depth": null,
+      "accepted_frames": null,
+      "rejected_frames": null,
+      "unaccounted_frames": null,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 1,
+      "errors": [
+        "ConnectionClosedOK",
+        "unstable_committed_prefix",
+        "local_processing_failed"
+      ],
+      "model_load_seconds": 1.6554636000073515,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 48,
+      "cold_first_decode_seconds": 0.4532494999584742,
+      "warmup": null,
+      "time_to_first_final_ms": 5656.0,
+      "latency_ms": {
+        "p50": 461.0,
+        "p95": 2786.600000023842,
+        "observations": 49
+      },
+      "peak_vram_mib_sampled": 599,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "d4f4bb56688581871738c950aa5563dad4c2bdd70f53c52a892c311d8bb04dcb",
+      "final_segments": 20,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 6.0,
+          "p95": 22.0,
+          "observations": 67
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 235.0,
+          "observations": 67
+        },
+        "inference": {
+          "p50": 328.0,
+          "p95": 511.19999999999993,
+          "observations": 67
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 67
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 67
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 67
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 67
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1290.0000000000018,
+          "p95": 2794.000000000002,
+          "observations": 20
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 388.0,
+        "p95": 534.6,
+        "observations": 29
+      },
+      "final_latency_ms": {
+        "p50": 1776.5000000298023,
+        "p95": 3133.550000056625,
+        "observations": 20
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1243.0000000298041,
+        "p95": 1749.9000000596038,
+        "observations": 4
+      },
+      "diagnostics": null,
+      "persistence": {
+        "verified": false
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 1258.484375,
+        "peak_private_mib": 2530.15234375
+      },
+      "persisted_pcm_samples": 868800,
+      "error_events": [
+        {
+          "type": "session.error",
+          "code": "unstable_committed_prefix"
+        },
+        {
+          "type": "session.error",
+          "code": "local_processing_failed"
+        }
+      ]
+    },
+    "case-5minute": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/case-5minute",
+      "status": "partial",
+      "input_audio_seconds": 300.0,
+      "sent_audio_seconds": 54.6,
+      "processed_audio_seconds": null,
+      "time_to_first_partial_ms": 4828.0,
+      "finalization_latency_ms": null,
+      "inference_seconds": null,
+      "streaming_rtf": null,
+      "peak_queue_depth": null,
+      "accepted_frames": null,
+      "rejected_frames": null,
+      "unaccounted_frames": null,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 1,
+      "errors": [
+        "ConnectionClosedOK",
+        "unstable_committed_prefix",
+        "local_processing_failed"
+      ],
+      "model_load_seconds": 1.7276298999786377,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 48,
+      "cold_first_decode_seconds": 0.4777704000007361,
+      "warmup": null,
+      "time_to_first_final_ms": 5657.0,
+      "latency_ms": {
+        "p50": 458.0,
+        "p95": 2738.6,
+        "observations": 49
+      },
+      "peak_vram_mib_sampled": 591,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "484a536340ba4a736cbc21e35ae4a49298b37408ae707da746d434d56d16b63e",
+      "final_segments": 20,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 7.0,
+          "p95": 13.0,
+          "observations": 67
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 265.7,
+          "observations": 67
+        },
+        "inference": {
+          "p50": 313.0,
+          "p95": 542.4999999999999,
+          "observations": 67
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 67
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 67
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 67
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 67
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1290.0000000000018,
+          "p95": 2794.000000000002,
+          "observations": 20
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 381.0,
+        "p95": 551.8,
+        "observations": 29
+      },
+      "final_latency_ms": {
+        "p50": 1784.0,
+        "p95": 3148.7500000000005,
+        "observations": 20
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1220.0000000000018,
+        "p95": 1683.599999999999,
+        "observations": 4
+      },
+      "diagnostics": null,
+      "persistence": {
+        "verified": false
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 1069.171875,
+        "peak_private_mib": 2327.87890625
+      },
+      "persisted_pcm_samples": 868800,
+      "error_events": [
+        {
+          "type": "session.error",
+          "code": "unstable_committed_prefix"
+        },
+        {
+          "type": "session.error",
+          "code": "local_processing_failed"
+        }
+      ]
+    },
+    "case-continuous": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/case-continuous",
+      "status": "partial",
+      "input_audio_seconds": 146.16,
+      "sent_audio_seconds": 51.5,
+      "processed_audio_seconds": null,
+      "time_to_first_partial_ms": 4844.0,
+      "finalization_latency_ms": null,
+      "inference_seconds": null,
+      "streaming_rtf": null,
+      "peak_queue_depth": null,
+      "accepted_frames": null,
+      "rejected_frames": null,
+      "unaccounted_frames": null,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 1,
+      "errors": [
+        "ConnectionClosedOK",
+        "unstable_committed_prefix",
+        "local_processing_failed"
+      ],
+      "model_load_seconds": 1.536653799994383,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 47,
+      "cold_first_decode_seconds": 0.5062362000462599,
+      "warmup": null,
+      "time_to_first_final_ms": 5657.0,
+      "latency_ms": {
+        "p50": 501.0,
+        "p95": 2781.0,
+        "observations": 41
+      },
+      "peak_vram_mib_sampled": 581,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "a3246604763e024f16b00a341b2f35d3829f2643d8c9ef72cca5add9a5453d05",
+      "final_segments": 17,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 10.0,
+          "p95": 21.699999999999996,
+          "observations": 63
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 1078.0,
+          "observations": 63
+        },
+        "inference": {
+          "p50": 328.0,
+          "p95": 546.9,
+          "observations": 63
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 63
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 63
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 63
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 63
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1279.9999999999993,
+          "p95": 2324.0000000000005,
+          "observations": 17
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 385.0,
+        "p95": 550.9499999999999,
+        "observations": 24
+      },
+      "final_latency_ms": {
+        "p50": 1858.0,
+        "p95": 2803.6,
+        "observations": 17
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1607.4999999999986,
+        "p95": 2726.7999999999943,
+        "observations": 4
+      },
+      "diagnostics": null,
+      "persistence": {
+        "verified": false
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 1050.640625,
+        "peak_private_mib": 2238.30859375
+      },
+      "persisted_pcm_samples": 819200,
+      "error_events": [
+        {
+          "type": "session.error",
+          "code": "unstable_committed_prefix"
+        },
+        {
+          "type": "session.error",
+          "code": "local_processing_failed"
+        }
+      ]
+    },
+    "case-pauses": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/case-pauses",
+      "status": "complete",
+      "input_audio_seconds": 14.4,
+      "sent_audio_seconds": 14.4,
+      "processed_audio_seconds": 14.4,
+      "time_to_first_partial_ms": 3735.0,
+      "finalization_latency_ms": 15.0,
+      "inference_seconds": 4.118825500016101,
+      "streaming_rtf": 0.28602954861222923,
+      "peak_queue_depth": 28,
+      "accepted_frames": 144,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.5450572000117972,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 6,
+      "cold_first_decode_seconds": 2.81455220002681,
+      "warmup": null,
+      "time_to_first_final_ms": 3985.0,
+      "latency_ms": {
+        "p50": 938.0,
+        "p95": 2545.999999999999,
+        "observations": 7
+      },
+      "peak_vram_mib_sampled": 565,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "f10e6396059305fa12fcc3ee37c33c4efac729376bc7ff3b02b44302f04b2d60",
+      "final_segments": 3,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 4.0,
+          "p95": 10.600000035762784,
+          "observations": 9
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 843.0,
+          "observations": 9
+        },
+        "inference": {
+          "p50": 219.0,
+          "p95": 1859.1999999999991,
+          "observations": 9
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 9
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 9
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 9
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 9
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 635.9999999999992,
+          "p95": 783.599999999999,
+          "observations": 3
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 424.5000000298023,
+        "p95": 2543.449999999999,
+        "observations": 4
+      },
+      "final_latency_ms": {
+        "p50": 1115.0,
+        "p95": 1653.1999999999998,
+        "observations": 3
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1311.5,
+        "p95": 1672.8500000000004,
+        "observations": 2
+      },
+      "diagnostics": {
+        "vad_seconds": 0.061999999976251274,
+        "max_context_samples": 45568,
+        "first_speech_sample": 3072,
+        "last_speech_sample": 200192
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 3
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 1027.51953125,
+        "peak_private_mib": 2200.61328125
+      },
+      "persisted_pcm_samples": 230400
+    },
+    "case-rapid": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/case-rapid",
+      "status": "complete",
+      "input_audio_seconds": 6.61,
+      "sent_audio_seconds": 6.61,
+      "processed_audio_seconds": 6.61,
+      "time_to_first_partial_ms": 4391.0,
+      "finalization_latency_ms": 1015.0,
+      "inference_seconds": 5.2121164000127465,
+      "streaming_rtf": 0.788519878973184,
+      "peak_queue_depth": 26,
+      "accepted_frames": 67,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.67153590003727,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 2,
+      "cold_first_decode_seconds": 2.6842329999781214,
+      "warmup": null,
+      "time_to_first_final_ms": 7641.0,
+      "latency_ms": {
+        "p50": 2882.0000000298023,
+        "p95": 3021.5000000566242,
+        "observations": 2
+      },
+      "peak_vram_mib_sampled": 573,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "fedc31c6fd3675be18d6247ef59b9980ac67ef6378e7806351cbd00c1f13690e",
+      "final_segments": 1,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 9.000000059604645,
+          "p95": 9.000000059604645,
+          "observations": 3
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "inference": {
+          "p50": 2532.0,
+          "p95": 2672.4,
+          "observations": 3
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 484.0,
+          "p95": 484.0,
+          "observations": 1
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 2727.0,
+        "p95": 2727.0,
+        "observations": 1
+      },
+      "final_latency_ms": {
+        "p50": 3037.0000000596046,
+        "p95": 3037.0000000596046,
+        "observations": 1
+      },
+      "endpoint_finalization_ms": {
+        "p50": 3161.000000059604,
+        "p95": 3161.000000059604,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.015000000013969839,
+        "max_context_samples": 67584,
+        "first_speech_sample": 16384,
+        "last_speech_sample": 71680
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 1
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 1025.68359375,
+        "peak_private_mib": 2110.35546875
+      },
+      "persisted_pcm_samples": 105760
+    },
+    "case-short": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/case-short",
+      "status": "complete",
+      "input_audio_seconds": 4.2,
+      "sent_audio_seconds": 4.2,
+      "processed_audio_seconds": 4.2,
+      "time_to_first_partial_ms": 3578.0,
+      "finalization_latency_ms": 16.0,
+      "inference_seconds": 2.8950225999578834,
+      "streaming_rtf": 0.6892910952280674,
+      "peak_queue_depth": 26,
+      "accepted_frames": 42,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.7567545000347309,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 2,
+      "cold_first_decode_seconds": 2.6606066000531428,
+      "warmup": null,
+      "time_to_first_final_ms": 3828.0,
+      "latency_ms": {
+        "p50": 2150.9999999403954,
+        "p95": 2686.4999999403954,
+        "observations": 2
+      },
+      "peak_vram_mib_sampled": 525,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "b2af744418cadf907754f0b210f000ec67741fdb905bbc2cf51d3a1d6990ed7a",
+      "final_segments": 1,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 5.999999940395355,
+          "p95": 5.999999940395355,
+          "observations": 3
+        },
+        "queue_wait": {
+          "p50": 688.0,
+          "p95": 688.0,
+          "observations": 3
+        },
+        "inference": {
+          "p50": 219.0,
+          "p95": 2426.7,
+          "observations": 3
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "persistence": {
+          "p50": 15.0,
+          "p95": 15.0,
+          "observations": 3
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 607.9999999999997,
+          "p95": 607.9999999999997,
+          "observations": 1
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 2745.9999999403954,
+        "p95": 2745.9999999403954,
+        "observations": 1
+      },
+      "final_latency_ms": {
+        "p50": 1555.9999999403954,
+        "p95": 1555.9999999403954,
+        "observations": 1
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1555.9999999403958,
+        "p95": 1555.9999999403958,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.0,
+        "max_context_samples": 45568,
+        "first_speech_sample": 3072,
+        "last_speech_sample": 36352
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 1
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 1025.73828125,
+        "peak_private_mib": 2191.73046875
+      },
+      "persisted_pcm_samples": 67200
+    },
+    "case-silence": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/case-silence",
+      "status": "complete",
+      "input_audio_seconds": 6.0,
+      "sent_audio_seconds": 6.0,
+      "processed_audio_seconds": 6.0,
+      "time_to_first_partial_ms": null,
+      "finalization_latency_ms": 16.0,
+      "inference_seconds": 0.0,
+      "streaming_rtf": 0.0,
+      "peak_queue_depth": 1,
+      "accepted_frames": 60,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.57552900002338,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 0,
+      "cold_first_decode_seconds": null,
+      "warmup": null,
+      "time_to_first_final_ms": null,
+      "latency_ms": {
+        "p50": null,
+        "p95": null,
+        "observations": 0
+      },
+      "peak_vram_mib_sampled": 421,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "1c414a3e6e08df637179fc3c1a2afe58936fe4f3f754c6869e22b9c25c048aad",
+      "final_segments": 0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "queue_wait": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "inference": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "agreement_cpu": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "persistence": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "websocket_enqueue": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "websocket_delivery": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "committed_audio_age_at_decode": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        }
+      },
+      "partial_latency_ms": {
+        "p50": null,
+        "p95": null,
+        "observations": 0
+      },
+      "final_latency_ms": {
+        "p50": null,
+        "p95": null,
+        "observations": 0
+      },
+      "endpoint_finalization_ms": {
+        "p50": null,
+        "p95": null,
+        "observations": 0
+      },
+      "diagnostics": {
+        "vad_seconds": 0.0789999999688007,
+        "max_context_samples": 0,
+        "first_speech_sample": null,
+        "last_speech_sample": 0
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 0
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 1023.87890625,
+        "peak_private_mib": 1893.2578125
+      },
+      "persisted_pcm_samples": 96000
+    }
+  },
+  "cohort": {
+    "cohort-stream-0": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-0",
+      "status": "complete",
+      "input_audio_seconds": 16.98,
+      "sent_audio_seconds": 16.98,
+      "processed_audio_seconds": 16.98,
+      "time_to_first_partial_ms": 4844.0,
+      "finalization_latency_ms": 32.0,
+      "inference_seconds": 6.231135600071866,
+      "streaming_rtf": 0.36696911661200626,
+      "peak_queue_depth": 7,
+      "accepted_frames": 170,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 2.471512900025118,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 16,
+      "cold_first_decode_seconds": 0.4138802000088617,
+      "warmup": null,
+      "time_to_first_final_ms": 5641.0,
+      "latency_ms": {
+        "p50": 454.0,
+        "p95": 2659.2,
+        "observations": 17
+      },
+      "peak_vram_mib_sampled": 477,
+      "source_fingerprint": "90c5dc4dc4294edd1c08e378f9556c537032dc18de0d44bbc807a9a53b1f2f4a",
+      "audio_pcm_sha256": "14e6584227c948b0808dc394266a8df32c512a55247ce3e33ceab3b71baf3bd6",
+      "final_segments": 7,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 6.0,
+          "p95": 15.599999999999994,
+          "observations": 23
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 256.59999999999985,
+          "observations": 23
+        },
+        "inference": {
+          "p50": 359.0,
+          "p95": 556.6999999999999,
+          "observations": 23
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 23
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 23
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 23
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 23
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1739.9999999999993,
+          "p95": 2334.000000000001,
+          "observations": 7
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 413.5,
+        "p95": 511.7499999999999,
+        "observations": 10
+      },
+      "final_latency_ms": {
+        "p50": 2146.0,
+        "p95": 2734.7,
+        "observations": 7
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1292.999999999999,
+        "p95": 1292.999999999999,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.18800000002374873,
+        "max_context_samples": 159744,
+        "first_speech_sample": 49664,
+        "last_speech_sample": 226816
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 7
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 943.97265625,
+        "peak_private_mib": 2091.890625
+      },
+      "persisted_pcm_samples": 271680
+    },
+    "cohort-stream-1": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-1",
+      "status": "complete",
+      "input_audio_seconds": 11.22,
+      "sent_audio_seconds": 11.22,
+      "processed_audio_seconds": 11.22,
+      "time_to_first_partial_ms": 2734.0,
+      "finalization_latency_ms": 16.0,
+      "inference_seconds": 3.845822999952361,
+      "streaming_rtf": 0.34276497325778615,
+      "peak_queue_depth": 7,
+      "accepted_frames": 113,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.9804432999808341,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 11,
+      "cold_first_decode_seconds": 0.5252872999990359,
+      "warmup": null,
+      "time_to_first_final_ms": 4062.0,
+      "latency_ms": {
+        "p50": 503.0,
+        "p95": 1888.5,
+        "observations": 11
+      },
+      "peak_vram_mib_sampled": 485,
+      "source_fingerprint": "90c5dc4dc4294edd1c08e378f9556c537032dc18de0d44bbc807a9a53b1f2f4a",
+      "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+      "final_segments": 4,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 5.999999940395355,
+          "p95": 12.899999999999997,
+          "observations": 15
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 344.0,
+          "observations": 15
+        },
+        "inference": {
+          "p50": 328.0,
+          "p95": 465.8999999999999,
+          "observations": 15
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 15.0,
+          "observations": 15
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 4.499999999999984,
+          "observations": 15
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1470.0000000000002,
+          "p95": 1567.999999999999,
+          "observations": 4
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 390.99999994039536,
+        "p95": 586.3,
+        "observations": 7
+      },
+      "final_latency_ms": {
+        "p50": 1840.4999999701977,
+        "p95": 1915.45,
+        "observations": 4
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1448.999999999999,
+        "p95": 1448.999999999999,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.04800000000977889,
+        "max_context_samples": 130048,
+        "first_speech_sample": 23552,
+        "last_speech_sample": 141312
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 4
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 949.57421875,
+        "peak_private_mib": 1980.3828125
+      },
+      "persisted_pcm_samples": 179520
+    },
+    "cohort-stream-2": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-2",
+      "status": "complete",
+      "input_audio_seconds": 13.8,
+      "sent_audio_seconds": 13.8,
+      "processed_audio_seconds": 13.8,
+      "time_to_first_partial_ms": 2687.0,
+      "finalization_latency_ms": 1172.0,
+      "inference_seconds": 7.790231500111986,
+      "streaming_rtf": 0.5645095289936222,
+      "peak_queue_depth": 27,
+      "accepted_frames": 138,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.6873149999883026,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 15,
+      "cold_first_decode_seconds": 0.48305969999637455,
+      "warmup": null,
+      "time_to_first_final_ms": 4031.0,
+      "latency_ms": {
+        "p50": 526.5,
+        "p95": 2946.5999999999995,
+        "observations": 12
+      },
+      "peak_vram_mib_sampled": 493,
+      "source_fingerprint": "90c5dc4dc4294edd1c08e378f9556c537032dc18de0d44bbc807a9a53b1f2f4a",
+      "audio_pcm_sha256": "be1fe8e138f0760d00ab2f2cec0f5fcf06ea60059246834be722e6a0780b4985",
+      "final_segments": 4,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 9.0,
+          "p95": 15.0,
+          "observations": 19
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 2428.2999999999997,
+          "observations": 19
+        },
+        "inference": {
+          "p50": 344.0,
+          "p95": 726.5999999999951,
+          "observations": 19
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 19
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 19
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 19
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 19
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 859.9999999999994,
+          "p95": 1255.0,
+          "observations": 4
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 406.5,
+        "p95": 1845.099999999999,
+        "observations": 8
+      },
+      "final_latency_ms": {
+        "p50": 1506.5,
+        "p95": 3181.2999999999993,
+        "observations": 4
+      },
+      "endpoint_finalization_ms": {
+        "p50": 3385.000000000001,
+        "p95": 3385.000000000001,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.04800000000977889,
+        "max_context_samples": 159744,
+        "first_speech_sample": 23552,
+        "last_speech_sample": 185344
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 4
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 948.109375,
+        "peak_private_mib": 2051.8515625
+      },
+      "persisted_pcm_samples": 220800
+    },
+    "cohort-stream-3": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-3",
+      "status": "partial",
+      "input_audio_seconds": 18.84,
+      "sent_audio_seconds": 9.7,
+      "processed_audio_seconds": null,
+      "time_to_first_partial_ms": 4422.0,
+      "finalization_latency_ms": null,
+      "inference_seconds": null,
+      "streaming_rtf": null,
+      "peak_queue_depth": null,
+      "accepted_frames": null,
+      "rejected_frames": null,
+      "unaccounted_frames": null,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 1,
+      "errors": [
+        "ConnectionClosedOK",
+        "unstable_committed_prefix",
+        "local_processing_failed"
+      ],
+      "model_load_seconds": 1.7852996999863535,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 8,
+      "cold_first_decode_seconds": 0.4122716999845579,
+      "warmup": null,
+      "time_to_first_final_ms": 7578.0,
+      "latency_ms": {
+        "p50": 439.0,
+        "p95": 4187.1,
+        "observations": 10
+      },
+      "peak_vram_mib_sampled": 501,
+      "source_fingerprint": "dda00130281eeb17124a5959a995f72fbf2313e05fda2f8a4671704c96a7ded7",
+      "audio_pcm_sha256": "be1627a18e380e7fe8896e20b87c70bdd43b44846d904effe317f21fadd24416",
+      "final_segments": 3,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 13.0,
+          "p95": 19.29999996721744,
+          "observations": 10
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 10
+        },
+        "inference": {
+          "p50": 343.5,
+          "p95": 394.0999999999999,
+          "observations": 10
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 10
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 15.0,
+          "observations": 10
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 8.799999999999983,
+          "observations": 10
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 10
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 3700.0,
+          "p95": 3790.0,
+          "observations": 3
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 424.0,
+        "p95": 472.79999999999995,
+        "observations": 7
+      },
+      "final_latency_ms": {
+        "p50": 4142.0,
+        "p95": 4215.8,
+        "observations": 3
+      },
+      "endpoint_finalization_ms": {
+        "p50": null,
+        "p95": null,
+        "observations": 0
+      },
+      "diagnostics": null,
+      "persistence": {
+        "verified": false
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 949.54296875,
+        "peak_private_mib": 1996.10546875
+      },
+      "persisted_pcm_samples": 148800,
+      "error_events": [
+        {
+          "type": "session.error",
+          "code": "unstable_committed_prefix"
+        },
+        {
+          "type": "session.error",
+          "code": "local_processing_failed"
+        }
+      ]
+    },
+    "cohort-stream-4": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-4",
+      "status": "partial",
+      "input_audio_seconds": 14.04,
+      "sent_audio_seconds": 12.7,
+      "processed_audio_seconds": null,
+      "time_to_first_partial_ms": 3359.0,
+      "finalization_latency_ms": null,
+      "inference_seconds": null,
+      "streaming_rtf": null,
+      "peak_queue_depth": null,
+      "accepted_frames": null,
+      "rejected_frames": null,
+      "unaccounted_frames": null,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 1,
+      "errors": [
+        "ConnectionClosedOK",
+        "unstable_committed_prefix",
+        "local_processing_failed"
+      ],
+      "model_load_seconds": 1.6544417000259273,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 13,
+      "cold_first_decode_seconds": 0.4497452999930829,
+      "warmup": null,
+      "time_to_first_final_ms": 3953.0,
+      "latency_ms": {
+        "p50": 551.5000000298023,
+        "p95": 4251.550000026822,
+        "observations": 12
+      },
+      "peak_vram_mib_sampled": 509,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "fc47e308a99c695fb424b55a7a9b894ab22a6f97145b005f11d06df5d2482ff8",
+      "final_segments": 5,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 6.0,
+          "p95": 13.000000059604645,
+          "observations": 17
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 17
+        },
+        "inference": {
+          "p50": 359.0,
+          "p95": 532.0,
+          "observations": 17
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 17
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 17
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 17
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 17
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1220.0000000000007,
+          "p95": 3764.0,
+          "observations": 5
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 479.0,
+        "p95": 555.3000000417233,
+        "observations": 7
+      },
+      "final_latency_ms": {
+        "p50": 1474.0,
+        "p95": 4321.200000047684,
+        "observations": 5
+      },
+      "endpoint_finalization_ms": {
+        "p50": null,
+        "p95": null,
+        "observations": 0
+      },
+      "diagnostics": null,
+      "persistence": {
+        "verified": false
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 949.8125,
+        "peak_private_mib": 2067.9609375
+      },
+      "persisted_pcm_samples": 192000,
+      "error_events": [
+        {
+          "type": "session.error",
+          "code": "unstable_committed_prefix"
+        },
+        {
+          "type": "session.error",
+          "code": "local_processing_failed"
+        }
+      ]
+    },
+    "cohort-stream-5": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-5",
+      "status": "partial",
+      "input_audio_seconds": 10.74,
+      "sent_audio_seconds": 9.9,
+      "processed_audio_seconds": null,
+      "time_to_first_partial_ms": 2969.0,
+      "finalization_latency_ms": null,
+      "inference_seconds": null,
+      "streaming_rtf": null,
+      "peak_queue_depth": null,
+      "accepted_frames": null,
+      "rejected_frames": null,
+      "unaccounted_frames": null,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 1,
+      "errors": [
+        "ConnectionClosedOK",
+        "unstable_committed_prefix",
+        "local_processing_failed"
+      ],
+      "model_load_seconds": 1.5219568000175059,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 10,
+      "cold_first_decode_seconds": 0.3560163999791257,
+      "warmup": null,
+      "time_to_first_final_ms": 3625.0,
+      "latency_ms": {
+        "p50": 396.0,
+        "p95": 1125.7999999523163,
+        "observations": 5
+      },
+      "peak_vram_mib_sampled": 517,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "b41ce5134585833cc028b8182e041aaeb1fa32820f7cc3aadd5f8d0bfbd65c89",
+      "final_segments": 1,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 5.999999940395355,
+          "p95": 11.649999999999997,
+          "observations": 10
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 10
+        },
+        "inference": {
+          "p50": 343.0,
+          "p95": 456.6499999999999,
+          "observations": 10
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 10
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 15.0,
+          "observations": 10
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 10
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 10
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1039.9999999999995,
+          "p95": 1039.9999999999995,
+          "observations": 1
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 344.5,
+        "p95": 407.05,
+        "observations": 4
+      },
+      "final_latency_ms": {
+        "p50": 1304.9999999403954,
+        "p95": 1304.9999999403954,
+        "observations": 1
+      },
+      "endpoint_finalization_ms": {
+        "p50": null,
+        "p95": null,
+        "observations": 0
+      },
+      "diagnostics": null,
+      "persistence": {
+        "verified": false
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 948.96484375,
+        "peak_private_mib": 2012.5390625
+      },
+      "persisted_pcm_samples": 150400,
+      "error_events": [
+        {
+          "type": "session.error",
+          "code": "unstable_committed_prefix"
+        },
+        {
+          "type": "session.error",
+          "code": "local_processing_failed"
+        }
+      ]
+    },
+    "cohort-stream-6": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-6",
+      "status": "complete",
+      "input_audio_seconds": 18.66,
+      "sent_audio_seconds": 18.66,
+      "processed_audio_seconds": 18.66,
+      "time_to_first_partial_ms": 2968.0,
+      "finalization_latency_ms": 0.0,
+      "inference_seconds": 7.3006194001063704,
+      "streaming_rtf": 0.39124434084171333,
+      "peak_queue_depth": 5,
+      "accepted_frames": 187,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.5702910000109114,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 21,
+      "cold_first_decode_seconds": 0.457739700039383,
+      "warmup": null,
+      "time_to_first_final_ms": 3484.0,
+      "latency_ms": {
+        "p50": 541.0000000596046,
+        "p95": 8194.00000005662,
+        "observations": 22
+      },
+      "peak_vram_mib_sampled": 525,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "a8758883424cabc8c84b6ded907250333e9cbd9c11f1ac82f4404d1a405c2726",
+      "final_segments": 9,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 6.0,
+          "p95": 22.15000003278252,
+          "observations": 30
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 47.0,
+          "observations": 30
+        },
+        "inference": {
+          "p50": 320.5,
+          "p95": 484.55,
+          "observations": 30
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 30
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 30
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 30
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 30
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1240.0000000000002,
+          "p95": 8243.199999999999,
+          "observations": 9
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 451.00000005960464,
+        "p95": 566.2000000357627,
+        "observations": 13
+      },
+      "final_latency_ms": {
+        "p50": 1508.0,
+        "p95": 8790.800000023843,
+        "observations": 9
+      },
+      "endpoint_finalization_ms": {
+        "p50": 917.9999999999985,
+        "p95": 917.9999999999985,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.17199999990407377,
+        "max_context_samples": 159936,
+        "first_speech_sample": 29696,
+        "last_speech_sample": 268800
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 9
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 952.140625,
+        "peak_private_mib": 2020.578125
+      },
+      "persisted_pcm_samples": 298560
+    },
+    "cohort-stream-7": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-7",
+      "status": "complete",
+      "input_audio_seconds": 13.02,
+      "sent_audio_seconds": 13.02,
+      "processed_audio_seconds": 13.02,
+      "time_to_first_partial_ms": 2562.0,
+      "finalization_latency_ms": 0.0,
+      "inference_seconds": 5.348098199814558,
+      "streaming_rtf": 0.4107602304005037,
+      "peak_queue_depth": 8,
+      "accepted_frames": 131,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.6582148000015877,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 14,
+      "cold_first_decode_seconds": 0.352991399995517,
+      "warmup": null,
+      "time_to_first_final_ms": 3218.0,
+      "latency_ms": {
+        "p50": 450.0,
+        "p95": 1567.3,
+        "observations": 7
+      },
+      "peak_vram_mib_sampled": 533,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "09b5e76cf3a5d123487b7267164d7622efb35730e77802891741da4ee0884fd8",
+      "final_segments": 3,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 9.0,
+          "p95": 15.599999999999998,
+          "observations": 17
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 149.99999999999991,
+          "observations": 17
+        },
+        "inference": {
+          "p50": 344.0,
+          "p95": 540.4,
+          "observations": 17
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 17
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 17
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 17
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 17
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 999.9999999999991,
+          "p95": 1269.9999999999995,
+          "observations": 3
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 348.5,
+        "p95": 436.95,
+        "observations": 4
+      },
+      "final_latency_ms": {
+        "p50": 1477.0,
+        "p95": 1593.1,
+        "observations": 3
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1249.0000000000002,
+        "p95": 1249.0000000000002,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.10800000000745058,
+        "max_context_samples": 159744,
+        "first_speech_sample": 23552,
+        "last_speech_sample": 181760
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 3
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 951.03515625,
+        "peak_private_mib": 2091.64453125
+      },
+      "persisted_pcm_samples": 208320
+    },
+    "cohort-stream-8": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-8",
+      "status": "complete",
+      "input_audio_seconds": 15.06,
+      "sent_audio_seconds": 15.06,
+      "processed_audio_seconds": 15.06,
+      "time_to_first_partial_ms": 3125.0,
+      "finalization_latency_ms": 0.0,
+      "inference_seconds": 5.290548199904151,
+      "streaming_rtf": 0.3512980212419755,
+      "peak_queue_depth": 5,
+      "accepted_frames": 151,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.5130770000396296,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 16,
+      "cold_first_decode_seconds": 0.406314299965743,
+      "warmup": null,
+      "time_to_first_final_ms": 6187.0,
+      "latency_ms": {
+        "p50": 371.0000000298023,
+        "p95": 4403.799999999998,
+        "observations": 18
+      },
+      "peak_vram_mib_sampled": 541,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "fd59d6c5183dd618ce76451a3c485e9c84ea3c84bd17d75988ec4bc0f4415e3a",
+      "final_segments": 5,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 6.0,
+          "p95": 15.0,
+          "observations": 21
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 188.0,
+          "observations": 21
+        },
+        "inference": {
+          "p50": 313.0,
+          "p95": 437.0,
+          "observations": 21
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 21
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 21
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 21
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 21
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 3720.0000000000005,
+          "p95": 4908.0,
+          "observations": 5
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 340.0,
+        "p95": 441.79999999999995,
+        "observations": 13
+      },
+      "final_latency_ms": {
+        "p50": 4060.0,
+        "p95": 5334.599999999999,
+        "observations": 5
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1229.0000000596037,
+        "p95": 1229.0000000596037,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.17199999990407377,
+        "max_context_samples": 159744,
+        "first_speech_sample": 32768,
+        "last_speech_sample": 206336
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 5
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 951.97265625,
+        "peak_private_mib": 2037.5078125
+      },
+      "persisted_pcm_samples": 240960
+    },
+    "cohort-stream-9": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/cohort-stream-9",
+      "status": "partial",
+      "input_audio_seconds": 13.8,
+      "sent_audio_seconds": 12.8,
+      "processed_audio_seconds": null,
+      "time_to_first_partial_ms": 3188.0,
+      "finalization_latency_ms": null,
+      "inference_seconds": null,
+      "streaming_rtf": null,
+      "peak_queue_depth": null,
+      "accepted_frames": null,
+      "rejected_frames": null,
+      "unaccounted_frames": null,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 1,
+      "errors": [
+        "ConnectionClosedOK",
+        "unstable_committed_prefix",
+        "local_processing_failed"
+      ],
+      "model_load_seconds": 1.5930456999922171,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 13,
+      "cold_first_decode_seconds": 0.4801306999870576,
+      "warmup": null,
+      "time_to_first_final_ms": 3469.0,
+      "latency_ms": {
+        "p50": 500.0,
+        "p95": 1313.0,
+        "observations": 5
+      },
+      "peak_vram_mib_sampled": 549,
+      "source_fingerprint": "e19e45ce1c9ab1e1befe2221deddfac357d805e3bd7dbe15409b4b67b26135ae",
+      "audio_pcm_sha256": "89bb55cdd4361fd6d7ab5532e7c5d5d65c1d554daf12ea4735bb6e4ce8973fe9",
+      "final_segments": 2,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 10.0,
+          "p95": 16.14999997913837,
+          "observations": 14
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 14
+        },
+        "inference": {
+          "p50": 265.5,
+          "p95": 434.29999999999995,
+          "observations": 14
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 14
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 14
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 14
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 5.249999999999995,
+          "observations": 14
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 933.9999999999995,
+          "p95": 1137.3999999999992,
+          "observations": 2
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 261.0,
+        "p95": 476.09999999999997,
+        "observations": 3
+      },
+      "final_latency_ms": {
+        "p50": 1151.0,
+        "p95": 1394.0,
+        "observations": 2
+      },
+      "endpoint_finalization_ms": {
+        "p50": 780.9999999999999,
+        "p95": 780.9999999999999,
+        "observations": 1
+      },
+      "diagnostics": null,
+      "persistence": {
+        "verified": false
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 950.98828125,
+        "peak_private_mib": 2171.7421875
+      },
+      "persisted_pcm_samples": 193600,
+      "error_events": [
+        {
+          "type": "session.error",
+          "code": "unstable_committed_prefix"
+        },
+        {
+          "type": "session.error",
+          "code": "local_processing_failed"
+        }
+      ]
+    }
+  },
+  "accuracy": {
+    "offline": {
+      "parity_verified": true,
+      "historical": {
+        "large": {
+          "scores": {
+            "raw_wer": {
+              "substitutions": 44,
+              "deletions": 2,
+              "insertions": 13,
+              "reference_units": 224,
+              "errors": 59,
+              "rate": 0.26339285714285715
+            },
+            "raw_cer": {
+              "substitutions": 36,
+              "deletions": 27,
+              "insertions": 28,
+              "reference_units": 1132,
+              "errors": 91,
+              "rate": 0.0803886925795053
+            },
+            "normalized_wer": {
+              "substitutions": 44,
+              "deletions": 2,
+              "insertions": 13,
+              "reference_units": 224,
+              "errors": 59,
+              "rate": 0.26339285714285715
+            },
+            "normalized_cer": {
+              "substitutions": 36,
+              "deletions": 27,
+              "insertions": 18,
+              "reference_units": 1132,
+              "errors": 81,
+              "rate": 0.0715547703180212
+            }
+          },
+          "model": {
+            "id": "openai/whisper-large-v3",
+            "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+            "runtime": "transformers",
+            "runtime_version": "4.57.6",
+            "simulated": false
+          },
+          "dataset_fingerprint": "779430c98d231cbbde7a0c7ea70e279cdef9f60af460fafd137c44e0b9333784",
+          "scorer_fingerprint": "3a2f73ad3b10f45f622e44ec0b838f3ca6e56b47ca85cadfb06bbb188fc90cfd",
+          "policy_fingerprint": "20e39e60a580bb8adf1cb07b9472823fc3d2eab2d25480beac6e2e44aa8889c1",
+          "normalization": {
+            "unicode_form": "NFC",
+            "digits": "preserve",
+            "zwnj": "preserve",
+            "punctuation_spacing": false,
+            "strip_punctuation": false
+          },
+          "inference_config": {
+            "language": "fa",
+            "device": "cpu",
+            "timestamps": "segment",
+            "vad": false,
+            "diarization": false,
+            "beam_size": 1
+          }
+        },
+        "small": {
+          "scores": {
+            "raw_wer": {
+              "substitutions": 103,
+              "deletions": 11,
+              "insertions": 16,
+              "reference_units": 224,
+              "errors": 130,
+              "rate": 0.5803571428571429
+            },
+            "raw_cer": {
+              "substitutions": 115,
+              "deletions": 74,
+              "insertions": 55,
+              "reference_units": 1132,
+              "errors": 244,
+              "rate": 0.21554770318021202
+            },
+            "normalized_wer": {
+              "substitutions": 103,
+              "deletions": 11,
+              "insertions": 16,
+              "reference_units": 224,
+              "errors": 130,
+              "rate": 0.5803571428571429
+            },
+            "normalized_cer": {
+              "substitutions": 113,
+              "deletions": 76,
+              "insertions": 47,
+              "reference_units": 1132,
+              "errors": 236,
+              "rate": 0.20848056537102475
+            }
+          },
+          "model": {
+            "id": "faster-whisper/small",
+            "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+            "runtime": "faster-whisper/ctranslate2",
+            "runtime_version": "1.2.1",
+            "simulated": false
+          },
+          "dataset_fingerprint": "779430c98d231cbbde7a0c7ea70e279cdef9f60af460fafd137c44e0b9333784",
+          "scorer_fingerprint": "3a2f73ad3b10f45f622e44ec0b838f3ca6e56b47ca85cadfb06bbb188fc90cfd",
+          "policy_fingerprint": "20e39e60a580bb8adf1cb07b9472823fc3d2eab2d25480beac6e2e44aa8889c1",
+          "normalization": {
+            "unicode_form": "NFC",
+            "digits": "preserve",
+            "zwnj": "preserve",
+            "punctuation_spacing": false,
+            "strip_punctuation": false
+          },
+          "inference_config": {
+            "language": "fa",
+            "device": "cpu",
+            "timestamps": "segment",
+            "vad": false,
+            "diarization": false,
+            "beam_size": 1
+          }
+        }
+      },
+      "audio_hashes_verified": 10,
+      "model_load_seconds": 5.580284800031222,
+      "gpu_small": {
+        "raw_wer": {
+          "substitutions": 100,
+          "deletions": 13,
+          "insertions": 12,
+          "reference_units": 224,
+          "errors": 125,
+          "rate": 0.5580357142857143
+        },
+        "raw_cer": {
+          "substitutions": 114,
+          "deletions": 79,
+          "insertions": 50,
+          "reference_units": 1132,
+          "errors": 243,
+          "rate": 0.2146643109540636
+        },
+        "normalized_wer": {
+          "substitutions": 100,
+          "deletions": 13,
+          "insertions": 12,
+          "reference_units": 224,
+          "errors": 125,
+          "rate": 0.5580357142857143
+        },
+        "normalized_cer": {
+          "substitutions": 112,
+          "deletions": 81,
+          "insertions": 42,
+          "reference_units": 1132,
+          "errors": 235,
+          "rate": 0.20759717314487633
+        }
+      },
+      "gpu_small_replay_pcm_word_mode": {
+        "raw_wer": {
+          "substitutions": 101,
+          "deletions": 13,
+          "insertions": 14,
+          "reference_units": 224,
+          "errors": 128,
+          "rate": 0.5714285714285714
+        },
+        "raw_cer": {
+          "substitutions": 122,
+          "deletions": 74,
+          "insertions": 53,
+          "reference_units": 1132,
+          "errors": 249,
+          "rate": 0.21996466431095407
+        },
+        "normalized_wer": {
+          "substitutions": 101,
+          "deletions": 13,
+          "insertions": 14,
+          "reference_units": 224,
+          "errors": 128,
+          "rate": 0.5714285714285714
+        },
+        "normalized_cer": {
+          "substitutions": 122,
+          "deletions": 75,
+          "insertions": 44,
+          "reference_units": 1132,
+          "errors": 241,
+          "rate": 0.21289752650176677
+        }
+      }
+    },
+    "streaming": {
+      "status": [
+        "complete",
+        "complete",
+        "complete",
+        "partial",
+        "partial",
+        "partial",
+        "complete",
+        "complete",
+        "complete",
+        "partial"
+      ],
+      "retained_finals_diagnostic": {
+        "raw_wer": {
+          "substitutions": 69,
+          "deletions": 68,
+          "insertions": 13,
+          "reference_units": 224,
+          "errors": 150,
+          "rate": 0.6696428571428571
+        },
+        "raw_cer": {
+          "substitutions": 65,
+          "deletions": 373,
+          "insertions": 33,
+          "reference_units": 1132,
+          "errors": 471,
+          "rate": 0.4160777385159011
+        },
+        "normalized_wer": {
+          "substitutions": 69,
+          "deletions": 68,
+          "insertions": 13,
+          "reference_units": 224,
+          "errors": 150,
+          "rate": 0.6696428571428571
+        },
+        "normalized_cer": {
+          "substitutions": 65,
+          "deletions": 373,
+          "insertions": 33,
+          "reference_units": 1132,
+          "errors": 471,
+          "rate": 0.4160777385159011
+        }
+      },
+      "failed_as_empty": {
+        "raw_wer": {
+          "substitutions": 56,
+          "deletions": 92,
+          "insertions": 12,
+          "reference_units": 224,
+          "errors": 160,
+          "rate": 0.7142857142857143
+        },
+        "raw_cer": {
+          "substitutions": 56,
+          "deletions": 477,
+          "insertions": 32,
+          "reference_units": 1132,
+          "errors": 565,
+          "rate": 0.4991166077738516
+        },
+        "normalized_wer": {
+          "substitutions": 56,
+          "deletions": 92,
+          "insertions": 12,
+          "reference_units": 224,
+          "errors": 160,
+          "rate": 0.7142857142857143
+        },
+        "normalized_cer": {
+          "substitutions": 56,
+          "deletions": 477,
+          "insertions": 32,
+          "reference_units": 1132,
+          "errors": 565,
+          "rate": 0.4991166077738516
+        }
+      },
+      "warning": "Retained partial sessions are diagnostic only; not completed streaming accuracy."
+    },
+    "successful_subset": {
+      "successful_indices": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        8
+      ],
+      "paired_offline": {
+        "raw_wer": {
+          "substitutions": 56,
+          "deletions": 9,
+          "insertions": 7,
+          "reference_units": 134,
+          "errors": 72,
+          "rate": 0.5373134328358209
+        },
+        "raw_cer": {
+          "substitutions": 62,
+          "deletions": 55,
+          "insertions": 27,
+          "reference_units": 690,
+          "errors": 144,
+          "rate": 0.20869565217391303
+        },
+        "normalized_wer": {
+          "substitutions": 56,
+          "deletions": 9,
+          "insertions": 7,
+          "reference_units": 134,
+          "errors": 72,
+          "rate": 0.5373134328358209
+        },
+        "normalized_cer": {
+          "substitutions": 62,
+          "deletions": 56,
+          "insertions": 22,
+          "reference_units": 690,
+          "errors": 140,
+          "rate": 0.2028985507246377
+        }
+      },
+      "paired_streaming": {
+        "raw_wer": {
+          "substitutions": 56,
+          "deletions": 2,
+          "insertions": 12,
+          "reference_units": 134,
+          "errors": 70,
+          "rate": 0.5223880597014925
+        },
+        "raw_cer": {
+          "substitutions": 56,
+          "deletions": 35,
+          "insertions": 32,
+          "reference_units": 690,
+          "errors": 123,
+          "rate": 0.1782608695652174
+        },
+        "normalized_wer": {
+          "substitutions": 56,
+          "deletions": 2,
+          "insertions": 12,
+          "reference_units": 134,
+          "errors": 70,
+          "rate": 0.5223880597014925
+        },
+        "normalized_cer": {
+          "substitutions": 56,
+          "deletions": 35,
+          "insertions": 32,
+          "reference_units": 690,
+          "errors": 123,
+          "rate": 0.1782608695652174
+        }
+      }
+    }
+  },
+  "optimization": {
+    "interval-reference-1200": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/interval-reference-1200",
+      "status": "partial",
+      "input_audio_seconds": 11.22,
+      "sent_audio_seconds": 9.9,
+      "processed_audio_seconds": null,
+      "time_to_first_partial_ms": 3063.0,
+      "finalization_latency_ms": null,
+      "inference_seconds": null,
+      "streaming_rtf": null,
+      "peak_queue_depth": null,
+      "accepted_frames": null,
+      "rejected_frames": null,
+      "unaccounted_frames": null,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 1,
+      "errors": [
+        "ConnectionClosedOK",
+        "unstable_committed_prefix"
+      ],
+      "model_load_seconds": 1.6165013000136241,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 7,
+      "cold_first_decode_seconds": 0.4592873000074178,
+      "warmup": null,
+      "time_to_first_final_ms": 4047.0,
+      "latency_ms": {
+        "p50": 388.99999994039536,
+        "p95": 2538.799999958276,
+        "observations": 7
+      },
+      "peak_vram_mib_sampled": 461,
+      "source_fingerprint": "18ad74610fd8fd836dea0293ffb1ef809bd27ca2c4781dd5393b4e7bda03aaad",
+      "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+      "final_segments": 2,
+      "first_partial_after_detected_speech_ms": null,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 5.999999940395355,
+          "p95": 13.0,
+          "observations": 8
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 8
+        },
+        "inference": {
+          "p50": 336.0,
+          "p95": 453.0,
+          "observations": 8
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 8
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 8
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 8
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 8
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1986.0,
+          "p95": 2412.6,
+          "observations": 2
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 324.0,
+        "p95": 505.79999998807904,
+        "observations": 5
+      },
+      "final_latency_ms": {
+        "p50": 2331.9999999701977,
+        "p95": 2797.2999999433755,
+        "observations": 2
+      },
+      "endpoint_finalization_ms": {
+        "p50": null,
+        "p95": null,
+        "observations": 0
+      },
+      "diagnostics": null,
+      "persistence": {
+        "verified": false
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 944.0,
+        "peak_private_mib": 2013.26953125
+      },
+      "persisted_pcm_samples": 158400,
+      "error_events": [
+        {
+          "type": "session.error",
+          "code": "unstable_committed_prefix",
+          "accepted_frames": 99,
+          "processed_audio_seconds": 9.5,
+          "peak_queue_depth": 4
+        }
+      ]
+    },
+    "interval-reference-800": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/interval-reference-800",
+      "status": "complete",
+      "input_audio_seconds": 11.22,
+      "sent_audio_seconds": 11.22,
+      "processed_audio_seconds": 11.22,
+      "time_to_first_partial_ms": 2609.0,
+      "finalization_latency_ms": 16.0,
+      "inference_seconds": 3.7120102001936175,
+      "streaming_rtf": 0.33083869876948463,
+      "peak_queue_depth": 7,
+      "accepted_frames": 113,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.6948168000089936,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 11,
+      "cold_first_decode_seconds": 0.4079535999917425,
+      "warmup": null,
+      "time_to_first_final_ms": 4031.0,
+      "latency_ms": {
+        "p50": 488.0,
+        "p95": 1887.0,
+        "observations": 11
+      },
+      "peak_vram_mib_sampled": 517,
+      "source_fingerprint": "b23bf5998d2438e22850dd0323ecdb84807f98430b68ee5eb7d9470d1625c5cd",
+      "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+      "final_segments": 4,
+      "first_partial_after_detected_speech_ms": 1137.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 6.0,
+          "p95": 25.0,
+          "observations": 15
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 343.0,
+          "observations": 15
+        },
+        "inference": {
+          "p50": 328.0,
+          "p95": 438.0,
+          "observations": 15
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 4.799999999999983,
+          "observations": 15
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 15
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1470.0000000000002,
+          "p95": 1567.999999999999,
+          "observations": 4
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 391.0,
+        "p95": 494.3,
+        "observations": 7
+      },
+      "final_latency_ms": {
+        "p50": 1825.0,
+        "p95": 1926.2,
+        "observations": 4
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1448.999999999999,
+        "p95": 1448.999999999999,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.10599999997066334,
+        "max_context_samples": 130048,
+        "first_speech_sample": 23552,
+        "last_speech_sample": 141312
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 4
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 944.4921875,
+        "peak_private_mib": 2133.1171875
+      },
+      "persisted_pcm_samples": 179520
+    },
+    "interval-short-0-800": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/interval-short-0-800",
+      "status": "complete",
+      "input_audio_seconds": 4.2,
+      "sent_audio_seconds": 4.2,
+      "processed_audio_seconds": 4.2,
+      "time_to_first_partial_ms": 3719.0,
+      "finalization_latency_ms": 16.0,
+      "inference_seconds": 3.0483845999697223,
+      "streaming_rtf": 0.7258058571356482,
+      "peak_queue_depth": 28,
+      "accepted_frames": 42,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 5.277574300009292,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 2,
+      "cold_first_decode_seconds": 2.814266100001987,
+      "warmup": null,
+      "time_to_first_final_ms": 3969.0,
+      "latency_ms": {
+        "p50": 2292.0,
+        "p95": 2827.5,
+        "observations": 2
+      },
+      "peak_vram_mib_sampled": 469,
+      "source_fingerprint": "b23bf5998d2438e22850dd0323ecdb84807f98430b68ee5eb7d9470d1625c5cd",
+      "audio_pcm_sha256": "b2af744418cadf907754f0b210f000ec67741fdb905bbc2cf51d3a1d6990ed7a",
+      "final_segments": 1,
+      "first_partial_after_detected_speech_ms": 3527.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 6.0,
+          "p95": 6.0,
+          "observations": 3
+        },
+        "queue_wait": {
+          "p50": 828.0,
+          "p95": 828.0,
+          "observations": 3
+        },
+        "inference": {
+          "p50": 235.0,
+          "p95": 2555.2,
+          "observations": 3
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 607.9999999999997,
+          "p95": 607.9999999999997,
+          "observations": 1
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 2887.0,
+        "p95": 2887.0,
+        "observations": 1
+      },
+      "final_latency_ms": {
+        "p50": 1697.0,
+        "p95": 1697.0,
+        "observations": 1
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1697.0000000000005,
+        "p95": 1697.0000000000005,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.015000000013969839,
+        "max_context_samples": 45568,
+        "first_speech_sample": 3072,
+        "last_speech_sample": 36352
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 1
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 931.2109375,
+        "peak_private_mib": 2007.578125
+      },
+      "persisted_pcm_samples": 67200
+    },
+    "interval-short-1-1200": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/interval-short-1-1200",
+      "status": "complete",
+      "input_audio_seconds": 4.2,
+      "sent_audio_seconds": 4.2,
+      "processed_audio_seconds": 4.2,
+      "time_to_first_partial_ms": 1515.0,
+      "finalization_latency_ms": 16.0,
+      "inference_seconds": 0.6612717999378219,
+      "streaming_rtf": 0.15744566665186235,
+      "peak_queue_depth": 2,
+      "accepted_frames": 42,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.5602839999482967,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 3,
+      "cold_first_decode_seconds": 0.19531400001142174,
+      "warmup": null,
+      "time_to_first_final_ms": 2750.0,
+      "latency_ms": {
+        "p50": 576.9999999701977,
+        "p95": 1675.499999991059,
+        "observations": 4
+      },
+      "peak_vram_mib_sampled": 477,
+      "source_fingerprint": "b23bf5998d2438e22850dd0323ecdb84807f98430b68ee5eb7d9470d1625c5cd",
+      "audio_pcm_sha256": "b2af744418cadf907754f0b210f000ec67741fdb905bbc2cf51d3a1d6990ed7a",
+      "final_segments": 2,
+      "first_partial_after_detected_speech_ms": 1323.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 5.999999940395355,
+          "p95": 10.799999988079069,
+          "observations": 5
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "inference": {
+          "p50": 234.0,
+          "p95": 250.0,
+          "observations": 5
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1069.9999999999998,
+          "p95": 1485.8,
+          "observations": 2
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 276.5,
+        "p95": 285.05,
+        "observations": 2
+      },
+      "final_latency_ms": {
+        "p50": 1342.9999999701977,
+        "p95": 1770.4999999970196,
+        "observations": 2
+      },
+      "endpoint_finalization_ms": {
+        "p50": 867.9999999403958,
+        "p95": 867.9999999403958,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.03200000000651926,
+        "max_context_samples": 45568,
+        "first_speech_sample": 3072,
+        "last_speech_sample": 36352
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 2
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 938.21484375,
+        "peak_private_mib": 2023.2578125
+      },
+      "persisted_pcm_samples": 67200
+    },
+    "interval-short-2-1200": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/interval-short-2-1200",
+      "status": "complete",
+      "input_audio_seconds": 4.2,
+      "sent_audio_seconds": 4.2,
+      "processed_audio_seconds": 4.2,
+      "time_to_first_partial_ms": 1719.0,
+      "finalization_latency_ms": 0.0,
+      "inference_seconds": 0.8668508999980986,
+      "streaming_rtf": 0.20639307142811872,
+      "peak_queue_depth": 4,
+      "accepted_frames": 42,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.7946269999956712,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 3,
+      "cold_first_decode_seconds": 0.408392500015907,
+      "warmup": null,
+      "time_to_first_final_ms": 2735.0,
+      "latency_ms": {
+        "p50": 678.0,
+        "p95": 1665.2999999999997,
+        "observations": 4
+      },
+      "peak_vram_mib_sampled": 357,
+      "source_fingerprint": "b23bf5998d2438e22850dd0323ecdb84807f98430b68ee5eb7d9470d1625c5cd",
+      "audio_pcm_sha256": "b2af744418cadf907754f0b210f000ec67741fdb905bbc2cf51d3a1d6990ed7a",
+      "final_segments": 2,
+      "first_partial_after_detected_speech_ms": 1527.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 13.0,
+          "p95": 22.0,
+          "observations": 5
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "inference": {
+          "p50": 235.0,
+          "p95": 371.79999999999995,
+          "observations": 5
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 16.0,
+          "observations": 5
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1069.9999999999998,
+          "p95": 1485.8,
+          "observations": 2
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 371.0,
+        "p95": 461.0,
+        "observations": 2
+      },
+      "final_latency_ms": {
+        "p50": 1344.0,
+        "p95": 1757.1,
+        "observations": 2
+      },
+      "endpoint_finalization_ms": {
+        "p50": 885.0000000000005,
+        "p95": 885.0000000000005,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.07699999999022111,
+        "max_context_samples": 45568,
+        "first_speech_sample": 3072,
+        "last_speech_sample": 36352
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 2
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 939.81640625,
+        "peak_private_mib": 1971.11328125
+      },
+      "persisted_pcm_samples": 67200
+    },
+    "interval-short-3-800": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/interval-short-3-800",
+      "status": "complete",
+      "input_audio_seconds": 4.2,
+      "sent_audio_seconds": 4.2,
+      "processed_audio_seconds": 4.2,
+      "time_to_first_partial_ms": 3547.0,
+      "finalization_latency_ms": 0.0,
+      "inference_seconds": 2.8524153999751434,
+      "streaming_rtf": 0.6791465238036055,
+      "peak_queue_depth": 26,
+      "accepted_frames": 42,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.6383137999800965,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 2,
+      "cold_first_decode_seconds": 2.6244187999982387,
+      "warmup": null,
+      "time_to_first_final_ms": 3781.0,
+      "latency_ms": {
+        "p50": 2112.0,
+        "p95": 2654.7,
+        "observations": 2
+      },
+      "peak_vram_mib_sampled": 429,
+      "source_fingerprint": "b23bf5998d2438e22850dd0323ecdb84807f98430b68ee5eb7d9470d1625c5cd",
+      "audio_pcm_sha256": "b2af744418cadf907754f0b210f000ec67741fdb905bbc2cf51d3a1d6990ed7a",
+      "final_segments": 1,
+      "first_partial_after_detected_speech_ms": 3355.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 6.0,
+          "p95": 6.0,
+          "observations": 3
+        },
+        "queue_wait": {
+          "p50": 656.0,
+          "p95": 656.0,
+          "observations": 3
+        },
+        "inference": {
+          "p50": 219.0,
+          "p95": 2384.3999999999996,
+          "observations": 3
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 607.9999999999997,
+          "p95": 607.9999999999997,
+          "observations": 1
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 2715.0,
+        "p95": 2715.0,
+        "observations": 1
+      },
+      "final_latency_ms": {
+        "p50": 1509.0,
+        "p95": 1509.0,
+        "observations": 1
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1509.0000000000005,
+        "p95": 1509.0000000000005,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.03200000000651926,
+        "max_context_samples": 45568,
+        "first_speech_sample": 3072,
+        "last_speech_sample": 36352
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 1
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 940.09765625,
+        "peak_private_mib": 2041.9296875
+      },
+      "persisted_pcm_samples": 67200
+    },
+    "interval-short-4-800": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/interval-short-4-800",
+      "status": "complete",
+      "input_audio_seconds": 4.2,
+      "sent_audio_seconds": 4.2,
+      "processed_audio_seconds": 4.2,
+      "time_to_first_partial_ms": 3625.0,
+      "finalization_latency_ms": 15.0,
+      "inference_seconds": 2.9332763999700546,
+      "streaming_rtf": 0.6983991428500129,
+      "peak_queue_depth": 27,
+      "accepted_frames": 42,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.724744000006467,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 2,
+      "cold_first_decode_seconds": 2.704698199988343,
+      "warmup": null,
+      "time_to_first_final_ms": 3875.0,
+      "latency_ms": {
+        "p50": 2198.0,
+        "p95": 2733.5,
+        "observations": 2
+      },
+      "peak_vram_mib_sampled": 501,
+      "source_fingerprint": "b23bf5998d2438e22850dd0323ecdb84807f98430b68ee5eb7d9470d1625c5cd",
+      "audio_pcm_sha256": "b2af744418cadf907754f0b210f000ec67741fdb905bbc2cf51d3a1d6990ed7a",
+      "final_segments": 1,
+      "first_partial_after_detected_speech_ms": 3433.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 7.0,
+          "p95": 7.0,
+          "observations": 3
+        },
+        "queue_wait": {
+          "p50": 734.0,
+          "p95": 734.0,
+          "observations": 3
+        },
+        "inference": {
+          "p50": 219.0,
+          "p95": 2454.6,
+          "observations": 3
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "persistence": {
+          "p50": 15.0,
+          "p95": 15.0,
+          "observations": 3
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 3
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 607.9999999999997,
+          "p95": 607.9999999999997,
+          "observations": 1
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 2793.0,
+        "p95": 2793.0,
+        "observations": 1
+      },
+      "final_latency_ms": {
+        "p50": 1603.0,
+        "p95": 1603.0,
+        "observations": 1
+      },
+      "endpoint_finalization_ms": {
+        "p50": 1603.0000000000005,
+        "p95": 1603.0000000000005,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.062000000034458935,
+        "max_context_samples": 45568,
+        "first_speech_sample": 3072,
+        "last_speech_sample": 36352
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 1
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 940.27734375,
+        "peak_private_mib": 2048.3359375
+      },
+      "persisted_pcm_samples": 67200
+    },
+    "interval-short-5-1200": {
+      "artifact": "outputs/gpu-stream-phase3-20261031/interval-short-5-1200",
+      "status": "complete",
+      "input_audio_seconds": 4.2,
+      "sent_audio_seconds": 4.2,
+      "processed_audio_seconds": 4.2,
+      "time_to_first_partial_ms": 1735.0,
+      "finalization_latency_ms": 15.0,
+      "inference_seconds": 0.8848904999904335,
+      "streaming_rtf": 0.21068821428343654,
+      "peak_queue_depth": 4,
+      "accepted_frames": 42,
+      "rejected_frames": 0,
+      "unaccounted_frames": 0,
+      "duplicate_segment_ids": 0,
+      "stability_errors": 0,
+      "errors": [],
+      "model_load_seconds": 1.6073320000432432,
+      "native_checks": [
+        {
+          "device": "cuda",
+          "precision": "int8_float16",
+          "device_index": [
+            0
+          ],
+          "loaded": true
+        }
+      ],
+      "inference_calls": 3,
+      "cold_first_decode_seconds": 0.42202009999891743,
+      "warmup": null,
+      "time_to_first_final_ms": 2735.0,
+      "latency_ms": {
+        "p50": 678.0000000298023,
+        "p95": 1662.8999999999996,
+        "observations": 4
+      },
+      "peak_vram_mib_sampled": 509,
+      "source_fingerprint": "b23bf5998d2438e22850dd0323ecdb84807f98430b68ee5eb7d9470d1625c5cd",
+      "audio_pcm_sha256": "b2af744418cadf907754f0b210f000ec67741fdb905bbc2cf51d3a1d6990ed7a",
+      "final_segments": 2,
+      "first_partial_after_detected_speech_ms": 1543.0,
+      "latency_stages_ms": {
+        "replay_transport": {
+          "p50": 7.0,
+          "p95": 11.800000047683714,
+          "observations": 5
+        },
+        "queue_wait": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "inference": {
+          "p50": 235.0,
+          "p95": 384.59999999999997,
+          "observations": 5
+        },
+        "agreement_cpu": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "persistence": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "websocket_enqueue": {
+          "p50": 0.0,
+          "p95": 12.799999999999997,
+          "observations": 5
+        },
+        "websocket_delivery": {
+          "p50": 0.0,
+          "p95": 0.0,
+          "observations": 5
+        },
+        "committed_audio_age_at_decode": {
+          "p50": 1069.9999999999998,
+          "p95": 1485.8,
+          "observations": 2
+        }
+      },
+      "partial_latency_ms": {
+        "p50": 379.0000000298023,
+        "p95": 476.2000000566244,
+        "observations": 2
+      },
+      "final_latency_ms": {
+        "p50": 1336.0,
+        "p95": 1756.3,
+        "observations": 2
+      },
+      "endpoint_finalization_ms": {
+        "p50": 869.0000000000005,
+        "p95": 869.0000000000005,
+        "observations": 1
+      },
+      "diagnostics": {
+        "vad_seconds": 0.060999999986961484,
+        "max_context_samples": 45568,
+        "first_speech_sample": 3072,
+        "last_speech_sample": 36352
+      },
+      "persistence": {
+        "verified": true,
+        "job_status": "done",
+        "journal_segments": 2
+      },
+      "timestamps_ordered": true,
+      "ram": {
+        "scope": "combined replay client and Studio process; sampled every 5s",
+        "peak_working_set_mib": 940.3125,
+        "peak_private_mib": 2120.4765625
+      },
+      "persisted_pcm_samples": 67200
+    },
+    "800_median": {
+      "first_partial_ms": 3625.0,
+      "rtf": 0.6983991428500129,
+      "peak_queue": 27,
+      "trials": 3
+    },
+    "1200_median": {
+      "first_partial_ms": 1719.0,
+      "rtf": 0.20639307142811872,
+      "peak_queue": 4,
+      "trials": 3
+    }
+  },
+  "failed_audio_retention_after_fix": {
+    "artifact": "outputs/gpu-stream-phase3-20261031/recovery-after-fix",
+    "status": "partial",
+    "input_audio_seconds": 18.84,
+    "sent_audio_seconds": 9.6,
+    "processed_audio_seconds": null,
+    "time_to_first_partial_ms": 4437.0,
+    "finalization_latency_ms": null,
+    "inference_seconds": null,
+    "streaming_rtf": null,
+    "peak_queue_depth": null,
+    "accepted_frames": null,
+    "rejected_frames": null,
+    "unaccounted_frames": null,
+    "duplicate_segment_ids": 0,
+    "stability_errors": 1,
+    "errors": [
+      "ConnectionClosedOK",
+      "unstable_committed_prefix"
+    ],
+    "model_load_seconds": 1.5994704000186175,
+    "native_checks": [
+      {
+        "device": "cuda",
+        "precision": "int8_float16",
+        "device_index": [
+          0
+        ],
+        "loaded": true
+      }
+    ],
+    "inference_calls": 8,
+    "cold_first_decode_seconds": 0.4261619999888353,
+    "warmup": null,
+    "time_to_first_final_ms": 7516.0,
+    "latency_ms": {
+      "p50": 414.0,
+      "p95": 4150.4,
+      "observations": 10
+    },
+    "peak_vram_mib_sampled": 533,
+    "source_fingerprint": "18ad74610fd8fd836dea0293ffb1ef809bd27ca2c4781dd5393b4e7bda03aaad",
+    "audio_pcm_sha256": "be1627a18e380e7fe8896e20b87c70bdd43b44846d904effe317f21fadd24416",
+    "final_segments": 3,
+    "first_partial_after_detected_speech_ms": null,
+    "latency_stages_ms": {
+      "replay_transport": {
+        "p50": 7.5,
+        "p95": 14.199999999999996,
+        "observations": 10
+      },
+      "queue_wait": {
+        "p50": 0.0,
+        "p95": 0.0,
+        "observations": 10
+      },
+      "inference": {
+        "p50": 320.5,
+        "p95": 386.3499999999999,
+        "observations": 10
+      },
+      "agreement_cpu": {
+        "p50": 0.0,
+        "p95": 0.0,
+        "observations": 10
+      },
+      "persistence": {
+        "p50": 0.0,
+        "p95": 0.0,
+        "observations": 10
+      },
+      "websocket_enqueue": {
+        "p50": 0.0,
+        "p95": 0.0,
+        "observations": 10
+      },
+      "websocket_delivery": {
+        "p50": 0.0,
+        "p95": 0.0,
+        "observations": 10
+      },
+      "committed_audio_age_at_decode": {
+        "p50": 3700.0,
+        "p95": 3790.0,
+        "observations": 3
+      }
+    },
+    "partial_latency_ms": {
+      "p50": 380.0,
+      "p95": 476.69999999999993,
+      "observations": 7
+    },
+    "final_latency_ms": {
+      "p50": 4080.0,
+      "p95": 4195.2,
+      "observations": 3
+    },
+    "endpoint_finalization_ms": {
+      "p50": null,
+      "p95": null,
+      "observations": 0
+    },
+    "diagnostics": null,
+    "persistence": {
+      "verified": false
+    },
+    "timestamps_ordered": true,
+    "ram": {
+      "scope": "combined replay client and Studio process; sampled every 5s",
+      "peak_working_set_mib": 946.1484375,
+      "peak_private_mib": 2021.33203125
+    },
+    "persisted_pcm_samples": 153600,
+    "error_events": [
+      {
+        "type": "session.error",
+        "code": "unstable_committed_prefix",
+        "accepted_frames": 96,
+        "processed_audio_seconds": 9.3,
+        "peak_queue_depth": 4
+      }
+    ]
+  },
+  "teardown_probes": [
+    {
+      "mode": "main",
+      "exit_code": 0
+    },
+    {
+      "mode": "worker-main-close",
+      "exit_code": -1073740791
+    },
+    {
+      "mode": "worker-owner-close",
+      "exit_code": 0
+    },
+    {
+      "mode": "worker-vad",
+      "exit_code": 0
+    }
+  ],
+  "native_lifecycle_after_fix_exit": {
+    "exit_code": 0,
+    "stage": "native lifecycle after owner-thread cleanup"
+  },
+  "warmed_process_exits": [
+    {
+      "device": "cpu",
+      "exit_code": 0
+    },
+    {
+      "device": "cuda",
+      "exit_code": 0
+    }
+  ],
+  "acceptance": {
+    "sustained_30min_rtf_below_1": "UNVERIFIED: sessions aborted early",
+    "capture_to_first_partial_below_2s": "FAIL on full reference",
+    "no_oom": "PASS in observed workloads only",
+    "long_session_vram_growth": "UNVERIFIED",
+    "no_duplicate_committed_ids": "PASS in observed events",
+    "reliable_30minute_session": "FAIL: final post-fix attempt stopped after 54.6s",
+    "accuracy_regression_explained": "PASS for audited pilot; no general quality claim",
+    "browser_microphone_and_render": "UNVERIFIED: Node lifecycle/clock tests only"
+  },
+  "regression": {
+    "python_passed": 387,
+    "python_deselected": 11,
+    "javascript_passed": 68,
+    "pip_check": "PASS",
+    "ruff_check": "PASS",
+    "ruff_format_check": "PASS",
+    "native_cuda_vad_passed": 2
+  },
+  "remaining_blockers": [
+    "unstable_committed_prefix on 4/10 pilot recordings",
+    "5/30-minute paced attempts aborted at 54.6/54.7s",
+    "independent natural long recordings and physical microphone/render not validated"
+  ],
+  "scopes": [
+    "wall-clock paced 100ms replay over actual authenticated localhost WebSocket",
+    "RTF is summed ASR worker call time / processed input duration; excludes pacing/load/warmup",
+    "GPU memory is sampled whole-device lower-bound peak, not exact allocator peak",
+    "RAM includes the in-process replay client and complete decoded source audio",
+    "repeated model instances across cohort are not a single-session memory leak test",
+    "all derived long/rapid/short sources reuse the existing 10 pilot recordings",
+    "legacy metrics status complete describes a session; pre-fix CUDA process teardown could still crash",
+    "Final source-frozen sweep exited 0 and verified source files unchanged throughout; initial cohort fingerprints reflect on-disk files during development."
+  ],
+  "post_fix_source_frozen": {
+    "accuracy": {
+      "statuses": [
+        "complete",
+        "complete",
+        "complete",
+        "partial",
+        "partial",
+        "partial",
+        "complete",
+        "complete",
+        "complete",
+        "partial"
+      ],
+      "failed_as_empty": {
+        "raw_wer": {
+          "substitutions": 57,
+          "deletions": 91,
+          "insertions": 12,
+          "reference_units": 224,
+          "errors": 160,
+          "rate": 0.7142857142857143
+        },
+        "raw_cer": {
+          "substitutions": 58,
+          "deletions": 470,
+          "insertions": 33,
+          "reference_units": 1132,
+          "errors": 561,
+          "rate": 0.495583038869258
+        },
+        "normalized_wer": {
+          "substitutions": 57,
+          "deletions": 91,
+          "insertions": 12,
+          "reference_units": 224,
+          "errors": 160,
+          "rate": 0.7142857142857143
+        },
+        "normalized_cer": {
+          "substitutions": 58,
+          "deletions": 470,
+          "insertions": 33,
+          "reference_units": 1132,
+          "errors": 561,
+          "rate": 0.495583038869258
+        }
+      },
+      "retained_finals_diagnostic": {
+        "raw_wer": {
+          "substitutions": 70,
+          "deletions": 67,
+          "insertions": 13,
+          "reference_units": 224,
+          "errors": 150,
+          "rate": 0.6696428571428571
+        },
+        "raw_cer": {
+          "substitutions": 67,
+          "deletions": 366,
+          "insertions": 34,
+          "reference_units": 1132,
+          "errors": 467,
+          "rate": 0.4125441696113074
+        },
+        "normalized_wer": {
+          "substitutions": 70,
+          "deletions": 67,
+          "insertions": 13,
+          "reference_units": 224,
+          "errors": 150,
+          "rate": 0.6696428571428571
+        },
+        "normalized_cer": {
+          "substitutions": 67,
+          "deletions": 366,
+          "insertions": 34,
+          "reference_units": 1132,
+          "errors": 467,
+          "rate": 0.4125441696113074
+        }
+      },
+      "source_unchanged_during_run": true
+    },
+    "process_exit": {
+      "exit_code": 0
+    },
+    "source_fingerprint_at_start": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+    "cohort": {
+      "final-cohort-0": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-0",
+        "status": "complete",
+        "input_audio_seconds": 16.98,
+        "sent_audio_seconds": 16.98,
+        "processed_audio_seconds": 16.98,
+        "time_to_first_partial_ms": 5141.0,
+        "finalization_latency_ms": 687.0,
+        "inference_seconds": 8.994974200089928,
+        "streaming_rtf": 0.5297393521843302,
+        "peak_queue_depth": 24,
+        "accepted_frames": 170,
+        "rejected_frames": 0,
+        "unaccounted_frames": 0,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 0,
+        "errors": [],
+        "model_load_seconds": 8.004002199973911,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 16,
+        "cold_first_decode_seconds": 0.726780700031668,
+        "warmup": null,
+        "time_to_first_final_ms": 5969.0,
+        "latency_ms": {
+          "p50": 608.0,
+          "p95": 4359.0,
+          "observations": 12
+        },
+        "peak_vram_mib_sampled": 469,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "14e6584227c948b0808dc394266a8df32c512a55247ce3e33ceab3b71baf3bd6",
+        "final_segments": 4,
+        "first_partial_after_detected_speech_ms": 2037.0,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 10.5,
+            "p95": 16.60000000000001,
+            "observations": 20
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 2391.0,
+            "observations": 20
+          },
+          "inference": {
+            "p50": 422.0,
+            "p95": 827.1500000000013,
+            "observations": 20
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.8000000000000114,
+            "observations": 20
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 0.8000000000000114,
+            "observations": 20
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 20
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 0.8000000000000114,
+            "observations": 20
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 3030.0,
+            "p95": 4147.0,
+            "observations": 4
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 455.0,
+          "p95": 1928.4999999999989,
+          "observations": 8
+        },
+        "final_latency_ms": {
+          "p50": 3783.0,
+          "p95": 4567.0,
+          "observations": 4
+        },
+        "endpoint_finalization_ms": {
+          "p50": 3449.000000000001,
+          "p95": 3449.000000000001,
+          "observations": 1
+        },
+        "diagnostics": {
+          "vad_seconds": 0.0940000000409782,
+          "max_context_samples": 159744,
+          "first_speech_sample": 49664,
+          "last_speech_sample": 226816
+        },
+        "persistence": {
+          "verified": true,
+          "job_status": "done",
+          "journal_segments": 4
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 937.04296875,
+          "peak_private_mib": 1952.625
+        },
+        "persisted_pcm_samples": 271680
+      },
+      "final-cohort-1": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-1",
+        "status": "complete",
+        "input_audio_seconds": 11.22,
+        "sent_audio_seconds": 11.22,
+        "processed_audio_seconds": 11.22,
+        "time_to_first_partial_ms": 2547.0,
+        "finalization_latency_ms": 0.0,
+        "inference_seconds": 3.6536549999727868,
+        "streaming_rtf": 0.32563770053233393,
+        "peak_queue_depth": 7,
+        "accepted_frames": 113,
+        "rejected_frames": 0,
+        "unaccounted_frames": 0,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 0,
+        "errors": [],
+        "model_load_seconds": 1.5215579000068828,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 11,
+        "cold_first_decode_seconds": 0.34319119999418035,
+        "warmup": null,
+        "time_to_first_final_ms": 4047.0,
+        "latency_ms": {
+          "p50": 435.0,
+          "p95": 1889.0,
+          "observations": 11
+        },
+        "peak_vram_mib_sampled": 477,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+        "final_segments": 4,
+        "first_partial_after_detected_speech_ms": 1075.0,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 7.0,
+            "p95": 13.0,
+            "observations": 15
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 328.0,
+            "observations": 15
+          },
+          "inference": {
+            "p50": 344.0,
+            "p95": 438.0,
+            "observations": 15
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 15
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 15
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 15
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 15
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 1470.0000000000002,
+            "p95": 1567.999999999999,
+            "observations": 4
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 376.0,
+          "p95": 472.09999999999997,
+          "observations": 7
+        },
+        "final_latency_ms": {
+          "p50": 1825.5,
+          "p95": 1926.8,
+          "observations": 4
+        },
+        "endpoint_finalization_ms": {
+          "p50": 1433.999999999999,
+          "p95": 1433.999999999999,
+          "observations": 1
+        },
+        "diagnostics": {
+          "vad_seconds": 0.061999999976251274,
+          "max_context_samples": 130048,
+          "first_speech_sample": 23552,
+          "last_speech_sample": 141312
+        },
+        "persistence": {
+          "verified": true,
+          "job_status": "done",
+          "journal_segments": 4
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 940.7265625,
+          "peak_private_mib": 2090.921875
+        },
+        "persisted_pcm_samples": 179520
+      },
+      "final-cohort-2": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-2",
+        "status": "complete",
+        "input_audio_seconds": 13.8,
+        "sent_audio_seconds": 13.8,
+        "processed_audio_seconds": 13.8,
+        "time_to_first_partial_ms": 2422.0,
+        "finalization_latency_ms": 953.0,
+        "inference_seconds": 7.360792699852027,
+        "streaming_rtf": 0.5333907753515962,
+        "peak_queue_depth": 25,
+        "accepted_frames": 138,
+        "rejected_frames": 0,
+        "unaccounted_frames": 0,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 0,
+        "errors": [],
+        "model_load_seconds": 1.4849282000213861,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 15,
+        "cold_first_decode_seconds": 0.21192259999224916,
+        "warmup": null,
+        "time_to_first_final_ms": 4031.0,
+        "latency_ms": {
+          "p50": 442.5,
+          "p95": 2727.6000000327817,
+          "observations": 12
+        },
+        "peak_vram_mib_sampled": 485,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "be1fe8e138f0760d00ab2f2cec0f5fcf06ea60059246834be722e6a0780b4985",
+        "final_segments": 4,
+        "first_partial_after_detected_speech_ms": 950.0,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 6.0,
+            "p95": 12.300000053644174,
+            "observations": 19
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 2204.6,
+            "observations": 19
+          },
+          "inference": {
+            "p50": 344.0,
+            "p95": 717.4999999999957,
+            "observations": 19
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 19
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 16.0,
+            "observations": 19
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 19
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 19
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 859.9999999999994,
+            "p95": 1255.0,
+            "observations": 4
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 383.0000000298023,
+          "p95": 1663.550000038742,
+          "observations": 8
+        },
+        "final_latency_ms": {
+          "p50": 1491.0000000596046,
+          "p95": 2995.15000000894,
+          "observations": 4
+        },
+        "endpoint_finalization_ms": {
+          "p50": 3166.000000000001,
+          "p95": 3166.000000000001,
+          "observations": 1
+        },
+        "diagnostics": {
+          "vad_seconds": 0.01600000000325963,
+          "max_context_samples": 159744,
+          "first_speech_sample": 23552,
+          "last_speech_sample": 185344
+        },
+        "persistence": {
+          "verified": true,
+          "job_status": "done",
+          "journal_segments": 4
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 942.5703125,
+          "peak_private_mib": 2038.99609375
+        },
+        "persisted_pcm_samples": 220800
+      },
+      "final-cohort-3": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-3",
+        "status": "partial",
+        "input_audio_seconds": 18.84,
+        "sent_audio_seconds": 9.6,
+        "processed_audio_seconds": null,
+        "time_to_first_partial_ms": 4500.0,
+        "finalization_latency_ms": null,
+        "inference_seconds": null,
+        "streaming_rtf": null,
+        "peak_queue_depth": null,
+        "accepted_frames": null,
+        "rejected_frames": null,
+        "unaccounted_frames": null,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 1,
+        "errors": [
+          "ConnectionClosedOK",
+          "unstable_committed_prefix"
+        ],
+        "model_load_seconds": 1.4106777000124566,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 8,
+        "cold_first_decode_seconds": 0.5004363000043668,
+        "warmup": null,
+        "time_to_first_final_ms": 7500.0,
+        "latency_ms": {
+          "p50": 438.0000000298023,
+          "p95": 4160.25,
+          "observations": 10
+        },
+        "peak_vram_mib_sampled": 493,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "be1627a18e380e7fe8896e20b87c70bdd43b44846d904effe317f21fadd24416",
+        "final_segments": 3,
+        "first_partial_after_detected_speech_ms": null,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 10.000000029802322,
+            "p95": 16.0,
+            "observations": 10
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 10
+          },
+          "inference": {
+            "p50": 319.5,
+            "p95": 429.79999999999984,
+            "observations": 10
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 10
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 10
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 10
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 8.799999999999983,
+            "observations": 10
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 3700.0,
+            "p95": 3790.0,
+            "observations": 3
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 364.0,
+          "p95": 531.3,
+          "observations": 7
+        },
+        "final_latency_ms": {
+          "p50": 4064.0,
+          "p95": 4221.5,
+          "observations": 3
+        },
+        "endpoint_finalization_ms": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "diagnostics": null,
+        "persistence": {
+          "verified": false
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 941.46875,
+          "peak_private_mib": 2045.54296875
+        },
+        "persisted_pcm_samples": 153600,
+        "error_events": [
+          {
+            "type": "session.error",
+            "code": "unstable_committed_prefix",
+            "accepted_frames": 96,
+            "processed_audio_seconds": 9.3,
+            "peak_queue_depth": 5
+          }
+        ]
+      },
+      "final-cohort-4": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-4",
+        "status": "partial",
+        "input_audio_seconds": 14.04,
+        "sent_audio_seconds": 12.7,
+        "processed_audio_seconds": null,
+        "time_to_first_partial_ms": 3328.0,
+        "finalization_latency_ms": null,
+        "inference_seconds": null,
+        "streaming_rtf": null,
+        "peak_queue_depth": null,
+        "accepted_frames": null,
+        "rejected_frames": null,
+        "unaccounted_frames": null,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 1,
+        "errors": [
+          "ConnectionClosedOK",
+          "unstable_committed_prefix"
+        ],
+        "model_load_seconds": 1.444418900005985,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 13,
+        "cold_first_decode_seconds": 0.42445580003550276,
+        "warmup": null,
+        "time_to_first_final_ms": 3907.0,
+        "latency_ms": {
+          "p50": 528.5,
+          "p95": 4229.349999999999,
+          "observations": 12
+        },
+        "peak_vram_mib_sampled": 501,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "fc47e308a99c695fb424b55a7a9b894ab22a6f97145b005f11d06df5d2482ff8",
+        "final_segments": 5,
+        "first_partial_after_detected_speech_ms": null,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 7.0,
+            "p95": 13.599999999999998,
+            "observations": 17
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 17
+          },
+          "inference": {
+            "p50": 360.0,
+            "p95": 503.2,
+            "observations": 17
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 17
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 16.0,
+            "observations": 17
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 17
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 17
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 1220.0000000000007,
+            "p95": 3764.0,
+            "observations": 5
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 448.0,
+          "p95": 529.1,
+          "observations": 7
+        },
+        "final_latency_ms": {
+          "p50": 1490.0,
+          "p95": 4293.4,
+          "observations": 5
+        },
+        "endpoint_finalization_ms": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "diagnostics": null,
+        "persistence": {
+          "verified": false
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 942.6171875,
+          "peak_private_mib": 1989.4609375
+        },
+        "persisted_pcm_samples": 203200,
+        "error_events": [
+          {
+            "type": "session.error",
+            "code": "unstable_committed_prefix",
+            "accepted_frames": 127,
+            "processed_audio_seconds": 12.0,
+            "peak_queue_depth": 7
+          }
+        ]
+      },
+      "final-cohort-5": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-5",
+        "status": "partial",
+        "input_audio_seconds": 10.74,
+        "sent_audio_seconds": 9.9,
+        "processed_audio_seconds": null,
+        "time_to_first_partial_ms": 3078.0,
+        "finalization_latency_ms": null,
+        "inference_seconds": null,
+        "streaming_rtf": null,
+        "peak_queue_depth": null,
+        "accepted_frames": null,
+        "rejected_frames": null,
+        "unaccounted_frames": null,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 1,
+        "errors": [
+          "ConnectionClosedOK",
+          "unstable_committed_prefix"
+        ],
+        "model_load_seconds": 1.4001216000178829,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 10,
+        "cold_first_decode_seconds": 0.46416219999082386,
+        "warmup": null,
+        "time_to_first_final_ms": 3641.0,
+        "latency_ms": {
+          "p50": 365.0,
+          "p95": 1160.3999999523162,
+          "observations": 5
+        },
+        "peak_vram_mib_sampled": 509,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "b41ce5134585833cc028b8182e041aaeb1fa32820f7cc3aadd5f8d0bfbd65c89",
+        "final_segments": 1,
+        "first_partial_after_detected_speech_ms": null,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 5.999999940395355,
+            "p95": 16.0,
+            "observations": 10
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 10
+          },
+          "inference": {
+            "p50": 327.5,
+            "p95": 468.55,
+            "observations": 10
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 10
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 16.0,
+            "observations": 10
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 10
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 10
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 1039.9999999999995,
+            "p95": 1039.9999999999995,
+            "observations": 1
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 337.0,
+          "p95": 495.04999999999995,
+          "observations": 4
+        },
+        "final_latency_ms": {
+          "p50": 1320.9999999403954,
+          "p95": 1320.9999999403954,
+          "observations": 1
+        },
+        "endpoint_finalization_ms": {
+          "p50": null,
+          "p95": null,
+          "observations": 0
+        },
+        "diagnostics": null,
+        "persistence": {
+          "verified": false
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 943.1953125,
+          "peak_private_mib": 1998.25
+        },
+        "persisted_pcm_samples": 158400,
+        "error_events": [
+          {
+            "type": "session.error",
+            "code": "unstable_committed_prefix",
+            "accepted_frames": 99,
+            "processed_audio_seconds": 9.4,
+            "peak_queue_depth": 5
+          }
+        ]
+      },
+      "final-cohort-6": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-6",
+        "status": "complete",
+        "input_audio_seconds": 18.66,
+        "sent_audio_seconds": 18.66,
+        "processed_audio_seconds": 18.66,
+        "time_to_first_partial_ms": 2859.0,
+        "finalization_latency_ms": 16.0,
+        "inference_seconds": 7.0891679000342265,
+        "streaming_rtf": 0.3799125348357035,
+        "peak_queue_depth": 4,
+        "accepted_frames": 187,
+        "rejected_frames": 0,
+        "unaccounted_frames": 0,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 0,
+        "errors": [],
+        "model_load_seconds": 1.4399411999620497,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 21,
+        "cold_first_decode_seconds": 0.35226109996438026,
+        "warmup": null,
+        "time_to_first_final_ms": 3500.0,
+        "latency_ms": {
+          "p50": 509.0000000298023,
+          "p95": 8133.35000005662,
+          "observations": 22
+        },
+        "peak_vram_mib_sampled": 517,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "a8758883424cabc8c84b6ded907250333e9cbd9c11f1ac82f4404d1a405c2726",
+        "final_segments": 9,
+        "first_partial_after_detected_speech_ms": 1003.0,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 13.000000059604645,
+            "p95": 16.0,
+            "observations": 30
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 15.549999999999997,
+            "observations": 30
+          },
+          "inference": {
+            "p50": 328.5,
+            "p95": 468.55,
+            "observations": 30
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 30
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 16.0,
+            "observations": 30
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 30
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 30
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 1240.0000000000002,
+            "p95": 8243.199999999999,
+            "observations": 9
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 363.0,
+          "p95": 547.6000000357627,
+          "observations": 13
+        },
+        "final_latency_ms": {
+          "p50": 1508.0,
+          "p95": 8765.600000023842,
+          "observations": 9
+        },
+        "endpoint_finalization_ms": {
+          "p50": 949.9999999999985,
+          "p95": 949.9999999999985,
+          "observations": 1
+        },
+        "diagnostics": {
+          "vad_seconds": 0.1569999999483116,
+          "max_context_samples": 159936,
+          "first_speech_sample": 29696,
+          "last_speech_sample": 268800
+        },
+        "persistence": {
+          "verified": true,
+          "job_status": "done",
+          "journal_segments": 9
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 944.22265625,
+          "peak_private_mib": 2135.46875
+        },
+        "persisted_pcm_samples": 298560
+      },
+      "final-cohort-7": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-7",
+        "status": "complete",
+        "input_audio_seconds": 13.02,
+        "sent_audio_seconds": 13.02,
+        "processed_audio_seconds": 13.02,
+        "time_to_first_partial_ms": 2641.0,
+        "finalization_latency_ms": 15.0,
+        "inference_seconds": 5.302735300152563,
+        "streaming_rtf": 0.40727613672446716,
+        "peak_queue_depth": 7,
+        "accepted_frames": 131,
+        "rejected_frames": 0,
+        "unaccounted_frames": 0,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 0,
+        "errors": [],
+        "model_load_seconds": 1.6285479000071064,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 14,
+        "cold_first_decode_seconds": 0.42884579999372363,
+        "warmup": null,
+        "time_to_first_final_ms": 3204.0,
+        "latency_ms": {
+          "p50": 529.0,
+          "p95": 1538.8999999999999,
+          "observations": 7
+        },
+        "peak_vram_mib_sampled": 525,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "09b5e76cf3a5d123487b7267164d7622efb35730e77802891741da4ee0884fd8",
+        "final_segments": 3,
+        "first_partial_after_detected_speech_ms": 1169.0,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 4.0,
+            "p95": 13.000000059604645,
+            "observations": 17
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 106.9999999999999,
+            "observations": 17
+          },
+          "inference": {
+            "p50": 375.0,
+            "p95": 531.2,
+            "observations": 17
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 17
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 15.0,
+            "observations": 17
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 17
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 2.9999999999999893,
+            "observations": 17
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 999.9999999999991,
+            "p95": 1269.9999999999995,
+            "observations": 3
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 349.00000005960464,
+          "p95": 504.10000000894064,
+          "observations": 4
+        },
+        "final_latency_ms": {
+          "p50": 1415.0,
+          "p95": 1574.3,
+          "observations": 3
+        },
+        "endpoint_finalization_ms": {
+          "p50": 1187.0000000000002,
+          "p95": 1187.0000000000002,
+          "observations": 1
+        },
+        "diagnostics": {
+          "vad_seconds": 0.09299999999348074,
+          "max_context_samples": 159744,
+          "first_speech_sample": 23552,
+          "last_speech_sample": 181760
+        },
+        "persistence": {
+          "verified": true,
+          "job_status": "done",
+          "journal_segments": 3
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 865.625,
+          "peak_private_mib": 2085.69921875
+        },
+        "persisted_pcm_samples": 208320
+      },
+      "final-cohort-8": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-8",
+        "status": "complete",
+        "input_audio_seconds": 15.06,
+        "sent_audio_seconds": 15.06,
+        "processed_audio_seconds": 15.06,
+        "time_to_first_partial_ms": 3109.0,
+        "finalization_latency_ms": 16.0,
+        "inference_seconds": 5.624354099971242,
+        "streaming_rtf": 0.3734630876474928,
+        "peak_queue_depth": 7,
+        "accepted_frames": 151,
+        "rejected_frames": 0,
+        "unaccounted_frames": 0,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 0,
+        "errors": [],
+        "model_load_seconds": 1.4399478000123054,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 15,
+        "cold_first_decode_seconds": 0.398215799999889,
+        "warmup": null,
+        "time_to_first_final_ms": 6250.0,
+        "latency_ms": {
+          "p50": 427.00000005960464,
+          "p95": 4597.599999999999,
+          "observations": 17
+        },
+        "peak_vram_mib_sampled": 533,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "fd59d6c5183dd618ce76451a3c485e9c84ea3c84bd17d75988ec4bc0f4415e3a",
+        "final_segments": 5,
+        "first_partial_after_detected_speech_ms": 1061.0,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 9.000000059604645,
+            "p95": 15.0,
+            "observations": 20
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 23.80000000000011,
+            "observations": 20
+          },
+          "inference": {
+            "p50": 359.5,
+            "p95": 547.75,
+            "observations": 20
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 20
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 16.0,
+            "observations": 20
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.8000000000000114,
+            "observations": 20
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 0.7500000000000107,
+            "observations": 20
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 3720.0000000000005,
+            "p95": 4908.0,
+            "observations": 5
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 390.5000000298023,
+          "p95": 522.8999999999999,
+          "observations": 12
+        },
+        "final_latency_ms": {
+          "p50": 4154.0,
+          "p95": 5400.4,
+          "observations": 5
+        },
+        "endpoint_finalization_ms": {
+          "p50": 1088.0000000596037,
+          "p95": 1088.0000000596037,
+          "observations": 1
+        },
+        "diagnostics": {
+          "vad_seconds": 0.09399999998277053,
+          "max_context_samples": 159744,
+          "first_speech_sample": 32768,
+          "last_speech_sample": 206336
+        },
+        "persistence": {
+          "verified": true,
+          "job_status": "done",
+          "journal_segments": 5
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 859.703125,
+          "peak_private_mib": 2023.609375
+        },
+        "persisted_pcm_samples": 240960
+      },
+      "final-cohort-9": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-cohort-9",
+        "status": "partial",
+        "input_audio_seconds": 13.8,
+        "sent_audio_seconds": 12.8,
+        "processed_audio_seconds": null,
+        "time_to_first_partial_ms": 3140.0,
+        "finalization_latency_ms": null,
+        "inference_seconds": null,
+        "streaming_rtf": null,
+        "peak_queue_depth": null,
+        "accepted_frames": null,
+        "rejected_frames": null,
+        "unaccounted_frames": null,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 1,
+        "errors": [
+          "ConnectionClosedOK",
+          "unstable_committed_prefix"
+        ],
+        "model_load_seconds": 1.990502100030426,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 13,
+        "cold_first_decode_seconds": 0.4281499999924563,
+        "warmup": null,
+        "time_to_first_final_ms": 3484.0,
+        "latency_ms": {
+          "p50": 452.0,
+          "p95": 1316.0,
+          "observations": 5
+        },
+        "peak_vram_mib_sampled": 541,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "89bb55cdd4361fd6d7ab5532e7c5d5d65c1d554daf12ea4735bb6e4ce8973fe9",
+        "final_segments": 2,
+        "first_partial_after_detected_speech_ms": null,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 9.0,
+            "p95": 15.0,
+            "observations": 14
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 14
+          },
+          "inference": {
+            "p50": 258.0,
+            "p95": 417.5,
+            "observations": 14
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 14
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 16.0,
+            "observations": 14
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 14
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 5.599999999999994,
+            "observations": 14
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 933.9999999999995,
+            "p95": 1137.3999999999992,
+            "observations": 2
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 264.0,
+          "p95": 433.2,
+          "observations": 3
+        },
+        "final_latency_ms": {
+          "p50": 1158.5,
+          "p95": 1394.75,
+          "observations": 2
+        },
+        "endpoint_finalization_ms": {
+          "p50": 795.9999999999999,
+          "p95": 795.9999999999999,
+          "observations": 1
+        },
+        "diagnostics": null,
+        "persistence": {
+          "verified": false
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 860.234375,
+          "peak_private_mib": 2160.44921875
+        },
+        "persisted_pcm_samples": 204800,
+        "error_events": [
+          {
+            "type": "session.error",
+            "code": "unstable_committed_prefix",
+            "accepted_frames": 128,
+            "processed_audio_seconds": 12.1,
+            "peak_queue_depth": 7
+          }
+        ]
+      }
+    },
+    "long_sources": {
+      "final-5minute": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-5minute",
+        "status": "partial",
+        "input_audio_seconds": 300.0,
+        "sent_audio_seconds": 54.6,
+        "processed_audio_seconds": null,
+        "time_to_first_partial_ms": 4813.0,
+        "finalization_latency_ms": null,
+        "inference_seconds": null,
+        "streaming_rtf": null,
+        "peak_queue_depth": null,
+        "accepted_frames": null,
+        "rejected_frames": null,
+        "unaccounted_frames": null,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 1,
+        "errors": [
+          "ConnectionClosedOK",
+          "unstable_committed_prefix"
+        ],
+        "model_load_seconds": 1.5249627000303008,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 48,
+        "cold_first_decode_seconds": 0.40294850000645965,
+        "warmup": null,
+        "time_to_first_final_ms": 5657.0,
+        "latency_ms": {
+          "p50": 453.0,
+          "p95": 2812.2000000238418,
+          "observations": 49
+        },
+        "peak_vram_mib_sampled": 549,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "484a536340ba4a736cbc21e35ae4a49298b37408ae707da746d434d56d16b63e",
+        "final_segments": 20,
+        "first_partial_after_detected_speech_ms": null,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 7.0,
+            "p95": 16.0,
+            "observations": 67
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 266.0,
+            "observations": 67
+          },
+          "inference": {
+            "p50": 343.0,
+            "p95": 532.8999999999997,
+            "observations": 67
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 67
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 16.0,
+            "observations": 67
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 67
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 67
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 1290.0000000000018,
+            "p95": 2794.000000000002,
+            "observations": 20
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 388.0,
+          "p95": 517.9999999999999,
+          "observations": 29
+        },
+        "final_latency_ms": {
+          "p50": 1792.5000000298023,
+          "p95": 3179.150000056625,
+          "observations": 20
+        },
+        "endpoint_finalization_ms": {
+          "p50": 1243.5000000298041,
+          "p95": 1779.5000000596037,
+          "observations": 4
+        },
+        "diagnostics": null,
+        "persistence": {
+          "verified": false
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 896.59765625,
+          "peak_private_mib": 2204.74609375
+        },
+        "persisted_pcm_samples": 873600,
+        "error_events": [
+          {
+            "type": "session.error",
+            "code": "unstable_committed_prefix",
+            "accepted_frames": 546,
+            "processed_audio_seconds": 54.3,
+            "peak_queue_depth": 27
+          }
+        ]
+      },
+      "final-30minute": {
+        "artifact": "outputs/gpu-stream-phase3-20261031/final-30minute",
+        "status": "partial",
+        "input_audio_seconds": 1800.0,
+        "sent_audio_seconds": 54.6,
+        "processed_audio_seconds": null,
+        "time_to_first_partial_ms": 4828.0,
+        "finalization_latency_ms": null,
+        "inference_seconds": null,
+        "streaming_rtf": null,
+        "peak_queue_depth": null,
+        "accepted_frames": null,
+        "rejected_frames": null,
+        "unaccounted_frames": null,
+        "duplicate_segment_ids": 0,
+        "stability_errors": 1,
+        "errors": [
+          "ConnectionClosedOK",
+          "unstable_committed_prefix"
+        ],
+        "model_load_seconds": 1.5126263000420295,
+        "native_checks": [
+          {
+            "device": "cuda",
+            "precision": "int8_float16",
+            "device_index": [
+              0
+            ],
+            "loaded": true
+          }
+        ],
+        "inference_calls": 48,
+        "cold_first_decode_seconds": 0.3770055999630131,
+        "warmup": null,
+        "time_to_first_final_ms": 5671.0,
+        "latency_ms": {
+          "p50": 454.0,
+          "p95": 2845.599999999999,
+          "observations": 49
+        },
+        "peak_vram_mib_sampled": 557,
+        "source_fingerprint": "a5b760c06bb116cbc788a34fe9361b714ffb8b98149ee425598540a361c095c3",
+        "audio_pcm_sha256": "d4f4bb56688581871738c950aa5563dad4c2bdd70f53c52a892c311d8bb04dcb",
+        "final_segments": 20,
+        "first_partial_after_detected_speech_ms": null,
+        "latency_stages_ms": {
+          "replay_transport": {
+            "p50": 6.0,
+            "p95": 15.0,
+            "observations": 67
+          },
+          "queue_wait": {
+            "p50": 0.0,
+            "p95": 266.0,
+            "observations": 67
+          },
+          "inference": {
+            "p50": 328.0,
+            "p95": 515.7,
+            "observations": 67
+          },
+          "agreement_cpu": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 67
+          },
+          "persistence": {
+            "p50": 0.0,
+            "p95": 16.0,
+            "observations": 67
+          },
+          "websocket_enqueue": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 67
+          },
+          "websocket_delivery": {
+            "p50": 0.0,
+            "p95": 0.0,
+            "observations": 67
+          },
+          "committed_audio_age_at_decode": {
+            "p50": 1290.0000000000018,
+            "p95": 2794.000000000002,
+            "observations": 20
+          }
+        },
+        "partial_latency_ms": {
+          "p50": 381.0,
+          "p95": 505.39999999999986,
+          "observations": 29
+        },
+        "final_latency_ms": {
+          "p50": 1837.0,
+          "p95": 3149.5000000000005,
+          "observations": 20
+        },
+        "endpoint_finalization_ms": {
+          "p50": 1227.0000000000018,
+          "p95": 1858.3999999999992,
+          "observations": 4
+        },
+        "diagnostics": null,
+        "persistence": {
+          "verified": false
+        },
+        "timestamps_ordered": true,
+        "ram": {
+          "scope": "combined replay client and Studio process; sampled every 5s",
+          "peak_working_set_mib": 1091.04296875,
+          "peak_private_mib": 2344.5625
+        },
+        "persisted_pcm_samples": 873600,
+        "error_events": [
+          {
+            "type": "session.error",
+            "code": "unstable_committed_prefix",
+            "accepted_frames": 546,
+            "processed_audio_seconds": 54.3,
+            "peak_queue_depth": 28
+          }
+        ]
+      }
+    }
+  },
+  "native_lifecycle_after_fix": {
+    "loads": 1,
+    "native_calls": 7,
+    "active_after_close": null,
+    "service_thread_alive_after_close": false,
+    "sessions": [
+      {
+        "mode": "stop",
+        "status": "done",
+        "slot_released": true,
+        "reader_termination": [],
+        "sent_frames": 42,
+        "persisted_frames": 67200,
+        "duplicates": 0,
+        "execution": {
+          "duration_seconds": 4.4171323000337,
+          "inference_seconds": 3.3793167000403628,
+          "device": "cuda",
+          "precision": "int8_float16",
+          "normalization_policy": "display-v1",
+          "execution": null
+        },
+        "exports_present": true
+      },
+      {
+        "mode": "disconnect",
+        "status": "done",
+        "slot_released": true,
+        "reader_termination": [
+          "ConnectionClosedOK"
+        ],
+        "sent_frames": 22,
+        "persisted_frames": 35200,
+        "duplicates": 0,
+        "execution": {
+          "duration_seconds": 3.9205036999774165,
+          "inference_seconds": 2.984832899994217,
+          "device": "cuda",
+          "precision": "int8_float16",
+          "normalization_policy": "display-v1",
+          "execution": null
+        },
+        "exports_present": true
+      },
+      {
+        "mode": "cancel",
+        "status": "cancelled",
+        "slot_released": true,
+        "reader_termination": [],
+        "sent_frames": 14,
+        "persisted_frames": 14400,
+        "duplicates": null
+      },
+      {
+        "mode": "stop-again",
+        "status": "done",
+        "slot_released": true,
+        "reader_termination": [],
+        "sent_frames": 42,
+        "persisted_frames": 67200,
+        "duplicates": 0,
+        "execution": {
+          "duration_seconds": 4.2115223000291735,
+          "inference_seconds": 2.6978882999974303,
+          "device": "cuda",
+          "precision": "int8_float16",
+          "normalization_policy": "display-v1",
+          "execution": null
+        },
+        "exports_present": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+✔ renders safe text, mock identity, nullable fields and evidence navigation (5.424ms)
+✔ manual review sends exact revision and stale source disables edits and evidence (2.5371ms)
+✔ late response never overwrites a different selected job (1.192ms)
+✔ save conflict retains locally edited report text (1.3777ms)
+✔ generation is explicitly disabled in Studio markup and mock cannot be selected (1.8647ms)
+✔ opt-in generation shows real identity, progress and cancellation without mock transport (2.7505ms)
+✔ unsaved report edits prevent regeneration from replacing local text (1.786ms)
+✔ evidence-first findings survive editor saves and reviewed reports disable generation (1.5807ms)
+✖ sentence evidence and untimed overflow stay navigable while diagnostics remain separate (10.9905ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 162.1533
+
+✖ failing tests:
+
+test at tests\studio_meeting.test.cjs:90:1
+✖ sentence evidence and untimed overflow stay navigable while diagnostics remain separate (10.9905ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(notes.textContent.includes('warning'))
+  
+      at TestContext.<anonymous> (D:\PersianASR\tests\studio_meeting.test.cjs:101:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

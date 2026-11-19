@@ -1,0 +1,2259 @@
+{
+  "schema_version": "hybrid-streaming-phase5-1.0",
+  "date": "2026-11-01",
+  "recommendation": "EXPERIMENTAL",
+  "production_defaults_modified": false,
+  "hardware": {
+    "gpu": "RTX 3050 Laptop",
+    "vram_mib": 4096,
+    "driver": "566.26"
+  },
+  "runtime": {
+    "ctranslate2": "4.6.2",
+    "faster_whisper": "1.2.1",
+    "model": "Whisper Small",
+    "compute_type": "int8_float16",
+    "cpu_fallback_allowed": false
+  },
+  "cohorts": {
+    "legacy": {
+      "completed": 6,
+      "incomplete": 4,
+      "records": [
+        {
+          "index": 0,
+          "sample_id": "fa-test-1665-10039392309700583023",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 11,
+              "deletions": 2,
+              "insertions": 0,
+              "reference_units": 28,
+              "errors": 13,
+              "rate": 0.4642857142857143
+            },
+            "raw_cer": {
+              "substitutions": 10,
+              "deletions": 18,
+              "insertions": 3,
+              "reference_units": 138,
+              "errors": 31,
+              "rate": 0.2246376811594203
+            },
+            "normalized_cer": {
+              "substitutions": 10,
+              "deletions": 18,
+              "insertions": 3,
+              "reference_units": 138,
+              "errors": 31,
+              "rate": 0.2246376811594203
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 4812.0,
+          "time_to_first_final_ms": 5640.0,
+          "finalization_latency_ms": 16.0,
+          "endpoint_finalization_ms": {
+            "p50": 1260.999999999999,
+            "p95": 1260.999999999999,
+            "observations": 1
+          },
+          "streaming_rtf": 0.35371401060500934,
+          "peak_queue_depth": 7,
+          "accepted_frames": 170,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 396.0,
+            "p95": 2674.6,
+            "observations": 17
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 469,
+            "samples": 34,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 937.421875,
+            "peak_private_mib": 1986.91015625
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 13
+        },
+        {
+          "index": 1,
+          "sample_id": "fa-test-1966-10051486205118679596",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 6,
+              "deletions": 0,
+              "insertions": 4,
+              "reference_units": 15,
+              "errors": 10,
+              "rate": 0.6666666666666666
+            },
+            "raw_cer": {
+              "substitutions": 10,
+              "deletions": 1,
+              "insertions": 8,
+              "reference_units": 80,
+              "errors": 19,
+              "rate": 0.2375
+            },
+            "normalized_cer": {
+              "substitutions": 10,
+              "deletions": 1,
+              "insertions": 8,
+              "reference_units": 80,
+              "errors": 19,
+              "rate": 0.2375
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 2719.0,
+          "time_to_first_final_ms": 4032.0,
+          "finalization_latency_ms": 15.0,
+          "endpoint_finalization_ms": {
+            "p50": 1480.999999999999,
+            "p95": 1480.999999999999,
+            "observations": 1
+          },
+          "streaming_rtf": 0.33872839572956476,
+          "peak_queue_depth": 8,
+          "accepted_frames": 113,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 504.00000005960464,
+            "p95": 1880.0000000298023,
+            "observations": 11
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 477,
+            "samples": 25,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 940.94140625,
+            "peak_private_mib": 2094.703125
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 10
+        },
+        {
+          "index": 2,
+          "sample_id": "fa-test-1903-1010306930168345338",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 14,
+              "deletions": 0,
+              "insertions": 0,
+              "reference_units": 21,
+              "errors": 14,
+              "rate": 0.6666666666666666
+            },
+            "raw_cer": {
+              "substitutions": 10,
+              "deletions": 6,
+              "insertions": 3,
+              "reference_units": 115,
+              "errors": 19,
+              "rate": 0.16521739130434782
+            },
+            "normalized_cer": {
+              "substitutions": 10,
+              "deletions": 6,
+              "insertions": 3,
+              "reference_units": 115,
+              "errors": 19,
+              "rate": 0.16521739130434782
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 2703.0,
+          "time_to_first_final_ms": 4032.0,
+          "finalization_latency_ms": 1015.0,
+          "endpoint_finalization_ms": {
+            "p50": 3213.000000000001,
+            "p95": 3213.000000000001,
+            "observations": 1
+          },
+          "streaming_rtf": 0.5593925652109369,
+          "peak_queue_depth": 25,
+          "accepted_frames": 138,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 543.0,
+            "p95": 2766.3499999999995,
+            "observations": 12
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 485,
+            "samples": 31,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 943.8125,
+            "peak_private_mib": 2042.48828125
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 14
+        },
+        {
+          "index": 3,
+          "sample_id": "fa-test-1812-10124979281588232806",
+          "status": "partial",
+          "errors": [
+            "ConnectionClosedOK",
+            "unstable_committed_prefix"
+          ],
+          "scores": {
+            "wer": {
+              "substitutions": 7,
+              "deletions": 23,
+              "insertions": 0,
+              "reference_units": 32,
+              "errors": 30,
+              "rate": 0.9375
+            },
+            "raw_cer": {
+              "substitutions": 4,
+              "deletions": 122,
+              "insertions": 0,
+              "reference_units": 155,
+              "errors": 126,
+              "rate": 0.8129032258064516
+            },
+            "normalized_cer": {
+              "substitutions": 4,
+              "deletions": 122,
+              "insertions": 0,
+              "reference_units": 155,
+              "errors": 126,
+              "rate": 0.8129032258064516
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 4500.0,
+          "time_to_first_final_ms": 7531.0,
+          "finalization_latency_ms": null,
+          "endpoint_finalization_ms": {
+            "p50": null,
+            "p95": null,
+            "observations": 0
+          },
+          "streaming_rtf": null,
+          "peak_queue_depth": null,
+          "accepted_frames": null,
+          "rejected_frames": null,
+          "unaccounted_frames": null,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 437.0,
+            "p95": 4182.45,
+            "observations": 10
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 493,
+            "samples": 22,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 943.515625,
+            "peak_private_mib": 1987.21484375
+          },
+          "scores_scope": "retained-finals diagnostic only",
+          "failure_inclusive_word_errors": 32
+        },
+        {
+          "index": 4,
+          "sample_id": "fa-test-1943-10129388121687242275",
+          "status": "partial",
+          "errors": [
+            "ConnectionClosedOK",
+            "unstable_committed_prefix"
+          ],
+          "scores": {
+            "wer": {
+              "substitutions": 3,
+              "deletions": 13,
+              "insertions": 1,
+              "reference_units": 24,
+              "errors": 17,
+              "rate": 0.7083333333333334
+            },
+            "raw_cer": {
+              "substitutions": 4,
+              "deletions": 55,
+              "insertions": 1,
+              "reference_units": 109,
+              "errors": 60,
+              "rate": 0.5504587155963303
+            },
+            "normalized_cer": {
+              "substitutions": 4,
+              "deletions": 55,
+              "insertions": 1,
+              "reference_units": 109,
+              "errors": 60,
+              "rate": 0.5504587155963303
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 3281.0,
+          "time_to_first_final_ms": 3906.0,
+          "finalization_latency_ms": null,
+          "endpoint_finalization_ms": {
+            "p50": null,
+            "p95": null,
+            "observations": 0
+          },
+          "streaming_rtf": null,
+          "peak_queue_depth": null,
+          "accepted_frames": null,
+          "rejected_frames": null,
+          "unaccounted_frames": null,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 527.5,
+            "p95": 4228.349999999999,
+            "observations": 12
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 501,
+            "samples": 27,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 944.15234375,
+            "peak_private_mib": 1992.66015625
+          },
+          "scores_scope": "retained-finals diagnostic only",
+          "failure_inclusive_word_errors": 24
+        },
+        {
+          "index": 5,
+          "sample_id": "fa-test-1766-10130894543333251273",
+          "status": "partial",
+          "errors": [
+            "ConnectionClosedOK",
+            "unstable_committed_prefix"
+          ],
+          "scores": {
+            "wer": {
+              "substitutions": 1,
+              "deletions": 15,
+              "insertions": 0,
+              "reference_units": 16,
+              "errors": 16,
+              "rate": 1.0
+            },
+            "raw_cer": {
+              "substitutions": 1,
+              "deletions": 92,
+              "insertions": 0,
+              "reference_units": 96,
+              "errors": 93,
+              "rate": 0.96875
+            },
+            "normalized_cer": {
+              "substitutions": 1,
+              "deletions": 92,
+              "insertions": 0,
+              "reference_units": 96,
+              "errors": 93,
+              "rate": 0.96875
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 2969.0,
+          "time_to_first_final_ms": 3610.0,
+          "finalization_latency_ms": null,
+          "endpoint_finalization_ms": {
+            "p50": null,
+            "p95": null,
+            "observations": 0
+          },
+          "streaming_rtf": null,
+          "peak_queue_depth": null,
+          "accepted_frames": null,
+          "rejected_frames": null,
+          "unaccounted_frames": null,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 396.0,
+            "p95": 1113.7999999523163,
+            "observations": 5
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 509,
+            "samples": 22,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 945.83984375,
+            "peak_private_mib": 2004.2734375
+          },
+          "scores_scope": "retained-finals diagnostic only",
+          "failure_inclusive_word_errors": 16
+        },
+        {
+          "index": 6,
+          "sample_id": "fa-test-1822-10140044754665750794",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 9,
+              "deletions": 0,
+              "insertions": 5,
+              "reference_units": 24,
+              "errors": 14,
+              "rate": 0.5833333333333334
+            },
+            "raw_cer": {
+              "substitutions": 6,
+              "deletions": 4,
+              "insertions": 13,
+              "reference_units": 138,
+              "errors": 23,
+              "rate": 0.16666666666666666
+            },
+            "normalized_cer": {
+              "substitutions": 6,
+              "deletions": 4,
+              "insertions": 13,
+              "reference_units": 138,
+              "errors": 23,
+              "rate": 0.16666666666666666
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 2875.0,
+          "time_to_first_final_ms": 3484.0,
+          "finalization_latency_ms": 15.0,
+          "endpoint_finalization_ms": {
+            "p50": 933.9999999999985,
+            "p95": 933.9999999999985,
+            "observations": 1
+          },
+          "streaming_rtf": 0.38021918005843536,
+          "peak_queue_depth": 4,
+          "accepted_frames": 187,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 509.5,
+            "p95": 8149.349999999996,
+            "observations": 22
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 517,
+            "samples": 37,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 946.79296875,
+            "peak_private_mib": 2013.29296875
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 14
+        },
+        {
+          "index": 7,
+          "sample_id": "fa-test-1794-10197441927924455618",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 11,
+              "deletions": 0,
+              "insertions": 3,
+              "reference_units": 25,
+              "errors": 14,
+              "rate": 0.56
+            },
+            "raw_cer": {
+              "substitutions": 12,
+              "deletions": 4,
+              "insertions": 5,
+              "reference_units": 117,
+              "errors": 21,
+              "rate": 0.1794871794871795
+            },
+            "normalized_cer": {
+              "substitutions": 12,
+              "deletions": 4,
+              "insertions": 5,
+              "reference_units": 117,
+              "errors": 21,
+              "rate": 0.1794871794871795
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 2594.0,
+          "time_to_first_final_ms": 3203.0,
+          "finalization_latency_ms": 0.0,
+          "endpoint_finalization_ms": {
+            "p50": 1218.0000000000002,
+            "p95": 1218.0000000000002,
+            "observations": 1
+          },
+          "streaming_rtf": 0.40524784178625417,
+          "peak_queue_depth": 8,
+          "accepted_frames": 131,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 482.0,
+            "p95": 1547.5,
+            "observations": 7
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 525,
+            "samples": 28,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 948.921875,
+            "peak_private_mib": 2022.49609375
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 14
+        },
+        {
+          "index": 8,
+          "sample_id": "fa-test-1727-10199698364975966614",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 5,
+              "deletions": 0,
+              "insertions": 0,
+              "reference_units": 21,
+              "errors": 5,
+              "rate": 0.23809523809523808
+            },
+            "raw_cer": {
+              "substitutions": 8,
+              "deletions": 2,
+              "insertions": 0,
+              "reference_units": 102,
+              "errors": 10,
+              "rate": 0.09803921568627451
+            },
+            "normalized_cer": {
+              "substitutions": 8,
+              "deletions": 2,
+              "insertions": 0,
+              "reference_units": 102,
+              "errors": 10,
+              "rate": 0.09803921568627451
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 3063.0,
+          "time_to_first_final_ms": 6203.0,
+          "finalization_latency_ms": 15.0,
+          "endpoint_finalization_ms": {
+            "p50": 1291.999999999999,
+            "p95": 1291.999999999999,
+            "observations": 1
+          },
+          "streaming_rtf": 0.36535251661170404,
+          "peak_queue_depth": 5,
+          "accepted_frames": 151,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 375.0,
+            "p95": 4445.099999999998,
+            "observations": 18
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 533,
+            "samples": 31,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 953.3828125,
+            "peak_private_mib": 2098.5
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 5
+        },
+        {
+          "index": 9,
+          "sample_id": "fa-test-1897-10213981242266256621",
+          "status": "partial",
+          "errors": [
+            "ConnectionClosedOK",
+            "unstable_committed_prefix"
+          ],
+          "scores": {
+            "wer": {
+              "substitutions": 2,
+              "deletions": 15,
+              "insertions": 0,
+              "reference_units": 18,
+              "errors": 17,
+              "rate": 0.9444444444444444
+            },
+            "raw_cer": {
+              "substitutions": 0,
+              "deletions": 69,
+              "insertions": 0,
+              "reference_units": 82,
+              "errors": 69,
+              "rate": 0.8414634146341463
+            },
+            "normalized_cer": {
+              "substitutions": 0,
+              "deletions": 69,
+              "insertions": 0,
+              "reference_units": 82,
+              "errors": 69,
+              "rate": 0.8414634146341463
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 3172.0,
+          "time_to_first_final_ms": 3469.0,
+          "finalization_latency_ms": null,
+          "endpoint_finalization_ms": {
+            "p50": 781.0000000596045,
+            "p95": 781.0000000596045,
+            "observations": 1
+          },
+          "streaming_rtf": null,
+          "peak_queue_depth": null,
+          "accepted_frames": null,
+          "rejected_frames": null,
+          "unaccounted_frames": null,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 484.0,
+            "p95": 1313.0000000596046,
+            "observations": 5
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 541,
+            "samples": 27,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 947.4765625,
+            "peak_private_mib": 2037.92578125
+          },
+          "scores_scope": "retained-finals diagnostic only",
+          "failure_inclusive_word_errors": 18
+        }
+      ],
+      "successful_only": {
+        "raw_wer": {
+          "substitutions": 56,
+          "deletions": 2,
+          "insertions": 12,
+          "reference_units": 134,
+          "errors": 70,
+          "rate": 0.5223880597014925
+        },
+        "raw_cer": {
+          "substitutions": 56,
+          "deletions": 35,
+          "insertions": 32,
+          "reference_units": 690,
+          "errors": 123,
+          "rate": 0.1782608695652174
+        },
+        "normalized_wer": {
+          "substitutions": 56,
+          "deletions": 2,
+          "insertions": 12,
+          "reference_units": 134,
+          "errors": 70,
+          "rate": 0.5223880597014925
+        },
+        "normalized_cer": {
+          "substitutions": 56,
+          "deletions": 35,
+          "insertions": 32,
+          "reference_units": 690,
+          "errors": 123,
+          "rate": 0.1782608695652174
+        }
+      },
+      "failure_inclusive": {
+        "raw_wer": {
+          "substitutions": 56,
+          "deletions": 92,
+          "insertions": 12,
+          "reference_units": 224,
+          "errors": 160,
+          "rate": 0.7142857142857143
+        },
+        "raw_cer": {
+          "substitutions": 56,
+          "deletions": 477,
+          "insertions": 32,
+          "reference_units": 1132,
+          "errors": 565,
+          "rate": 0.4991166077738516
+        },
+        "normalized_wer": {
+          "substitutions": 56,
+          "deletions": 92,
+          "insertions": 12,
+          "reference_units": 224,
+          "errors": 160,
+          "rate": 0.7142857142857143
+        },
+        "normalized_cer": {
+          "substitutions": 56,
+          "deletions": 477,
+          "insertions": 32,
+          "reference_units": 1132,
+          "errors": 565,
+          "rate": 0.4991166077738516
+        }
+      }
+    },
+    "hybrid": {
+      "completed": 10,
+      "incomplete": 0,
+      "records": [
+        {
+          "index": 0,
+          "sample_id": "fa-test-1665-10039392309700583023",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 13,
+              "deletions": 2,
+              "insertions": 0,
+              "reference_units": 28,
+              "errors": 15,
+              "rate": 0.5357142857142857
+            },
+            "raw_cer": {
+              "substitutions": 11,
+              "deletions": 14,
+              "insertions": 4,
+              "reference_units": 138,
+              "errors": 29,
+              "rate": 0.21014492753623187
+            },
+            "normalized_cer": {
+              "substitutions": 11,
+              "deletions": 14,
+              "insertions": 4,
+              "reference_units": 138,
+              "errors": 29,
+              "rate": 0.21014492753623187
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 4812.0,
+          "time_to_first_final_ms": 15391.0,
+          "finalization_latency_ms": 16.0,
+          "endpoint_finalization_ms": {
+            "p50": 1215.0000000000002,
+            "p95": 1215.0000000000002,
+            "observations": 1
+          },
+          "streaming_rtf": 0.33445685513117934,
+          "peak_queue_depth": 5,
+          "accepted_frames": 170,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 514.0,
+            "p95": 814.3999999999994,
+            "observations": 13
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 469,
+            "samples": 33,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 938.21875,
+            "peak_private_mib": 2016.625
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 271680,
+            "utterances": 1,
+            "vad_non_speech_samples": 89408,
+            "energy_in_final_regions_fraction": 0.9690090890085602
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 15
+        },
+        {
+          "index": 1,
+          "sample_id": "fa-test-1966-10051486205118679596",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 6,
+              "deletions": 0,
+              "insertions": 4,
+              "reference_units": 15,
+              "errors": 10,
+              "rate": 0.6666666666666666
+            },
+            "raw_cer": {
+              "substitutions": 10,
+              "deletions": 1,
+              "insertions": 8,
+              "reference_units": 80,
+              "errors": 19,
+              "rate": 0.2375
+            },
+            "normalized_cer": {
+              "substitutions": 10,
+              "deletions": 1,
+              "insertions": 8,
+              "reference_units": 80,
+              "errors": 19,
+              "rate": 0.2375
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 2562.0,
+          "time_to_first_final_ms": 9969.0,
+          "finalization_latency_ms": 16.0,
+          "endpoint_finalization_ms": {
+            "p50": 1137.0000000000002,
+            "p95": 1137.0000000000002,
+            "observations": 1
+          },
+          "streaming_rtf": 0.2963216131890886,
+          "peak_queue_depth": 4,
+          "accepted_frames": 113,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 446.5,
+            "p95": 783.0499999999995,
+            "observations": 10
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 477,
+            "samples": 25,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 939.05859375,
+            "peak_private_mib": 1964.79296875
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 179520,
+            "utterances": 1,
+            "vad_non_speech_samples": 56640,
+            "energy_in_final_regions_fraction": 0.9976771758497213
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 10
+        },
+        {
+          "index": 2,
+          "sample_id": "fa-test-1903-1010306930168345338",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 14,
+              "deletions": 0,
+              "insertions": 0,
+              "reference_units": 21,
+              "errors": 14,
+              "rate": 0.6666666666666666
+            },
+            "raw_cer": {
+              "substitutions": 11,
+              "deletions": 6,
+              "insertions": 2,
+              "reference_units": 115,
+              "errors": 19,
+              "rate": 0.16521739130434782
+            },
+            "normalized_cer": {
+              "substitutions": 11,
+              "deletions": 6,
+              "insertions": 2,
+              "reference_units": 115,
+              "errors": 19,
+              "rate": 0.16521739130434782
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 2719.0,
+          "time_to_first_final_ms": 12750.0,
+          "finalization_latency_ms": 15.0,
+          "endpoint_finalization_ms": {
+            "p50": 1166.0000000000002,
+            "p95": 1166.0000000000002,
+            "observations": 1
+          },
+          "streaming_rtf": 0.3648909637738235,
+          "peak_queue_depth": 5,
+          "accepted_frames": 138,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 415.0,
+            "p95": 766.5999999999995,
+            "observations": 13
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 485,
+            "samples": 29,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 940.89453125,
+            "peak_private_mib": 2100.234375
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 220800,
+            "utterances": 1,
+            "vad_non_speech_samples": 53888,
+            "energy_in_final_regions_fraction": 0.9970615418961131
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 14
+        },
+        {
+          "index": 3,
+          "sample_id": "fa-test-1812-10124979281588232806",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 21,
+              "deletions": 0,
+              "insertions": 5,
+              "reference_units": 32,
+              "errors": 26,
+              "rate": 0.8125
+            },
+            "raw_cer": {
+              "substitutions": 18,
+              "deletions": 4,
+              "insertions": 17,
+              "reference_units": 155,
+              "errors": 39,
+              "rate": 0.25161290322580643
+            },
+            "normalized_cer": {
+              "substitutions": 18,
+              "deletions": 4,
+              "insertions": 17,
+              "reference_units": 155,
+              "errors": 39,
+              "rate": 0.25161290322580643
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 4437.0,
+          "time_to_first_final_ms": 9687.0,
+          "finalization_latency_ms": 15.0,
+          "endpoint_finalization_ms": {
+            "p50": 1140.0000000000002,
+            "p95": 1194.9000000000003,
+            "observations": 2
+          },
+          "streaming_rtf": 0.32310671444115724,
+          "peak_queue_depth": 5,
+          "accepted_frames": 189,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 423.5,
+            "p95": 937.2999999999998,
+            "observations": 18
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 493,
+            "samples": 38,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 943.109375,
+            "peak_private_mib": 2045.796875
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 301440,
+            "utterances": 2,
+            "vad_non_speech_samples": 78208,
+            "energy_in_final_regions_fraction": 0.9742605045911965
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 26
+        },
+        {
+          "index": 4,
+          "sample_id": "fa-test-1943-10129388121687242275",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 8,
+              "deletions": 3,
+              "insertions": 0,
+              "reference_units": 24,
+              "errors": 11,
+              "rate": 0.4583333333333333
+            },
+            "raw_cer": {
+              "substitutions": 14,
+              "deletions": 4,
+              "insertions": 2,
+              "reference_units": 109,
+              "errors": 20,
+              "rate": 0.1834862385321101
+            },
+            "normalized_cer": {
+              "substitutions": 14,
+              "deletions": 4,
+              "insertions": 2,
+              "reference_units": 109,
+              "errors": 20,
+              "rate": 0.1834862385321101
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 3406.0,
+          "time_to_first_final_ms": 12578.0,
+          "finalization_latency_ms": 16.0,
+          "endpoint_finalization_ms": {
+            "p50": 1282.0000000000002,
+            "p95": 1282.0000000000002,
+            "observations": 1
+          },
+          "streaming_rtf": 0.3367954131076179,
+          "peak_queue_depth": 5,
+          "accepted_frames": 141,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 419.5,
+            "p95": 845.3499999999997,
+            "observations": 12
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 501,
+            "samples": 29,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 941.70703125,
+            "peak_private_mib": 1987.421875
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 224640,
+            "utterances": 1,
+            "vad_non_speech_samples": 74624,
+            "energy_in_final_regions_fraction": 0.9983231927061935
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 11
+        },
+        {
+          "index": 5,
+          "sample_id": "fa-test-1766-10130894543333251273",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 7,
+              "deletions": 0,
+              "insertions": 5,
+              "reference_units": 16,
+              "errors": 12,
+              "rate": 0.75
+            },
+            "raw_cer": {
+              "substitutions": 17,
+              "deletions": 1,
+              "insertions": 4,
+              "reference_units": 96,
+              "errors": 22,
+              "rate": 0.22916666666666666
+            },
+            "normalized_cer": {
+              "substitutions": 17,
+              "deletions": 1,
+              "insertions": 4,
+              "reference_units": 96,
+              "errors": 22,
+              "rate": 0.22916666666666666
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 3031.0,
+          "time_to_first_final_ms": 9859.0,
+          "finalization_latency_ms": 15.0,
+          "endpoint_finalization_ms": {
+            "p50": 1091.0000000000002,
+            "p95": 1091.0000000000002,
+            "observations": 1
+          },
+          "streaming_rtf": 0.2808408193733349,
+          "peak_queue_depth": 4,
+          "accepted_frames": 108,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 393.00000005960464,
+            "p95": 747.0000000238417,
+            "observations": 9
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 509,
+            "samples": 24,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 941.58203125,
+            "peak_private_mib": 2059.546875
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 171840,
+            "utterances": 1,
+            "vad_non_speech_samples": 57152,
+            "energy_in_final_regions_fraction": 0.9654783341729755
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 12
+        },
+        {
+          "index": 6,
+          "sample_id": "fa-test-1822-10140044754665750794",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 11,
+              "deletions": 1,
+              "insertions": 2,
+              "reference_units": 24,
+              "errors": 14,
+              "rate": 0.5833333333333334
+            },
+            "raw_cer": {
+              "substitutions": 11,
+              "deletions": 7,
+              "insertions": 5,
+              "reference_units": 138,
+              "errors": 23,
+              "rate": 0.16666666666666666
+            },
+            "normalized_cer": {
+              "substitutions": 11,
+              "deletions": 7,
+              "insertions": 5,
+              "reference_units": 138,
+              "errors": 23,
+              "rate": 0.16666666666666666
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 2984.0,
+          "time_to_first_final_ms": 18125.0,
+          "finalization_latency_ms": 16.0,
+          "endpoint_finalization_ms": {
+            "p50": 1325.0000000000002,
+            "p95": 1325.0000000000002,
+            "observations": 1
+          },
+          "streaming_rtf": 0.43153735262637266,
+          "peak_queue_depth": 27,
+          "accepted_frames": 187,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 475.0,
+            "p95": 1643.7999999999984,
+            "observations": 15
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 517,
+            "samples": 37,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 949.12109375,
+            "peak_private_mib": 2074.43359375
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 298560,
+            "utterances": 1,
+            "vad_non_speech_samples": 54336,
+            "energy_in_final_regions_fraction": 0.9998914139080446
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 14
+        },
+        {
+          "index": 7,
+          "sample_id": "fa-test-1794-10197441927924455618",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 9,
+              "deletions": 1,
+              "insertions": 4,
+              "reference_units": 25,
+              "errors": 14,
+              "rate": 0.56
+            },
+            "raw_cer": {
+              "substitutions": 13,
+              "deletions": 4,
+              "insertions": 4,
+              "reference_units": 117,
+              "errors": 21,
+              "rate": 0.1794871794871795
+            },
+            "normalized_cer": {
+              "substitutions": 13,
+              "deletions": 4,
+              "insertions": 4,
+              "reference_units": 117,
+              "errors": 21,
+              "rate": 0.1794871794871795
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 2609.0,
+          "time_to_first_final_ms": 12547.0,
+          "finalization_latency_ms": 16.0,
+          "endpoint_finalization_ms": {
+            "p50": 1187.0000000000002,
+            "p95": 1187.0000000000002,
+            "observations": 1
+          },
+          "streaming_rtf": 0.3701859062963871,
+          "peak_queue_depth": 5,
+          "accepted_frames": 131,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 442.0,
+            "p95": 781.0000000357622,
+            "observations": 13
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 525,
+            "samples": 28,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 944.37109375,
+            "peak_private_mib": 2140.7265625
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 208320,
+            "utterances": 1,
+            "vad_non_speech_samples": 44992,
+            "energy_in_final_regions_fraction": 0.9989908499423376
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 14
+        },
+        {
+          "index": 8,
+          "sample_id": "fa-test-1727-10199698364975966614",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 6,
+              "deletions": 1,
+              "insertions": 0,
+              "reference_units": 21,
+              "errors": 7,
+              "rate": 0.3333333333333333
+            },
+            "raw_cer": {
+              "substitutions": 7,
+              "deletions": 6,
+              "insertions": 1,
+              "reference_units": 102,
+              "errors": 14,
+              "rate": 0.13725490196078433
+            },
+            "normalized_cer": {
+              "substitutions": 7,
+              "deletions": 6,
+              "insertions": 1,
+              "reference_units": 102,
+              "errors": 14,
+              "rate": 0.13725490196078433
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 3047.0,
+          "time_to_first_final_ms": 14078.0,
+          "finalization_latency_ms": 15.0,
+          "endpoint_finalization_ms": {
+            "p50": 1181.9999999999984,
+            "p95": 1181.9999999999984,
+            "observations": 1
+          },
+          "streaming_rtf": 0.31145652723242,
+          "peak_queue_depth": 4,
+          "accepted_frames": 151,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 369.5,
+            "p95": 669.6999999612568,
+            "observations": 14
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 533,
+            "samples": 31,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 945.02734375,
+            "peak_private_mib": 2022.0546875
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 240960,
+            "utterances": 1,
+            "vad_non_speech_samples": 62272,
+            "energy_in_final_regions_fraction": 0.9820818120172862
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 7
+        },
+        {
+          "index": 9,
+          "sample_id": "fa-test-1897-10213981242266256621",
+          "status": "complete",
+          "errors": [],
+          "scores": {
+            "wer": {
+              "substitutions": 11,
+              "deletions": 0,
+              "insertions": 3,
+              "reference_units": 18,
+              "errors": 14,
+              "rate": 0.7777777777777778
+            },
+            "raw_cer": {
+              "substitutions": 13,
+              "deletions": 3,
+              "insertions": 14,
+              "reference_units": 82,
+              "errors": 30,
+              "rate": 0.36585365853658536
+            },
+            "normalized_cer": {
+              "substitutions": 13,
+              "deletions": 3,
+              "insertions": 14,
+              "reference_units": 82,
+              "errors": 30,
+              "rate": 0.36585365853658536
+            }
+          },
+          "model_load_count": 1,
+          "native_checks": [
+            {
+              "device": "cuda",
+              "precision": "int8_float16",
+              "device_index": [
+                0
+              ],
+              "loaded": true
+            }
+          ],
+          "time_to_first_partial_ms": 3078.0,
+          "time_to_first_final_ms": 3484.0,
+          "finalization_latency_ms": 16.0,
+          "endpoint_finalization_ms": {
+            "p50": 944.0,
+            "p95": 1077.2000000000003,
+            "observations": 2
+          },
+          "streaming_rtf": 0.25345102899059974,
+          "peak_queue_depth": 4,
+          "accepted_frames": 138,
+          "rejected_frames": 0,
+          "unaccounted_frames": 0,
+          "duplicate_segment_ids": 0,
+          "latency_ms": {
+            "p50": 372.5,
+            "p95": 769.1999999999998,
+            "observations": 12
+          },
+          "gpu_memory": {
+            "peak_gpu_memory_mib_sampled": 541,
+            "samples": 29,
+            "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+            "sample_interval_seconds": 0.5
+          },
+          "ram": {
+            "scope": "combined replay client and Studio process; sampled every 5s",
+            "peak_working_set_mib": 943.9296875,
+            "peak_private_mib": 2029.13671875
+          },
+          "coverage": {
+            "complete": true,
+            "accounted_samples": 220800,
+            "utterances": 2,
+            "vad_non_speech_samples": 83072,
+            "energy_in_final_regions_fraction": 0.9997538970945663
+          },
+          "scores_scope": "completed-session",
+          "failure_inclusive_word_errors": 14
+        }
+      ],
+      "successful_only": {
+        "raw_wer": {
+          "substitutions": 106,
+          "deletions": 8,
+          "insertions": 23,
+          "reference_units": 224,
+          "errors": 137,
+          "rate": 0.6116071428571429
+        },
+        "raw_cer": {
+          "substitutions": 125,
+          "deletions": 50,
+          "insertions": 61,
+          "reference_units": 1132,
+          "errors": 236,
+          "rate": 0.20848056537102475
+        },
+        "normalized_wer": {
+          "substitutions": 106,
+          "deletions": 8,
+          "insertions": 23,
+          "reference_units": 224,
+          "errors": 137,
+          "rate": 0.6116071428571429
+        },
+        "normalized_cer": {
+          "substitutions": 125,
+          "deletions": 50,
+          "insertions": 61,
+          "reference_units": 1132,
+          "errors": 236,
+          "rate": 0.20848056537102475
+        }
+      },
+      "failure_inclusive": {
+        "raw_wer": {
+          "substitutions": 106,
+          "deletions": 8,
+          "insertions": 23,
+          "reference_units": 224,
+          "errors": 137,
+          "rate": 0.6116071428571429
+        },
+        "raw_cer": {
+          "substitutions": 125,
+          "deletions": 50,
+          "insertions": 61,
+          "reference_units": 1132,
+          "errors": 236,
+          "rate": 0.20848056537102475
+        },
+        "normalized_wer": {
+          "substitutions": 106,
+          "deletions": 8,
+          "insertions": 23,
+          "reference_units": 224,
+          "errors": 137,
+          "rate": 0.6116071428571429
+        },
+        "normalized_cer": {
+          "substitutions": 125,
+          "deletions": 50,
+          "insertions": 61,
+          "reference_units": 1132,
+          "errors": 236,
+          "rate": 0.20848056537102475
+        }
+      }
+    },
+    "structural_and_baseline_wer_gate": true,
+    "controls": {
+      "whole_replay": {
+        "raw_wer": {
+          "substitutions": 101,
+          "deletions": 13,
+          "insertions": 14,
+          "reference_units": 224,
+          "errors": 128,
+          "rate": 0.5714285714285714
+        },
+        "raw_cer": {
+          "substitutions": 122,
+          "deletions": 74,
+          "insertions": 53,
+          "reference_units": 1132,
+          "errors": 249,
+          "rate": 0.21996466431095407
+        },
+        "normalized_wer": {
+          "substitutions": 101,
+          "deletions": 13,
+          "insertions": 14,
+          "reference_units": 224,
+          "errors": 128,
+          "rate": 0.5714285714285714
+        },
+        "normalized_cer": {
+          "substitutions": 122,
+          "deletions": 75,
+          "insertions": 44,
+          "reference_units": 1132,
+          "errors": 241,
+          "rate": 0.21289752650176677
+        }
+      },
+      "selected_audio_concatenated": {
+        "raw_wer": {
+          "substitutions": 106,
+          "deletions": 8,
+          "insertions": 19,
+          "reference_units": 224,
+          "errors": 133,
+          "rate": 0.59375
+        },
+        "raw_cer": {
+          "substitutions": 114,
+          "deletions": 56,
+          "insertions": 66,
+          "reference_units": 1132,
+          "errors": 236,
+          "rate": 0.20848056537102475
+        },
+        "normalized_wer": {
+          "substitutions": 106,
+          "deletions": 8,
+          "insertions": 19,
+          "reference_units": 224,
+          "errors": 133,
+          "rate": 0.59375
+        },
+        "normalized_cer": {
+          "substitutions": 114,
+          "deletions": 56,
+          "insertions": 56,
+          "reference_units": 1132,
+          "errors": 226,
+          "rate": 0.19964664310954064
+        }
+      },
+      "isolated_cores": {
+        "raw_wer": {
+          "substitutions": 106,
+          "deletions": 8,
+          "insertions": 23,
+          "reference_units": 224,
+          "errors": 137,
+          "rate": 0.6116071428571429
+        },
+        "raw_cer": {
+          "substitutions": 125,
+          "deletions": 50,
+          "insertions": 61,
+          "reference_units": 1132,
+          "errors": 236,
+          "rate": 0.20848056537102475
+        },
+        "normalized_wer": {
+          "substitutions": 106,
+          "deletions": 8,
+          "insertions": 23,
+          "reference_units": 224,
+          "errors": 137,
+          "rate": 0.6116071428571429
+        },
+        "normalized_cer": {
+          "substitutions": 125,
+          "deletions": 50,
+          "insertions": 61,
+          "reference_units": 1132,
+          "errors": 236,
+          "rate": 0.20848056537102475
+        }
+      },
+      "online_matches_isolated_core": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "cohort_process_exits": [
+    {
+      "policy": "legacy",
+      "exit_code": 0
+    },
+    {
+      "policy": "hybrid",
+      "exit_code": 0
+    }
+  ],
+  "quality_control_process_exit": {
+    "exit_code": 0
+  },
+  "long_gate_decision": {
+    "ten_scenarios": "10/10 complete; exact sample and hash accounting verified",
+    "baseline_wer_gate": "137/224 errors versus baseline 160/224",
+    "accuracy_review": "9 additional errors versus whole replay PCM reproduced by VAD selection/time compression and independent-core context; all ten online texts match isolated core controls",
+    "five_minute": "complete with all coverage checks and process exit 0",
+    "allow_thirty_minute": true,
+    "scope": "repeated recordings with pauses; not arbitrary gapless monologue acceptance"
+  },
+  "five_minute": {
+    "status": "complete",
+    "errors": [],
+    "input_audio_seconds": 300.0,
+    "sent_audio_seconds": 300.0,
+    "processed_audio_seconds": 300.0,
+    "time_to_first_partial_ms": 4828.0,
+    "time_to_first_final_ms": 15422.0,
+    "finalization_latency_ms": 453.0,
+    "endpoint_finalization_ms": {
+      "p50": 1129.0000000298132,
+      "p95": 1814.4500000208668,
+      "observations": 28
+    },
+    "streaming_rtf": 0.3051841809996404,
+    "inference_seconds": 91.55525429989211,
+    "peak_queue_depth": 27,
+    "accepted_frames": 3000,
+    "rejected_frames": 0,
+    "unaccounted_frames": 0,
+    "duplicate_segment_ids": 0,
+    "timestamps_ordered": true,
+    "persistence": {
+      "verified": true,
+      "job_status": "done",
+      "journal_segments": 28,
+      "coverage_verified": true
+    },
+    "diagnostics": {
+      "vad_seconds": 1.8649572997237556,
+      "max_context_samples": 249344,
+      "first_speech_sample": 49664,
+      "last_speech_sample": 4800000
+    },
+    "latency_ms": {
+      "p50": 423.0000000298023,
+      "p95": 1046.3,
+      "observations": 234
+    },
+    "gpu_memory": {
+      "peak_gpu_memory_mib_sampled": 469,
+      "samples": 544,
+      "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+      "sample_interval_seconds": 0.5
+    },
+    "ram": {
+      "scope": "combined replay client and Studio process; sampled every 5s",
+      "peak_working_set_mib": 975.3125,
+      "peak_private_mib": 2123.265625
+    },
+    "coverage": {
+      "schema_version": "hybrid-coverage-1.0",
+      "sample_rate": 16000,
+      "received_samples": 4800000,
+      "accounted_samples": 4800000,
+      "unaccounted_samples": 0,
+      "complete": true
+    },
+    "coverage_region_count": 56,
+    "model_load_count": 1,
+    "native_checks": [
+      {
+        "device": "cuda",
+        "precision": "int8_float16",
+        "device_index": [
+          0
+        ],
+        "loaded": true
+      }
+    ],
+    "process_exit": {
+      "exit_code": 0
+    },
+    "checks": {
+      "status": "all completed-session checks passed",
+      "wall_seconds": 306.875,
+      "utterances": 28,
+      "source_unchanged": true
+    },
+    "memory_trend": {
+      "scope": "sampled whole-device VRAM and combined replay/server process RAM; not GPU allocator memory",
+      "sample_count": 31,
+      "after_first_cycle_device_min_mib": 341,
+      "after_first_cycle_device_max_mib": 405,
+      "first_steady_working_set_mib": 888.78125,
+      "last_steady_working_set_mib": 890.58203125,
+      "first_steady_private_mib": 1992.9140625,
+      "last_steady_private_mib": 1994.96484375,
+      "steady_working_set_min_mib": 888.78125,
+      "steady_working_set_max_mib": 890.58203125,
+      "steady_private_min_mib": 1769.484375,
+      "steady_private_max_mib": 2058.07421875
+    }
+  },
+  "thirty_minute": {
+    "status": "complete",
+    "errors": [],
+    "input_audio_seconds": 1800.0,
+    "sent_audio_seconds": 1800.0,
+    "processed_audio_seconds": 1800.0,
+    "time_to_first_partial_ms": 4843.0,
+    "time_to_first_final_ms": 15375.0,
+    "finalization_latency_ms": 500.0,
+    "endpoint_finalization_ms": {
+      "p50": 1153.9999999999397,
+      "p95": 3388.7000000387848,
+      "observations": 174
+    },
+    "streaming_rtf": 0.31559778172231745,
+    "inference_seconds": 568.0760071001714,
+    "peak_queue_depth": 29,
+    "accepted_frames": 18000,
+    "rejected_frames": 0,
+    "unaccounted_frames": 0,
+    "duplicate_segment_ids": 0,
+    "timestamps_ordered": true,
+    "persistence": {
+      "verified": true,
+      "job_status": "done",
+      "journal_segments": 174,
+      "coverage_verified": true
+    },
+    "diagnostics": {
+      "vad_seconds": 11.14985820860602,
+      "max_context_samples": 249344,
+      "first_speech_sample": 49664,
+      "last_speech_sample": 28800000
+    },
+    "latency_ms": {
+      "p50": 423.0,
+      "p95": 1082.8500000596046,
+      "observations": 1384
+    },
+    "gpu_memory": {
+      "peak_gpu_memory_mib_sampled": 469,
+      "samples": 3215,
+      "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+      "sample_interval_seconds": 0.5
+    },
+    "ram": {
+      "scope": "combined replay client and Studio process; sampled every 5s",
+      "peak_working_set_mib": 1172.9765625,
+      "peak_private_mib": 2317.54296875
+    },
+    "coverage": {
+      "schema_version": "hybrid-coverage-1.0",
+      "sample_rate": 16000,
+      "received_samples": 28800000,
+      "accounted_samples": 28800000,
+      "unaccounted_samples": 0,
+      "complete": true
+    },
+    "coverage_region_count": 348,
+    "model_load_count": 1,
+    "native_checks": [
+      {
+        "device": "cuda",
+        "precision": "int8_float16",
+        "device_index": [
+          0
+        ],
+        "loaded": true
+      }
+    ],
+    "process_exit": {
+      "exit_code": 0
+    },
+    "checks": {
+      "status": "all completed-session checks passed",
+      "wall_seconds": 1806.875,
+      "utterances": 174,
+      "source_unchanged": true
+    },
+    "memory_trend": {
+      "scope": "sampled whole-device VRAM and combined replay/server process RAM; not GPU allocator memory",
+      "sample_count": 180,
+      "after_first_cycle_device_min_mib": 341,
+      "after_first_cycle_device_max_mib": 469,
+      "first_steady_working_set_mib": 1159.34765625,
+      "last_steady_working_set_mib": 1077.1796875,
+      "first_steady_private_mib": 2239.49609375,
+      "last_steady_private_mib": 1967.87109375,
+      "steady_working_set_min_mib": 1073.1484375,
+      "steady_working_set_max_mib": 1175.75390625,
+      "steady_private_min_mib": 1950.94140625,
+      "steady_private_max_mib": 2316.5390625
+    }
+  },
+  "regression": {
+    "python_passed": 406,
+    "python_deselected": 11,
+    "javascript_passed": 70,
+    "native_cuda_vad_passed": 2,
+    "ruff": "PASS",
+    "pip_check": "PASS"
+  },
+  "remaining_limits": [
+    "Safe forced split requires an observed >=128ms VAD-negative gap; otherwise explicit hybrid_boundary_unresolved with retained PCM",
+    "Thirty-minute source is repeated recordings with pauses, not independent gapless monologue",
+    "WER61.16% is not production-quality Persian accuracy; existing Large-v3 default unchanged",
+    "Actual microphone/browser render and real forced-window accuracy remain unverified"
+  ],
+  "memory_scope": "VRAM is sampled device-wide, not exact process/allocator peak; RAM includes replay client, decoded source and server",
+  "timing_scope": "Real-time-paced audio to Python socket receipt; RTF sums preview/final inference time and excludes initialization/pacing",
+  "artifacts": "outputs/gpu-stream-phase5-20261101",
+  "post_check_exits": [
+    {
+      "check": "hybrid_native_lifecycle",
+      "exit_code": 0
+    },
+    {
+      "check": "hybrid_cpu_compatibility",
+      "exit_code": 0
+    },
+    {
+      "check": "native_cuda_and_vad_tests",
+      "exit_code": 0
+    }
+  ],
+  "native_lifecycle": {
+    "loads": 1,
+    "native_calls": 7,
+    "active_after_close": null,
+    "service_thread_alive_after_close": false,
+    "sessions": [
+      {
+        "mode": "stop",
+        "status": "done",
+        "slot_released": true,
+        "reader_termination": [],
+        "sent_frames": 42,
+        "persisted_frames": 67200,
+        "duplicates": 0,
+        "execution": {
+          "duration_seconds": 4.354774300009012,
+          "inference_seconds": 3.3162264999118634,
+          "device": "cuda",
+          "precision": "int8_float16",
+          "normalization_policy": "display-v1",
+          "execution": null
+        },
+        "exports_present": true
+      },
+      {
+        "mode": "disconnect",
+        "status": "done",
+        "slot_released": true,
+        "reader_termination": [
+          "ConnectionClosedOK"
+        ],
+        "sent_frames": 22,
+        "persisted_frames": 35200,
+        "duplicates": 0,
+        "execution": {
+          "duration_seconds": 3.6727137999841943,
+          "inference_seconds": 2.7421969000133686,
+          "device": "cuda",
+          "precision": "int8_float16",
+          "normalization_policy": "display-v1",
+          "execution": null
+        },
+        "exports_present": true
+      },
+      {
+        "mode": "cancel",
+        "status": "cancelled",
+        "slot_released": true,
+        "reader_termination": [],
+        "sent_frames": 14,
+        "persisted_frames": 14400,
+        "duplicates": null
+      },
+      {
+        "mode": "stop-again",
+        "status": "done",
+        "slot_released": true,
+        "reader_termination": [],
+        "sent_frames": 42,
+        "persisted_frames": 67200,
+        "duplicates": 0,
+        "execution": {
+          "duration_seconds": 4.210412100015674,
+          "inference_seconds": 2.7003601999604143,
+          "device": "cuda",
+          "precision": "int8_float16",
+          "normalization_policy": "display-v1",
+          "execution": null
+        },
+        "exports_present": true
+      }
+    ]
+  },
+  "cpu_compatibility": {
+    "status": "complete",
+    "errors": [],
+    "streaming_rtf": 0.6845580748761315,
+    "time_to_first_partial_ms": 3812.0,
+    "finalization_latency_ms": 469.0,
+    "peak_queue_depth": 21,
+    "coverage": {
+      "schema_version": "hybrid-coverage-1.0",
+      "sample_rate": 16000,
+      "received_samples": 179520,
+      "accounted_samples": 179520,
+      "unaccounted_samples": 0,
+      "complete": true,
+      "regions": [
+        {
+          "start_sample": 0,
+          "end_sample": 20992,
+          "kind": "vad_non_speech",
+          "utterance_id": null
+        },
+        {
+          "start_sample": 20992,
+          "end_sample": 143872,
+          "kind": "finalized_utterance",
+          "utterance_id": "b9f057e3-1619-4aff-ba4d-6a0c368c1c6d"
+        },
+        {
+          "start_sample": 143872,
+          "end_sample": 179520,
+          "kind": "vad_non_speech",
+          "utterance_id": null
+        }
+      ]
+    },
+    "persistence": {
+      "verified": true,
+      "job_status": "done",
+      "journal_segments": 1,
+      "coverage_verified": true
+    },
+    "scores": {
+      "wer": {
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 4,
+        "reference_units": 15,
+        "errors": 10,
+        "rate": 0.6666666666666666
+      },
+      "raw_cer": {
+        "substitutions": 10,
+        "deletions": 1,
+        "insertions": 8,
+        "reference_units": 80,
+        "errors": 19,
+        "rate": 0.2375
+      },
+      "normalized_cer": {
+        "substitutions": 10,
+        "deletions": 1,
+        "insertions": 8,
+        "reference_units": 80,
+        "errors": 19,
+        "rate": 0.2375
+      }
+    },
+    "native_checks": [
+      {
+        "device": "cpu",
+        "precision": "int8_float32",
+        "device_index": [
+          0
+        ],
+        "loaded": true
+      }
+    ]
+  },
+  "post_measurement_change": "Failure-only coverage-snapshot reporting guard and injected-error regression; ASR/VAD/finalization/data paths unchanged."
+}

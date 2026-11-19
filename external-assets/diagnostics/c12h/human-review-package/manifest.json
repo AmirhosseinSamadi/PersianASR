@@ -1,0 +1,101 @@
+{
+  "cases": [
+    {
+      "case": "short",
+      "baseline_sha256": "fd6a3ce992cf1cddaf1a9a7fae451640fd1fdf125957afc67a7a8ec2900036a8",
+      "candidate_sha256": "75efa797366f3c4e5a39f80c3952273b8ec39144443a6f928242dec098e5759f"
+    },
+    {
+      "case": "no_decisions",
+      "baseline_sha256": "93675c8fef0a9bdd15c0c7995757dc8eb65b3bfee8b180fb18bc55aeaeb7e83d",
+      "candidate_sha256": "03e3da14b93a3c06c8ec99bda63d374ae4a3d88ea69008fc0972ed2b67ca85fb"
+    },
+    {
+      "case": "ambiguous",
+      "baseline_sha256": "ff52a757070562b3dbb265e7edbf54c18d3418f91cbfa58cde66ad2cb97bdc81",
+      "candidate_sha256": "2274ca70bf928232cc02408f9c0487ca9bad865294fd23ba87f48668d4254ce0"
+    },
+    {
+      "case": "revised",
+      "baseline_sha256": "f2ef6a36fa0cfb80360127cc4da312bc1fcbb0a051634fca65b67c026268d58a",
+      "candidate_sha256": "798f8b2d5f414834a0cf36894313630f2c85268f4537efdabcc3925e6ea4e317"
+    },
+    {
+      "case": "asr_errors",
+      "baseline_sha256": "0fb5e83e4562e66c4596a0450fd54f6a26dbf0abc26fdc68234fb4d33a6cbe95",
+      "candidate_sha256": "5f65d8e3b59970ea86515e591d93d19de4083fa17918e2c8e1de86ef46f93f66"
+    },
+    {
+      "case": "unaligned",
+      "baseline_sha256": "bec0cb5b44a9d70de833a7020fc82e947c8c86e0f2aea7eb2c2a51384ab029a8",
+      "candidate_sha256": "b87065adb232c64f629ab16e3741a63c06906993618760cb8b54c1daf2927f08"
+    },
+    {
+      "case": "long",
+      "baseline_sha256": "5480b99927adc06ae4a7fb67c206ad9ce27e343132a8407d588db42a7b5a724b",
+      "candidate_sha256": "cfe383c6cd2dc3cf94669aac8dd776715b739129cfd8aed41d62a112825cdd2c"
+    },
+    {
+      "case": "multi_topic",
+      "baseline_sha256": "834de1745bd453b0f68a6f786c9c9f1c3e11955b24c4cd0e5276779874001f6a",
+      "candidate_sha256": "6a803130b6a3953769f445df0f6460bc1534ec9f1d75b16121f1bff495419476"
+    },
+    {
+      "case": "real_asr",
+      "baseline_sha256": "9c3e6c15a409e52c62550db9848a0e17f73c7779670ab6201fa2ac2e23d8e394",
+      "candidate_sha256": "4267047cd8541fbf339939c3408a3d8cc9c5ae12b4f7a1715b3f68e8df1ad9d0"
+    },
+    {
+      "case": "owner_notes",
+      "baseline_sha256": "db7d9887bf9aa875e6087ddb15af13598fe3078b894b51f115f01faab6fd4785",
+      "candidate_sha256": "ea71decbabf68b27563eb66d75c6d34e0562be4b542e20d5c2b394280253340f"
+    },
+    {
+      "case": "open_assignment",
+      "baseline_sha256": "1b7b86d5530ef47129cccb374f783c0c22806c64a2e05a5f42e5a7da4701750d",
+      "candidate_sha256": "5f4d0050d5859230917fbcf9b6bc42d6fc8dbc4e79a63b341b39b176abf5545d"
+    },
+    {
+      "case": "amount_alternatives",
+      "baseline_sha256": "d3591929943d4298c428e4fb955cbf8a216128db170499e812bb73a95f3b02c5",
+      "candidate_sha256": "78b37c27e9c8ebfa50cea3481aeff685f4d4e4546fb5eac187b493e364c5b43b"
+    },
+    {
+      "case": "temporary_plan",
+      "baseline_sha256": "3be5d051ba2b6e2f7eecfee80fa679dbfab88ace8e4a55be19bc744f3c4065b7",
+      "candidate_sha256": "b23a30d3d1d9375040769ff4649d0852c6f01876a6dfc98255e0ffa01860e153"
+    },
+    {
+      "case": "history_shift",
+      "baseline_sha256": "01b9b7818cf38be36a5fdd43546efa580a09631a009ce5876179d678dded6b9a",
+      "candidate_sha256": "e40adce72af67dd9ec6dbaa31b3b65b0f8960c5f500ee86f60a8b5ce35a375da"
+    },
+    {
+      "case": "question_not_pass",
+      "baseline_sha256": "7f776ff5d23378d547ae62aae14b1e0f6b17b4612352bc40d674d64e0595a687",
+      "candidate_sha256": "a9ce0ca1b4cbadc40210fc392c1ab0356286c884649b7ff000c00678953f9aea"
+    },
+    {
+      "case": "mixed_topics",
+      "baseline_sha256": "f5799d542d8630e5548cd760d5c6e7419419e38deb98026cff35fcb3cafc33b8",
+      "candidate_sha256": "9e4c5b2f064c6a010355a56b213436543b95a8dc93b692d3fc1265753b48b6fb"
+    },
+    {
+      "case": "source_instruction",
+      "baseline_sha256": "dba45dac38f38b7c7bc9c78eb046f0b8147f93c12c23af273d99ad86f297f047",
+      "candidate_sha256": "bae858ec0e4a3501beac44c287a39d7691ed79aeb5395b97eaa12d3afbfcb358"
+    },
+    {
+      "case": "duration_conflict",
+      "baseline_sha256": "00bce6c72194580b9d3a77f0ef3dfe03896b5c35f8f6b383a3075c04b56e82ea",
+      "candidate_sha256": "8f1c0b3a9a0f0d607242e91d1a7fefbb0fc0b73dd3a4d32fa2999026c20a0979"
+    },
+    {
+      "case": "reported_performance",
+      "baseline_sha256": "bfc88671eb405c829a74fcb541f8306e919c3e5dd346df78b28304af8342a6e9",
+      "candidate_sha256": "2e5ec36611220dd57c23b54872bb3e1720cc72024382da28edbe3a98e8ab6529"
+    }
+  ],
+  "independent_human_review": "pending",
+  "agent_edits_used_as_reference": false
+}

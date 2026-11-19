@@ -1,0 +1,111 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "در جلسه، اینکه گزارش فروش آماده شود، اعلام شد. اما مسئولیت این کار توسط کسی تعیین نشد.",
+    "main_topics": [
+      {
+        "text": "تایید نیاز به آماده شدن گزارش فروش",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "لازم است گزارش فروش آماده شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [],
+    "action_items": [],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است.",
+      "مسئولیت این کار توسط کسی تعیین نشده است."
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "25f7ac9417835ef497529a81e9bf33e6269ab518d7e5b675a524fffb4a719488",
+    "batch_schema_sha256": [
+      "3261971e190ba3d0ff317d2e1c21c42027aa97e8a5df11f31cf14b41197260be"
+    ],
+    "load_seconds": 27.405999999959022,
+    "analysis_seconds": 4.5,
+    "batch_input_tokens": [
+      869
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2935320576,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks.",
+    "peak_private_bytes": 3722678272,
+    "minimum_system_available_bytes": 930525184,
+    "ram_sample_count": 135,
+    "gpu_sample_count": 131,
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 869,
+        "prompt_ms": 627.365,
+        "prompt_per_token_ms": 0.7219390103567319,
+        "prompt_per_second": 1385.158560008926,
+        "predicted_n": 189,
+        "predicted_ms": 3789.459,
+        "predicted_per_token_ms": 20.156696808510638,
+        "predicted_per_second": 49.611303354911605
+      },
+      "tokens_evaluated": 869,
+      "truncated": false
+    }
+  },
+  "case": "ambiguous",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1024,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128
+  },
+  "elapsed_seconds": 33.17200000002049,
+  "source": {
+    "job_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+    "transcript_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "لازم است گزارش فروش آماده شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "نمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

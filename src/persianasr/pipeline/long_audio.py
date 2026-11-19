@@ -125,50 +125,91 @@ def transcribe_long(
     config: AppConfig,
     *,
     progress: Callable[[int, int], None] | None = None,
+    check_cancelled: Callable[[], None] | None = None,
+    transcript_sink=None,
+    journal=None,
 ) -> LongAudioResult:
     started = perf_counter()
     if config.inference.diarization or config.inference.timestamps == "word":
         raise CapabilityError(
             "Long audio currently supports segment/none timestamps, no diarization"
         )
+    if check_cancelled:
+        check_cancelled()
     source = decode(path, config.audio)
     source_hash = pcm_sha256(source)
     ranges = split_audio(source, config.long_audio.chunk_seconds, config.long_audio.max_chunks)
     pipeline = TranscriptionPipeline(registry, config)
     chunks = []
+    transcripts = []
     mapped = []
+    current_inference = 0.0
+    reused = 0
     warnings = [
         "Fixed nonoverlapping chunks can split words and lose cross-chunk context; no VAD, "
         "overlap reconciliation or text deduplication was applied."
     ]
     alignment_complete = True
     for index, (start, end) in enumerate(ranges):
+        if check_cancelled:
+            check_cancelled()
         chunk = slice_audio(source, start, end)
-        try:
-            local = pipeline.transcribe_decoded(chunk, backend_id)
-        except Exception as exc:
-            # Never publish a success result with a missing/failed middle chunk.
-            raise BackendError(
-                f"Long-audio chunk {index + 1}/{len(ranges)} failed; "
-                "no merged success result or exports produced"
-            ) from exc
+        saved = journal.get(index, source) if journal is not None else None
+        if saved is not None:
+            journal.begin(index, "reusing")
+            local = saved.payload.chunk.local_result
+            if transcript_sink is not None:
+                transcripts.append(saved.payload.transcript)
+            local_transcript = saved.payload.transcript
+            reused += 1
+        else:
+            if journal is not None:
+                journal.begin(index, "inference")
+            captured = []
+            try:
+                local = pipeline.transcribe_decoded(
+                    chunk,
+                    backend_id,
+                    transcript_sink=captured.append
+                    if transcript_sink is not None or journal is not None
+                    else None,
+                )
+            except Exception as exc:
+                raise BackendError(
+                    f"Long-audio chunk {index + 1}/{len(ranges)} failed; "
+                    "no merged success result or exports produced"
+                ) from exc
+            local_transcript = captured[0] if captured else None
+            if transcript_sink is not None:
+                transcripts.append(local_transcript)
+            current_inference += local.processing.inference_seconds
+        if journal is None and check_cancelled:
+            check_cancelled()
         if chunks:
             first = chunks[0].local_result
-            if (local.model, local.capabilities, local.processing.precision) != (
+            if (local.model, local.capabilities) != (
                 first.model,
                 first.capabilities,
+            ):
+                raise BackendError("Backend identity/capabilities changed between chunks")
+            if (local.processing.device, local.processing.precision) != (
+                first.processing.device,
                 first.processing.precision,
             ):
-                raise BackendError("Backend identity/capabilities/precision changed between chunks")
-        chunks.append(
-            ChunkRecord(
-                index=index,
-                start_frame=start,
-                end_frame=end,
-                pcm_sha256=pcm_sha256(chunk),
-                local_result=local,
-            )
+                warnings.append(
+                    f"Chunk {index + 1}: execution device/precision changed; "
+                    "per-chunk metadata is authoritative, merged settings describe the final chunk"
+                )
+        record = ChunkRecord(
+            index=index,
+            start_frame=start,
+            end_frame=end,
+            pcm_sha256=pcm_sha256(chunk),
+            local_result=local,
         )
+        if journal is not None and saved is None:
+            journal.commit(record, local_transcript)
+        chunks.append(record)
         warnings.extend(f"Chunk {index + 1}: {warning}" for warning in local.warnings)
         if "".join(local.raw_text.split()) != "".join(
             "".join(segment.raw_text for segment in local.segments).split()
@@ -184,13 +225,21 @@ def transcribe_long(
                 )
             )
         if progress:
-            progress(index + 1, len(ranges))
+            progress(len(journal.entries) if journal is not None else index + 1, len(ranges))
+        if journal is not None and check_cancelled:
+            # A valid result from an active native call is committed before honoring cancellation.
+            check_cancelled()
     if not alignment_complete:
         mapped = []  # Partial SRT would silently omit recognized text from unaligned chunks.
         warnings.append(
             "Timestamps disabled; all text retained without alignment"
             if config.inference.timestamps == "none"
             else "At least one text chunk lacks alignment; merged SRT withheld, all text retained"
+        )
+    if reused:
+        warnings.append(
+            f"Reused {reused} validated checkpoints; merged processing times describe "
+            "this attempt only, per-chunk provenance retains original execution times"
         )
     first = chunks[0].local_result
     raw = "\n".join(c.local_result.raw_text for c in chunks if c.local_result.raw_text)
@@ -206,13 +255,19 @@ def transcribe_long(
         warnings=tuple(warnings),
         processing=ProcessingInfo(
             duration_seconds=perf_counter() - started,
-            inference_seconds=sum(c.local_result.processing.inference_seconds for c in chunks),
-            device=config.inference.device,
-            precision=first.processing.precision,
+            inference_seconds=current_inference
+            if journal is not None
+            else sum(c.local_result.processing.inference_seconds for c in chunks),
+            device=chunks[-1].local_result.processing.device,
+            precision=chunks[-1].local_result.processing.precision,
             # Execution settings differ per chunk (e.g. resampling and lengths); retain them there.
             execution=None,
         ),
     )
+    if transcript_sink is not None:
+        from persianasr.transcript import merge_transcripts
+
+        transcript_sink(merge_transcripts(result, chunks, transcripts))
     return LongAudioResult(
         source_pcm_sha256=source_hash,
         configured_chunk_seconds=config.long_audio.chunk_seconds,

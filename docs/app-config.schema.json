@@ -161,6 +161,46 @@
       "minimum": 1,
       "title": "Max Concurrent Jobs",
       "type": "integer"
+    },
+    "file_profiles_enabled": {
+      "default": false,
+      "title": "File Profiles Enabled",
+      "type": "boolean"
+    },
+    "default_file_profile": {
+      "default": "legacy-large-cpu",
+      "enum": [
+        "legacy-large-cpu",
+        "small-gpu-strict",
+        "turbo-gpu-strict",
+        "small-cpu"
+      ],
+      "title": "Default File Profile",
+      "type": "string"
+    },
+    "file_model_root": {
+      "format": "path",
+      "title": "File Model Root",
+      "type": "string",
+      "default": "models"
+    },
+    "meeting_generation_enabled": {
+      "type": "boolean",
+      "default": false,
+      "title": "Meeting Generation Enabled"
+    },
+    "meeting_provider_config": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "path"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Meeting Provider Config"
     }
   },
   "title": "AppConfig",

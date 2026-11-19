@@ -1,0 +1,117 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "جلسهٔ بعد آنلاین برگزار شود.",
+    "main_topics": [
+      {
+        "text": "تصویب شد جلسهٔ بعد آنلاین برگزار شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصویب شد جلسهٔ بعد آنلاین برگزار شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [],
+    "action_items": [],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است."
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+    "batch_schema_sha256": [
+      "a4661b77a8e6a3d4a5145688317c7ee4e33c81157dd116e6263f9c7c065c0798"
+    ],
+    "postprocess_revision": "c12b-literal-1",
+    "load_seconds": 5.718000000109896,
+    "analysis_seconds": 3.577999999979511,
+    "batch_input_tokens": [
+      1075
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2935582720,
+    "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+    "peak_private_bytes": 3723354112,
+    "minimum_system_available_bytes": 2397573120,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2935582720,
+        "peak_private_bytes": 3723354112,
+        "minimum_system_available_bytes": 2397573120,
+        "ram_sample_count": 28,
+        "gpu_sample_count": 27,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1075,
+        "prompt_ms": 708.464,
+        "prompt_per_token_ms": 0.6590362790697675,
+        "prompt_per_second": 1517.367149212945,
+        "predicted_n": 140,
+        "predicted_ms": 2810.874,
+        "predicted_per_token_ms": 20.222115107913666,
+        "predicted_per_second": 49.45081138464407
+      },
+      "tokens_evaluated": 1075,
+      "truncated": false
+    }
+  },
+  "case": "unaligned",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1536,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128,
+    "max_regions_per_batch": 8,
+    "batches_per_process": 1
+  },
+  "elapsed_seconds": 9.718000000109896,
+  "source": {
+    "job_id": "1aec5945-c0d3-5bae-9ee8-80fc8c382552",
+    "transcript_id": "1aec5945-c0d3-5bae-9ee8-80fc8c382552",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "تصویب شد جلسهٔ بعد آنلاین برگزار شود.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

@@ -1,0 +1,284 @@
+{
+  "$defs": {
+    "AudioInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "duration_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Seconds",
+          "type": "number"
+        },
+        "sample_rate": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "channels": {
+          "exclusiveMinimum": 0,
+          "title": "Channels",
+          "type": "integer"
+        },
+        "sample_width_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Width Bytes",
+          "type": "integer"
+        },
+        "frames": {
+          "exclusiveMinimum": 0,
+          "title": "Frames",
+          "type": "integer"
+        },
+        "size_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Size Bytes",
+          "type": "integer"
+        },
+        "encoding": {
+          "const": "PCM_WAV",
+          "default": "PCM_WAV",
+          "title": "Encoding",
+          "type": "string"
+        }
+      },
+      "required": [
+        "duration_seconds",
+        "sample_rate",
+        "channels",
+        "sample_width_bytes",
+        "frames",
+        "size_bytes"
+      ],
+      "title": "AudioInfo",
+      "type": "object"
+    },
+    "FrameRange": {
+      "additionalProperties": false,
+      "properties": {
+        "index": {
+          "minimum": 0,
+          "title": "Index",
+          "type": "integer"
+        },
+        "start_frame": {
+          "minimum": 0,
+          "title": "Start Frame",
+          "type": "integer"
+        },
+        "end_frame": {
+          "exclusiveMinimum": 0,
+          "title": "End Frame",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "index",
+        "start_frame",
+        "end_frame"
+      ],
+      "title": "FrameRange",
+      "type": "object"
+    },
+    "Identity": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "studio-checkpoint-identity-1.0",
+          "default": "studio-checkpoint-identity-1.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "source_pcm_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Source Pcm Sha256",
+          "type": "string"
+        },
+        "audio": {
+          "$ref": "#/$defs/AudioInfo"
+        },
+        "model": {
+          "$ref": "#/$defs/ModelInfo"
+        },
+        "model_assets_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Model Assets Sha256"
+        },
+        "configuration": {
+          "additionalProperties": true,
+          "title": "Configuration",
+          "type": "object"
+        },
+        "execution_profile": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Execution Profile"
+        },
+        "required_device": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Required Device"
+        },
+        "required_compute_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Required Compute Type"
+        },
+        "algorithms": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Algorithms",
+          "type": "object"
+        },
+        "runtime": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Runtime",
+          "type": "object"
+        },
+        "plan": {
+          "items": {
+            "$ref": "#/$defs/FrameRange"
+          },
+          "maxItems": 10000,
+          "minItems": 1,
+          "title": "Plan",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_pcm_sha256",
+        "audio",
+        "model",
+        "model_assets_sha256",
+        "configuration",
+        "execution_profile",
+        "required_device",
+        "required_compute_type",
+        "algorithms",
+        "runtime",
+        "plan"
+      ],
+      "title": "Identity",
+      "type": "object"
+    },
+    "ModelInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "revision": {
+          "minLength": 1,
+          "title": "Revision",
+          "type": "string"
+        },
+        "runtime": {
+          "minLength": 1,
+          "title": "Runtime",
+          "type": "string"
+        },
+        "runtime_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Runtime Version"
+        },
+        "simulated": {
+          "default": false,
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "runtime"
+      ],
+      "title": "ModelInfo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "studio-checkpoint-manifest-1.0",
+      "default": "studio-checkpoint-manifest-1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "job_id": {
+      "format": "uuid",
+      "title": "Job Id",
+      "type": "string"
+    },
+    "parent_job_id": {
+      "anyOf": [
+        {
+          "format": "uuid",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Parent Job Id"
+    },
+    "identity": {
+      "$ref": "#/$defs/Identity"
+    },
+    "identity_sha256": {
+      "title": "Identity Sha256",
+      "type": "string"
+    }
+  },
+  "required": [
+    "job_id",
+    "identity",
+    "identity_sha256"
+  ],
+  "title": "Manifest",
+  "type": "object"
+}

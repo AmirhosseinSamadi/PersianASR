@@ -1,0 +1,258 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "44968abf85e3cb184d2d7a8dfd06648d3d86b8334dc7be84465e839b4433abbc",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 6.546999999991385,
+    "preparation_seconds": 0.0,
+    "native_seconds": 8.248999999996158,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "source_slot_map": {
+          "s0": "r1",
+          "s1": "r2"
+        },
+        "input_tokens": 348,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.875,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 348,
+            "prompt_ms": 276.177,
+            "prompt_per_token_ms": 0.7936120689655173,
+            "prompt_per_second": 1260.0614823102574,
+            "predicted_n": 30,
+            "predicted_ms": 571.655,
+            "predicted_per_token_ms": 19.712241379310345,
+            "predicted_per_second": 50.72989827780742
+          },
+          "tokens_evaluated": 348,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "proposal",
+            "s1": "discussion"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 774004736,
+        "peak_private_bytes": 4048801792,
+        "minimum_system_available_bytes": 3573063680,
+        "ram_sample_count": 56,
+        "gpu_sample_count": 56,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 774004736,
+    "peak_private_bytes": 4048801792,
+    "minimum_system_available_bytes": 3573063680,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 631,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "توصیه مبلغ بودجه",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "عدم تأیید مبلغ بودجه",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "مبلغ بودجه شاید 15 یا 30 میلیون باشد، اما این اطلاعات با صدا واضح نیست.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "تایید مبلغ بودجه انجام نشد.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.561999999990803,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 631,
+              "prompt_ms": 408.216,
+              "prompt_per_token_ms": 0.6469350237717908,
+              "prompt_per_second": 1545.750289062653,
+              "predicted_n": 164,
+              "predicted_ms": 3132.335,
+              "predicted_per_token_ms": 19.216779141104293,
+              "predicted_per_second": 52.03785674265364
+            },
+            "tokens_evaluated": 631,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 699,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تایید مبلغ بودجه",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تخمین مبلغ بودجه",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "مبلغ بودجه به 30 میلیون تا 70 میلیون تخمین زده شده است، اما این تخمین با دقت محدود است.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "تایید مبلغ بودجه توسط اعضای جلسه انجام نشده است.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.812000000005355,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 699,
+              "prompt_ms": 450.735,
+              "prompt_per_token_ms": 0.6448283261802575,
+              "prompt_per_second": 1550.8003594129589,
+              "predicted_n": 175,
+              "predicted_ms": 3338.971,
+              "predicted_per_token_ms": 19.189488505747125,
+              "predicted_per_second": 52.111863205760095
+            },
+            "tokens_evaluated": 699,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "new numerical value: 30000000,70000000; explicit uncertainty/condition lost; unsupported person/assignment; ambiguous numerical alternatives omitted"
+      ],
+      "rejected_attempts": [
+        "new numerical value: 30000000; ambiguous numerical alternatives omitted",
+        "new numerical value: 30000000,70000000; explicit uncertainty/condition lost; unsupported person/assignment; ambiguous numerical alternatives omitted"
+      ],
+      "seconds": 7.4210000000020955,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ],
+        "g1": [
+          "r2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        3635568640,
+        3674750976
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 1.135128,
+    "token_generation_seconds": 7.042961,
+    "generated_tokens": 369,
+    "total_seconds": 15.656000000002678,
+    "synthesis_seconds": 7.4210000000020955
+  },
+  "findings": [
+    {
+      "text": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست.",
+      "evidence": [
+        {
+          "region_id": "r1",
+          "quote": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-82f3e9c695dc6b8d1b11",
+      "kind": "proposal",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+      "model_kind": "proposal",
+      "superseded_by": []
+    },
+    {
+      "text": "رقم بودجه را تأیید نکردیم.",
+      "evidence": [
+        {
+          "region_id": "r2",
+          "quote": "رقم بودجه را تأیید نکردیم."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db77fd01af957221a498",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    }
+  ]
+}

@@ -1,12 +1,18 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-set "STUDIO_EXE=.venv312\Scripts\python.exe"
-if not exist "%STUDIO_EXE%" set "STUDIO_EXE=.venv\Scripts\python.exe"
+set "STUDIO_EXE=%PERSIANASR_PYTHON%"
+if defined STUDIO_EXE goto selected
+set "STUDIO_EXE=.venv-verify\Scripts\python.exe"
 if not exist "%STUDIO_EXE%" (
-  echo Install the project into a supported Python virtual environment first. See README.md.
+  echo Reference interpreter missing. Set PERSIANASR_PYTHON explicitly; no fallback attempted.
+  exit /b 1
+)
+:selected
+if not exist "%STUDIO_EXE%" (
+  echo Selected interpreter does not exist; no fallback attempted.
   exit /b 1
 )
 echo Starting local PersianASR Studio. Keep this terminal open; press Ctrl+C to stop.
-"%STUDIO_EXE%" -m persianasr studio --config "configs\whisper-long-cpu.json" --output "outputs\studio-data" --port 8765
-endlocal
+"%STUDIO_EXE%" -B -m persianasr.studio_launcher %*
+exit /b %errorlevel%

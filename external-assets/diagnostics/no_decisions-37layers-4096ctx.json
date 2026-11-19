@@ -1,0 +1,135 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "در جلسه، احتمال تغییر سرور اشاره شد، اما تصمیمی نهاده شد. همچنین، اعلام شد که هنوز تصمیمی نگرفته شده است و فقط گزینه‌ها بررسی شده است.",
+    "main_topics": [
+      {
+        "text": "تغییر سرور",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "شاید بهتر باشد سرور را عوض کنیم."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "درک ناپسند تصمیم گرفتن",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [],
+    "action_items": [],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است.",
+      "عدم تأیید تصمیم صریح برای تغییر سرور",
+      "عدم تأیید مسئولیت و مهلت برای اجرای کار"
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+    "batch_schema_sha256": [
+      "c8f94bdd3c69cb29bf2d0eb859f998ee720568b8c0b30bdea0c5cb833f594ea5"
+    ],
+    "postprocess_revision": "c12b-literal-1",
+    "load_seconds": 5.780999999959022,
+    "analysis_seconds": 7.25,
+    "batch_input_tokens": [
+      1118
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2936786944,
+    "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+    "peak_private_bytes": 3723776000,
+    "minimum_system_available_bytes": 2332413952,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2936786944,
+        "peak_private_bytes": 3723776000,
+        "minimum_system_available_bytes": 2332413952,
+        "ram_sample_count": 45,
+        "gpu_sample_count": 45,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1118,
+        "prompt_ms": 735.544,
+        "prompt_per_token_ms": 0.6579105545617173,
+        "prompt_per_second": 1519.9634556192423,
+        "predicted_n": 328,
+        "predicted_ms": 6413.352,
+        "predicted_per_token_ms": 19.61269724770642,
+        "predicted_per_second": 50.98737758351639
+      },
+      "tokens_evaluated": 1118,
+      "truncated": false
+    }
+  },
+  "case": "no_decisions",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1536,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128,
+    "max_regions_per_batch": 8,
+    "batches_per_process": 1
+  },
+  "elapsed_seconds": 14.077999999979511,
+  "source": {
+    "job_id": "c34c08dd-8fb7-502c-abb5-e7152bc26508",
+    "transcript_id": "c34c08dd-8fb7-502c-abb5-e7152bc26508",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "شاید بهتر باشد سرور را عوض کنیم.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

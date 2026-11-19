@@ -21,13 +21,17 @@ class TranscriptionPipeline:
         self.registry = registry
         self.config = config or AppConfig()
 
-    def transcribe(self, audio_path: Path, backend_id: str) -> TranscriptionResult:
+    def transcribe(
+        self, audio_path: Path, backend_id: str, *, transcript_sink=None
+    ) -> TranscriptionResult:
         started = perf_counter()
         job_id = uuid4()
         logger.info("audio_validation_started", extra={"job_id": str(job_id)})
         audio = decode(audio_path, self.config.audio)
         logger.info("audio_decoded", extra={"job_id": str(job_id)})
-        return self.transcribe_decoded(audio, backend_id, started=started, job_id=job_id)
+        return self.transcribe_decoded(
+            audio, backend_id, started=started, job_id=job_id, transcript_sink=transcript_sink
+        )
 
     def transcribe_decoded(
         self,
@@ -36,6 +40,7 @@ class TranscriptionPipeline:
         *,
         started: float | None = None,
         job_id: UUID | None = None,
+        transcript_sink=None,
     ) -> TranscriptionResult:
         """Run already validated PCM; used by the bounded long-audio orchestrator."""
         started = perf_counter() if started is None else started
@@ -85,7 +90,7 @@ class TranscriptionPipeline:
                 processing=ProcessingInfo(
                     duration_seconds=perf_counter() - started,
                     inference_seconds=inference_seconds,
-                    device=self.config.inference.device,
+                    device=output.device or self.config.inference.device,
                     precision=output.precision,
                     execution=output.execution,
                 ),
@@ -96,11 +101,29 @@ class TranscriptionPipeline:
                 "processing": ProcessingInfo(
                     duration_seconds=perf_counter() - started,
                     inference_seconds=inference_seconds,
-                    device=self.config.inference.device,
+                    device=output.device or self.config.inference.device,
                     precision=output.precision,
                     execution=output.execution,
                 ),
             }
         )
+        if transcript_sink is not None:
+            from persianasr.transcript import build_transcript
+
+            transcript = build_transcript(result, output.alignment_candidates)
+            if not transcript.alignment_complete:
+                # Legacy readers cannot represent partial alignment. Keep their
+                # conservative projection while publishing the separate sidecar.
+                result = result.model_copy(
+                    update={
+                        "segments": (),
+                        "warnings": result.warnings
+                        + (
+                            "Incomplete segment alignment; valid regions retained "
+                            "in versioned transcript",
+                        ),
+                    }
+                )
+            transcript_sink(transcript)
         logger.info("transcription_completed", extra={"job_id": str(job_id)})
         return result

@@ -1,4 +1,4 @@
-"""Audited baseline assets. Only prepare() can download, after an explicit approval flag."""
+"""Local integrity checks and separately pinned repository reference digests."""
 
 import hashlib
 import importlib.util
@@ -24,6 +24,18 @@ ASSET_FILES = (
 MANIFEST = "persianasr-model.json"
 
 
+def trusted_reference() -> dict:
+    """Project-reviewed HTTPS/Hub reference, not a publisher signature or bundle manifest."""
+    reference = json.loads(
+        Path(__file__).with_name("whisper-trusted-assets.json").read_text(encoding="utf-8")
+    )
+    if (reference["model_id"], reference["revision"]) != (MODEL_ID, REVISION):
+        raise ValueError("Trusted reference identity does not match the selected baseline")
+    if set(reference["files"]) != set(ASSET_FILES):
+        raise ValueError("Trusted reference does not cover all selected assets")
+    return reference
+
+
 def missing_dependencies() -> tuple[str, ...]:
     return tuple(
         name
@@ -40,9 +52,16 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def verify_assets(directory: Path, *, hashes: bool = False) -> dict:
-    """Validate our prepared bundle; no Hub calls and no imports of inference libraries."""
+def verify_assets(directory: Path, *, hashes: bool = False, trusted: bool = False) -> dict:
+    """Check local integrity; optionally require independent reference hashes, always offline.
+
+    The default retains the integrity-only API for diagnostics. Runtime loading requires trusted
+    hashes and rejects extra loader inputs. Neither check verifies a publisher signature.
+    """
     try:
+        if trusted and not hashes:
+            raise ValueError("Trusted reference verification requires hashes=True")
+        reference = trusted_reference() if trusted else None
         manifest = json.loads((directory / MANIFEST).read_text(encoding="utf-8"))
         if (manifest["model_id"], manifest["revision"]) != (MODEL_ID, REVISION):
             raise ValueError("Model identifier or revision differs from the selected baseline")
@@ -53,10 +72,24 @@ def verify_assets(directory: Path, *, hashes: bool = False) -> dict:
                 raise ValueError(f"Missing or size-mismatched asset: {name}")
             if hashes and sha256(path) != entry["sha256"]:
                 raise ValueError(f"Checksum mismatch: {name}")
+            if reference and entry != reference["files"][name]:
+                raise ValueError(f"Trusted reference mismatch: {name}")
+        if trusted:
+            unexpected = {p.name for p in directory.iterdir()} - {*ASSET_FILES, MANIFEST, ".cache"}
+            if unexpected:
+                raise ValueError("Unverified extra loader inputs: " + ", ".join(sorted(unexpected)))
         config = json.loads((directory / "config.json").read_text(encoding="utf-8"))
         if config.get("model_type") != "whisper" or config.get("num_mel_bins") != 128:
             raise ValueError("Incompatible Whisper large-v3 configuration")
-        return manifest
+        return {
+            **manifest,
+            "verification": {
+                "integrity": "sha256" if hashes else "size-only",
+                "provenance": "manifest-claimed",
+                "trusted_reference": "matched" if trusted else "not-checked",
+                "publisher_signature_verified": False,
+            },
+        }
     except (OSError, ValueError, KeyError, TypeError) as exc:
         raise BackendError(
             "Local Whisper assets are absent or invalid. Run models prepare with explicit "
@@ -72,7 +105,10 @@ def asset_status(directory: Path) -> tuple[bool, str]:
         verify_assets(directory)
     except BackendError:
         return False, "Adapter available; approved local weights not prepared"
-    return True, "Local baseline prepared; checksums revalidated on load; CPU float32 only"
+    return True, (
+        "Local manifest present; SHA256 and pinned reference rechecked on load; "
+        "no publisher signature verification; CPU float32 only"
+    )
 
 
 def download_plan(directory: Path) -> dict[str, object]:
@@ -100,7 +136,7 @@ def prepare(directory: Path, *, approved: bool = False) -> dict:
         raise BackendError("Install the optional Whisper runtime first: " + ", ".join(missing))
     # Never replace a different prepared model in-place.
     if (directory / MANIFEST).exists():
-        return verify_assets(directory, hashes=True)
+        return verify_assets(directory, hashes=True, trusted=True)
     from huggingface_hub import snapshot_download
 
     directory.mkdir(parents=True, exist_ok=True)
@@ -130,4 +166,4 @@ def prepare(directory: Path, *, approved: bool = False) -> dict:
         },
     }
     (directory / MANIFEST).write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-    return verify_assets(directory, hashes=True)
+    return verify_assets(directory, hashes=True, trusted=True)

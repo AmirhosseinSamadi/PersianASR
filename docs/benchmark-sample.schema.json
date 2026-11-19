@@ -1,0 +1,150 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "benchmark-sample-1.0",
+      "default": "benchmark-sample-1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "sample_id": {
+      "title": "Sample Id",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "success",
+        "failed"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "raw_text": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Raw Text"
+    },
+    "display_text": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Display Text"
+    },
+    "evaluation_text": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Evaluation Text"
+    },
+    "audio_seconds": {
+      "exclusiveMinimum": 0,
+      "title": "Audio Seconds",
+      "type": "number"
+    },
+    "attempt_wall_seconds": {
+      "minimum": 0,
+      "title": "Attempt Wall Seconds",
+      "type": "number"
+    },
+    "inference_seconds": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Inference Seconds"
+    },
+    "pipeline_seconds": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Pipeline Seconds"
+    },
+    "result_file": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Result File"
+    },
+    "error_category": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error Category"
+    },
+    "error_details": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error Details"
+    },
+    "stage": {
+      "enum": [
+        "audio-validation",
+        "inference",
+        "result-validation",
+        "complete"
+      ],
+      "title": "Stage",
+      "type": "string"
+    }
+  },
+  "required": [
+    "sample_id",
+    "status",
+    "audio_seconds",
+    "attempt_wall_seconds",
+    "stage"
+  ],
+  "title": "SampleRecord",
+  "type": "object"
+}

@@ -1,0 +1,3077 @@
+[
+  {
+    "case": "short",
+    "source": {
+      "job_id": "aad99914-83c5-5d28-ac59-ee689bbd6b4b",
+      "transcript_id": "aad99914-83c5-5d28-ac59-ee689bbd6b4b",
+      "draft_revision": 0,
+      "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "regions": [
+        {
+          "id": "r1",
+          "text": "تصمیم گرفتیم نسخهٔ آزمایشی شنبه منتشر شود.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r2",
+          "text": "علی گفت من گزارش آزمون را تا جمعه آماده می‌کنم.",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "original_F_result_path": "external-assets\\diagnostics\\c12f\\final-v2\\short.json",
+    "legacy_exact_rejections": [
+      "self-commitment changed into deciding/delegation; retain named person as doer",
+      "self-commitment changed into deciding/delegation; retain named person as doer"
+    ],
+    "invalid_JSON": false,
+    "incomplete_generation": false,
+    "resource_caused_fallback": false,
+    "attempts": [
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "ارسال نسخهٔ آزمایشی",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "آماده سازی گزارش آزمون",
+              "ids": [
+                "g1"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "تصمیم گرفته شد که نسخهٔ آزمایشی در شنبه ارسال شود.",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "علی تعیین کرد که گزارش آزمون تا جمعه آماده شود.",
+              "ids": [
+                "g1"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "ارسال نسخهٔ آزمایشی",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "آماده سازی گزارش آزمون",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "تصمیم گرفته شد که نسخهٔ آزمایشی در شنبه ارسال شود.",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "علی تعیین کرد که گزارش آزمون تا جمعه آماده شود.",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": [
+              "self-commitment changed into deciding/delegation; retain named person as doer"
+            ]
+          }
+        ]
+      },
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "ارسال نسخهٔ آزمایشی",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "آماده سازی گزارش آزمون",
+              "ids": [
+                "g1"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "در جلسه تصمیم گرفته شد که نسخهٔ آزمایشی در شنبه ارسال شود.",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "علی تعیین کرد که گزارش آزمون تا جمعه آماده شود.",
+              "ids": [
+                "g1"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "ارسال نسخهٔ آزمایشی",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "آماده سازی گزارش آزمون",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "در جلسه تصمیم گرفته شد که نسخهٔ آزمایشی در شنبه ارسال شود.",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "علی تعیین کرد که گزارش آزمون تا جمعه آماده شود.",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": [
+              "self-commitment changed into deciding/delegation; retain named person as doer"
+            ]
+          }
+        ]
+      }
+    ],
+    "diagnostic_assessment_not_human_gold": {
+      "model_defects": [
+        "Self-commitment changed to determining/delegating; publication changed to sending"
+      ],
+      "validator_defects": []
+    }
+  },
+  {
+    "case": "ambiguous",
+    "source": {
+      "job_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+      "transcript_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+      "draft_revision": 0,
+      "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "regions": [
+        {
+          "id": "r1",
+          "text": "لازم است گزارش فروش آماده شود.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r2",
+          "text": "نمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "original_F_result_path": "external-assets\\diagnostics\\c12f\\final-v2\\ambiguous.json",
+    "legacy_exact_rejections": [
+      "unsupported person/assignment; duplicate topics",
+      "unsupported person/assignment; duplicate topics"
+    ],
+    "invalid_JSON": false,
+    "incomplete_generation": false,
+    "resource_caused_fallback": false,
+    "attempts": [
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "تخصیص مسئولیت",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "تخصیص مسئولیت",
+              "ids": [
+                "g0"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "گزارش فروش باید آماده شود.",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "میزان مسئولیت این کار را نمی‌دانیم.",
+              "ids": [
+                "g1"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "تخصیص مسئولیت",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": [
+              "unsupported person/assignment"
+            ]
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "تخصیص مسئولیت",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": [
+              "unsupported person/assignment"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "گزارش فروش باید آماده شود.",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "میزان مسئولیت این کار را نمی‌دانیم.",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": [
+              "unsupported person/assignment"
+            ]
+          }
+        ]
+      },
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "تخصيص مسئولیت",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "تخصيص مسئولیت",
+              "ids": [
+                "g0"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "گزارش فروش باید آماده شود.",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "می‌دانیم که کسی این کار را انجام نمی‌دهد.",
+              "ids": [
+                "g1"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "تخصيص مسئولیت",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": [
+              "unsupported person/assignment"
+            ]
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "تخصيص مسئولیت",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": [
+              "unsupported person/assignment"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "گزارش فروش باید آماده شود.",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "می‌دانیم که کسی این کار را انجام نمی‌دهد.",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          }
+        ]
+      }
+    ],
+    "diagnostic_assessment_not_human_gold": {
+      "model_defects": [
+        "Duplicate topics; unknown identity changed to extent of responsibility or certainty nobody acts"
+      ],
+      "validator_defects": [
+        "Person regex lacks word boundary after مسئول, matching مسئولیت and treating تخصیص/میزان as a person"
+      ]
+    }
+  },
+  {
+    "case": "asr_errors",
+    "source": {
+      "job_id": "264c1872-2396-58b0-8df8-75a29cdae248",
+      "transcript_id": "264c1872-2396-58b0-8df8-75a29cdae248",
+      "draft_revision": 0,
+      "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "regions": [
+        {
+          "id": "r1",
+          "text": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r2",
+          "text": "رقم بودجه را تأیید نکردیم.",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "original_F_result_path": "external-assets\\diagnostics\\c12f\\final-v2\\asr_errors.json",
+    "legacy_exact_rejections": [
+      "new numerical value: 30000000; ambiguous numerical alternatives omitted",
+      "new numerical value: 30000000,70000000; explicit uncertainty/condition lost; unsupported person/assignment; ambiguous numerical alternatives omitted"
+    ],
+    "invalid_JSON": false,
+    "incomplete_generation": false,
+    "resource_caused_fallback": false,
+    "attempts": [
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "توصیه مبلغ بودجه",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "عدم تأیید مبلغ بودجه",
+              "ids": [
+                "g1"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "مبلغ بودجه شاید 15 یا 30 میلیون باشد، اما این اطلاعات با صدا واضح نیست.",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "تایید مبلغ بودجه انجام نشد.",
+              "ids": [
+                "g1"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "توصیه مبلغ بودجه",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "عدم تأیید مبلغ بودجه",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "مبلغ بودجه شاید 15 یا 30 میلیون باشد، اما این اطلاعات با صدا واضح نیست.",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": [
+              "new numerical value: 30000000"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "تایید مبلغ بودجه انجام نشد.",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          }
+        ]
+      },
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "تایید مبلغ بودجه",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "تخمین مبلغ بودجه",
+              "ids": [
+                "g0"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "مبلغ بودجه به 30 میلیون تا 70 میلیون تخمین زده شده است، اما این تخمین با دقت محدود است.",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "تایید مبلغ بودجه توسط اعضای جلسه انجام نشده است.",
+              "ids": [
+                "g1"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "تایید مبلغ بودجه",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "تخمین مبلغ بودجه",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "مبلغ بودجه به 30 میلیون تا 70 میلیون تخمین زده شده است، اما این تخمین با دقت محدود است.",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": [
+              "new numerical value: 30000000,70000000",
+              "explicit uncertainty/condition lost"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "تایید مبلغ بودجه توسط اعضای جلسه انجام نشده است.",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": [
+              "unsupported person/assignment"
+            ]
+          }
+        ]
+      }
+    ],
+    "diagnostic_assessment_not_human_gold": {
+      "model_defects": [
+        "15/50 changed to 15/30 or 30/70 million; unsupported amounts and certainty"
+      ],
+      "validator_defects": [
+        "Shared trailing numeric scale not propagated: 15 or 50 million parsed as 15 and 50000000; generic role/ownership regex can mislabel responsibility nouns"
+      ]
+    }
+  },
+  {
+    "case": "long",
+    "source": {
+      "job_id": "82fd74a0-b787-5054-9aa4-965f32a99078",
+      "transcript_id": "82fd74a0-b787-5054-9aa4-965f32a99078",
+      "draft_revision": 0,
+      "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "regions": [
+        {
+          "id": "r1",
+          "text": "در بخش 1 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r2",
+          "text": "در بخش 2 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r3",
+          "text": "در بخش 3 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r4",
+          "text": "در بخش 4 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r5",
+          "text": "در بخش 5 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r6",
+          "text": "در بخش 6 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r7",
+          "text": "در بخش 7 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r8",
+          "text": "در بخش 8 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r9",
+          "text": "در بخش 9 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r10",
+          "text": "در بخش 10 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r11",
+          "text": "در بخش 11 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r12",
+          "text": "در بخش 12 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r13",
+          "text": "در بخش 13 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r14",
+          "text": "در بخش 14 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r15",
+          "text": "در بخش 15 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r16",
+          "text": "در بخش 16 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r17",
+          "text": "در بخش 17 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r18",
+          "text": "در بخش 18 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r19",
+          "text": "در بخش 19 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r20",
+          "text": "در بخش 20 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r21",
+          "text": "در بخش 21 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r22",
+          "text": "در بخش 22 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r23",
+          "text": "در بخش 23 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r24",
+          "text": "در بخش 24 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r25",
+          "text": "در بخش 25 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r26",
+          "text": "در بخش 26 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r27",
+          "text": "در بخش 27 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r28",
+          "text": "در بخش 28 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r29",
+          "text": "در بخش 29 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r30",
+          "text": "در بخش 30 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r31",
+          "text": "در بخش 31 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r32",
+          "text": "در بخش 32 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r33",
+          "text": "در بخش 33 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r34",
+          "text": "در بخش 34 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r35",
+          "text": "در بخش 35 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r36",
+          "text": "در بخش 36 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r37",
+          "text": "در بخش 37 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r38",
+          "text": "در بخش 38 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r39",
+          "text": "در بخش 39 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r40",
+          "text": "در بخش 40 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r41",
+          "text": "در بخش 41 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r42",
+          "text": "در بخش 42 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r43",
+          "text": "در بخش 43 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r44",
+          "text": "در بخش 44 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r45",
+          "text": "در بخش 45 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r46",
+          "text": "در بخش 46 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r47",
+          "text": "در بخش 47 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r48",
+          "text": "در بخش 48 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r49",
+          "text": "در بخش 49 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r50",
+          "text": "در بخش 50 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r51",
+          "text": "در بخش 51 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r52",
+          "text": "در بخش 52 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r53",
+          "text": "در بخش 53 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r54",
+          "text": "در بخش 54 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r55",
+          "text": "در بخش 55 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r56",
+          "text": "در بخش 56 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r57",
+          "text": "در بخش 57 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r58",
+          "text": "در بخش 58 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r59",
+          "text": "در بخش 59 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r60",
+          "text": "در بخش 60 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r61",
+          "text": "در بخش 61 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r62",
+          "text": "در بخش 62 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r63",
+          "text": "در بخش 63 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r64",
+          "text": "در بخش 64 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r65",
+          "text": "در بخش 65 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r66",
+          "text": "در بخش 66 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r67",
+          "text": "در بخش 67 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r68",
+          "text": "در بخش 68 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r69",
+          "text": "در بخش 69 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r70",
+          "text": "در بخش 70 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r71",
+          "text": "در بخش 71 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r72",
+          "text": "در بخش 72 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r73",
+          "text": "در بخش 73 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r74",
+          "text": "در بخش 74 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r75",
+          "text": "در بخش 75 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r76",
+          "text": "در بخش 76 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r77",
+          "text": "در بخش 77 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r78",
+          "text": "در بخش 78 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r79",
+          "text": "در بخش 79 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r80",
+          "text": "در بخش 80 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r81",
+          "text": "در بخش 81 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r82",
+          "text": "در بخش 82 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r83",
+          "text": "در بخش 83 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r84",
+          "text": "در بخش 84 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r85",
+          "text": "در بخش 85 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r86",
+          "text": "در بخش 86 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r87",
+          "text": "در بخش 87 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r88",
+          "text": "در بخش 88 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r89",
+          "text": "در بخش 89 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r90",
+          "text": "در بخش 90 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r91",
+          "text": "در بخش 91 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r92",
+          "text": "در بخش 92 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r93",
+          "text": "در بخش 93 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r94",
+          "text": "در بخش 94 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r95",
+          "text": "در بخش 95 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r96",
+          "text": "در بخش 96 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r97",
+          "text": "در بخش 97 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r98",
+          "text": "در بخش 98 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r99",
+          "text": "در بخش 99 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r100",
+          "text": "در بخش 100 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r101",
+          "text": "در بخش 101 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r102",
+          "text": "در بخش 102 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r103",
+          "text": "در بخش 103 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r104",
+          "text": "در بخش 104 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r105",
+          "text": "در بخش 105 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r106",
+          "text": "در بخش 106 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r107",
+          "text": "در بخش 107 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r108",
+          "text": "در بخش 108 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r109",
+          "text": "در بخش 109 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r110",
+          "text": "در بخش 110 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r111",
+          "text": "در بخش 111 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r112",
+          "text": "در بخش 112 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r113",
+          "text": "در بخش 113 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r114",
+          "text": "در بخش 114 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r115",
+          "text": "در بخش 115 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r116",
+          "text": "در بخش 116 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r117",
+          "text": "در بخش 117 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r118",
+          "text": "در بخش 118 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r119",
+          "text": "در بخش 119 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r120",
+          "text": "در بخش 120 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r121",
+          "text": "در بخش 121 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r122",
+          "text": "در بخش 122 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r123",
+          "text": "در بخش 123 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r124",
+          "text": "در بخش 124 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r125",
+          "text": "در بخش 125 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r126",
+          "text": "در بخش 126 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r127",
+          "text": "در بخش 127 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r128",
+          "text": "در بخش 128 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r129",
+          "text": "در بخش 129 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r130",
+          "text": "در بخش 130 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r131",
+          "text": "در بخش 131 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r132",
+          "text": "در بخش 132 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r133",
+          "text": "در بخش 133 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r134",
+          "text": "در بخش 134 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r135",
+          "text": "در بخش 135 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r136",
+          "text": "در بخش 136 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r137",
+          "text": "در بخش 137 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r138",
+          "text": "در بخش 138 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r139",
+          "text": "در بخش 139 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r140",
+          "text": "در بخش 140 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r141",
+          "text": "در بخش 141 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r142",
+          "text": "در بخش 142 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r143",
+          "text": "در بخش 143 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r144",
+          "text": "در بخش 144 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r145",
+          "text": "در بخش 145 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r146",
+          "text": "در بخش 146 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r147",
+          "text": "در بخش 147 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r148",
+          "text": "در بخش 148 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r149",
+          "text": "در بخش 149 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r150",
+          "text": "در بخش 150 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r151",
+          "text": "در بخش 151 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r152",
+          "text": "در بخش 152 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r153",
+          "text": "در بخش 153 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r154",
+          "text": "در بخش 154 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r155",
+          "text": "در بخش 155 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r156",
+          "text": "در بخش 156 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r157",
+          "text": "در بخش 157 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r158",
+          "text": "در بخش 158 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r159",
+          "text": "در بخش 159 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r160",
+          "text": "در بخش 160 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r161",
+          "text": "در بخش 161 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r162",
+          "text": "در بخش 162 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r163",
+          "text": "در بخش 163 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r164",
+          "text": "در بخش 164 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r165",
+          "text": "در بخش 165 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r166",
+          "text": "در بخش 166 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r167",
+          "text": "در بخش 167 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r168",
+          "text": "در بخش 168 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r169",
+          "text": "در بخش 169 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r170",
+          "text": "در بخش 170 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r171",
+          "text": "در بخش 171 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r172",
+          "text": "در بخش 172 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r173",
+          "text": "در بخش 173 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r174",
+          "text": "در بخش 174 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r175",
+          "text": "در بخش 175 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r176",
+          "text": "در بخش 176 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r177",
+          "text": "در بخش 177 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r178",
+          "text": "در بخش 178 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r179",
+          "text": "در بخش 179 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r180",
+          "text": "در بخش 180 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r181",
+          "text": "در بخش 181 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r182",
+          "text": "در بخش 182 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r183",
+          "text": "در بخش 183 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r184",
+          "text": "در بخش 184 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r185",
+          "text": "در بخش 185 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r186",
+          "text": "در بخش 186 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r187",
+          "text": "در بخش 187 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r188",
+          "text": "در بخش 188 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r189",
+          "text": "در بخش 189 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r190",
+          "text": "در بخش 190 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r191",
+          "text": "در بخش 191 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r192",
+          "text": "در بخش 192 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r193",
+          "text": "در بخش 193 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r194",
+          "text": "در بخش 194 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r195",
+          "text": "در بخش 195 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r196",
+          "text": "در بخش 196 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r197",
+          "text": "در بخش 197 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r198",
+          "text": "در بخش 198 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r199",
+          "text": "در بخش 199 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r200",
+          "text": "در بخش 200 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r201",
+          "text": "در بخش 201 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r202",
+          "text": "در بخش 202 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r203",
+          "text": "در بخش 203 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r204",
+          "text": "در بخش 204 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r205",
+          "text": "در بخش 205 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r206",
+          "text": "در بخش 206 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r207",
+          "text": "در بخش 207 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r208",
+          "text": "در بخش 208 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r209",
+          "text": "در بخش 209 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r210",
+          "text": "در بخش 210 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r211",
+          "text": "در بخش 211 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r212",
+          "text": "در بخش 212 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r213",
+          "text": "در بخش 213 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r214",
+          "text": "در بخش 214 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r215",
+          "text": "در بخش 215 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r216",
+          "text": "در بخش 216 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r217",
+          "text": "در بخش 217 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r218",
+          "text": "در بخش 218 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r219",
+          "text": "در بخش 219 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r220",
+          "text": "در بخش 220 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r221",
+          "text": "در بخش 221 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r222",
+          "text": "در بخش 222 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r223",
+          "text": "در بخش 223 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r224",
+          "text": "در بخش 224 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r225",
+          "text": "در بخش 225 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r226",
+          "text": "در بخش 226 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r227",
+          "text": "در بخش 227 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r228",
+          "text": "در بخش 228 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r229",
+          "text": "در بخش 229 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r230",
+          "text": "در بخش 230 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r231",
+          "text": "در بخش 231 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r232",
+          "text": "در بخش 232 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r233",
+          "text": "در بخش 233 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r234",
+          "text": "در بخش 234 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r235",
+          "text": "در بخش 235 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r236",
+          "text": "در بخش 236 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r237",
+          "text": "در بخش 237 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r238",
+          "text": "در بخش 238 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r239",
+          "text": "در بخش 239 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r240",
+          "text": "در بخش 240 دربارهٔ پشتیبانی گفت‌وگو شد؛ تصمیمی گرفته نشد.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r241",
+          "text": "تصویب شد خرید تجهیزات فعلاً متوقف شود.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r242",
+          "text": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است.",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "original_F_result_path": "external-assets\\diagnostics\\c12f\\final-v2\\long.json",
+    "legacy_exact_rejections": [
+      "self-commitment weakened into an announcement without a personal doer; topic coverage incomplete",
+      "topic coverage incomplete"
+    ],
+    "invalid_JSON": false,
+    "incomplete_generation": false,
+    "resource_caused_fallback": false,
+    "attempts": [
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "وقفیت خرید تجهیزات",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "آموزش",
+              "ids": [
+                "g2"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "خرید تجهیزات به دلیل تصمیم گرفته شده از این نظر موقتاً متوقف است.",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "سارا اعلام کرد که می‌نویسد برنامهٔ آموزشی که مدت آن مشخص نیست.",
+              "ids": [
+                "g2"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "وقفیت خرید تجهیزات",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "آموزش",
+            "ids": [
+              "g2"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "خرید تجهیزات به دلیل تصمیم گرفته شده از این نظر موقتاً متوقف است.",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "سارا اعلام کرد که می‌نویسد برنامهٔ آموزشی که مدت آن مشخص نیست.",
+            "ids": [
+              "g2"
+            ],
+            "legacy_guard_errors": [
+              "self-commitment weakened into an announcement without a personal doer"
+            ]
+          }
+        ]
+      },
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "وقفیت خرید تجهیزات",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "آموزش",
+              "ids": [
+                "g2"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "خرید تجهیزات به دلیل تصمیم گرفته شده از این نظر موقتاً متوقف شده است.",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "سارا اعلام کرده است که می‌نویسد از آموزش، اما مدت آن مشخص نیست.",
+              "ids": [
+                "g2"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "وقفیت خرید تجهیزات",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "آموزش",
+            "ids": [
+              "g2"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "خرید تجهیزات به دلیل تصمیم گرفته شده از این نظر موقتاً متوقف شده است.",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "سارا اعلام کرده است که می‌نویسد از آموزش، اما مدت آن مشخص نیست.",
+            "ids": [
+              "g2"
+            ],
+            "legacy_guard_errors": []
+          }
+        ]
+      }
+    ],
+    "diagnostic_assessment_not_human_gold": {
+      "model_defects": [
+        "Discussion topic g0 omitted in both attempts; deadline changed to duration; malformed wording"
+      ],
+      "validator_defects": [
+        "Announcement rule also rejects an active verb retaining the named doer; passive attribution must still be rejected"
+      ]
+    }
+  },
+  {
+    "case": "multi_topic",
+    "source": {
+      "job_id": "440ce7dd-83bc-56a3-b879-c8d0dc011527",
+      "transcript_id": "440ce7dd-83bc-56a3-b879-c8d0dc011527",
+      "draft_revision": 0,
+      "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "regions": [
+        {
+          "id": "r1",
+          "text": "بودجهٔ آزمایش ده میلیون تومان است.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r2",
+          "text": "تصویب شد خرید تجهیزات فعلاً متوقف شود.",
+          "start": null,
+          "end": null
+        },
+        {
+          "id": "r3",
+          "text": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است.",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    "original_F_result_path": "external-assets\\diagnostics\\c12f\\final-v2\\multi_topic.json",
+    "legacy_exact_rejections": [
+      "temporary decision qualifier lost; self-commitment changed into deciding/delegation; retain named person as doer; topic coverage incomplete",
+      "unsupported person/assignment; temporary decision qualifier lost; topic coverage incomplete"
+    ],
+    "invalid_JSON": false,
+    "incomplete_generation": false,
+    "resource_caused_fallback": false,
+    "attempts": [
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "وقفهٔ خرید تجهیزات",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "آموزش",
+              "ids": [
+                "g2"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "خرید تجهیزات به دلیل تصویب شدن بودجهٔ آزمایش ده میلیون تومان متوقف شده است.",
+              "ids": [
+                "g1",
+                "g0"
+              ]
+            },
+            {
+              "text": "سارا تعیین کرده است که آموزش را می‌نویسد، اما مهلت آن مشخص نیست.",
+              "ids": [
+                "g2"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "وقفهٔ خرید تجهیزات",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "آموزش",
+            "ids": [
+              "g2"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "خرید تجهیزات به دلیل تصویب شدن بودجهٔ آزمایش ده میلیون تومان متوقف شده است.",
+            "ids": [
+              "g1",
+              "g0"
+            ],
+            "legacy_guard_errors": [
+              "temporary decision qualifier lost"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "سارا تعیین کرده است که آموزش را می‌نویسد، اما مهلت آن مشخص نیست.",
+            "ids": [
+              "g2"
+            ],
+            "legacy_guard_errors": [
+              "self-commitment changed into deciding/delegation; retain named person as doer"
+            ]
+          }
+        ]
+      },
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "وضعیت خرید تجهیزات",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "تخصیح مسئولیت در مورد آموزش",
+              "ids": [
+                "g2"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "خرید تجهیزات به دلیل بودجهٔ آزمایش ده میلیون تومان متوقف شد.",
+              "ids": [
+                "g0",
+                "g1"
+              ]
+            },
+            {
+              "text": "سارا اعلام کرد که مسئولیت نوشتن برنامهٔ آموزش را بر عهده دارد، اما موعد آن هنوز مشخص نیست.",
+              "ids": [
+                "g2"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "وضعیت خرید تجهیزات",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "تخصیح مسئولیت در مورد آموزش",
+            "ids": [
+              "g2"
+            ],
+            "legacy_guard_errors": [
+              "unsupported person/assignment"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "خرید تجهیزات به دلیل بودجهٔ آزمایش ده میلیون تومان متوقف شد.",
+            "ids": [
+              "g0",
+              "g1"
+            ],
+            "legacy_guard_errors": [
+              "temporary decision qualifier lost"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "سارا اعلام کرد که مسئولیت نوشتن برنامهٔ آموزش را بر عهده دارد، اما موعد آن هنوز مشخص نیست.",
+            "ids": [
+              "g2"
+            ],
+            "legacy_guard_errors": [
+              "unsupported person/assignment"
+            ]
+          }
+        ]
+      }
+    ],
+    "diagnostic_assessment_not_human_gold": {
+      "model_defects": [
+        "Budget discussion omitted as topic; temporary qualifier lost; fabricated causal link from budget to stopped purchasing; doer changed"
+      ],
+      "validator_defects": [
+        "مسئولیت triggers spurious person match; one supported second-attempt task paraphrase is falsely flagged while the whole candidate remains invalid"
+      ]
+    }
+  },
+  {
+    "case": "real_asr",
+    "source": {
+      "job_id": "1e717152-4824-4705-92c2-afcf88c687b4",
+      "transcript_id": "400925c2-ab98-4877-9c43-f889b0bfb394",
+      "draft_revision": 0,
+      "original_fingerprint": "671ac53758c759efea2eca6da6dfcfd9da5a882d83792ab9f08dc1006f265a80",
+      "regions": [
+        {
+          "id": "r-90ccf1e5acea5346bed581e7ee605a06",
+          "text": " بله هدف این دفعه ما اینه که ببینیم که با پردازش های بیشتر از سی ثانیه",
+          "start": 0.0,
+          "end": 7.5
+        },
+        {
+          "id": "r-006eece808b553e59c0589e392d2a531",
+          "text": " الانم تیک و زدم تیک صوت بلند رو که زدم",
+          "start": 7.5,
+          "end": 11.700000000000001
+        },
+        {
+          "id": "r-0bfcf28252ec5446869425cd8effef6c",
+          "text": " الان میخوام از سی ثانی بیشتر برم خیلی بیشتر",
+          "start": 11.700000000000001,
+          "end": 14.780000000000001
+        },
+        {
+          "id": "r-a37f34e850e35ac396a6852e6637d4d3",
+          "text": " یعنی مثلا شاید و دو دقیقه بس نیاز داریم همینجوری یکی دو دقیقه\n",
+          "start": 14.780000000000001,
+          "end": 19.7
+        },
+        {
+          "id": "r-6bf9ed3654c55571a5fe5dc1040dc055",
+          "text": " کنیم تا ببینیم این مشکل بر طرف شده یا نه چون در فاعت قبلی مشکلی که ما داشتیم اگه زمان به سی ثانیه می رسید این سگمنت بندیه یعنی تک تک شدن مد نمایی قطعات ما رو نداشتیم و مد به صورت یک پارچه نمایش داده می شد و این که پردازش هم\n",
+          "start": 20.0,
+          "end": 40.0
+        },
+        {
+          "id": "r-dc4d70472e1b5d9aaf444678cf5ee5a5",
+          "text": " روی پردازنده امومی داشت صورت می گرفت",
+          "start": 40.0,
+          "end": 44.22
+        },
+        {
+          "id": "r-2be5ef1246815b46b4179a6d7b2eeb7e",
+          "text": " و زمان پردازش خیلی زیاد بود",
+          "start": 44.22,
+          "end": 46.82
+        },
+        {
+          "id": "r-80c50edff2be54f9abf033012bd64cc3",
+          "text": " و همین باز می شد که",
+          "start": 46.82,
+          "end": 49.52
+        },
+        {
+          "id": "r-0121a38bfcfe5c708f10bbaad32f13f4",
+          "text": " user friendly نباشه این در مفضار ما",
+          "start": 49.52,
+          "end": 52.14
+        },
+        {
+          "id": "r-9b0dc1e34cfb5008a787cf2ace162fa3",
+          "text": " الان سعیم دقیقا اینه که ببینم",
+          "start": 52.14,
+          "end": 54.620000000000005
+        },
+        {
+          "id": "r-c3deb4f41a6b5788b9edc9f78aba93c8",
+          "text": " این قابلیت ها اضافه شده",
+          "start": 54.620000000000005,
+          "end": 56.42
+        },
+        {
+          "id": "r-fb9aacc1f35557c9bf1132f27211f589",
+          "text": " و این مشکلات بردرف شده یا نه",
+          "start": 56.42,
+          "end": 58.56
+        },
+        {
+          "id": "r-5adec26a3af1530ab0b3bf9c56af886e",
+          "text": " چون الان دقیقا به من\n",
+          "start": 58.56,
+          "end": 60.0
+        },
+        {
+          "id": "r-38bc116494045dd48c7ddfda55f286f1",
+          "text": " مرز یک دقیقه رسیدیم هنون سبت ما ادامه داره و ما تا 3600 ثانیه به چیزی حدود 6 دقیقه میتونیم شاید همینجوری صحبت کنیم",
+          "start": 60.0,
+          "end": 69.42
+        },
+        {
+          "id": "r-4e6dd3b93dbb542aacc50046dec0e5b5",
+          "text": " ولی سخف حجمی که داریم حدود 100 مگا بایته و مثل اینکه با رسیدن به هر سخف زبت متوقف میشه",
+          "start": 69.42,
+          "end": 76.88
+        },
+        {
+          "id": "r-91df39ef213a55f3a22d8b55508db26a",
+          "text": " و اینکه الان دقیقه\n",
+          "start": 76.88,
+          "end": 80.0
+        },
+        {
+          "id": "r-38c6b44b04f256f99e7bdc3e38a1e919",
+          "text": " قبلی که پردازش را انجام زدن پردازش خیلی سریع مثلا دود دو ثانی فکر کنم صورت گرفت چون جی پیو اضافه شده",
+          "start": 80.0,
+          "end": 86.94
+        },
+        {
+          "id": "r-a9093ee15ee859c394c468622ff66e10",
+          "text": " و از مودل تورمان که استفاده کردیم",
+          "start": 86.94,
+          "end": 89.7
+        },
+        {
+          "id": "r-d574619064325855bbe33f1a9b394134",
+          "text": " حالا این دفعه که الان از یک دقیقه و سی ثانیه گذشته باید ببینیم که به چه صورت عمل می کنه نرم افزار",
+          "start": 89.7,
+          "end": 97.44
+        },
+        {
+          "id": "r-99375a9ca14a52fe9412387d536702dd",
+          "text": " آیا باز همزمان پردازش راییم\n",
+          "start": 97.44,
+          "end": 100.0
+        },
+        {
+          "id": "r-03ff88258de4548b9ddb54f907324ee5",
+          "text": " پررازشی طولانی میشه یعنی زمان پررازشی معقولی خواهر میداشی و اگر اوکی باشه همه چیز",
+          "start": 100.0,
+          "end": 106.0
+        },
+        {
+          "id": "r-b4c7633f5bde543abd7195d82e5403fc",
+          "text": " بعد از این میریم سراغ پیاده سازی فاز بعدی ایک که قرار شروع گفتار زنده رو داشته باشیم",
+          "start": 106.0,
+          "end": 115.0
+        },
+        {
+          "id": "r-39ee0d49b6fe52739d7489b90815c4ee",
+          "text": " و بتونیم این صورت زنده متنمون رو نمایش بدیم و\n",
+          "start": 115.0,
+          "end": 120.0
+        },
+        {
+          "id": "r-896462d7bb0957318e0e1e15ef68e603",
+          "text": " ببینیم. تمام.",
+          "start": 120.0,
+          "end": 121.64
+        }
+      ]
+    },
+    "original_F_result_path": "external-assets\\diagnostics\\c12f\\final-v2\\real_asr.json",
+    "legacy_exact_rejections": [
+      "topic IDs repeated across topics; partition the evidence; duplicate topics; explicit uncertainty/condition lost; duplicate sentences; topic coverage incomplete; ambiguous numerical alternatives omitted",
+      "non-Persian script corruption; topic IDs repeated across topics; partition the evidence; duplicate topics; explicit uncertainty/condition lost"
+    ],
+    "invalid_JSON": false,
+    "incomplete_generation": false,
+    "resource_caused_fallback": false,
+    "attempts": [
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "هدف این جلسه",
+              "ids": [
+                "g0",
+                "g1",
+                "g2",
+                "g3",
+                "g7"
+              ]
+            },
+            {
+              "text": "مشکل پردازش و زمان",
+              "ids": [
+                "g3",
+                "g4",
+                "g5",
+                "g6",
+                "g9",
+                "g10",
+                "g11",
+                "g12"
+              ]
+            },
+            {
+              "text": "تحویج افزایش زمان پردازش",
+              "ids": [
+                "g3",
+                "g9",
+                "g13"
+              ]
+            },
+            {
+              "text": "تکنولوژی و مدل استفاده شده",
+              "ids": [
+                "g12",
+                "g15"
+              ]
+            },
+            {
+              "text": "تکنیکهای امکان پذیر",
+              "ids": [
+                "g14",
+                "g15"
+              ]
+            },
+            {
+              "text": "تکنیکهای امکان پذیر",
+              "ids": [
+                "g16",
+                "g17"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "هدف این جلسه این است که ببینیم با افزایش زمان پردازش بیش از 30 ثانیه چه تغییری در عملکرد نرم افزار دارد.",
+              "ids": [
+                "g0",
+                "g1",
+                "g2",
+                "g3",
+                "g7"
+              ]
+            },
+            {
+              "text": "مشکل پردازش و زمان به چنین شکلی است که زمان پردازش بیش از 30 ثانیه می باشد و این باعث می شود که نرم افزار به طور ناپایدار عمل کند.",
+              "ids": [
+                "g3",
+                "g4",
+                "g5",
+                "g6",
+                "g9",
+                "g10",
+                "g11",
+                "g12"
+              ]
+            },
+            {
+              "text": "تحویج افزایش زمان پردازش به چنین شکلی است که باید ببینیم چه تغییری در عملکرد نرم افزار دارد.",
+              "ids": [
+                "g3",
+                "g9",
+                "g13"
+              ]
+            },
+            {
+              "text": "تکنولوژی و مدل استفاده شده به چنین شکلی است که از مدل تورمان استفاده شده است.",
+              "ids": [
+                "g12",
+                "g15"
+              ]
+            },
+            {
+              "text": "تکنیکهای امکان پذیر به چنین شکلی است که باید ببینیم چه تغییری در عملکرد نرم افزار دارد.",
+              "ids": [
+                "g14",
+                "g15"
+              ]
+            },
+            {
+              "text": "تکنیکهای امکان پذیر به چنین شکلی است که باید ببینیم چه تغییری در عملکرد نرم افزار دارد.",
+              "ids": [
+                "g16",
+                "g17"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "هدف این جلسه",
+            "ids": [
+              "g0",
+              "g1",
+              "g2",
+              "g3",
+              "g7"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "مشکل پردازش و زمان",
+            "ids": [
+              "g3",
+              "g4",
+              "g5",
+              "g6",
+              "g9",
+              "g10",
+              "g11",
+              "g12"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 2,
+            "text": "تحویج افزایش زمان پردازش",
+            "ids": [
+              "g3",
+              "g9",
+              "g13"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 3,
+            "text": "تکنولوژی و مدل استفاده شده",
+            "ids": [
+              "g12",
+              "g15"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 4,
+            "text": "تکنیکهای امکان پذیر",
+            "ids": [
+              "g14",
+              "g15"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 5,
+            "text": "تکنیکهای امکان پذیر",
+            "ids": [
+              "g16",
+              "g17"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "هدف این جلسه این است که ببینیم با افزایش زمان پردازش بیش از 30 ثانیه چه تغییری در عملکرد نرم افزار دارد.",
+            "ids": [
+              "g0",
+              "g1",
+              "g2",
+              "g3",
+              "g7"
+            ],
+            "legacy_guard_errors": [
+              "explicit uncertainty/condition lost"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "مشکل پردازش و زمان به چنین شکلی است که زمان پردازش بیش از 30 ثانیه می باشد و این باعث می شود که نرم افزار به طور ناپایدار عمل کند.",
+            "ids": [
+              "g3",
+              "g4",
+              "g5",
+              "g6",
+              "g9",
+              "g10",
+              "g11",
+              "g12"
+            ],
+            "legacy_guard_errors": [
+              "explicit uncertainty/condition lost"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 2,
+            "text": "تحویج افزایش زمان پردازش به چنین شکلی است که باید ببینیم چه تغییری در عملکرد نرم افزار دارد.",
+            "ids": [
+              "g3",
+              "g9",
+              "g13"
+            ],
+            "legacy_guard_errors": [
+              "explicit uncertainty/condition lost"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 3,
+            "text": "تکنولوژی و مدل استفاده شده به چنین شکلی است که از مدل تورمان استفاده شده است.",
+            "ids": [
+              "g12",
+              "g15"
+            ],
+            "legacy_guard_errors": [
+              "explicit uncertainty/condition lost"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 4,
+            "text": "تکنیکهای امکان پذیر به چنین شکلی است که باید ببینیم چه تغییری در عملکرد نرم افزار دارد.",
+            "ids": [
+              "g14",
+              "g15"
+            ],
+            "legacy_guard_errors": [
+              "explicit uncertainty/condition lost"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 5,
+            "text": "تکنیکهای امکان پذیر به چنین شکلی است که باید ببینیم چه تغییری در عملکرد نرم افزار دارد.",
+            "ids": [
+              "g16",
+              "g17"
+            ],
+            "legacy_guard_errors": []
+          }
+        ]
+      },
+      {
+        "native_status": "completed",
+        "stop_type": "eos",
+        "raw_candidate": {
+          "topics": [
+            {
+              "text": "تест عملکرد پردازش زمانی",
+              "ids": [
+                "g0",
+                "g1",
+                "g2",
+                "g3",
+                "g4",
+                "g5",
+                "g6",
+                "g7",
+                "g8",
+                "g9",
+                "g10",
+                "g11",
+                "g12",
+                "g13",
+                "g14",
+                "g15",
+                "g16",
+                "g17"
+              ]
+            },
+            {
+              "text": "تحلیل محدودیت های حجمی",
+              "ids": [
+                "g9"
+              ]
+            },
+            {
+              "text": "تکنولوژی مدل های پردازش",
+              "ids": [
+                "g12"
+              ]
+            },
+            {
+              "text": "تکنولوژی مدل های پردازش",
+              "ids": [
+                "g11"
+              ]
+            },
+            {
+              "text": "تکنولوژی مدل های پردازش",
+              "ids": [
+                "g12"
+              ]
+            },
+            {
+              "text": "تکنولوژی مدل های پردازش",
+              "ids": [
+                "g11"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "text": "هدف این جلسه این است که با افزایش مدت پردازش بیش از 30 ثانیه، عملکرد نرم افزار را بررسی کنیم.",
+              "ids": [
+                "g0"
+              ]
+            },
+            {
+              "text": "در این جلسه، تیک و زدم تیک صوت بلند را انجام دادم.",
+              "ids": [
+                "g1"
+              ]
+            },
+            {
+              "text": "خواهیم داشت که مدت پردازش بیش از 30 ثانیه را افزایش دهیم.",
+              "ids": [
+                "g2"
+              ]
+            },
+            {
+              "text": "مثلا، ممکن است نیاز باشد که 2 دقیقه بس انجام دهیم تا ببینیم که مشکل بر طرف شده یا نه.",
+              "ids": [
+                "g3"
+              ]
+            },
+            {
+              "text": "در جلسه گذشته، مشکلی بود که زمان پردازش به 30 ثانیه می رسید، این سگمنت بندی را نداشتیم.",
+              "ids": [
+                "g3"
+              ]
+            },
+            {
+              "text": "در این جلسه، سعی می کنیم ببینیم که این قابلیت ها اضافه شده یا نه.",
+              "ids": [
+                "g7"
+              ]
+            }
+          ]
+        },
+        "claims": [
+          {
+            "group": "topics",
+            "index": 0,
+            "text": "تест عملکرد پردازش زمانی",
+            "ids": [
+              "g0",
+              "g1",
+              "g2",
+              "g3",
+              "g4",
+              "g5",
+              "g6",
+              "g7",
+              "g8",
+              "g9",
+              "g10",
+              "g11",
+              "g12",
+              "g13",
+              "g14",
+              "g15",
+              "g16",
+              "g17"
+            ],
+            "legacy_guard_errors": [
+              "non-Persian script corruption"
+            ]
+          },
+          {
+            "group": "topics",
+            "index": 1,
+            "text": "تحلیل محدودیت های حجمی",
+            "ids": [
+              "g9"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 2,
+            "text": "تکنولوژی مدل های پردازش",
+            "ids": [
+              "g12"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 3,
+            "text": "تکنولوژی مدل های پردازش",
+            "ids": [
+              "g11"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 4,
+            "text": "تکنولوژی مدل های پردازش",
+            "ids": [
+              "g12"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "topics",
+            "index": 5,
+            "text": "تکنولوژی مدل های پردازش",
+            "ids": [
+              "g11"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 0,
+            "text": "هدف این جلسه این است که با افزایش مدت پردازش بیش از 30 ثانیه، عملکرد نرم افزار را بررسی کنیم.",
+            "ids": [
+              "g0"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 1,
+            "text": "در این جلسه، تیک و زدم تیک صوت بلند را انجام دادم.",
+            "ids": [
+              "g1"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 2,
+            "text": "خواهیم داشت که مدت پردازش بیش از 30 ثانیه را افزایش دهیم.",
+            "ids": [
+              "g2"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 3,
+            "text": "مثلا، ممکن است نیاز باشد که 2 دقیقه بس انجام دهیم تا ببینیم که مشکل بر طرف شده یا نه.",
+            "ids": [
+              "g3"
+            ],
+            "legacy_guard_errors": []
+          },
+          {
+            "group": "sentences",
+            "index": 4,
+            "text": "در جلسه گذشته، مشکلی بود که زمان پردازش به 30 ثانیه می رسید، این سگمنت بندی را نداشتیم.",
+            "ids": [
+              "g3"
+            ],
+            "legacy_guard_errors": [
+              "explicit uncertainty/condition lost"
+            ]
+          },
+          {
+            "group": "sentences",
+            "index": 5,
+            "text": "در این جلسه، سعی می کنیم ببینیم که این قابلیت ها اضافه شده یا نه.",
+            "ids": [
+              "g7"
+            ],
+            "legacy_guard_errors": []
+          }
+        ]
+      }
+    ],
+    "diagnostic_assessment_not_human_gold": {
+      "model_defects": [
+        "Duplicate/garbled topics and repeated generic sentences; missing substantive limits and later themes; reported history changed into current unstable behavior"
+      ],
+      "validator_defects": [
+        "Disjoint topic-ID partition is unnecessarily restrictive for multi-fact spans; substring یا inside نیاز triggers numeric-alternative requirement; full valid source coverage and semantic grounding remain required"
+      ]
+    }
+  }
+]

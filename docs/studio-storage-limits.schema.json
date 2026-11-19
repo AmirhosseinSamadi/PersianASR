@@ -1,0 +1,39 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "max_jobs": {
+      "default": 100,
+      "maximum": 1000,
+      "minimum": 1,
+      "title": "Max Jobs",
+      "type": "integer"
+    },
+    "max_storage_bytes": {
+      "default": 2147483648,
+      "exclusiveMinimum": 0,
+      "title": "Max Storage Bytes",
+      "type": "integer"
+    },
+    "max_record_bytes": {
+      "default": 8388608,
+      "exclusiveMinimum": 0,
+      "title": "Max Record Bytes",
+      "type": "integer"
+    },
+    "max_export_bytes": {
+      "default": 33554432,
+      "exclusiveMinimum": 0,
+      "title": "Max Export Bytes",
+      "type": "integer"
+    },
+    "max_draft_characters": {
+      "default": 200000,
+      "exclusiveMinimum": 0,
+      "maximum": 1000000,
+      "title": "Max Draft Characters",
+      "type": "integer"
+    }
+  },
+  "title": "StudioLimits",
+  "type": "object"
+}

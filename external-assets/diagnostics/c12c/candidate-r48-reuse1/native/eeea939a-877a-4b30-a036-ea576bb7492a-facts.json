@@ -1,0 +1,118 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "bd7991e4ce03b560decf243c9535f94740f1463516347f21acca00d452a49d49",
+    "source_fingerprint": "44968abf85e3cb184d2d7a8dfd06648d3d86b8334dc7be84465e839b4433abbc",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 5.75,
+    "preparation_seconds": 0.0,
+    "native_seconds": 0.7339999999385327,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2"
+        ],
+        "input_tokens": 384,
+        "native_seconds": 0.7339999999385327,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 384,
+            "prompt_ms": 251.249,
+            "prompt_per_token_ms": 0.6542942708333334,
+            "prompt_per_second": 1528.3642919971821,
+            "predicted_n": 24,
+            "predicted_ms": 455.175,
+            "predicted_per_token_ms": 19.79021739130435,
+            "predicted_per_second": 50.5300159279398
+          },
+          "tokens_evaluated": 384,
+          "truncated": false
+        },
+        "schema_sha256": "e543570025e4bb7364427982d3fbf74399a008feca12ebcb4e98e5c9c371725b",
+        "raw": {
+          "labels": [
+            "tentative",
+            "no_decision"
+          ],
+          "topic_ids": [
+            "r1",
+            "r2"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 1,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2935873536,
+        "peak_private_bytes": 3732262912,
+        "minimum_system_available_bytes": 2163642368,
+        "ram_sample_count": 14,
+        "gpu_sample_count": 14,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2935873536,
+    "peak_private_bytes": 3732262912,
+    "minimum_system_available_bytes": 2163642368,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "prompt_evaluation_seconds": 0.251249,
+    "token_generation_seconds": 0.455175,
+    "generated_tokens": 24,
+    "total_seconds": 7.578999999910593
+  },
+  "findings": [
+    {
+      "text": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست.",
+      "evidence": [
+        {
+          "region_id": "r1",
+          "quote": "بودجه شاید پانزده یا پنجاه میلیون باشد؛ صدا واضح نیست."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-82f3e9c695dc6b8d1b11",
+      "kind": "proposal",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source cue=proposal; model=tentative. Disagreement retained, not discarded.",
+      "model_kind": "tentative",
+      "superseded_by": []
+    },
+    {
+      "text": "رقم بودجه را تأیید نکردیم.",
+      "evidence": [
+        {
+          "region_id": "r2",
+          "quote": "رقم بودجه را تأیید نکردیم."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db77fd01af957221a498",
+      "kind": "discussion",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source cue=discussion; model=no_decision. Disagreement retained, not discarded.",
+      "model_kind": "no_decision",
+      "superseded_by": []
+    }
+  ]
+}

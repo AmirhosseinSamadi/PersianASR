@@ -1,0 +1,1448 @@
+{
+  "phase": "C1.2D",
+  "date": "2026-11-12",
+  "workload": "unchanged C1.2C real transcript; 24 regions",
+  "source_fingerprint": "c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb",
+  "sequence": [
+    "a1",
+    "b1",
+    "c1",
+    "c2",
+    "b2",
+    "a2"
+  ],
+  "matched_repetitions": [
+    {
+      "run": "a1",
+      "profile": "baseline",
+      "available_before_loading": 5276086272,
+      "available_during_initialization": 2439380992,
+      "available_minimum": 2400927744,
+      "available_after_last_request": 2412064768,
+      "available_after_cleanup": 5345177600,
+      "sampled_working_set_peak": 2935062528,
+      "os_lifetime_working_set_peak": 2950492160,
+      "sampled_private_peak": 3721969664,
+      "parent_working_set_peak": 41549824,
+      "gguf_resident_bytes": 2491326464,
+      "gpu_peak_mib": 3063.0,
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "loaded_native_processes": [
+        5596
+      ],
+      "largest_other_processes_before": [
+        {
+          "pid": 20292,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 490876928,
+          "private": 601059328,
+          "peak_working_set": 1041276928,
+          "page_fault_count": 1917480
+        },
+        {
+          "pid": 180,
+          "parent_pid": 8368,
+          "name": "ChatGPT.exe",
+          "working_set": 348160000,
+          "private": 330326016,
+          "peak_working_set": 593960960,
+          "page_fault_count": 1506301
+        },
+        {
+          "pid": 12164,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 338919424,
+          "private": 298389504,
+          "peak_working_set": 568459264,
+          "page_fault_count": 805432
+        },
+        {
+          "pid": 8368,
+          "parent_pid": 11700,
+          "name": "explorer.exe",
+          "working_set": 310153216,
+          "private": 288956416,
+          "peak_working_set": 469118976,
+          "page_fault_count": 530744
+        },
+        {
+          "pid": 16112,
+          "parent_pid": 8368,
+          "name": "chrome.exe",
+          "working_set": 269574144,
+          "private": 156229632,
+          "peak_working_set": 333357056,
+          "page_fault_count": 457627
+        },
+        {
+          "pid": 27384,
+          "parent_pid": 8368,
+          "name": "jetbrains-toolbox.exe",
+          "working_set": 233054208,
+          "private": 353476608,
+          "peak_working_set": 384167936,
+          "page_fault_count": 462870
+        },
+        {
+          "pid": 2820,
+          "parent_pid": 21588,
+          "name": "msedge.exe",
+          "working_set": 206626816,
+          "private": 90267648,
+          "peak_working_set": 245788672,
+          "page_fault_count": 137067
+        },
+        {
+          "pid": 26292,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 197496832,
+          "private": 291680256,
+          "peak_working_set": 840556544,
+          "page_fault_count": 1576892
+        },
+        {
+          "pid": 14240,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 192978944,
+          "private": 236113920,
+          "peak_working_set": 436375552,
+          "page_fault_count": 219517
+        },
+        {
+          "pid": 12436,
+          "parent_pid": 180,
+          "name": "codex.exe",
+          "working_set": 188530688,
+          "private": 129056768,
+          "peak_working_set": 399843328,
+          "page_fault_count": 750530
+        }
+      ],
+      "inaccessible_process_count": 162,
+      "three_request_seconds": 30.376882400130853,
+      "single_request_seconds": [
+        6.062973399879411,
+        6.0662147998809814,
+        6.04411520017311
+      ],
+      "prompt_memory": [
+        {
+          "samples": 12,
+          "available_min": 2410151936,
+          "available_max": 2423508992,
+          "working_set_peak": 2925285376,
+          "private_peak": 3711336448,
+          "parent_working_set_peak": 40185856,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 11,
+          "available_min": 2401357824,
+          "available_max": 2406563840,
+          "working_set_peak": 2933235712,
+          "private_peak": 3704836096,
+          "parent_working_set_peak": 40316928,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 12,
+          "available_min": 2402750464,
+          "available_max": 2412486656,
+          "working_set_peak": 2932424704,
+          "private_peak": 3703914496,
+          "parent_working_set_peak": 40427520,
+          "physical_load_peak_percent": 85
+        }
+      ],
+      "generation_memory": [
+        {
+          "samples": 43,
+          "available_min": 2401394688,
+          "available_max": 2418184192,
+          "working_set_peak": 2934976512,
+          "private_peak": 3721969664,
+          "parent_working_set_peak": 40218624,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 44,
+          "available_min": 2400927744,
+          "available_max": 2411343872,
+          "working_set_peak": 2935062528,
+          "private_peak": 3706667008,
+          "parent_working_set_peak": 40361984,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 43,
+          "available_min": 2404421632,
+          "available_max": 2418167808,
+          "working_set_peak": 2934398976,
+          "private_peak": 3705982976,
+          "parent_working_set_peak": 40476672,
+          "physical_load_peak_percent": 85
+        }
+      ],
+      "idle_memory": [
+        {
+          "working_set": 2935042048,
+          "private": 3706671104,
+          "peak_working_set": 2949537792,
+          "page_fault_count": 729829
+        },
+        {
+          "working_set": 2934218752,
+          "private": 3705745408,
+          "peak_working_set": 2950230016,
+          "page_fault_count": 734063
+        },
+        {
+          "working_set": 2934398976,
+          "private": 3705982976,
+          "peak_working_set": 2950492160,
+          "page_fault_count": 738558
+        }
+      ],
+      "minimum_sample": {
+        "time": 1390839.9597978,
+        "system": {
+          "physical_total": 16952647680,
+          "available": 2400927744,
+          "physical_load_percent": 85,
+          "commit_limit": 23981465600,
+          "commit_available": 3582296064,
+          "commit_used": 20399169536
+        },
+        "parent": {
+          "working_set": 40325120,
+          "private": 28786688,
+          "peak_working_set": 42115072,
+          "page_fault_count": 1000820
+        },
+        "child": {
+          "working_set": 2934218752,
+          "private": 3705745408,
+          "peak_working_set": 2950230016,
+          "page_fault_count": 734063
+        }
+      },
+      "physical_load_percent_at_minimum": 85,
+      "commit_before": 16691699712,
+      "commit_at_minimum": 20399169536,
+      "commit_after": 16661286912,
+      "identical_c12c_content_except_resource_warnings": true,
+      "identical_repeated_raw_outputs": true,
+      "complete_source_coverage": true,
+      "ram_gate_passed": true,
+      "vram_gate_passed": true
+    },
+    {
+      "run": "b1",
+      "profile": "nocache",
+      "available_before_loading": 5332238336,
+      "available_during_initialization": 2425274368,
+      "available_minimum": 2398441472,
+      "available_after_last_request": 2404560896,
+      "available_after_cleanup": 5360177152,
+      "sampled_working_set_peak": 2935304192,
+      "os_lifetime_working_set_peak": 2950197248,
+      "sampled_private_peak": 3722113024,
+      "parent_working_set_peak": 41058304,
+      "gguf_resident_bytes": 2491326464,
+      "gpu_peak_mib": 3063.0,
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "loaded_native_processes": [
+        5368
+      ],
+      "largest_other_processes_before": [
+        {
+          "pid": 20292,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 502235136,
+          "private": 610795520,
+          "peak_working_set": 1041276928,
+          "page_fault_count": 1923144
+        },
+        {
+          "pid": 12164,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 353644544,
+          "private": 309420032,
+          "peak_working_set": 568459264,
+          "page_fault_count": 813043
+        },
+        {
+          "pid": 180,
+          "parent_pid": 8368,
+          "name": "ChatGPT.exe",
+          "working_set": 346521600,
+          "private": 329138176,
+          "peak_working_set": 593960960,
+          "page_fault_count": 1513435
+        },
+        {
+          "pid": 8368,
+          "parent_pid": 11700,
+          "name": "explorer.exe",
+          "working_set": 310198272,
+          "private": 288940032,
+          "peak_working_set": 469118976,
+          "page_fault_count": 530767
+        },
+        {
+          "pid": 16112,
+          "parent_pid": 8368,
+          "name": "chrome.exe",
+          "working_set": 269578240,
+          "private": 156229632,
+          "peak_working_set": 333357056,
+          "page_fault_count": 458185
+        },
+        {
+          "pid": 27384,
+          "parent_pid": 8368,
+          "name": "jetbrains-toolbox.exe",
+          "working_set": 233578496,
+          "private": 353411072,
+          "peak_working_set": 384167936,
+          "page_fault_count": 466489
+        },
+        {
+          "pid": 2820,
+          "parent_pid": 21588,
+          "name": "msedge.exe",
+          "working_set": 206585856,
+          "private": 90193920,
+          "peak_working_set": 245788672,
+          "page_fault_count": 137105
+        },
+        {
+          "pid": 26292,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 197505024,
+          "private": 291680256,
+          "peak_working_set": 840556544,
+          "page_fault_count": 1576903
+        },
+        {
+          "pid": 14240,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 193060864,
+          "private": 236113920,
+          "peak_working_set": 436375552,
+          "page_fault_count": 219537
+        },
+        {
+          "pid": 12436,
+          "parent_pid": 180,
+          "name": "codex.exe",
+          "working_set": 190488576,
+          "private": 130703360,
+          "peak_working_set": 399843328,
+          "page_fault_count": 766896
+        }
+      ],
+      "inaccessible_process_count": 160,
+      "three_request_seconds": 27.67182999989018,
+      "single_request_seconds": [
+        6.0695722999516875,
+        6.0692143000196666,
+        6.038618500111625
+      ],
+      "prompt_memory": [
+        {
+          "samples": 12,
+          "available_min": 2436468736,
+          "available_max": 2445443072,
+          "working_set_peak": 2925330432,
+          "private_peak": 3711565824,
+          "parent_working_set_peak": 39669760,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 11,
+          "available_min": 2404225024,
+          "available_max": 2408902656,
+          "working_set_peak": 2933194752,
+          "private_peak": 3704459264,
+          "parent_working_set_peak": 39821312,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 12,
+          "available_min": 2406322176,
+          "available_max": 2413539328,
+          "working_set_peak": 2930671616,
+          "private_peak": 3701657600,
+          "parent_working_set_peak": 39931904,
+          "physical_load_peak_percent": 85
+        }
+      ],
+      "generation_memory": [
+        {
+          "samples": 43,
+          "available_min": 2398441472,
+          "available_max": 2414682112,
+          "working_set_peak": 2934935552,
+          "private_peak": 3722113024,
+          "parent_working_set_peak": 39710720,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 44,
+          "available_min": 2404507648,
+          "available_max": 2420301824,
+          "working_set_peak": 2935021568,
+          "private_peak": 3706290176,
+          "parent_working_set_peak": 39862272,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 43,
+          "available_min": 2403254272,
+          "available_max": 2418642944,
+          "working_set_peak": 2935304192,
+          "private_peak": 3706617856,
+          "parent_working_set_peak": 39993344,
+          "physical_load_peak_percent": 85
+        }
+      ],
+      "idle_memory": [
+        {
+          "working_set": 2935005184,
+          "private": 3706290176,
+          "peak_working_set": 2949492736,
+          "page_fault_count": 729794
+        },
+        {
+          "working_set": 2932375552,
+          "private": 3703488512,
+          "peak_working_set": 2950197248,
+          "page_fault_count": 734008
+        },
+        {
+          "working_set": 2935304192,
+          "private": 3706617856,
+          "peak_working_set": 2950197248,
+          "page_fault_count": 738779
+        }
+      ],
+      "minimum_sample": {
+        "time": 1391021.0782494,
+        "system": {
+          "physical_total": 16952647680,
+          "available": 2398441472,
+          "physical_load_percent": 85,
+          "commit_limit": 23981465600,
+          "commit_available": 3539742720,
+          "commit_used": 20441722880
+        },
+        "parent": {
+          "working_set": 39669760,
+          "private": 28344320,
+          "peak_working_set": 41476096,
+          "page_fault_count": 1000024
+        },
+        "child": {
+          "working_set": 2934931456,
+          "private": 3722108928,
+          "peak_working_set": 2949492736,
+          "page_fault_count": 729776
+        }
+      },
+      "physical_load_percent_at_minimum": 85,
+      "commit_before": 16674758656,
+      "commit_at_minimum": 20441722880,
+      "commit_after": 16668098560,
+      "identical_c12c_content_except_resource_warnings": true,
+      "identical_repeated_raw_outputs": true,
+      "complete_source_coverage": true,
+      "ram_gate_passed": true,
+      "vram_gate_passed": true
+    },
+    {
+      "run": "c1",
+      "profile": "nohost",
+      "available_before_loading": 5356249088,
+      "available_during_initialization": 2450710528,
+      "available_minimum": 2387021824,
+      "available_after_last_request": 2397409280,
+      "available_after_cleanup": 5354016768,
+      "sampled_working_set_peak": 2949525504,
+      "os_lifetime_working_set_peak": 2950344704,
+      "sampled_private_peak": 3722223616,
+      "parent_working_set_peak": 40861696,
+      "gguf_resident_bytes": 2491326464,
+      "gpu_peak_mib": 3063.0,
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "loaded_native_processes": [
+        13900
+      ],
+      "largest_other_processes_before": [
+        {
+          "pid": 20292,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 505401344,
+          "private": 614359040,
+          "peak_working_set": 1041276928,
+          "page_fault_count": 1923953
+        },
+        {
+          "pid": 12164,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 352616448,
+          "private": 306970624,
+          "peak_working_set": 568459264,
+          "page_fault_count": 813670
+        },
+        {
+          "pid": 180,
+          "parent_pid": 8368,
+          "name": "ChatGPT.exe",
+          "working_set": 346443776,
+          "private": 329023488,
+          "peak_working_set": 593960960,
+          "page_fault_count": 1514788
+        },
+        {
+          "pid": 8368,
+          "parent_pid": 11700,
+          "name": "explorer.exe",
+          "working_set": 310218752,
+          "private": 289017856,
+          "peak_working_set": 469118976,
+          "page_fault_count": 530772
+        },
+        {
+          "pid": 16112,
+          "parent_pid": 8368,
+          "name": "chrome.exe",
+          "working_set": 269578240,
+          "private": 156229632,
+          "peak_working_set": 333357056,
+          "page_fault_count": 458332
+        },
+        {
+          "pid": 27384,
+          "parent_pid": 8368,
+          "name": "jetbrains-toolbox.exe",
+          "working_set": 233836544,
+          "private": 354549760,
+          "peak_working_set": 384167936,
+          "page_fault_count": 467072
+        },
+        {
+          "pid": 2820,
+          "parent_pid": 21588,
+          "name": "msedge.exe",
+          "working_set": 206585856,
+          "private": 90193920,
+          "peak_working_set": 245788672,
+          "page_fault_count": 137105
+        },
+        {
+          "pid": 26292,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 197533696,
+          "private": 291725312,
+          "peak_working_set": 840556544,
+          "page_fault_count": 1576912
+        },
+        {
+          "pid": 14240,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 193077248,
+          "private": 236048384,
+          "peak_working_set": 436375552,
+          "page_fault_count": 219557
+        },
+        {
+          "pid": 12436,
+          "parent_pid": 180,
+          "name": "codex.exe",
+          "working_set": 190185472,
+          "private": 130281472,
+          "peak_working_set": 399843328,
+          "page_fault_count": 771493
+        }
+      ],
+      "inaccessible_process_count": 159,
+      "three_request_seconds": 28.305427399929613,
+      "single_request_seconds": [
+        6.079773599980399,
+        6.081076900009066,
+        6.08779349992983
+      ],
+      "prompt_memory": [
+        {
+          "samples": 11,
+          "available_min": 2405212160,
+          "available_max": 2415304704,
+          "working_set_peak": 2925387776,
+          "private_peak": 3711598592,
+          "parent_working_set_peak": 39464960,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 11,
+          "available_min": 2394370048,
+          "available_max": 2395676672,
+          "working_set_peak": 2933329920,
+          "private_peak": 3705090048,
+          "parent_working_set_peak": 39624704,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 12,
+          "available_min": 2393972736,
+          "available_max": 2398863360,
+          "working_set_peak": 2931683328,
+          "private_peak": 3703316480,
+          "parent_working_set_peak": 39735296,
+          "physical_load_peak_percent": 85
+        }
+      ],
+      "generation_memory": [
+        {
+          "samples": 44,
+          "available_min": 2392027136,
+          "available_max": 2400149504,
+          "working_set_peak": 2935078912,
+          "private_peak": 3722223616,
+          "parent_working_set_peak": 39501824,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 44,
+          "available_min": 2389680128,
+          "available_max": 2402680832,
+          "working_set_peak": 2935156736,
+          "private_peak": 3706920960,
+          "parent_working_set_peak": 39661568,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 43,
+          "available_min": 2387021824,
+          "available_max": 2403835904,
+          "working_set_peak": 2949525504,
+          "private_peak": 3721912320,
+          "parent_working_set_peak": 39792640,
+          "physical_load_peak_percent": 85
+        }
+      ],
+      "idle_memory": [
+        {
+          "working_set": 2935144448,
+          "private": 3706925056,
+          "peak_working_set": 2949640192,
+          "page_fault_count": 729811
+        },
+        {
+          "working_set": 2933501952,
+          "private": 3705147392,
+          "peak_working_set": 2950344704,
+          "page_fault_count": 734033
+        },
+        {
+          "working_set": 2935463936,
+          "private": 3707289600,
+          "peak_working_set": 2950344704,
+          "page_fault_count": 738581
+        }
+      ],
+      "minimum_sample": {
+        "time": 1391065.0826582,
+        "system": {
+          "physical_total": 16952647680,
+          "available": 2387021824,
+          "physical_load_percent": 85,
+          "commit_limit": 23981465600,
+          "commit_available": 3560984576,
+          "commit_used": 20420481024
+        },
+        "parent": {
+          "working_set": 39735296,
+          "private": 27910144,
+          "peak_working_set": 41349120,
+          "page_fault_count": 1000160
+        },
+        "child": {
+          "working_set": 2949525504,
+          "private": 3721912320,
+          "peak_working_set": 2950344704,
+          "page_fault_count": 738457
+        }
+      },
+      "physical_load_percent_at_minimum": 85,
+      "commit_before": 16668016640,
+      "commit_at_minimum": 20420481024,
+      "commit_after": 16666775552,
+      "identical_c12c_content_except_resource_warnings": true,
+      "identical_repeated_raw_outputs": true,
+      "complete_source_coverage": true,
+      "ram_gate_passed": true,
+      "vram_gate_passed": true
+    },
+    {
+      "run": "c2",
+      "profile": "nohost",
+      "available_before_loading": 5350387712,
+      "available_during_initialization": 2467254272,
+      "available_minimum": 2441605120,
+      "available_after_last_request": 2443223040,
+      "available_after_cleanup": 5369221120,
+      "sampled_working_set_peak": 2935726080,
+      "os_lifetime_working_set_peak": 2951200768,
+      "sampled_private_peak": 3723743232,
+      "parent_working_set_peak": 40792064,
+      "gguf_resident_bytes": 2491326464,
+      "gpu_peak_mib": 3063.0,
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "loaded_native_processes": [
+        14300
+      ],
+      "largest_other_processes_before": [
+        {
+          "pid": 20292,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 510164992,
+          "private": 615931904,
+          "peak_working_set": 1041276928,
+          "page_fault_count": 1925116
+        },
+        {
+          "pid": 12164,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 352219136,
+          "private": 306184192,
+          "peak_working_set": 568459264,
+          "page_fault_count": 813670
+        },
+        {
+          "pid": 180,
+          "parent_pid": 8368,
+          "name": "ChatGPT.exe",
+          "working_set": 344690688,
+          "private": 327360512,
+          "peak_working_set": 593960960,
+          "page_fault_count": 1515394
+        },
+        {
+          "pid": 8368,
+          "parent_pid": 11700,
+          "name": "explorer.exe",
+          "working_set": 310218752,
+          "private": 289017856,
+          "peak_working_set": 469118976,
+          "page_fault_count": 530772
+        },
+        {
+          "pid": 16112,
+          "parent_pid": 8368,
+          "name": "chrome.exe",
+          "working_set": 269578240,
+          "private": 156229632,
+          "peak_working_set": 333357056,
+          "page_fault_count": 458335
+        },
+        {
+          "pid": 27384,
+          "parent_pid": 8368,
+          "name": "jetbrains-toolbox.exe",
+          "working_set": 234684416,
+          "private": 354549760,
+          "peak_working_set": 384167936,
+          "page_fault_count": 467809
+        },
+        {
+          "pid": 2820,
+          "parent_pid": 21588,
+          "name": "msedge.exe",
+          "working_set": 206589952,
+          "private": 90198016,
+          "peak_working_set": 245788672,
+          "page_fault_count": 137161
+        },
+        {
+          "pid": 26292,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 197533696,
+          "private": 291725312,
+          "peak_working_set": 840556544,
+          "page_fault_count": 1576912
+        },
+        {
+          "pid": 14240,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 193077248,
+          "private": 236048384,
+          "peak_working_set": 436375552,
+          "page_fault_count": 219557
+        },
+        {
+          "pid": 12436,
+          "parent_pid": 180,
+          "name": "codex.exe",
+          "working_set": 190181376,
+          "private": 130277376,
+          "peak_working_set": 399843328,
+          "page_fault_count": 771933
+        }
+      ],
+      "inaccessible_process_count": 159,
+      "three_request_seconds": 28.306643499992788,
+      "single_request_seconds": [
+        6.114258199930191,
+        6.101720500038937,
+        6.118181199999526
+      ],
+      "prompt_memory": [
+        {
+          "samples": 12,
+          "available_min": 2463387648,
+          "available_max": 2467418112,
+          "working_set_peak": 2925867008,
+          "private_peak": 3713277952,
+          "parent_working_set_peak": 39424000,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 11,
+          "available_min": 2448478208,
+          "available_max": 2451144704,
+          "working_set_peak": 2933641216,
+          "private_peak": 3705692160,
+          "parent_working_set_peak": 39555072,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 11,
+          "available_min": 2444869632,
+          "available_max": 2446008320,
+          "working_set_peak": 2932187136,
+          "private_peak": 3704098816,
+          "parent_working_set_peak": 39665664,
+          "physical_load_peak_percent": 85
+        }
+      ],
+      "generation_memory": [
+        {
+          "samples": 43,
+          "available_min": 2449104896,
+          "available_max": 2453098496,
+          "working_set_peak": 2935390208,
+          "private_peak": 3723743232,
+          "parent_working_set_peak": 39456768,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 44,
+          "available_min": 2444128256,
+          "available_max": 2448359424,
+          "working_set_peak": 2935468032,
+          "private_peak": 3707523072,
+          "parent_working_set_peak": 39587840,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 44,
+          "available_min": 2442121216,
+          "available_max": 2444517376,
+          "working_set_peak": 2935726080,
+          "private_peak": 3707760640,
+          "parent_working_set_peak": 39723008,
+          "physical_load_peak_percent": 85
+        }
+      ],
+      "idle_memory": [
+        {
+          "working_set": 2935455744,
+          "private": 3707527168,
+          "peak_working_set": 2949951488,
+          "page_fault_count": 729892
+        },
+        {
+          "working_set": 2933968896,
+          "private": 3705929728,
+          "peak_working_set": 2951200768,
+          "page_fault_count": 734242
+        },
+        {
+          "working_set": 2935726080,
+          "private": 3707760640,
+          "peak_working_set": 2951200768,
+          "page_fault_count": 738742
+        }
+      ],
+      "minimum_sample": {
+        "time": 1391102.0904159,
+        "system": {
+          "physical_total": 16952647680,
+          "available": 2441605120,
+          "physical_load_percent": 85,
+          "commit_limit": 23981465600,
+          "commit_available": 3582566400,
+          "commit_used": 20398899200
+        },
+        "parent": {
+          "working_set": 40792064,
+          "private": 28909568,
+          "peak_working_set": 41844736,
+          "page_fault_count": 999156
+        },
+        "child": {
+          "working_set": 2935726080,
+          "private": 3707760640,
+          "peak_working_set": 2951200768,
+          "page_fault_count": 738742
+        }
+      },
+      "physical_load_percent_at_minimum": 85,
+      "commit_before": 16667623424,
+      "commit_at_minimum": 20398899200,
+      "commit_after": 16669298688,
+      "identical_c12c_content_except_resource_warnings": true,
+      "identical_repeated_raw_outputs": true,
+      "complete_source_coverage": true,
+      "ram_gate_passed": true,
+      "vram_gate_passed": true
+    },
+    {
+      "run": "b2",
+      "profile": "nocache",
+      "available_before_loading": 5375139840,
+      "available_during_initialization": 2468511744,
+      "available_minimum": 2074341376,
+      "available_after_last_request": 2082467840,
+      "available_after_cleanup": 5091135488,
+      "sampled_working_set_peak": 2936213504,
+      "os_lifetime_working_set_peak": 2950774784,
+      "sampled_private_peak": 3722174464,
+      "parent_working_set_peak": 41349120,
+      "gguf_resident_bytes": 2491326464,
+      "gpu_peak_mib": 3063.0,
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "loaded_native_processes": [
+        23932
+      ],
+      "largest_other_processes_before": [
+        {
+          "pid": 20292,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 512364544,
+          "private": 618307584,
+          "peak_working_set": 1041276928,
+          "page_fault_count": 1925673
+        },
+        {
+          "pid": 12164,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 352223232,
+          "private": 306184192,
+          "peak_working_set": 568459264,
+          "page_fault_count": 813671
+        },
+        {
+          "pid": 180,
+          "parent_pid": 8368,
+          "name": "ChatGPT.exe",
+          "working_set": 344936448,
+          "private": 327675904,
+          "peak_working_set": 593960960,
+          "page_fault_count": 1516541
+        },
+        {
+          "pid": 8368,
+          "parent_pid": 11700,
+          "name": "explorer.exe",
+          "working_set": 310222848,
+          "private": 289017856,
+          "peak_working_set": 469118976,
+          "page_fault_count": 530777
+        },
+        {
+          "pid": 16112,
+          "parent_pid": 8368,
+          "name": "chrome.exe",
+          "working_set": 269574144,
+          "private": 156217344,
+          "peak_working_set": 333357056,
+          "page_fault_count": 458342
+        },
+        {
+          "pid": 27384,
+          "parent_pid": 8368,
+          "name": "jetbrains-toolbox.exe",
+          "working_set": 235683840,
+          "private": 354549760,
+          "peak_working_set": 384167936,
+          "page_fault_count": 469203
+        },
+        {
+          "pid": 2820,
+          "parent_pid": 21588,
+          "name": "msedge.exe",
+          "working_set": 206606336,
+          "private": 90214400,
+          "peak_working_set": 245788672,
+          "page_fault_count": 137182
+        },
+        {
+          "pid": 26292,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 197533696,
+          "private": 291725312,
+          "peak_working_set": 840556544,
+          "page_fault_count": 1576912
+        },
+        {
+          "pid": 14240,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 193081344,
+          "private": 236048384,
+          "peak_working_set": 436375552,
+          "page_fault_count": 219558
+        },
+        {
+          "pid": 12436,
+          "parent_pid": 180,
+          "name": "codex.exe",
+          "working_set": 188411904,
+          "private": 128503808,
+          "peak_working_set": 399843328,
+          "page_fault_count": 772391
+        }
+      ],
+      "inaccessible_process_count": 159,
+      "three_request_seconds": 28.51017490006052,
+      "single_request_seconds": [
+        6.12625170010142,
+        6.126371999969706,
+        6.142979199998081
+      ],
+      "prompt_memory": [
+        {
+          "samples": 11,
+          "available_min": 2444435456,
+          "available_max": 2445512704,
+          "working_set_peak": 2925846528,
+          "private_peak": 3711565824,
+          "parent_working_set_peak": 39981056,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 11,
+          "available_min": 2437705728,
+          "available_max": 2438430720,
+          "working_set_peak": 2933735424,
+          "private_peak": 3704520704,
+          "parent_working_set_peak": 40108032,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 11,
+          "available_min": 2435555328,
+          "available_max": 2436841472,
+          "working_set_peak": 2932469760,
+          "private_peak": 3703140352,
+          "parent_working_set_peak": 40222720,
+          "physical_load_peak_percent": 85
+        }
+      ],
+      "generation_memory": [
+        {
+          "samples": 44,
+          "available_min": 2436857856,
+          "available_max": 2442612736,
+          "working_set_peak": 2935472128,
+          "private_peak": 3722174464,
+          "parent_working_set_peak": 40017920,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 44,
+          "available_min": 2433929216,
+          "available_max": 2436665344,
+          "working_set_peak": 2936213504,
+          "private_peak": 3706966016,
+          "parent_working_set_peak": 40144896,
+          "physical_load_peak_percent": 85
+        },
+        {
+          "samples": 44,
+          "available_min": 2198663168,
+          "available_max": 2435227648,
+          "working_set_peak": 2936107008,
+          "private_peak": 3706802176,
+          "parent_working_set_peak": 40280064,
+          "physical_load_peak_percent": 87
+        }
+      ],
+      "idle_memory": [
+        {
+          "working_set": 2935541760,
+          "private": 3706351616,
+          "peak_working_set": 2950033408,
+          "page_fault_count": 729937
+        },
+        {
+          "working_set": 2936213504,
+          "private": 3706966016,
+          "peak_working_set": 2950774784,
+          "page_fault_count": 734175
+        },
+        {
+          "working_set": 2935418880,
+          "private": 3706802176,
+          "peak_working_set": 2950774784,
+          "page_fault_count": 738694
+        }
+      ],
+      "minimum_sample": {
+        "time": 1391134.1260344,
+        "system": {
+          "physical_total": 16952647680,
+          "available": 2074341376,
+          "physical_load_percent": 87,
+          "commit_limit": 23981465600,
+          "commit_available": 3431075840,
+          "commit_used": 20550389760
+        },
+        "parent": {
+          "working_set": 40505344,
+          "private": 28688384,
+          "peak_working_set": 42401792,
+          "page_fault_count": 1002686
+        },
+        "child": {
+          "working_set": 2935418880,
+          "private": 3706802176,
+          "peak_working_set": 2950774784,
+          "page_fault_count": 738694
+        }
+      },
+      "physical_load_percent_at_minimum": 87,
+      "commit_before": 16669270016,
+      "commit_at_minimum": 20550389760,
+      "commit_after": 16801406976,
+      "identical_c12c_content_except_resource_warnings": true,
+      "identical_repeated_raw_outputs": true,
+      "complete_source_coverage": true,
+      "ram_gate_passed": false,
+      "vram_gate_passed": true
+    },
+    {
+      "run": "a2",
+      "profile": "baseline",
+      "available_before_loading": 5320101888,
+      "available_during_initialization": 2392694784,
+      "available_minimum": 2349928448,
+      "available_after_last_request": 2353332224,
+      "available_after_cleanup": 5306028032,
+      "sampled_working_set_peak": 2935111680,
+      "os_lifetime_working_set_peak": 2950815744,
+      "sampled_private_peak": 3722047488,
+      "parent_working_set_peak": 40861696,
+      "gguf_resident_bytes": 2491326464,
+      "gpu_peak_mib": 3063.0,
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "loaded_native_processes": [
+        26104
+      ],
+      "largest_other_processes_before": [
+        {
+          "pid": 20292,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 501477376,
+          "private": 607039488,
+          "peak_working_set": 1041276928,
+          "page_fault_count": 1925991
+        },
+        {
+          "pid": 12164,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 352223232,
+          "private": 306184192,
+          "peak_working_set": 568459264,
+          "page_fault_count": 813671
+        },
+        {
+          "pid": 180,
+          "parent_pid": 8368,
+          "name": "ChatGPT.exe",
+          "working_set": 345436160,
+          "private": 328216576,
+          "peak_working_set": 593960960,
+          "page_fault_count": 1518049
+        },
+        {
+          "pid": 8368,
+          "parent_pid": 11700,
+          "name": "explorer.exe",
+          "working_set": 310226944,
+          "private": 289017856,
+          "peak_working_set": 469118976,
+          "page_fault_count": 530778
+        },
+        {
+          "pid": 16112,
+          "parent_pid": 8368,
+          "name": "chrome.exe",
+          "working_set": 269553664,
+          "private": 156172288,
+          "peak_working_set": 333357056,
+          "page_fault_count": 458344
+        },
+        {
+          "pid": 27384,
+          "parent_pid": 8368,
+          "name": "jetbrains-toolbox.exe",
+          "working_set": 237015040,
+          "private": 354549760,
+          "peak_working_set": 384167936,
+          "page_fault_count": 469992
+        },
+        {
+          "pid": 2820,
+          "parent_pid": 21588,
+          "name": "msedge.exe",
+          "working_set": 206606336,
+          "private": 90214400,
+          "peak_working_set": 245788672,
+          "page_fault_count": 137182
+        },
+        {
+          "pid": 26292,
+          "parent_pid": 16112,
+          "name": "chrome.exe",
+          "working_set": 197533696,
+          "private": 291725312,
+          "peak_working_set": 840556544,
+          "page_fault_count": 1576912
+        },
+        {
+          "pid": 14240,
+          "parent_pid": 180,
+          "name": "ChatGPT.exe",
+          "working_set": 193081344,
+          "private": 236048384,
+          "peak_working_set": 436375552,
+          "page_fault_count": 219558
+        },
+        {
+          "pid": 12436,
+          "parent_pid": 180,
+          "name": "codex.exe",
+          "working_set": 188563456,
+          "private": 128655360,
+          "peak_working_set": 399843328,
+          "page_fault_count": 772755
+        }
+      ],
+      "inaccessible_process_count": 163,
+      "three_request_seconds": 28.0630478002131,
+      "single_request_seconds": [
+        6.147092800121754,
+        6.138733200030401,
+        6.151683600153774
+      ],
+      "prompt_memory": [
+        {
+          "samples": 12,
+          "available_min": 2364981248,
+          "available_max": 2373181440,
+          "working_set_peak": 2925350912,
+          "private_peak": 3711426560,
+          "parent_working_set_peak": 39485440,
+          "physical_load_peak_percent": 86
+        },
+        {
+          "samples": 12,
+          "available_min": 2352443392,
+          "available_max": 2352865280,
+          "working_set_peak": 2933284864,
+          "private_peak": 3704848384,
+          "parent_working_set_peak": 39624704,
+          "physical_load_peak_percent": 86
+        },
+        {
+          "samples": 11,
+          "available_min": 2351575040,
+          "available_max": 2353561600,
+          "working_set_peak": 2933215232,
+          "private_peak": 3704770560,
+          "parent_working_set_peak": 39739392,
+          "physical_load_peak_percent": 86
+        }
+      ],
+      "generation_memory": [
+        {
+          "samples": 44,
+          "available_min": 2351255552,
+          "available_max": 2355949568,
+          "working_set_peak": 2935025664,
+          "private_peak": 3722047488,
+          "parent_working_set_peak": 39526400,
+          "physical_load_peak_percent": 86
+        },
+        {
+          "samples": 44,
+          "available_min": 2350067712,
+          "available_max": 2353639424,
+          "working_set_peak": 2935111680,
+          "private_peak": 3706679296,
+          "parent_working_set_peak": 39665664,
+          "physical_load_peak_percent": 86
+        },
+        {
+          "samples": 44,
+          "available_min": 2349928448,
+          "available_max": 2354548736,
+          "working_set_peak": 2935042048,
+          "private_peak": 3706601472,
+          "parent_working_set_peak": 39796736,
+          "physical_load_peak_percent": 86
+        }
+      ],
+      "idle_memory": [
+        {
+          "working_set": 2935091200,
+          "private": 3706683392,
+          "peak_working_set": 2949591040,
+          "page_fault_count": 729823
+        },
+        {
+          "working_set": 2935025664,
+          "private": 3706601472,
+          "peak_working_set": 2950815744,
+          "page_fault_count": 734182
+        },
+        {
+          "working_set": 2933997568,
+          "private": 3705597952,
+          "peak_working_set": 2950815744,
+          "page_fault_count": 738507
+        }
+      ],
+      "minimum_sample": {
+        "time": 1391160.6233073,
+        "system": {
+          "physical_total": 16952647680,
+          "available": 2349928448,
+          "physical_load_percent": 86,
+          "commit_limit": 23981465600,
+          "commit_available": 3541856256,
+          "commit_used": 20439609344
+        },
+        "parent": {
+          "working_set": 39739392,
+          "private": 27889664,
+          "peak_working_set": 41394176,
+          "page_fault_count": 998445
+        },
+        "child": {
+          "working_set": 2935042048,
+          "private": 3706601472,
+          "peak_working_set": 2950815744,
+          "page_fault_count": 734633
+        }
+      },
+      "physical_load_percent_at_minimum": 86,
+      "commit_before": 16711278592,
+      "commit_at_minimum": 20439609344,
+      "commit_after": 16703451136,
+      "identical_c12c_content_except_resource_warnings": true,
+      "identical_repeated_raw_outputs": true,
+      "complete_source_coverage": true,
+      "ram_gate_passed": true,
+      "vram_gate_passed": true
+    }
+  ],
+  "profile_summary": {
+    "baseline": {
+      "runs": 2,
+      "mean_sampled_working_set_peak": 2935087104,
+      "mean_private_peak": 3722008576,
+      "worst_available_ram": 2349928448,
+      "mean_request_seconds": 6.101802166706572,
+      "all_resource_repetitions_passed": true
+    },
+    "nocache": {
+      "runs": 2,
+      "mean_sampled_working_set_peak": 2935758848,
+      "mean_private_peak": 3722143744,
+      "worst_available_ram": 2074341376,
+      "mean_request_seconds": 6.095501333358698,
+      "all_resource_repetitions_passed": false
+    },
+    "nohost": {
+      "runs": 2,
+      "mean_sampled_working_set_peak": 2942625792,
+      "mean_private_peak": 3722983424,
+      "worst_available_ram": 2387021824,
+      "mean_request_seconds": 6.0971339833146585,
+      "all_resource_repetitions_passed": true
+    }
+  },
+  "runtime_adjustment_selected": "none; baseline retained",
+  "ram_threshold_bytes": 2147483648,
+  "vram_threshold_mib": 3584,
+  "all_experiments_resource_accepted": false,
+  "historical_failure_attribution": "C1.2C lacks pre-load/process snapshots; exact retrospective culprit unknown",
+  "independent_human_review": "pending",
+  "human_quality_scores": null,
+  "production_generation_enabled": false
+}

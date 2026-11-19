@@ -1,0 +1,190 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "67499ea29ad7e1cedeecf53fc33a808d8f39db8fa7f55f68f9aecf784546b1f0",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 6.078999999910593,
+    "preparation_seconds": 0.0,
+    "native_seconds": 3.5,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "p0"
+        ],
+        "source_slot_map": {
+          "s0": "p0"
+        },
+        "input_tokens": 302,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.5940000000409782,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 302,
+            "prompt_ms": 213.279,
+            "prompt_per_token_ms": 0.7062218543046358,
+            "prompt_per_second": 1415.985633841119,
+            "predicted_n": 17,
+            "predicted_ms": 351.57,
+            "predicted_per_token_ms": 21.973125,
+            "predicted_per_second": 45.51014022811958
+          },
+          "tokens_evaluated": 302,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "discussion"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 3087712256,
+        "peak_private_bytes": 3863425024,
+        "minimum_system_available_bytes": 1622536192,
+        "ram_sample_count": 30,
+        "gpu_sample_count": 29,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 3087712256,
+    "peak_private_bytes": 3863425024,
+    "minimum_system_available_bytes": 1622536192,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 561,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "مبلغ هزینه",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "مبلغ هزینه بیست و پنج میلیون تومان است.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.0,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 561,
+              "prompt_ms": 374.86,
+              "prompt_per_token_ms": 0.6681996434937612,
+              "prompt_per_second": 1496.5587152536948,
+              "predicted_n": 81,
+              "predicted_ms": 1593.402,
+              "predicted_per_token_ms": 19.917525,
+              "predicted_per_second": 50.20704128650522
+            },
+            "tokens_evaluated": 561,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 336,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "s0": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 0.9059999999590218,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 336,
+              "prompt_ms": 235.097,
+              "prompt_per_token_ms": 0.6996934523809524,
+              "prompt_per_second": 1429.1973100464913,
+              "predicted_n": 26,
+              "predicted_ms": 598.82,
+              "predicted_per_token_ms": 23.952800000000003,
+              "predicted_per_second": 41.74877258608596
+            },
+            "tokens_evaluated": 336,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 2.9839999999385327,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "p0"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1746300928,
+        1723228160
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 0.823236,
+    "token_generation_seconds": 2.543792,
+    "generated_tokens": 124,
+    "total_seconds": 10.265999999828637,
+    "synthesis_seconds": 2.9839999999385327
+  },
+  "findings": [
+    {
+      "text": "هزینه بیست و پنج میلیون تومان است.",
+      "evidence": [
+        {
+          "region_id": "p0",
+          "quote": "هزینه بیست و پنج میلیون تومان است."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-169b5b823c62b64ca7e5",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    }
+  ]
+}

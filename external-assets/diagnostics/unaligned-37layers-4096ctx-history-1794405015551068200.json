@@ -1,0 +1,128 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "جلسهٔ بعد آنلاین برگزار شود.",
+    "main_topics": [
+      {
+        "text": "تصویع جلسهٔ بعدی",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصویب شد جلسهٔ بعد آنلاین برگزار شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "تصویب جلسهٔ بعدی",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصویب شد جلسهٔ بعد آنلاین برگزار شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "action_items": [
+      {
+        "text": "برگزاری جلسهٔ بعدی آنلاین",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصویب شد جلسهٔ بعد آنلاین برگزار شود."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null
+      }
+    ],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است."
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "25f7ac9417835ef497529a81e9bf33e6269ab518d7e5b675a524fffb4a719488",
+    "batch_schema_sha256": [
+      "1b028ec464f0cf7a2627cd34e186d4154eb8d248750a7fbde3291b6a9af51bc3"
+    ],
+    "load_seconds": 8.640999999828637,
+    "analysis_seconds": 6.734000000171363,
+    "batch_input_tokens": [
+      828
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2938441728,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks.",
+    "peak_private_bytes": 3730079744,
+    "minimum_system_available_bytes": 1333252096,
+    "ram_sample_count": 58,
+    "gpu_sample_count": 54,
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 828,
+        "prompt_ms": 560.06,
+        "prompt_per_token_ms": 0.6764009661835748,
+        "prompt_per_second": 1478.4130271756599,
+        "predicted_n": 309,
+        "predicted_ms": 6084.39,
+        "predicted_per_token_ms": 19.754512987012987,
+        "predicted_per_second": 50.62134412817061
+      },
+      "tokens_evaluated": 828,
+      "truncated": false
+    }
+  },
+  "case": "unaligned",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1024,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128
+  },
+  "elapsed_seconds": 16.453999999910593,
+  "source": {
+    "job_id": "1aec5945-c0d3-5bae-9ee8-80fc8c382552",
+    "transcript_id": "1aec5945-c0d3-5bae-9ee8-80fc8c382552",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "تصویب شد جلسهٔ بعد آنلاین برگزار شود.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

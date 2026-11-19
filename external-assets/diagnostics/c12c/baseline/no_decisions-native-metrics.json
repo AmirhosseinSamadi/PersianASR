@@ -1,0 +1,55 @@
+{
+  "load_seconds": 5.780999999959022,
+  "prompt_evaluation_seconds": 0.73554,
+  "token_generation_seconds": 6.41335,
+  "generated_tokens": 328,
+  "inference_call_count": 1,
+  "native_log_count": 1,
+  "logs": [
+    {
+      "file": "7411abb5-4953-4cd6-afb5-198cca5727c5.log",
+      "sha256": "fa14645cad25e2bbb373c0f44335622b03be1576d4bf2988db7287519160ae16"
+    }
+  ],
+  "raw_predictions": [
+    {
+      "decisions": [],
+      "action_items": [],
+      "main_topics": [
+        {
+          "text": "تغییر سرور",
+          "evidence": [
+            {
+              "region_id": "r1",
+              "quote": "شاید بهتر باشد سرور را عوض کنیم."
+            }
+          ],
+          "support": "referenced"
+        },
+        {
+          "text": "درک ناپسند تصمیم گرفتن",
+          "evidence": [
+            {
+              "region_id": "r2",
+              "quote": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم."
+            }
+          ],
+          "support": "referenced"
+        }
+      ],
+      "executive_summary": "در جلسه، احتمال تغییر سرور اشاره شد، اما تصمیمی نهاده شد. همچنین، اعلام شد که هنوز تصمیمی نگرفته شده است و فقط گزینه‌ها بررسی شده است.",
+      "warnings": [
+        "عدم تأیید تصمیم صریح برای تغییر سرور",
+        "عدم تأیید مسئولیت و مهلت برای اجرای کار"
+      ]
+    }
+  ],
+  "unattributed_seconds": 1.1481100000204885,
+  "unavailable_historical_stage_timings": [
+    "preparation",
+    "consolidation",
+    "validation",
+    "persistence"
+  ],
+  "log_selection": "Owned logs closed inside original case interval; hashes frozen here"
+}

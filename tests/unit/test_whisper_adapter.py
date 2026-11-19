@@ -205,6 +205,9 @@ def test_load_is_local_only(bundle, monkeypatch):
     import sys
 
     calls = []
+    # Synthetic library spies use an explicitly injected test trust reference, not publisher data.
+    manifest = json.loads((bundle / MANIFEST).read_text(encoding="utf-8"))
+    monkeypatch.setattr("persianasr.backends.whisper_assets.trusted_reference", lambda: manifest)
 
     class Model:
         @classmethod
@@ -241,6 +244,7 @@ def test_load_is_local_only(bundle, monkeypatch):
     backend.load()
     assert len(calls) == 2
     assert all(call[1] == str(bundle.resolve()) and call[2]["local_files_only"] for call in calls)
+    assert all(call[2]["trust_remote_code"] is False for call in calls)
     assert calls[1][2]["use_safetensors"] is True
     backend.unload()
     assert backend._model is backend._processor is None

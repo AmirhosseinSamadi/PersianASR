@@ -1,0 +1,11 @@
+{
+  "faster_whisper": {
+    "enabled": true,
+    "model_directory": "models/faster-whisper-small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "allow_cpu_fallback": false
+  },
+  "streaming": {"enabled": true},
+  "inference": {"beam_size": 1}
+}

@@ -1,4 +1,30 @@
+Current v0.8.5 Studio presentation: `studio.html` supplies semantic RTL structure, `studio.css`
+defines the offline light theme/responsive components, and `studio.js` coordinates the existing
+API, recorder and drafts. `recorder.js`, `capture-worklet.js` and `drafts.js` keep their capture
+and revision contracts. A bounded, token/origin/Host-protected `GET /api/jobs/{id}/audio` reads
+only completed jobs' retained `input.wav`; the browser uses a revocable Blob URL for native
+playback, so tokens do not enter media URLs. The input preview and selected-job player are
+separate; serial checks reject stale audio responses. No waveform, synchronization or range
+streaming is promised. See the v0.8.5 engineering report for evidence and limits.
+
+Persistent Studio additions: `StudioStore` owns one local output root, validates bounded
+snapshots on startup, marks unfinished work interrupted and preserves unreadable records. Drafts
+are separate revision-checked files; the original transcription/export contracts are unchanged.
+Cancellation uses an Event checked outside backend calls and between long-audio chunks; it does
+not interrupt a leased model or resume unfinished generation. Existing benchmark/scoring paths
+remain reusable. See `STUDIO_RELIABILITY.md` for boundaries and evidence.
+
 # Architecture and decisions
+
+Current v0.8.2 path: local Studio or CLI -> validated config/PCM WAV -> lazy registry lease ->
+mock or pinned Whisper -> raw/display result -> alignment-aware exports. The benchmark runner
+reuses dataset validation, this same pipeline and the existing offline scorer, adding experiment
+contracts, durable failure records, coverage, provenance and compatible saved-result comparison.
+It preloads one registry model, processes manifest order sequentially and unloads on exit; it does
+not hold an outer inference lease or duplicate metric algorithms. See `BENCHMARK.md` for precise
+timing boundaries and artifact schemas. Whisper loading requires a packaged independent asset
+reference; see `MODEL_ASSET_TRUST.md` and `../SECURITY.md`.
+Milestone/status statements below are historical, not the current feature inventory.
 
 0.6 update: explicit long mode reuses the decoded-PCM pipeline, partitions source frames without
 overlap, shifts valid segments to source time and preserves every local result in a validated sidecar.
@@ -78,3 +104,10 @@ manifest runner, experiment provenance and error analysis (M4); API/jobs/storage
 VAD, segmentation/assembly/deduplication, alignment and diarization (M6). Their interfaces do not
 constitute implementations. Physical execution location is independent of the shared data contract;
 no remote transport is implemented in this release.
+
+
+## v0.9.0 optional live extension
+
+See [streaming architecture](STREAMING_ARCHITECTURE.md), [protocol 1.0](WEBSOCKET_PROTOCOL.md),
+[Windows setup](GPU_SETUP.md), and [measured acceptance](V0.9.0_BENCHMARK.md).
+Existing HTTP routes, default CPU upload/recording and storage contracts remain. Live is disabled by default.

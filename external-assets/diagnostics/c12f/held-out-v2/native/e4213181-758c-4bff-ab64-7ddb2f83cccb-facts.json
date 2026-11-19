@@ -1,0 +1,190 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "0a303b83e83833a542f0c54d90677c603c866651266ca7bf7bbd3f2a03d5e49d",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 5.969000000040978,
+    "preparation_seconds": 0.0,
+    "native_seconds": 3.437999999616295,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "p0"
+        ],
+        "source_slot_map": {
+          "s0": "p0"
+        },
+        "input_tokens": 300,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.6099999998696148,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 300,
+            "prompt_ms": 211.596,
+            "prompt_per_token_ms": 0.7053200000000001,
+            "prompt_per_second": 1417.7961776215052,
+            "predicted_n": 17,
+            "predicted_ms": 362.199,
+            "predicted_per_token_ms": 22.6374375,
+            "predicted_per_second": 44.17461119439866
+          },
+          "tokens_evaluated": 300,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "discussion"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 3080310784,
+        "peak_private_bytes": 3873701888,
+        "minimum_system_available_bytes": 1642704896,
+        "ram_sample_count": 29,
+        "gpu_sample_count": 29,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 3080310784,
+    "peak_private_bytes": 3873701888,
+    "minimum_system_available_bytes": 1642704896,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 559,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "نتیجه آزمایش",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "آزمایش موفق نبود و مشکل حل نشد.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 1.9369999999180436,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 559,
+              "prompt_ms": 370.374,
+              "prompt_per_token_ms": 0.6625652951699463,
+              "prompt_per_second": 1509.2852090049516,
+              "predicted_n": 77,
+              "predicted_ms": 1532.532,
+              "predicted_per_token_ms": 20.164894736842104,
+              "predicted_per_second": 49.591134149237995
+            },
+            "tokens_evaluated": 559,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 330,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "s0": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 0.8909999998286366,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 330,
+              "prompt_ms": 236.014,
+              "prompt_per_token_ms": 0.7151939393939394,
+              "prompt_per_second": 1398.2221393646137,
+              "predicted_n": 26,
+              "predicted_ms": 589.775,
+              "predicted_per_token_ms": 23.590999999999998,
+              "predicted_per_second": 42.389046670340385
+            },
+            "tokens_evaluated": 330,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 2.905999999959022,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "p0"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1736114176,
+        1726545920
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 0.817984,
+    "token_generation_seconds": 2.4845059999999997,
+    "generated_tokens": 120,
+    "total_seconds": 10.702999999979511,
+    "synthesis_seconds": 2.905999999959022
+  },
+  "findings": [
+    {
+      "text": "آزمایش موفق نبود و مشکل حل نشد.",
+      "evidence": [
+        {
+          "region_id": "p0",
+          "quote": "آزمایش موفق نبود و مشکل حل نشد."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-169b5b823c62b64ca7e5",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "records": {
+    "D": {
+      "path": "external-assets/diagnostics/c12d/selected/native/cb03a521-58d7-4134-b867-4da4644cdf7d-resources.json",
+      "first_sample": {
+        "time": 1391722.109,
+        "working_set": 3280896,
+        "private": 806912,
+        "system_available": 5211533312
+      },
+      "lowest_available_sample": {
+        "time": 1391728.281,
+        "working_set": 2935001088,
+        "private": 3707109376,
+        "system_available": 2224934912
+      },
+      "metrics": {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2935066624,
+        "peak_private_bytes": 3722342400,
+        "minimum_system_available_bytes": 2224934912,
+        "ram_sample_count": 41,
+        "gpu_sample_count": 41,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    },
+    "F": {
+      "path": "external-assets/diagnostics/c12f/final-v2/native/334078de-3261-4cfa-a917-a4551c3b38e5-resources.json",
+      "first_sample": {
+        "time": 1413787.0,
+        "working_set": 2064384,
+        "private": 385024,
+        "system_available": 4671193088
+      },
+      "lowest_available_sample": {
+        "time": 1413817.296,
+        "working_set": 3675680768,
+        "private": 4448788480,
+        "system_available": 739082240
+      },
+      "metrics": {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 3686076416,
+        "peak_private_bytes": 4458856448,
+        "minimum_system_available_bytes": 739082240,
+        "ram_sample_count": 210,
+        "gpu_sample_count": 210,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    }
+  },
+  "available_ram_drop_bytes": 1485852672,
+  "paired_child_ws_growth_bytes": 740679680,
+  "arithmetic_residual_not_exact_process_attribution_bytes": 745172992,
+  "launch_headroom_drop_bytes": 540340224,
+  "F_saved_prompt_cache_mib": 705.434
+}

@@ -1,0 +1,269 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "پذیرفت، شاید بهتر باشد سرور را عوض کنیم.\nمتعهد شد، هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+    "main_topics": [
+      {
+        "text": "تغییر سرور",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "شاید بهتر باشد سرور را عوض کنیم."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "عدم تصمیم‌گیری",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [],
+    "action_items": [],
+    "warnings": [
+      "needs_review — طبقه‌بندی محلی و قواعد، تأیید معنایی یا انسانی نیستند.",
+      "خلاصه از نقل‌قول‌های منبع ساخته شده است؛ خطاهای ASR اصلاح یا تأیید نشده‌اند.",
+      "نثر پیشنهادی با کنترل خودکار ساخته شد؛ تأیید مستقل انسانی نیست.",
+      "رم آزاد کمتر از ۲ گیبی‌بایت بود؛ پذیرش منابع رد است و تولید عادی باید غیرفعال بماند."
+    ],
+    "findings": [
+      {
+        "text": "شاید بهتر باشد سرور را عوض کنیم.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "شاید بهتر باشد سرور را عوض کنیم."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-82f3e9c695dc6b8d1b11",
+        "kind": "proposal",
+        "verification": "requires_human_review",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+        "model_kind": "proposal",
+        "superseded_by": []
+      },
+      {
+        "text": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-db77fd01af957221a498",
+        "kind": "no_decision",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "no_decision",
+        "superseded_by": []
+      }
+    ],
+    "summary_evidence": [
+      {
+        "text": "پذیرفت، شاید بهتر باشد سرور را عوض کنیم.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "شاید بهتر باشد سرور را عوض کنیم."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "متعهد شد، هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "synthesis_status": "draft"
+  },
+  "case": "no_decisions",
+  "source": {
+    "job_id": "c34c08dd-8fb7-502c-abb5-e7152bc26508",
+    "transcript_id": "c34c08dd-8fb7-502c-abb5-e7152bc26508",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "شاید بهتر باشد سرور را عوض کنیم.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "metrics": {
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 484,
+          "output_budget": 1024,
+          "seconds": 3.6879999998491257,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 484,
+              "prompt_ms": 374.025,
+              "prompt_per_token_ms": 0.7727789256198346,
+              "prompt_per_second": 1294.031147650558,
+              "predicted_n": 171,
+              "predicted_ms": 3279.769,
+              "predicted_per_token_ms": 19.29275882352941,
+              "predicted_per_second": 51.83291872080016
+            },
+            "tokens_evaluated": 484,
+            "truncated": false
+          },
+          "raw": {
+            "topics": [
+              {
+                "text": "تغییر سرور",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "عدم تصمیم‌گیری",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "پذیرفت، شاید بهتر باشد سرور را عوض کنیم.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "متعهد شد، هنوز تصمیمی نگرفتیم؛ فقط گزینه‌ها را بررسی کردیم.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 467,
+          "output_budget": 512,
+          "seconds": 1.3280000002123415,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 467,
+              "prompt_ms": 307.21,
+              "prompt_per_token_ms": 0.6578372591006424,
+              "prompt_per_second": 1520.1328081768172,
+              "predicted_n": 50,
+              "predicted_ms": 945.689,
+              "predicted_per_token_ms": 19.299775510204082,
+              "predicted_per_second": 51.81407418295021
+            },
+            "tokens_evaluated": 467,
+            "truncated": false
+          },
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "s0": "supported",
+              "s1": "supported"
+            },
+            "critical_coverage": true
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 5.0780000002123415,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ],
+        "g1": [
+          "r2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1323487232,
+        1282088960
+      ],
+      "resource_gate_passed": false
+    },
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 3031474176,
+    "peak_private_bytes": 3802943488,
+    "minimum_system_available_bytes": 1188749312,
+    "ram_sample_count": 59,
+    "gpu_sample_count": 58,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks.",
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ]
+  },
+  "elapsed_seconds": 18.188000000081956,
+  "replayed_classifications": true,
+  "memory_before": {
+    "physical_total": 16952647680,
+    "available": 4128706560,
+    "physical_load_percent": 75,
+    "commit_limit": 23981465600,
+    "commit_available": 5068636160,
+    "commit_used": 18912829440
+  },
+  "memory_after": {
+    "physical_total": 16952647680,
+    "available": 4219600896,
+    "physical_load_percent": 75,
+    "commit_limit": 23981465600,
+    "commit_available": 5100613632,
+    "commit_used": 18880851968
+  },
+  "system_memory": {
+    "samples": 164,
+    "available_min": 1188704256,
+    "available_max": 4215918592,
+    "working_set_peak": null,
+    "private_peak": null,
+    "parent_working_set_peak": 41168896,
+    "physical_load_peak_percent": 92
+  },
+  "independent_human_review": "pending"
+}

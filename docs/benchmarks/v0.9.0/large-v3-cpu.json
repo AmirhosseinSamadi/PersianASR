@@ -1,0 +1,103 @@
+{
+  "schema_version": "benchmark-summary-1.0",
+  "experiment_id": "94494558-3f30-4f34-b819-eb7f7482a1a0",
+  "status": "complete",
+  "source_kind": "real-asr",
+  "headline_eligible": true,
+  "model": {
+    "id": "openai/whisper-large-v3",
+    "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+    "runtime": "transformers",
+    "runtime_version": "4.57.6",
+    "simulated": false
+  },
+  "dataset_fingerprint": "779430c98d231cbbde7a0c7ea70e279cdef9f60af460fafd137c44e0b9333784",
+  "configuration_fingerprint": "c36d3a38e12012981576394782d9c83e1b29333045ed1ef8b7595ee4da964ee3",
+  "policy_fingerprint": "20e39e60a580bb8adf1cb07b9472823fc3d2eab2d25480beac6e2e44aa8889c1",
+  "scoring_implementation_fingerprint": "3a2f73ad3b10f45f622e44ec0b838f3ca6e56b47ca85cadfb06bbb188fc90cfd",
+  "missing_prediction_policy": "failed-as-empty",
+  "normalization_policy": {
+    "unicode_form": "NFC",
+    "digits": "preserve",
+    "zwnj": "preserve",
+    "punctuation_spacing": false,
+    "strip_punctuation": false
+  },
+  "metric_definitions": {
+    "rates": "fractions; corpus sum(errors)/sum(reference_units)",
+    "cer_units": "Unicode code points, including whitespace and ZWNJ",
+    "empty_reference": "empty/empty=0; insertions with zero reference units=null",
+    "alignment": "word errors; zero-based indices; ties: substitution, deletion, insertion"
+  },
+  "scores": {
+    "raw": {
+      "wer": {
+        "substitutions": 44,
+        "deletions": 2,
+        "insertions": 13,
+        "reference_units": 224,
+        "errors": 59,
+        "rate": 0.26339285714285715
+      },
+      "cer": {
+        "substitutions": 36,
+        "deletions": 27,
+        "insertions": 28,
+        "reference_units": 1132,
+        "errors": 91,
+        "rate": 0.0803886925795053
+      }
+    },
+    "normalized": {
+      "wer": {
+        "substitutions": 44,
+        "deletions": 2,
+        "insertions": 13,
+        "reference_units": 224,
+        "errors": 59,
+        "rate": 0.26339285714285715
+      },
+      "cer": {
+        "substitutions": 36,
+        "deletions": 27,
+        "insertions": 18,
+        "reference_units": 1132,
+        "errors": 81,
+        "rate": 0.0715547703180212
+      }
+    }
+  },
+  "coverage": {
+    "total_samples": 10,
+    "successful_samples": 10,
+    "failed_samples": 0,
+    "skipped_samples": 0,
+    "not_attempted_samples": 0,
+    "failure_rate": 0.0,
+    "sample_coverage": 1.0,
+    "evaluated_audio_seconds": 146.16,
+    "successful_audio_seconds": 146.16,
+    "audio_coverage": 1.0
+  },
+  "timing": {
+    "source": "measured-by-benchmark-pipeline",
+    "model_load_seconds": 14.95285280002281,
+    "load_scope": "registry.load before samples; includes model checks/loading, excluded from per-sample RTF",
+    "successful_audio_seconds": 146.16,
+    "failed_attempt_wall_seconds": 0.0,
+    "experiment_loop_and_scoring_seconds": 220.19358510000166,
+    "pipeline_scope": "existing pipeline wall time incl decode, adapter waveform processing/generation/schema; excludes preloaded model, file-hash rechecks, exports, scoring, teardown",
+    "inference_scope": "backend-provided generation seconds, or adapter-call seconds when backend omits timing; result.processing is authoritative",
+    "inference_seconds": 218.9270899001276,
+    "pipeline_seconds": 219.86012209986802,
+    "inference_rtf": 1.4978591263008183,
+    "pipeline_rtf": 1.5042427620406953
+  },
+  "inference_identity": "c742b5f726cd85b0825401ec780ecc1d288065f5a136588e7a8ef8dd8258ace9",
+  "timing_identity": "edc3b3a8d6c4271486efc2dae91c73de73e1bcd01f84f7283711701be47ea35c",
+  "limitations": [
+    "Local experiment; no general Persian quality or training-independence claim.",
+    "Every failure is scored empty; all-failed scores are diagnostic only.",
+    "Offline scores label imported predictions external-unverified; execution evidence is in the enclosing experiment."
+  ]
+}

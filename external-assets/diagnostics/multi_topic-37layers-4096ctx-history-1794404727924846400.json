@@ -1,0 +1,137 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "جلسه فارسی شامل گفته‌هايي از بودجهٔ آزمایش، تصویب خرید تجهیزات و اعلام برنامهٔ آموزش توسط سارا است.",
+    "main_topics": [
+      {
+        "text": "بودجهٔ آزمایش ده میلیون تومان است.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "بودجهٔ آزمایش ده میلیون تومان است."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "تصویب شد خرید تجهیزات فعلاً متوقف شود.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "تصویب شد خرید تجهیزات فعلاً متوقف شود."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است.",
+        "evidence": [
+          {
+            "region_id": "r3",
+            "quote": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [],
+    "action_items": [],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است.",
+      "عدم تایید صریح مسئولیت و موعد برای اجرای برنامهٔ آموزش."
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "25f7ac9417835ef497529a81e9bf33e6269ab518d7e5b675a524fffb4a719488",
+    "batch_schema_sha256": [
+      "e77c161baa0f83094e6c079b2f182a78796c825596cebc03d288e405a3150f84"
+    ],
+    "load_seconds": 8.890999999828637,
+    "analysis_seconds": 8.75,
+    "batch_input_tokens": [
+      923
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2935627776,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks.",
+    "peak_private_bytes": 3722383360,
+    "minimum_system_available_bytes": 618434560,
+    "ram_sample_count": 65,
+    "gpu_sample_count": 62,
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 923,
+        "prompt_ms": 674.885,
+        "prompt_per_token_ms": 0.7311863488624052,
+        "prompt_per_second": 1367.6404128110717,
+        "predicted_n": 410,
+        "predicted_ms": 7979.428,
+        "predicted_per_token_ms": 19.509603911980438,
+        "predicted_per_second": 51.25680687888906
+      },
+      "tokens_evaluated": 923,
+      "truncated": false
+    }
+  },
+  "case": "multi_topic",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1024,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128
+  },
+  "elapsed_seconds": 18.79699999978766,
+  "source": {
+    "job_id": "440ce7dd-83bc-56a3-b879-c8d0dc011527",
+    "transcript_id": "440ce7dd-83bc-56a3-b879-c8d0dc011527",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "بودجهٔ آزمایش ده میلیون تومان است.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "تصویب شد خرید تجهیزات فعلاً متوقف شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r3",
+        "text": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

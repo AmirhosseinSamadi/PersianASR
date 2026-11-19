@@ -1,0 +1,146 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "تصمیم گرفته شد که انتشار چهارشنبه انجام شود. تصمیم قبلی لغو شد و تصمیم جدید چهارشنبه اعلام شد.",
+    "main_topics": [
+      {
+        "text": "انتشار چهارشنبه باشد.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "انتشار دوشنبه باشد.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "ابتدا تصویب کردیم انتشار دوشنبه باشد."
+          }
+        ],
+        "support": "referenced"
+      },
+      {
+        "text": "انتشار چهارشنبه باشد.",
+        "evidence": [
+          {
+            "region_id": "r2",
+            "quote": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "action_items": [],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است.",
+      "منبع شامل عبارت تغییر تصمیم است؛ تصمیم‌های قبلی و فعلی را بازبینی کنید.",
+      "تعارض بین تصمیم‌های صریح وجود دارد."
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+    "batch_schema_sha256": [
+      "70694718baf76d229ac59e9ec63d55371c12e895bc00f11308299bf37cef685a"
+    ],
+    "postprocess_revision": "c12b-literal-1",
+    "load_seconds": 5.797000000020489,
+    "analysis_seconds": 8.015000000130385,
+    "batch_input_tokens": [
+      1126
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2935656448,
+    "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+    "peak_private_bytes": 3732000768,
+    "minimum_system_available_bytes": 2389389312,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2935656448,
+        "peak_private_bytes": 3732000768,
+        "minimum_system_available_bytes": 2389389312,
+        "ram_sample_count": 49,
+        "gpu_sample_count": 49,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1126,
+        "prompt_ms": 741.893,
+        "prompt_per_token_ms": 0.6588747779751333,
+        "prompt_per_second": 1517.7390809725932,
+        "predicted_n": 368,
+        "predicted_ms": 7170.65,
+        "predicted_per_token_ms": 19.538555858310627,
+        "predicted_per_second": 51.1808552920586
+      },
+      "tokens_evaluated": 1126,
+      "truncated": false
+    }
+  },
+  "case": "revised",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1536,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128,
+    "max_regions_per_batch": 8,
+    "batches_per_process": 1
+  },
+  "elapsed_seconds": 14.297000000020489,
+  "source": {
+    "job_id": "20aafd88-7764-55b9-b7f2-b47153961d6b",
+    "transcript_id": "20aafd88-7764-55b9-b7f2-b47153961d6b",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "ابتدا تصویب کردیم انتشار دوشنبه باشد.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

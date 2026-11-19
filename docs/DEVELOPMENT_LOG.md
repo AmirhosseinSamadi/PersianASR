@@ -1,5 +1,19 @@
 # Development log
 
+## 2026-10-23 — v0.8.5 Professional Studio UI/UX
+
+Implemented offline Persian design tokens, accessible/responsive workspace, review-first recording,
+shared WAV picker/drop validation, dated persistent history, explicit processing/save/export feedback
+and retained-job playback beside the editor. Split HTML/CSS/coordinator while preserving recorder,
+worklet, revisioned drafts, ASR and storage contracts. Added one bounded token-protected audio GET.
+
+Verified 343 Python tests (9 optional deselected), 53 Node tests, plus 6 optional runtime passes and
+2 media-tool skips; lint/format/dependencies/wheel checks passed. Real Whisper browser upload,
+editing/conflicts/restoration, exports/history/server restart and four responsive widths checked.
+Microphone success remains user-reported before this session; the in-app browser exposed only
+permission-wait/cancellation, not audible hardware capture. No commit/tag/push or model download.
+See V0.8.5_ENGINEERING_REPORT.md and V0.8.5_ACCEPTANCE.md for exact evidence and remaining gates.
+
 ## 2026-10-20 — M0 / M1 delivery
 
 - Read the master prompt and retained its initial-execution boundary: M0 and M1 only.
@@ -233,3 +247,86 @@ Validation: 268 Python tests passed (9 optional deselected), Ruff check/format p
 auto/manual submit and returned text). Initial HTTP tests hit WinError10013; loopback network
 permission was granted and they then passed. Browser/microphone/visual acceptance remains pending
 under the earlier browser policy restriction; no bypass or alternate browser was attempted.
+
+## 2026-10-22 — v0.8.1 Foundation Stabilization
+
+Verified F01/F07/F08/F10/F11 against the actual clean baseline and supplied audit. Unified
+Safetensors at 0.7.0, packaged independent official pinned-repository digests, required them before
+Whisper loading, rejected unverified extra loader inputs and separated integrity/provenance/trust
+from publisher signatures. Retained Transformers 4.57.6 with explicit advisory/reachability and
+residual-risk documentation; no claim of a patched dependency. Corrected optional real-test
+alignment assumptions and added nine default regression cases. Replaced README's mixed milestone
+history, preserved it in HISTORY.md, and added minimal non-model CI and wheel asset checks.
+
+New isolated Python 3.12.14 environment: all 36 CPU lock pins/imports matched; editable installation,
+pip check and wheel build/inspection passed. The official Torch library transfer stalled; checked
+range download matched the CPU index SHA256, then installation completed. No model weights fetched.
+Final lightweight 277 passed (9 deselected), runtime 6 passed, actual pretrained real-speech smoke
+1 passed; Node 12 passed; Ruff check/format passed for 49 files. FFmpeg tests skipped (2), hosted CI,
+patched-major validation and real browser QA not executed. See FOUNDATION_STABILIZATION.md for
+exact commands and evidence boundaries. No commit/tag/push or deferred milestone implementation.
+
+## 2026-10-22 — v0.8.2 Reproducible Benchmark Engine
+
+Added validated experiment contracts, dataset preflight using existing audit helpers, sequential
+registry/pipeline inference, preserved raw/display/evaluation predictions, durable failure journals,
+existing-scorer integration, coverage, separate measured timing scopes, portable identities and
+read-only report/compatible compare CLI. Added explicit mock/Whisper presets, tone metadata,
+schemas and 31 targeted synthetic cases. No new dependency, download or unrelated Studio feature.
+
+Verified 308 default / 6 runtime / 1 existing real-model regression and 12 Node tests; lint, format,
+pip check, editable installation and 0.8.2 wheel build/asset checks passed. Two actual media-tool
+tests skipped because FFmpeg/ffprobe are absent. Real new-engine run: 10 FLEURS samples, 146.16 s,
+100% coverage, WER 59/224 and normalized CER 81/1132. Independently rescored counts and historical
+raw strings match exactly. Measured generation RTF 1.52198; preloaded pipeline RTF 1.52961; neither
+implies speed superiority or broad accuracy. See BENCHMARK_ENGINE_REPORT.md for full A–I evidence,
+limitations and release details. v0.8.1 dirty changes preserved; no commit, tag or push.
+
+
+## 2026-10-23 — silent microphone capture follow-up
+
+Investigated the user's flat meter and silent recordings: five recent WAVs contained entirely zero
+PCM samples despite positive duration. Added exact input-device selection/active label, a meter
+based on saved PCM, zero-signal/missing-frame diagnostics, and preservation without submission of
+all-zero recordings. Quiet nonzero data remains usable; no speech detection or hardware recovery
+is claimed. Added six Node regression cases (18 total passed). Physical microphone retest is
+pending; existing released ZIPs and benchmark evidence were preserved.
+
+
+## 2026-10-23 — v0.8.3 Studio reliability preview
+
+Implemented persistent validated history, legacy recovery/interrupted status, root ownership,
+bounded storage and explicit confirmed deletion; separate version-checked server drafts with
+browser rescue; safe-boundary cancellation, explicit retry/quarantine cleanup and reconnectable
+progress. Added draft controller asset, schemas, storage-limit config/CLI flag and targeted failure,
+concurrency and HTTP/DOM tests. Raw model results/exports remain separate from editor drafts.
+
+Final automated verification: 330 Python tests passed (9 optional deselected), including 49 Studio
+HTTP cases; 32 Node recorder/draft/page checks passed; lint/format and both environments' pip check
+passed. Editable 0.8.3 and wheel packaging verified offline. No new ASR benchmark/model download,
+commit/tag/push or runtime security upgrade. Physical microphone, visual browser and cross-platform
+acceptance remain pending; source release is a preview. See STUDIO_RELIABILITY.md for commands,
+architecture, bounded retention, cancellation/draft limits and verification details.
+
+
+## 2026-10-25 — v0.9.0 optional GPU/live preview
+
+Completed the repository audit before implementation, preserving the dirty v0.8.5
+baseline. Added pinned local faster-whisper/CT2 with visible CPU fallback, model
+resource-group ownership, secure bounded streaming, stateful capture resampling,
+Silero ONNX endpointing, stable word-prefix text and adaptive inference scheduling.
+Existing recording/upload/history/draft APIs remain. Actual browser upload/edit/save
+was verified in an isolated output root; raw result was preserved.
+
+Checks: 381 Python and 67 JavaScript passes; native Silero silence passed separately.
+Strict CUDA acceptance was attempted and failed because no CUDA device is accessible;
+CUDA/cuBLAS dependencies are incomplete. No system driver/CUDA installation was made.
+Matched 10-recording baselines: large-v3 CPU WER 26.34%, CER 8.04%, RTF 1.504;
+small int8 CPU WER 58.04%, CER 21.55%, RTF .170. Adaptive real short live replay
+processed all 11.22s, RTF .803, first partial 4.157s, finalization 2.062s, no rejected
+frames. These are socket receive timings; physical microphone/render latency,
+30-minute wall-clock stability and GPU VRAM/OOM acceptance remain unverified.
+
+See V0.9.0_ENGINEERING_REPORT.md, V0.9.0_BENCHMARK.md and GPU_SETUP.md for exact
+scope, phase file lists, commands, evidence and risks. Existing defaults stay CPU
+large-v3; live remains opt-in given the measured small-model quality regression.

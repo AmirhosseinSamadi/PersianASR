@@ -1,0 +1,486 @@
+{
+  "$defs": {
+    "Coverage": {
+      "additionalProperties": false,
+      "properties": {
+        "total_samples": {
+          "exclusiveMinimum": 0,
+          "title": "Total Samples",
+          "type": "integer"
+        },
+        "successful_samples": {
+          "minimum": 0,
+          "title": "Successful Samples",
+          "type": "integer"
+        },
+        "failed_samples": {
+          "minimum": 0,
+          "title": "Failed Samples",
+          "type": "integer"
+        },
+        "skipped_samples": {
+          "const": 0,
+          "title": "Skipped Samples",
+          "type": "integer"
+        },
+        "not_attempted_samples": {
+          "const": 0,
+          "title": "Not Attempted Samples",
+          "type": "integer"
+        },
+        "failure_rate": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Failure Rate",
+          "type": "number"
+        },
+        "sample_coverage": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Sample Coverage",
+          "type": "number"
+        },
+        "evaluated_audio_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Evaluated Audio Seconds",
+          "type": "number"
+        },
+        "successful_audio_seconds": {
+          "minimum": 0,
+          "title": "Successful Audio Seconds",
+          "type": "number"
+        },
+        "audio_coverage": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Audio Coverage",
+          "type": "number"
+        }
+      },
+      "required": [
+        "total_samples",
+        "successful_samples",
+        "failed_samples",
+        "skipped_samples",
+        "not_attempted_samples",
+        "failure_rate",
+        "sample_coverage",
+        "evaluated_audio_seconds",
+        "successful_audio_seconds",
+        "audio_coverage"
+      ],
+      "title": "Coverage",
+      "type": "object"
+    },
+    "ModelInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "revision": {
+          "minLength": 1,
+          "title": "Revision",
+          "type": "string"
+        },
+        "runtime": {
+          "minLength": 1,
+          "title": "Runtime",
+          "type": "string"
+        },
+        "runtime_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Runtime Version"
+        },
+        "simulated": {
+          "default": false,
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "runtime"
+      ],
+      "title": "ModelInfo",
+      "type": "object"
+    },
+    "NormalizationPolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "unicode_form": {
+          "default": "NFC",
+          "enum": [
+            "NFC",
+            "NFKC"
+          ],
+          "title": "Unicode Form",
+          "type": "string"
+        },
+        "digits": {
+          "default": "preserve",
+          "enum": [
+            "preserve",
+            "persian",
+            "latin"
+          ],
+          "title": "Digits",
+          "type": "string"
+        },
+        "zwnj": {
+          "default": "preserve",
+          "enum": [
+            "preserve",
+            "space",
+            "remove"
+          ],
+          "title": "Zwnj",
+          "type": "string"
+        },
+        "punctuation_spacing": {
+          "default": true,
+          "title": "Punctuation Spacing",
+          "type": "boolean"
+        },
+        "strip_punctuation": {
+          "default": false,
+          "title": "Strip Punctuation",
+          "type": "boolean"
+        }
+      },
+      "title": "NormalizationPolicy",
+      "type": "object"
+    },
+    "RunTiming": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "enum": [
+            "measured-by-benchmark-pipeline",
+            "not-model-performance"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "model_load_seconds": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Model Load Seconds"
+        },
+        "load_scope": {
+          "title": "Load Scope",
+          "type": "string"
+        },
+        "successful_audio_seconds": {
+          "minimum": 0,
+          "title": "Successful Audio Seconds",
+          "type": "number"
+        },
+        "failed_attempt_wall_seconds": {
+          "minimum": 0,
+          "title": "Failed Attempt Wall Seconds",
+          "type": "number"
+        },
+        "experiment_loop_and_scoring_seconds": {
+          "minimum": 0,
+          "title": "Experiment Loop And Scoring Seconds",
+          "type": "number"
+        },
+        "pipeline_scope": {
+          "title": "Pipeline Scope",
+          "type": "string"
+        },
+        "inference_scope": {
+          "title": "Inference Scope",
+          "type": "string"
+        },
+        "inference_seconds": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Inference Seconds"
+        },
+        "pipeline_seconds": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Pipeline Seconds"
+        },
+        "inference_rtf": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Inference Rtf"
+        },
+        "pipeline_rtf": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Pipeline Rtf"
+        }
+      },
+      "required": [
+        "source",
+        "model_load_seconds",
+        "load_scope",
+        "successful_audio_seconds",
+        "failed_attempt_wall_seconds",
+        "experiment_loop_and_scoring_seconds",
+        "pipeline_scope",
+        "inference_scope",
+        "inference_seconds",
+        "pipeline_seconds",
+        "inference_rtf",
+        "pipeline_rtf"
+      ],
+      "title": "RunTiming",
+      "type": "object"
+    },
+    "SavedCounts": {
+      "additionalProperties": false,
+      "properties": {
+        "substitutions": {
+          "minimum": 0,
+          "title": "Substitutions",
+          "type": "integer"
+        },
+        "deletions": {
+          "minimum": 0,
+          "title": "Deletions",
+          "type": "integer"
+        },
+        "insertions": {
+          "minimum": 0,
+          "title": "Insertions",
+          "type": "integer"
+        },
+        "reference_units": {
+          "minimum": 0,
+          "title": "Reference Units",
+          "type": "integer"
+        },
+        "errors": {
+          "minimum": 0,
+          "title": "Errors",
+          "type": "integer"
+        },
+        "rate": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rate"
+        }
+      },
+      "required": [
+        "substitutions",
+        "deletions",
+        "insertions",
+        "reference_units",
+        "errors",
+        "rate"
+      ],
+      "title": "SavedCounts",
+      "type": "object"
+    },
+    "SavedScores": {
+      "additionalProperties": false,
+      "properties": {
+        "raw": {
+          "$ref": "#/$defs/SavedView"
+        },
+        "normalized": {
+          "$ref": "#/$defs/SavedView"
+        }
+      },
+      "required": [
+        "raw",
+        "normalized"
+      ],
+      "title": "SavedScores",
+      "type": "object"
+    },
+    "SavedView": {
+      "additionalProperties": false,
+      "properties": {
+        "wer": {
+          "$ref": "#/$defs/SavedCounts"
+        },
+        "cer": {
+          "$ref": "#/$defs/SavedCounts"
+        }
+      },
+      "required": [
+        "wer",
+        "cer"
+      ],
+      "title": "SavedView",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "benchmark-summary-1.0",
+      "default": "benchmark-summary-1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "experiment_id": {
+      "title": "Experiment Id",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "partial",
+        "failed"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "source_kind": {
+      "enum": [
+        "real-asr",
+        "synthetic"
+      ],
+      "title": "Source Kind",
+      "type": "string"
+    },
+    "headline_eligible": {
+      "title": "Headline Eligible",
+      "type": "boolean"
+    },
+    "model": {
+      "$ref": "#/$defs/ModelInfo"
+    },
+    "dataset_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Dataset Fingerprint",
+      "type": "string"
+    },
+    "configuration_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Configuration Fingerprint",
+      "type": "string"
+    },
+    "policy_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Policy Fingerprint",
+      "type": "string"
+    },
+    "scoring_implementation_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Scoring Implementation Fingerprint",
+      "type": "string"
+    },
+    "missing_prediction_policy": {
+      "const": "failed-as-empty",
+      "title": "Missing Prediction Policy",
+      "type": "string"
+    },
+    "normalization_policy": {
+      "$ref": "#/$defs/NormalizationPolicy"
+    },
+    "metric_definitions": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Metric Definitions",
+      "type": "object"
+    },
+    "scores": {
+      "$ref": "#/$defs/SavedScores"
+    },
+    "coverage": {
+      "$ref": "#/$defs/Coverage"
+    },
+    "timing": {
+      "$ref": "#/$defs/RunTiming"
+    },
+    "inference_identity": {
+      "title": "Inference Identity",
+      "type": "string"
+    },
+    "timing_identity": {
+      "title": "Timing Identity",
+      "type": "string"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Limitations",
+      "type": "array"
+    }
+  },
+  "required": [
+    "experiment_id",
+    "status",
+    "source_kind",
+    "headline_eligible",
+    "model",
+    "dataset_fingerprint",
+    "configuration_fingerprint",
+    "policy_fingerprint",
+    "scoring_implementation_fingerprint",
+    "missing_prediction_policy",
+    "normalization_policy",
+    "metric_definitions",
+    "scores",
+    "coverage",
+    "timing",
+    "inference_identity",
+    "timing_identity",
+    "limitations"
+  ],
+  "title": "BenchmarkSummary",
+  "type": "object"
+}

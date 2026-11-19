@@ -1,0 +1,616 @@
+{
+  "observed_utc": "2026-11-14T11:38:05.640488+00:00",
+  "preserved_files_examined": 584,
+  "changed_preserved_files": [
+    "src\\persianasr\\meeting_synthesis.py"
+  ],
+  "expected_intentional_change_only": true,
+  "final_source_hash_mismatches": [],
+  "original_F_source_and_extraction_comparison": {
+    "short": {
+      "findings": true,
+      "decisions": true,
+      "action_items": true
+    },
+    "no_decisions": {
+      "findings": true,
+      "decisions": true,
+      "action_items": true
+    },
+    "ambiguous": {
+      "findings": true,
+      "decisions": true,
+      "action_items": true
+    },
+    "revised": {
+      "findings": true,
+      "decisions": true,
+      "action_items": true
+    },
+    "asr_errors": {
+      "findings": true,
+      "decisions": true,
+      "action_items": true
+    },
+    "unaligned": {
+      "findings": true,
+      "decisions": true,
+      "action_items": true
+    },
+    "long": {
+      "findings": true,
+      "decisions": true,
+      "action_items": true
+    },
+    "multi_topic": {
+      "findings": true,
+      "decisions": true,
+      "action_items": true
+    },
+    "real_asr": {
+      "findings": true,
+      "decisions": true,
+      "action_items": true
+    }
+  },
+  "full_analysis_content_schema_and_evidence_validation_passed": 38,
+  "runtime_counts": {
+    "baseline-g-runtime": {
+      "pipeline_runs": 19,
+      "native_loads": 26,
+      "synthesis_and_audit_calls": 42,
+      "failed_native_calls": []
+    },
+    "candidate-final": {
+      "pipeline_runs": 19,
+      "native_loads": 26,
+      "synthesis_and_audit_calls": 48,
+      "failed_native_calls": [
+        {
+          "case": "real_asr",
+          "stage": "synthesis",
+          "error": "Model output/context limit reached; no partial report committed",
+          "raw_preserved": true
+        }
+      ]
+    }
+  },
+  "all_observed_model_mappings_zero_and_placement_37_of_37": true,
+  "production_generation_enabled_default": false,
+  "synthesis_enabled_default": false,
+  "minimum_ram_requirement_bytes": 2147483648,
+  "human_review": "pending",
+  "native_log_settings_verified": [
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\0605af3d-bfd8-4f3d-b547-efead3aa6881.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\0874169e-a55f-4ab1-b361-63632bc2172f.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\13c8e093-d4fc-41ab-93fa-10dd82751ba7.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\1eeb2c6d-6e0e-4fc3-86e7-535740231ba2.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\20a21b6d-5607-4021-b2eb-a19a3a08d1ce.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\2e5ab891-2ac5-431b-b5e4-fa16ee0d0b9a.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\2f5d8503-7b58-4df8-a988-f555e2645a48.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\3400b78a-b0c0-4288-b567-5a52035d3dd7.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\365a367c-dd35-45cb-86a6-3b1f9c124515.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\3884c396-6d85-4ee5-8e3b-9d9e9707ed5b.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\38c8a953-d455-4228-a8a0-e15495f131b0.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\56de1a0b-47d9-4c63-84ea-daa151e6d772.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\74192d97-727d-4c83-b16f-b0addcbba49e.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\9af5896b-6609-4d0f-af9a-87fa3aa662ce.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\ac6b4290-1c29-4cdc-bb04-637d39718f7a.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\acece2b1-1952-49ec-b680-9bd175497c7f.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\b4e3ea6b-2a7b-4448-bbc2-234a4e53fc0b.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\b7c82c83-7086-48e7-8032-dab882116e21.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\c58b905c-a2da-46bd-9660-19ff9b40e238.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\c6b6f095-ac8d-40b7-a12e-eaf7b2803b1f.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\c808387c-b46d-4e7a-8e7d-b66a29ff22cd.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\ca996942-530b-4da2-afa9-f8e28c5d6a91.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\d3975db0-d581-4ef2-bf79-805dc012bd8c.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\de9a2675-7a7d-4c09-9a13-991dfdd9c8e8.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\eb92a43d-7f17-4c3e-9cb4-45a52a26045c.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\baseline-g-runtime\\native\\fb36a43b-8d67-4b2a-977d-5811469b6253.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\06f652a3-d8e5-40c2-8171-4f9df671c570.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\1c79d4cd-c37f-4731-9a53-3a6a31732bc3.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\203bfad5-a74c-4fdb-b78d-5a1792eada6f.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\2e506715-d44a-4e2a-b15d-bb15173724fc.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\30ad1bfa-c1a9-4a4a-a141-f19809b56495.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\32ba2ad9-a889-459f-993c-d6153e62809c.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\4e3a8f0a-5872-4ce2-be2e-223cde3c016a.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\6427aedf-e5f3-4934-8d09-5a11b2237030.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\7256d58c-c072-407e-b75d-cdbf104b5c89.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\8c485f6f-9fa2-44a9-9b03-5476352a6915.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\93a7bb09-d112-40cf-b396-d0ac41c64e76.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\97f6f57c-cd79-4804-a2e5-7f723366ba31.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\9bbb710e-35a6-4718-97ee-364b0fd3c292.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\a1d6c81a-040c-4a02-83c7-b13253407823.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\a326650b-a238-4481-92bb-88377607b219.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\a9dfa903-4267-4478-a4c4-39e9f154005a.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\b2d5593d-f94d-4eab-aa16-b7062c889653.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\c19a08d7-93f9-4d8a-9d09-c1c3a56a0dbf.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\c2b9b95a-afa8-4555-a65d-deea95c0a18d.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\c348ec4b-f487-4192-8512-1b1455c36b6b.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\d252a448-528c-4b3d-8640-26fc7c328455.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\dcb99074-35df-43e1-a07b-7d2114de81b1.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\e502ab9f-f50f-4544-b8a4-2297e439b9d1.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\ed6a0f8e-a4c6-4160-a558-46e64f827c60.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\f17f5f81-f7f0-48f9-b5eb-6d16620b1423.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\candidate-final\\native\\f3cbf8dd-60b9-40a6-bf2a-5faa83f43680.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    },
+    {
+      "file": "external-assets\\diagnostics\\c12h\\studio-native\\8dd5ba1c-9327-43c8-9428-169d7f589570.log",
+      "context_4096": true,
+      "one_sequence": true,
+      "batch_128": true,
+      "microbatch_64": true,
+      "kv_gpu_576_mib": true,
+      "offload_37_of_37": true,
+      "cache_disabled": true
+    }
+  ],
+  "blank_independent_review_fields": 171
+}

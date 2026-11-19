@@ -1,0 +1,12 @@
+{
+  "faster_whisper": {
+    "enabled": true,
+    "model_size": "small",
+    "model_directory": "models/faster-whisper-small",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "allow_cpu_fallback": false
+  },
+  "streaming": {"enabled": true, "measure_timings": true},
+  "inference": {"beam_size": 1}
+}

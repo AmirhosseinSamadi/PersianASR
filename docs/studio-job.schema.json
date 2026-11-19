@@ -1,0 +1,591 @@
+{
+  "$defs": {
+    "AudioInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "duration_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Seconds",
+          "type": "number"
+        },
+        "sample_rate": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "channels": {
+          "exclusiveMinimum": 0,
+          "title": "Channels",
+          "type": "integer"
+        },
+        "sample_width_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Sample Width Bytes",
+          "type": "integer"
+        },
+        "frames": {
+          "exclusiveMinimum": 0,
+          "title": "Frames",
+          "type": "integer"
+        },
+        "size_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Size Bytes",
+          "type": "integer"
+        },
+        "encoding": {
+          "const": "PCM_WAV",
+          "default": "PCM_WAV",
+          "title": "Encoding",
+          "type": "string"
+        }
+      },
+      "required": [
+        "duration_seconds",
+        "sample_rate",
+        "channels",
+        "sample_width_bytes",
+        "frames",
+        "size_bytes"
+      ],
+      "title": "AudioInfo",
+      "type": "object"
+    },
+    "ExecutionSettings": {
+      "additionalProperties": false,
+      "properties": {
+        "task": {
+          "const": "transcribe",
+          "default": "transcribe",
+          "title": "Task",
+          "type": "string"
+        },
+        "language": {
+          "default": "fa",
+          "title": "Language",
+          "type": "string"
+        },
+        "beam_size": {
+          "minimum": 1,
+          "title": "Beam Size",
+          "type": "integer"
+        },
+        "do_sample": {
+          "const": false,
+          "default": false,
+          "title": "Do Sample",
+          "type": "boolean"
+        },
+        "source_sample_rate": {
+          "exclusiveMinimum": 0,
+          "title": "Source Sample Rate",
+          "type": "integer"
+        },
+        "model_sample_rate": {
+          "exclusiveMinimum": 0,
+          "title": "Model Sample Rate",
+          "type": "integer"
+        },
+        "downmixed": {
+          "title": "Downmixed",
+          "type": "boolean"
+        },
+        "resampler": {
+          "title": "Resampler",
+          "type": "string"
+        },
+        "torch_version": {
+          "title": "Torch Version",
+          "type": "string"
+        },
+        "numpy_version": {
+          "title": "Numpy Version",
+          "type": "string"
+        },
+        "scipy_version": {
+          "title": "Scipy Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "beam_size",
+        "source_sample_rate",
+        "model_sample_rate",
+        "downmixed",
+        "resampler",
+        "torch_version",
+        "numpy_version",
+        "scipy_version"
+      ],
+      "title": "ExecutionSettings",
+      "type": "object"
+    },
+    "ModelCapabilities": {
+      "additionalProperties": false,
+      "properties": {
+        "languages": {
+          "default": [
+            "fa"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "title": "Languages",
+          "type": "array"
+        },
+        "devices": {
+          "default": [
+            "cpu"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "title": "Devices",
+          "type": "array"
+        },
+        "segment_timestamps": {
+          "default": false,
+          "title": "Segment Timestamps",
+          "type": "boolean"
+        },
+        "word_timestamps": {
+          "default": false,
+          "title": "Word Timestamps",
+          "type": "boolean"
+        },
+        "batch": {
+          "default": false,
+          "title": "Batch",
+          "type": "boolean"
+        },
+        "streaming": {
+          "default": false,
+          "title": "Streaming",
+          "type": "boolean"
+        },
+        "vad": {
+          "default": false,
+          "title": "Vad",
+          "type": "boolean"
+        },
+        "diarization": {
+          "default": false,
+          "title": "Diarization",
+          "type": "boolean"
+        },
+        "decoding_options": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Decoding Options",
+          "type": "array"
+        }
+      },
+      "title": "ModelCapabilities",
+      "type": "object"
+    },
+    "ModelInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "revision": {
+          "minLength": 1,
+          "title": "Revision",
+          "type": "string"
+        },
+        "runtime": {
+          "minLength": 1,
+          "title": "Runtime",
+          "type": "string"
+        },
+        "runtime_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Runtime Version"
+        },
+        "simulated": {
+          "default": false,
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "runtime"
+      ],
+      "title": "ModelInfo",
+      "type": "object"
+    },
+    "ProcessingInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "duration_seconds": {
+          "minimum": 0,
+          "title": "Duration Seconds",
+          "type": "number"
+        },
+        "inference_seconds": {
+          "minimum": 0,
+          "title": "Inference Seconds",
+          "type": "number"
+        },
+        "device": {
+          "default": "cpu",
+          "title": "Device",
+          "type": "string"
+        },
+        "precision": {
+          "default": "not-applicable",
+          "title": "Precision",
+          "type": "string"
+        },
+        "normalization_policy": {
+          "default": "display-v1",
+          "title": "Normalization Policy",
+          "type": "string"
+        },
+        "execution": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExecutionSettings"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "duration_seconds",
+        "inference_seconds"
+      ],
+      "title": "ProcessingInfo",
+      "type": "object"
+    },
+    "Segment": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "minimum": 0,
+          "title": "End",
+          "type": "number"
+        },
+        "raw_text": {
+          "title": "Raw Text",
+          "type": "string"
+        },
+        "display_text": {
+          "title": "Display Text",
+          "type": "string"
+        },
+        "edited_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Edited Text"
+        },
+        "speaker_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Speaker Id"
+        },
+        "words": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/Word"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Words"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "raw_text",
+        "display_text"
+      ],
+      "title": "Segment",
+      "type": "object"
+    },
+    "TranscriptionResult": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "default": "1.1",
+          "enum": [
+            "1.0",
+            "1.1"
+          ],
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "job_id": {
+          "format": "uuid",
+          "title": "Job Id",
+          "type": "string"
+        },
+        "language": {
+          "default": "fa",
+          "title": "Language",
+          "type": "string"
+        },
+        "model": {
+          "$ref": "#/$defs/ModelInfo"
+        },
+        "capabilities": {
+          "$ref": "#/$defs/ModelCapabilities"
+        },
+        "audio": {
+          "$ref": "#/$defs/AudioInfo"
+        },
+        "raw_text": {
+          "title": "Raw Text",
+          "type": "string"
+        },
+        "display_text": {
+          "title": "Display Text",
+          "type": "string"
+        },
+        "edited_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Edited Text"
+        },
+        "segments": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Segment"
+          },
+          "title": "Segments",
+          "type": "array"
+        },
+        "speakers": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Speakers",
+          "type": "array"
+        },
+        "warnings": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Warnings",
+          "type": "array"
+        },
+        "processing": {
+          "$ref": "#/$defs/ProcessingInfo"
+        }
+      },
+      "required": [
+        "job_id",
+        "model",
+        "capabilities",
+        "audio",
+        "raw_text",
+        "display_text",
+        "processing"
+      ],
+      "title": "TranscriptionResult",
+      "type": "object"
+    },
+    "Word": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "minimum": 0,
+          "title": "End",
+          "type": "number"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "text"
+      ],
+      "title": "Word",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "studio-job-1.0",
+      "default": "studio-job-1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "uploading",
+        "queued",
+        "running",
+        "cancelling",
+        "done",
+        "failed",
+        "cancelled",
+        "interrupted"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "backend": {
+      "minLength": 1,
+      "title": "Backend",
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "short",
+        "long"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "completed_chunks": {
+      "default": 0,
+      "minimum": 0,
+      "title": "Completed Chunks",
+      "type": "integer"
+    },
+    "total_chunks": {
+      "default": 0,
+      "minimum": 0,
+      "title": "Total Chunks",
+      "type": "integer"
+    },
+    "files": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Files",
+      "type": "object"
+    },
+    "result": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/TranscriptionResult"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "error": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error"
+    },
+    "persistence_warning": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Persistence Warning"
+    },
+    "created_at": {
+      "default": "unknown",
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "default": "unknown",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "retry_of": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Retry Of"
+    }
+  },
+  "required": [
+    "id",
+    "status",
+    "backend",
+    "mode"
+  ],
+  "title": "StoredJob",
+  "type": "object"
+}

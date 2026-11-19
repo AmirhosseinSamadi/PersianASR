@@ -1,0 +1,127 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "در جلسه، اعلام شد که گزارش فروش باید آماده شود. اما نام و مسئولیت این کار را نیافردند.",
+    "main_topics": [
+      {
+        "text": "آماده شدن گزارش فروش",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "لازم است گزارش فروش آماده شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [],
+    "action_items": [
+      {
+        "text": "گزارش فروش آماده شود",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "لازم است گزارش فروش آماده شود."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null
+      }
+    ],
+    "warnings": [
+      "نیازمند بازبینی انسانی: پشتیبانی معنایی و کیفیت فارسی به‌طور خودکار تأیید نشده است.",
+      "مسئولیت انجام کار مشخص نیست.",
+      "زمان انجام کار مشخص نیست.",
+      "ادعای تصمیم بدون عبارت صریح تصویب یا توافق در شاهد حذف شد؛ موضوع منبع را بازبینی کنید."
+    ]
+  },
+  "metrics": {
+    "prompt_sha256": "35722031213b25f2c1e5ff8bcc9fef39db33df315b9311aaa340d7963fa46c4a",
+    "batch_schema_sha256": [
+      "87e3cfef29d3ff34e868446bedf0dce29f502426a9b0f8b245152efd2206e9f5"
+    ],
+    "load_seconds": 8.765999999828637,
+    "analysis_seconds": 7.797000000020489,
+    "batch_input_tokens": [
+      1020
+    ],
+    "batches": 1,
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2946289664,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks.",
+    "peak_private_bytes": 3723231232,
+    "minimum_system_available_bytes": 793387008,
+    "ram_sample_count": 66,
+    "gpu_sample_count": 62,
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "last_completion": {
+      "stop_type": "eos",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1020,
+        "prompt_ms": 690.505,
+        "prompt_per_token_ms": 0.6769656862745098,
+        "prompt_per_second": 1477.1797452589046,
+        "predicted_n": 356,
+        "predicted_ms": 7017.582,
+        "predicted_per_token_ms": 19.76783661971831,
+        "predicted_per_second": 50.58722505843181
+      },
+      "tokens_evaluated": 1020,
+      "truncated": false
+    }
+  },
+  "case": "ambiguous",
+  "config": {
+    "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+    "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+    "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "context_tokens": 4096,
+    "output_tokens": 1536,
+    "safety_tokens": 128,
+    "gpu_layers": 37,
+    "gpu_device": "CUDA0",
+    "mmap": true,
+    "repack": false,
+    "kv_offload": true,
+    "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+    "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\native-logs",
+    "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+    "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 1800.0,
+    "max_batches": 128,
+    "max_regions_per_batch": 8
+  },
+  "elapsed_seconds": 17.656999999890104,
+  "source": {
+    "job_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+    "transcript_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "لازم است گزارش فروش آماده شود.",
+        "start": null,
+        "end": null
+      },
+      {
+        "id": "r2",
+        "text": "نمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "quality_acceptance": "not human reviewed"
+}

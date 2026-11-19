@@ -63,6 +63,80 @@ class DatasetCatalog(Contract):
     samples: tuple[CatalogSample, ...]
 
 
+class DatasetDescriptor(Contract):
+    """Portable identity/provenance sidecar already emitted by build_dataset."""
+
+    schema_version: Literal["1.0"] = "1.0"
+    dataset: str = Field(min_length=1)
+    dataset_version: str = Field(min_length=1)
+    data_kind: Literal["recordings", "synthetic-fixture", "unknown"]
+    license: str = Field(min_length=1)
+    usage_basis: str = Field(min_length=1)
+    declarations_verified: bool = False
+    catalog_sha256: str = Field(pattern=r"^[0-9a-f]{64}$")
+    manifest_sha256: str = Field(pattern=r"^[0-9a-f]{64}$")
+    provenance: dict[str, str] = Field(default_factory=dict)
+
+
+def load_benchmark_dataset(
+    manifest: Path, descriptor: Path, limits: DatasetLimits
+) -> tuple[tuple[ReferenceSample, ...], DatasetDescriptor, str, list[dict]]:
+    """Reuse existing containment, audio-facts and duplicate-audit rules before inference."""
+    if manifest.drive.startswith("\\\\") or descriptor.drive.startswith("\\\\"):
+        raise EvaluationError("Benchmark manifests/descriptors must be local files")
+    reader_limits = EvaluationLimits(
+        max_input_bytes=limits.max_input_bytes,
+        max_samples=limits.max_samples,
+        max_text_characters=limits.max_text_characters,
+    )
+    samples, checksum = read_reference_manifest(manifest, reader_limits)
+    data = DatasetDescriptor.model_validate_json(
+        json.dumps(
+            strict_json(read_bounded(descriptor, limits.max_input_bytes).decode("utf-8-sig"))
+        )
+    )
+    if checksum != data.manifest_sha256:
+        raise EvaluationError("Dataset descriptor manifest SHA256 mismatch")
+    if any((s.dataset, s.dataset_version) != (data.dataset, data.dataset_version) for s in samples):
+        raise EvaluationError("Manifest identity differs from the dataset descriptor")
+    if len({s.split for s in samples}) != 1:
+        raise EvaluationError("One benchmark must contain exactly one dataset split")
+    root, records, total = manifest.resolve().parent, [], 0
+    for index, sample in enumerate(samples):
+        if sample.audio is None:
+            raise EvaluationError(f"Benchmark sample {sample.sample_id} requires audio metadata")
+        path = _contained(root, sample.audio.source)
+        if path.suffix.lower() != ".wav":
+            raise EvaluationError("Benchmark input must be prepared local PCM WAV")
+        if total + path.stat().st_size > limits.max_total_audio_bytes:
+            raise EvaluationError("Benchmark dataset exceeds its total audio-byte budget")
+        facts = _audio_facts(path, limits.audio)
+        total += facts["size_bytes"]
+        if facts["sha256"] != sample.audio.sha256:
+            raise EvaluationError(f"Audio checksum mismatch for {sample.sample_id}")
+        if (
+            abs(facts["duration_seconds"] - sample.audio.duration_seconds)
+            > 1 / facts["sample_rate"]
+        ):
+            raise EvaluationError(f"Audio duration mismatch for {sample.sample_id}")
+        records.append(
+            {
+                "sample_id": sample.sample_id,
+                "record_index": index,
+                "manifest_index": 0,
+                "dataset": sample.dataset,
+                "dataset_version": sample.dataset_version,
+                "actual_sha256": facts["sha256"],
+                "split": sample.split,
+                **facts,
+            }
+        )
+    findings = _duplicate_findings(records, limits)
+    if any(f["severity"] == "error" for f in findings):
+        raise EvaluationError("Benchmark dataset contains duplicate file/PCM audio")
+    return samples, data, checksum, records
+
+
 def _contained(root: Path, relative: str) -> Path:
     if root.drive.startswith("\\\\"):
         raise EvaluationError("Dataset roots must be local directories")

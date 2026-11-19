@@ -1,0 +1,2836 @@
+{
+  "candidate": "final-compact-ids",
+  "metric_scope": "AUTOMATED EXTRACTIVE PROXIES, not independent semantic accuracy: reference region/type + literal wording; historical and active decision facts; reference annotations unreviewed",
+  "automated_extractive_proxy": {
+    "baseline": {
+      "decision": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.3333333333333333
+      },
+      "action": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "attributes_on_matched_actions_including_nulls": {
+        "owner": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        },
+        "deadline": {
+          "correct": 0,
+          "total": 0,
+          "accuracy": null
+        }
+      }
+    },
+    "candidate": {
+      "decision": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "action": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "attributes_on_matched_actions_including_nulls": {
+        "owner": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "deadline": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "case_id": "short",
+      "identical_inputs": true,
+      "baseline": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "action": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "elapsed_seconds": 16.265999999828637,
+        "metrics": {
+          "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+          "batch_schema_sha256": [
+            "a71a194a4b07fc7d9ee9641e32eb30d73e32edb56a76dc9e5ee308a2f63bae33"
+          ],
+          "postprocess_revision": "c12b-literal-1",
+          "load_seconds": 6.5939999998081475,
+          "analysis_seconds": 8.625,
+          "batch_input_tokens": [
+            1126
+          ],
+          "batches": 1,
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936496128,
+          "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+          "peak_private_bytes": 3723718656,
+          "minimum_system_available_bytes": 2309201920,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2936496128,
+              "peak_private_bytes": 3723718656,
+              "minimum_system_available_bytes": 2309201920,
+              "ram_sample_count": 53,
+              "gpu_sample_count": 52,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "last_completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1126,
+              "prompt_ms": 740.811,
+              "prompt_per_token_ms": 0.6579138543516874,
+              "prompt_per_second": 1519.9558321893169,
+              "predicted_n": 401,
+              "predicted_ms": 7802.209,
+              "predicted_per_token_ms": 19.505522499999998,
+              "predicted_per_second": 51.267532054063146
+            },
+            "tokens_evaluated": 1126,
+            "truncated": false
+          }
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 0
+      },
+      "candidate": {
+        "decision": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 8.514999999897555,
+        "metrics": {
+          "pipeline": "evidence_first_v1",
+          "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+          "source_fingerprint": "bc261c2be689470ad9caf89fe47ef789933b37ca8b1ead265c7d73063280b082",
+          "source_region_count": 2,
+          "covered_source_region_count": 2,
+          "load_seconds": 6.3899999998975545,
+          "preparation_seconds": 0.0,
+          "native_seconds": 0.8589999999385327,
+          "consolidation_validation_seconds": 0.0,
+          "calls": [
+            {
+              "source_ids": [
+                "r1",
+                "r2"
+              ],
+              "source_slot_map": {
+                "s0": "r1",
+                "s1": "r2"
+              },
+              "input_tokens": 358,
+              "output_token_estimate_with_margin": 75,
+              "native_seconds": 0.8589999999385327,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 358,
+                  "prompt_ms": 243.621,
+                  "prompt_per_token_ms": 0.6805055865921787,
+                  "prompt_per_second": 1469.4956510317254,
+                  "predicted_n": 30,
+                  "predicted_ms": 578.364,
+                  "predicted_per_token_ms": 19.94358620689655,
+                  "predicted_per_second": 50.141433422550506
+                },
+                "tokens_evaluated": 358,
+                "truncated": false
+              },
+              "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+              "raw": {
+                "labels": {
+                  "s0": "decision",
+                  "s1": "task"
+                },
+                "topic_ids": [
+                  "s0",
+                  "s1"
+                ]
+              }
+            }
+          ],
+          "inference_call_count": 1,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2934571008,
+              "peak_private_bytes": 3721322496,
+              "minimum_system_available_bytes": 2343354368,
+              "ram_sample_count": 16,
+              "gpu_sample_count": 16,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2934571008,
+          "peak_private_bytes": 3721322496,
+          "minimum_system_available_bytes": 2343354368,
+          "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+          "reconciliation_seconds": 0.0,
+          "summary_and_report_render_seconds": 0.0,
+          "evidence_validation_seconds": 0.0,
+          "prompt_evaluation_seconds": 0.243621,
+          "token_generation_seconds": 0.578364,
+          "generated_tokens": 30,
+          "total_seconds": 8.514999999897555
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 1,
+        "historical_and_active_decision_facts": 1,
+        "findings_count": 2
+      }
+    },
+    {
+      "case_id": "multi_topic",
+      "identical_inputs": true,
+      "baseline": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "elapsed_seconds": 15.391000000061467,
+        "metrics": {
+          "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+          "batch_schema_sha256": [
+            "3da49f7d0c555ec6744036b282315d37f993b4201867d777ea043421d7a9b27d"
+          ],
+          "postprocess_revision": "c12b-literal-1",
+          "load_seconds": 5.969000000040978,
+          "analysis_seconds": 8.358999999938533,
+          "batch_input_tokens": [
+            1170
+          ],
+          "batches": 1,
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936291328,
+          "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+          "peak_private_bytes": 3723177984,
+          "minimum_system_available_bytes": 2328424448,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2936291328,
+              "peak_private_bytes": 3723177984,
+              "minimum_system_available_bytes": 2328424448,
+              "ram_sample_count": 52,
+              "gpu_sample_count": 51,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "last_completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1170,
+              "prompt_ms": 772.201,
+              "prompt_per_token_ms": 0.6600008547008547,
+              "prompt_per_second": 1515.1495530308819,
+              "predicted_n": 387,
+              "predicted_ms": 7505.926,
+              "predicted_per_token_ms": 19.44540414507772,
+              "predicted_per_second": 51.42603324359979
+            },
+            "tokens_evaluated": 1170,
+            "truncated": false
+          }
+        },
+        "source_citation_regions": 3,
+        "source_region_count": 3,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 0
+      },
+      "candidate": {
+        "decision": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 8.110000000102445,
+        "metrics": {
+          "pipeline": "evidence_first_v1",
+          "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+          "source_fingerprint": "3161469293d9fbcc7693298dc776110922fefd66f262d281163303a82e798300",
+          "source_region_count": 3,
+          "covered_source_region_count": 3,
+          "load_seconds": 5.7030000002123415,
+          "preparation_seconds": 0.0,
+          "native_seconds": 1.1400000001303852,
+          "consolidation_validation_seconds": 0.0,
+          "calls": [
+            {
+              "source_ids": [
+                "r1",
+                "r2",
+                "r3"
+              ],
+              "source_slot_map": {
+                "s0": "r1",
+                "s1": "r2",
+                "s2": "r3"
+              },
+              "input_tokens": 393,
+              "output_token_estimate_with_margin": 93,
+              "native_seconds": 1.1400000001303852,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 393,
+                  "prompt_ms": 279.522,
+                  "prompt_per_token_ms": 0.7112519083969465,
+                  "prompt_per_second": 1405.971622984953,
+                  "predicted_n": 45,
+                  "predicted_ms": 857.709,
+                  "predicted_per_token_ms": 19.49338636363636,
+                  "predicted_per_second": 51.29945004657757
+                },
+                "tokens_evaluated": 393,
+                "truncated": false
+              },
+              "schema_sha256": "58d9216c5c53d5d6b946db8c6226489c6e0b76fa00430de50db7065f77e027b7",
+              "raw": {
+                "labels": {
+                  "s0": "discussion",
+                  "s1": "decision",
+                  "s2": "task"
+                },
+                "topic_ids": [
+                  "s1",
+                  "s2",
+                  "s0",
+                  "s1"
+                ]
+              }
+            }
+          ],
+          "inference_call_count": 1,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935095296,
+              "peak_private_bytes": 3721355264,
+              "minimum_system_available_bytes": 2369708032,
+              "ram_sample_count": 17,
+              "gpu_sample_count": 16,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2935095296,
+          "peak_private_bytes": 3721355264,
+          "minimum_system_available_bytes": 2369708032,
+          "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+          "reconciliation_seconds": 0.0,
+          "summary_and_report_render_seconds": 0.0,
+          "evidence_validation_seconds": 0.0,
+          "prompt_evaluation_seconds": 0.279522,
+          "token_generation_seconds": 0.8577089999999999,
+          "generated_tokens": 45,
+          "total_seconds": 8.110000000102445
+        },
+        "source_citation_regions": 3,
+        "source_region_count": 3,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 1,
+        "historical_and_active_decision_facts": 1,
+        "findings_count": 3
+      }
+    },
+    {
+      "case_id": "no_decisions",
+      "identical_inputs": true,
+      "baseline": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 14.077999999979511,
+        "metrics": {
+          "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+          "batch_schema_sha256": [
+            "c8f94bdd3c69cb29bf2d0eb859f998ee720568b8c0b30bdea0c5cb833f594ea5"
+          ],
+          "postprocess_revision": "c12b-literal-1",
+          "load_seconds": 5.780999999959022,
+          "analysis_seconds": 7.25,
+          "batch_input_tokens": [
+            1118
+          ],
+          "batches": 1,
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936786944,
+          "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+          "peak_private_bytes": 3723776000,
+          "minimum_system_available_bytes": 2332413952,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2936786944,
+              "peak_private_bytes": 3723776000,
+              "minimum_system_available_bytes": 2332413952,
+              "ram_sample_count": 45,
+              "gpu_sample_count": 45,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "last_completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1118,
+              "prompt_ms": 735.544,
+              "prompt_per_token_ms": 0.6579105545617173,
+              "prompt_per_second": 1519.9634556192423,
+              "predicted_n": 328,
+              "predicted_ms": 6413.352,
+              "predicted_per_token_ms": 19.61269724770642,
+              "predicted_per_second": 50.98737758351639
+            },
+            "tokens_evaluated": 1118,
+            "truncated": false
+          }
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 0
+      },
+      "candidate": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 7.7649999998975545,
+        "metrics": {
+          "pipeline": "evidence_first_v1",
+          "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+          "source_fingerprint": "db9acefdc6f22a86acf60a0dcdef0c99c29ed83517d6665d015038999e2c7610",
+          "source_region_count": 2,
+          "covered_source_region_count": 2,
+          "load_seconds": 5.780999999959022,
+          "preparation_seconds": 0.0,
+          "native_seconds": 0.7660000000614673,
+          "consolidation_validation_seconds": 0.0,
+          "calls": [
+            {
+              "source_ids": [
+                "r1",
+                "r2"
+              ],
+              "source_slot_map": {
+                "s0": "r1",
+                "s1": "r2"
+              },
+              "input_tokens": 352,
+              "output_token_estimate_with_margin": 75,
+              "native_seconds": 0.7660000000614673,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 352,
+                  "prompt_ms": 251.701,
+                  "prompt_per_token_ms": 0.7150596590909091,
+                  "prompt_per_second": 1398.484710032936,
+                  "predicted_n": 25,
+                  "predicted_ms": 498.474,
+                  "predicted_per_token_ms": 20.76975,
+                  "predicted_per_second": 48.146944474536284
+                },
+                "tokens_evaluated": 352,
+                "truncated": false
+              },
+              "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+              "raw": {
+                "labels": {
+                  "s0": "proposal",
+                  "s1": "no_decision"
+                },
+                "topic_ids": []
+              }
+            }
+          ],
+          "inference_call_count": 1,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935005184,
+              "peak_private_bytes": 3722584064,
+              "minimum_system_available_bytes": 2416447488,
+              "ram_sample_count": 15,
+              "gpu_sample_count": 15,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2935005184,
+          "peak_private_bytes": 3722584064,
+          "minimum_system_available_bytes": 2416447488,
+          "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+          "reconciliation_seconds": 0.0,
+          "summary_and_report_render_seconds": 0.0,
+          "evidence_validation_seconds": 0.0,
+          "prompt_evaluation_seconds": 0.251701,
+          "token_generation_seconds": 0.498474,
+          "generated_tokens": 25,
+          "total_seconds": 7.7649999998975545
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 2
+      }
+    },
+    {
+      "case_id": "ambiguous",
+      "identical_inputs": true,
+      "baseline": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "elapsed_seconds": 13.952999999979511,
+        "metrics": {
+          "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+          "batch_schema_sha256": [
+            "f24a965a085d0b5778a22395551ccb7bb501825b26f25ede6270ce80f08d1b4b"
+          ],
+          "postprocess_revision": "c12b-literal-1",
+          "load_seconds": 5.75,
+          "analysis_seconds": 7.125,
+          "batch_input_tokens": [
+            1116
+          ],
+          "batches": 1,
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2945495040,
+          "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+          "peak_private_bytes": 3732623360,
+          "minimum_system_available_bytes": 2334425088,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2945495040,
+              "peak_private_bytes": 3732623360,
+              "minimum_system_available_bytes": 2334425088,
+              "ram_sample_count": 45,
+              "gpu_sample_count": 45,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "last_completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1116,
+              "prompt_ms": 736.533,
+              "prompt_per_token_ms": 0.6599758064516129,
+              "prompt_per_second": 1515.2070579322312,
+              "predicted_n": 323,
+              "predicted_ms": 6303.028,
+              "predicted_per_token_ms": 19.574621118012423,
+              "predicted_per_second": 51.08655712778049
+            },
+            "tokens_evaluated": 1116,
+            "truncated": false
+          }
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 0
+      },
+      "candidate": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 7.922000000020489,
+        "metrics": {
+          "pipeline": "evidence_first_v1",
+          "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+          "source_fingerprint": "e105a00212df060383aa8e31d18382445c9f61faa6690584e63b210cac7e360c",
+          "source_region_count": 2,
+          "covered_source_region_count": 2,
+          "load_seconds": 5.8600000001024455,
+          "preparation_seconds": 0.0,
+          "native_seconds": 0.875,
+          "consolidation_validation_seconds": 0.0,
+          "calls": [
+            {
+              "source_ids": [
+                "r1",
+                "r2"
+              ],
+              "source_slot_map": {
+                "s0": "r1",
+                "s1": "r2"
+              },
+              "input_tokens": 344,
+              "output_token_estimate_with_margin": 75,
+              "native_seconds": 0.875,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 344,
+                  "prompt_ms": 238.21,
+                  "prompt_per_token_ms": 0.6924709302325581,
+                  "prompt_per_second": 1444.1039419000042,
+                  "predicted_n": 31,
+                  "predicted_ms": 615.664,
+                  "predicted_per_token_ms": 20.522133333333333,
+                  "predicted_per_second": 48.727877543595206
+                },
+                "tokens_evaluated": 344,
+                "truncated": false
+              },
+              "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+              "raw": {
+                "labels": {
+                  "s0": "task",
+                  "s1": "uncertain"
+                },
+                "topic_ids": [
+                  "s0",
+                  "s1"
+                ]
+              }
+            }
+          ],
+          "inference_call_count": 1,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2942971904,
+              "peak_private_bytes": 3732238336,
+              "minimum_system_available_bytes": 2408738816,
+              "ram_sample_count": 16,
+              "gpu_sample_count": 15,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2942971904,
+          "peak_private_bytes": 3732238336,
+          "minimum_system_available_bytes": 2408738816,
+          "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+          "reconciliation_seconds": 0.0,
+          "summary_and_report_render_seconds": 0.0,
+          "evidence_validation_seconds": 0.0,
+          "prompt_evaluation_seconds": 0.23821,
+          "token_generation_seconds": 0.615664,
+          "generated_tokens": 31,
+          "total_seconds": 7.9060000001918525
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 2
+      }
+    },
+    {
+      "case_id": "revised",
+      "identical_inputs": true,
+      "baseline": {
+        "decision": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 14.297000000020489,
+        "metrics": {
+          "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+          "batch_schema_sha256": [
+            "70694718baf76d229ac59e9ec63d55371c12e895bc00f11308299bf37cef685a"
+          ],
+          "postprocess_revision": "c12b-literal-1",
+          "load_seconds": 5.797000000020489,
+          "analysis_seconds": 8.015000000130385,
+          "batch_input_tokens": [
+            1126
+          ],
+          "batches": 1,
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2935656448,
+          "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+          "peak_private_bytes": 3732000768,
+          "minimum_system_available_bytes": 2389389312,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935656448,
+              "peak_private_bytes": 3732000768,
+              "minimum_system_available_bytes": 2389389312,
+              "ram_sample_count": 49,
+              "gpu_sample_count": 49,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "last_completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1126,
+              "prompt_ms": 741.893,
+              "prompt_per_token_ms": 0.6588747779751333,
+              "prompt_per_second": 1517.7390809725932,
+              "predicted_n": 368,
+              "predicted_ms": 7170.65,
+              "predicted_per_token_ms": 19.538555858310627,
+              "predicted_per_second": 51.1808552920586
+            },
+            "tokens_evaluated": 1126,
+            "truncated": false
+          }
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 2,
+        "historical_and_active_decision_facts": 2,
+        "findings_count": 0
+      },
+      "candidate": {
+        "decision": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 7.813000000081956,
+        "metrics": {
+          "pipeline": "evidence_first_v1",
+          "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+          "source_fingerprint": "5811cd38e630bef23586d3497514592893fb7f64ca7a16f2d8238d9651d53b58",
+          "source_region_count": 2,
+          "covered_source_region_count": 2,
+          "load_seconds": 5.7810000001918525,
+          "preparation_seconds": 0.0,
+          "native_seconds": 0.8119999999180436,
+          "consolidation_validation_seconds": 0.0,
+          "calls": [
+            {
+              "source_ids": [
+                "r1",
+                "r2"
+              ],
+              "source_slot_map": {
+                "s0": "r1",
+                "s1": "r2"
+              },
+              "input_tokens": 353,
+              "output_token_estimate_with_margin": 75,
+              "native_seconds": 0.8119999999180436,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 353,
+                  "prompt_ms": 243.684,
+                  "prompt_per_token_ms": 0.6903229461756374,
+                  "prompt_per_second": 1448.5973637990185,
+                  "predicted_n": 30,
+                  "predicted_ms": 561.297,
+                  "predicted_per_token_ms": 19.35506896551724,
+                  "predicted_per_second": 51.66605201880644
+                },
+                "tokens_evaluated": 353,
+                "truncated": false
+              },
+              "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+              "raw": {
+                "labels": {
+                  "s0": "decision",
+                  "s1": "revision"
+                },
+                "topic_ids": [
+                  "s0",
+                  "s1"
+                ]
+              }
+            }
+          ],
+          "inference_call_count": 1,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2941104128,
+              "peak_private_bytes": 3731107840,
+              "minimum_system_available_bytes": 2433798144,
+              "ram_sample_count": 15,
+              "gpu_sample_count": 15,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2941104128,
+          "peak_private_bytes": 3731107840,
+          "minimum_system_available_bytes": 2433798144,
+          "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+          "reconciliation_seconds": 0.0,
+          "summary_and_report_render_seconds": 0.0,
+          "evidence_validation_seconds": 0.0,
+          "prompt_evaluation_seconds": 0.24368399999999998,
+          "token_generation_seconds": 0.561297,
+          "generated_tokens": 30,
+          "total_seconds": 7.813000000081956
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 1,
+        "historical_and_active_decision_facts": 2,
+        "findings_count": 2
+      }
+    },
+    {
+      "case_id": "asr_errors",
+      "identical_inputs": true,
+      "baseline": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 13.672000000020489,
+        "metrics": {
+          "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+          "batch_schema_sha256": [
+            "071e000e48d3364d2ba7239162f2b1ba1c047baf0c49c28df3e1e29692d8f117"
+          ],
+          "postprocess_revision": "c12b-literal-1",
+          "load_seconds": 5.75,
+          "analysis_seconds": 7.515000000130385,
+          "batch_input_tokens": [
+            1118
+          ],
+          "batches": 1,
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2949341184,
+          "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+          "peak_private_bytes": 3738030080,
+          "minimum_system_available_bytes": 2385047552,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2949341184,
+              "peak_private_bytes": 3738030080,
+              "minimum_system_available_bytes": 2385047552,
+              "ram_sample_count": 47,
+              "gpu_sample_count": 47,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "last_completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1118,
+              "prompt_ms": 741.327,
+              "prompt_per_token_ms": 0.6630831842576028,
+              "prompt_per_second": 1508.1064091824526,
+              "predicted_n": 341,
+              "predicted_ms": 6698.365,
+              "predicted_per_token_ms": 19.701073529411765,
+              "predicted_per_second": 50.75865528378941
+            },
+            "tokens_evaluated": 1118,
+            "truncated": false
+          }
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 0
+      },
+      "candidate": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 7.827999999979511,
+        "metrics": {
+          "pipeline": "evidence_first_v1",
+          "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+          "source_fingerprint": "44968abf85e3cb184d2d7a8dfd06648d3d86b8334dc7be84465e839b4433abbc",
+          "source_region_count": 2,
+          "covered_source_region_count": 2,
+          "load_seconds": 5.75,
+          "preparation_seconds": 0.0,
+          "native_seconds": 0.8279999999795109,
+          "consolidation_validation_seconds": 0.0,
+          "calls": [
+            {
+              "source_ids": [
+                "r1",
+                "r2"
+              ],
+              "source_slot_map": {
+                "s0": "r1",
+                "s1": "r2"
+              },
+              "input_tokens": 348,
+              "output_token_estimate_with_margin": 75,
+              "native_seconds": 0.8279999999795109,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 348,
+                  "prompt_ms": 241.192,
+                  "prompt_per_token_ms": 0.693080459770115,
+                  "prompt_per_second": 1442.8339248399616,
+                  "predicted_n": 30,
+                  "predicted_ms": 563.213,
+                  "predicted_per_token_ms": 19.421137931034483,
+                  "predicted_per_second": 51.49028875398828
+                },
+                "tokens_evaluated": 348,
+                "truncated": false
+              },
+              "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+              "raw": {
+                "labels": {
+                  "s0": "proposal",
+                  "s1": "discussion"
+                },
+                "topic_ids": [
+                  "s0",
+                  "s1"
+                ]
+              }
+            }
+          ],
+          "inference_call_count": 1,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2936033280,
+              "peak_private_bytes": 3724521472,
+              "minimum_system_available_bytes": 2448404480,
+              "ram_sample_count": 15,
+              "gpu_sample_count": 15,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936033280,
+          "peak_private_bytes": 3724521472,
+          "minimum_system_available_bytes": 2448404480,
+          "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+          "reconciliation_seconds": 0.0,
+          "summary_and_report_render_seconds": 0.0,
+          "evidence_validation_seconds": 0.0,
+          "prompt_evaluation_seconds": 0.24119200000000002,
+          "token_generation_seconds": 0.563213,
+          "generated_tokens": 30,
+          "total_seconds": 7.827999999979511
+        },
+        "source_citation_regions": 2,
+        "source_region_count": 2,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 2
+      }
+    },
+    {
+      "case_id": "unaligned",
+      "identical_inputs": true,
+      "baseline": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 9.718000000109896,
+        "metrics": {
+          "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+          "batch_schema_sha256": [
+            "a4661b77a8e6a3d4a5145688317c7ee4e33c81157dd116e6263f9c7c065c0798"
+          ],
+          "postprocess_revision": "c12b-literal-1",
+          "load_seconds": 5.718000000109896,
+          "analysis_seconds": 3.577999999979511,
+          "batch_input_tokens": [
+            1075
+          ],
+          "batches": 1,
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2935582720,
+          "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+          "peak_private_bytes": 3723354112,
+          "minimum_system_available_bytes": 2397573120,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935582720,
+              "peak_private_bytes": 3723354112,
+              "minimum_system_available_bytes": 2397573120,
+              "ram_sample_count": 28,
+              "gpu_sample_count": 27,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "last_completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1075,
+              "prompt_ms": 708.464,
+              "prompt_per_token_ms": 0.6590362790697675,
+              "prompt_per_second": 1517.367149212945,
+              "predicted_n": 140,
+              "predicted_ms": 2810.874,
+              "predicted_per_token_ms": 20.222115107913666,
+              "predicted_per_second": 49.45081138464407
+            },
+            "tokens_evaluated": 1075,
+            "truncated": false
+          }
+        },
+        "source_citation_regions": 1,
+        "source_region_count": 1,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 0
+      },
+      "candidate": {
+        "decision": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 7.640000000130385,
+        "metrics": {
+          "pipeline": "evidence_first_v1",
+          "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+          "source_fingerprint": "6c9e5974e0865b9a6079ab47a4cde46673e066b81586838af6ec894888ea3f96",
+          "source_region_count": 1,
+          "covered_source_region_count": 1,
+          "load_seconds": 5.811999999918044,
+          "preparation_seconds": 0.0,
+          "native_seconds": 0.5779999999795109,
+          "consolidation_validation_seconds": 0.0,
+          "calls": [
+            {
+              "source_ids": [
+                "r1"
+              ],
+              "source_slot_map": {
+                "s0": "r1"
+              },
+              "input_tokens": 306,
+              "output_token_estimate_with_margin": 57,
+              "native_seconds": 0.5779999999795109,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 306,
+                  "prompt_ms": 210.357,
+                  "prompt_per_token_ms": 0.6874411764705882,
+                  "prompt_per_second": 1454.669918281778,
+                  "predicted_n": 17,
+                  "predicted_ms": 361.211,
+                  "predicted_per_token_ms": 22.5756875,
+                  "predicted_per_second": 44.29543950765619
+                },
+                "tokens_evaluated": 306,
+                "truncated": false
+              },
+              "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+              "raw": {
+                "labels": {
+                  "s0": "decision"
+                },
+                "topic_ids": []
+              }
+            }
+          ],
+          "inference_call_count": 1,
+          "runtime_process_count": 1,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2934607872,
+              "peak_private_bytes": 3720806400,
+              "minimum_system_available_bytes": 2569961472,
+              "ram_sample_count": 14,
+              "gpu_sample_count": 14,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2934607872,
+          "peak_private_bytes": 3720806400,
+          "minimum_system_available_bytes": 2569961472,
+          "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+          "reconciliation_seconds": 0.0,
+          "summary_and_report_render_seconds": 0.0,
+          "evidence_validation_seconds": 0.0,
+          "prompt_evaluation_seconds": 0.210357,
+          "token_generation_seconds": 0.361211,
+          "generated_tokens": 17,
+          "total_seconds": 7.640000000130385
+        },
+        "source_citation_regions": 1,
+        "source_region_count": 1,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 1,
+        "historical_and_active_decision_facts": 1,
+        "findings_count": 1
+      }
+    },
+    {
+      "case_id": "long",
+      "identical_inputs": true,
+      "baseline": {
+        "decision": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "action": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "elapsed_seconds": 684.0,
+        "metrics": {
+          "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+          "batch_schema_sha256": [
+            "a7ed4662e63310d5478a9a0394ff2873eb9e8de076244b0ea06b09295ff3eaa6",
+            "acc1efe1e3c39bdbcdf246d5908b3fd0558c9aa661e2a7db21cee94327d9e370",
+            "958fe042b191991a966fcfcf5da86d6024f6495e45f55c408d473324852989fa",
+            "f94919890df7c6c965d686278abd5c1624d6205e6f35c88039f7df5cf4f36d1b",
+            "fa1da772fe622c07ab6987f982f754abcae878190bcca4ec09e822e2b689bea1",
+            "d07386c5a782d4e52691347aa46e71724585bca602203a44c0fb22e0f9ec4e1f",
+            "9b9f298bb8e62590ba3433c673f8408b4e2c07b26f6447f35f8b5c1facd0e0c0",
+            "a8ffeeee9f22f5b3064e50e07a9de2dbeeabc502f5b1d7b775a11acd1d5182ef",
+            "9187d1401a0da6285837bc0e3364abddf1f9cec87c5d7ed4704428f9244fa6d8",
+            "7897d6427fd6d3d724caec17daa23b78efdc545ffea0641058c7824cf23404e8",
+            "be4464379f8f26fa373056c9ffe0a461884d4b1faf67d40e51e80bf8a5dd1fe0",
+            "ae2dd5eca79b551b377e9b17c54887bbbf47d988689f5c8787f82af38d0dcd81",
+            "927493d685bedd7a22c57da9ccf1fe3dc0d44241d25c41def8cf06396c4e13c0",
+            "cdc0a40dcf817eca12900076faa03b78165594cc774e6064752c25281c75014d",
+            "70ee6e06401627c81fb2d282299e16f895b3605bea826b7bb31b42153e103246",
+            "c11a5c9306a22aab95c7779e48c942b499bb3b10fdfda68186bf672988bd50c7",
+            "4335b3ae7e187e0026235a419010281d03c2fd04025bccd6573f90c13f932850",
+            "4ab5350245a5cf805072eb4cda902d148388ec20116a3aef894ea758eb7df1f3",
+            "9d5465f1bbc15408982eaa2ea283093cd4f5c90fbf3a16de6544ba2b2386830f",
+            "33866b29dba22d7b1f9ddef8ad979ebdadbc5fe728aa666dc9734315280b8733",
+            "4acd6d27e15c778923952ab8e72fb04c6e241113bb5ce0259df1c5a607419faa",
+            "aad89de6db8ef2301bff082fde518b947ec704381f44a4993f946d7bfb359227",
+            "e95a088372bee0e999838c6ef948dac8abce028a79928cb86f3674e193f2fccd",
+            "c2213061ff32a798345b9ab04cd1e7f72099c11a3eff7311ee29dd7ae66a93e9",
+            "20997fc5d7ce5fef497192205940b42f0cc65e1f852f19c8100dafc1a0e5e2d9",
+            "618410b0358efdeb7e4e6ede68eee475481fdffddcb58c3756eafd0388c06fbd",
+            "9af141a95826607fe6821bfbcb341ee6738fde460d5f46e849216c8b99633f1d",
+            "043f523a6493ccc0ea836da27b048cc7f119880baa9ae73895c42e26770eeb71",
+            "cb6990dda63aa9bbce1b5068bb4625839d5e6df4ffcaf1c1e28c87605362195c",
+            "9b3ed8fb6665bde6007e30604974befecc01cf162d3e7eae23b6ce3b339e9431",
+            "8a65ce5eeb870b8858018bf1454864b9977bc7b52d4885a568a96f22e449de9d"
+          ],
+          "postprocess_revision": "c12b-literal-1",
+          "load_seconds": 217.785000000149,
+          "analysis_seconds": 465.1369999998715,
+          "batch_input_tokens": [
+            1491,
+            1505,
+            1507,
+            1507,
+            1507,
+            1507,
+            1507,
+            1507,
+            1507,
+            1507,
+            1507,
+            1507,
+            1517,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1523,
+            1128
+          ],
+          "batches": 31,
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2950832128,
+          "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+          "peak_private_bytes": 3738882048,
+          "minimum_system_available_bytes": 573304832,
+          "runtime_process_count": 31,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2938523648,
+              "peak_private_bytes": 3732488192,
+              "minimum_system_available_bytes": 573304832,
+              "ram_sample_count": 86,
+              "gpu_sample_count": 85,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2936512512,
+              "peak_private_bytes": 3723071488,
+              "minimum_system_available_bytes": 1677099008,
+              "ram_sample_count": 79,
+              "gpu_sample_count": 78,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2940764160,
+              "peak_private_bytes": 3727740928,
+              "minimum_system_available_bytes": 1365757952,
+              "ram_sample_count": 78,
+              "gpu_sample_count": 78,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2940751872,
+              "peak_private_bytes": 3723108352,
+              "minimum_system_available_bytes": 1334132736,
+              "ram_sample_count": 81,
+              "gpu_sample_count": 81,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2948665344,
+              "peak_private_bytes": 3738365952,
+              "minimum_system_available_bytes": 1228754944,
+              "ram_sample_count": 90,
+              "gpu_sample_count": 89,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2944897024,
+              "peak_private_bytes": 3733577728,
+              "minimum_system_available_bytes": 1232596992,
+              "ram_sample_count": 80,
+              "gpu_sample_count": 79,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2938314752,
+              "peak_private_bytes": 3731447808,
+              "minimum_system_available_bytes": 1356222464,
+              "ram_sample_count": 99,
+              "gpu_sample_count": 99,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2938638336,
+              "peak_private_bytes": 3733532672,
+              "minimum_system_available_bytes": 1004789760,
+              "ram_sample_count": 101,
+              "gpu_sample_count": 99,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2945937408,
+              "peak_private_bytes": 3736510464,
+              "minimum_system_available_bytes": 1095282688,
+              "ram_sample_count": 95,
+              "gpu_sample_count": 95,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2936545280,
+              "peak_private_bytes": 3724918784,
+              "minimum_system_available_bytes": 1252679680,
+              "ram_sample_count": 96,
+              "gpu_sample_count": 96,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2947555328,
+              "peak_private_bytes": 3738435584,
+              "minimum_system_available_bytes": 1370468352,
+              "ram_sample_count": 82,
+              "gpu_sample_count": 82,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2937249792,
+              "peak_private_bytes": 3723649024,
+              "minimum_system_available_bytes": 1336225792,
+              "ram_sample_count": 75,
+              "gpu_sample_count": 75,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2947260416,
+              "peak_private_bytes": 3735040000,
+              "minimum_system_available_bytes": 1189535744,
+              "ram_sample_count": 79,
+              "gpu_sample_count": 79,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2946465792,
+              "peak_private_bytes": 3737899008,
+              "minimum_system_available_bytes": 1288531968,
+              "ram_sample_count": 92,
+              "gpu_sample_count": 92,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2941104128,
+              "peak_private_bytes": 3731259392,
+              "minimum_system_available_bytes": 1736609792,
+              "ram_sample_count": 78,
+              "gpu_sample_count": 78,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2947682304,
+              "peak_private_bytes": 3737878528,
+              "minimum_system_available_bytes": 2014646272,
+              "ram_sample_count": 76,
+              "gpu_sample_count": 76,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2941124608,
+              "peak_private_bytes": 3731279872,
+              "minimum_system_available_bytes": 1937350656,
+              "ram_sample_count": 78,
+              "gpu_sample_count": 78,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2946248704,
+              "peak_private_bytes": 3734556672,
+              "minimum_system_available_bytes": 2009747456,
+              "ram_sample_count": 76,
+              "gpu_sample_count": 76,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2937135104,
+              "peak_private_bytes": 3722371072,
+              "minimum_system_available_bytes": 1950650368,
+              "ram_sample_count": 85,
+              "gpu_sample_count": 85,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2950828032,
+              "peak_private_bytes": 3738882048,
+              "minimum_system_available_bytes": 1923014656,
+              "ram_sample_count": 79,
+              "gpu_sample_count": 79,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935275520,
+              "peak_private_bytes": 3723005952,
+              "minimum_system_available_bytes": 2032455680,
+              "ram_sample_count": 83,
+              "gpu_sample_count": 83,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2936094720,
+              "peak_private_bytes": 3722895360,
+              "minimum_system_available_bytes": 2034188288,
+              "ram_sample_count": 80,
+              "gpu_sample_count": 79,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2940485632,
+              "peak_private_bytes": 3728556032,
+              "minimum_system_available_bytes": 2091892736,
+              "ram_sample_count": 78,
+              "gpu_sample_count": 78,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935230464,
+              "peak_private_bytes": 3721998336,
+              "minimum_system_available_bytes": 2112962560,
+              "ram_sample_count": 82,
+              "gpu_sample_count": 82,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2940956672,
+              "peak_private_bytes": 3733475328,
+              "minimum_system_available_bytes": 1999974400,
+              "ram_sample_count": 79,
+              "gpu_sample_count": 79,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2936061952,
+              "peak_private_bytes": 3722616832,
+              "minimum_system_available_bytes": 1441230848,
+              "ram_sample_count": 85,
+              "gpu_sample_count": 85,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935705600,
+              "peak_private_bytes": 3724083200,
+              "minimum_system_available_bytes": 1841000448,
+              "ram_sample_count": 85,
+              "gpu_sample_count": 85,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2950832128,
+              "peak_private_bytes": 3738718208,
+              "minimum_system_available_bytes": 1760841728,
+              "ram_sample_count": 77,
+              "gpu_sample_count": 77,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935545856,
+              "peak_private_bytes": 3722604544,
+              "minimum_system_available_bytes": 1637294080,
+              "ram_sample_count": 95,
+              "gpu_sample_count": 95,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2939830272,
+              "peak_private_bytes": 3731906560,
+              "minimum_system_available_bytes": 1864044544,
+              "ram_sample_count": 79,
+              "gpu_sample_count": 79,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2944352256,
+              "peak_private_bytes": 3721613312,
+              "minimum_system_available_bytes": 2046418944,
+              "ram_sample_count": 51,
+              "gpu_sample_count": 51,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "last_completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1128,
+              "prompt_ms": 763.248,
+              "prompt_per_token_ms": 0.6766382978723404,
+              "prompt_per_second": 1477.8944720457832,
+              "predicted_n": 388,
+              "predicted_ms": 7723.703,
+              "predicted_per_token_ms": 19.95788888888889,
+              "predicted_per_second": 50.105499913707185
+            },
+            "tokens_evaluated": 1128,
+            "truncated": false
+          }
+        },
+        "source_citation_regions": 122,
+        "source_region_count": 242,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 0,
+        "historical_and_active_decision_facts": 0,
+        "findings_count": 0
+      },
+      "candidate": {
+        "decision": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "action": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "elapsed_seconds": 110.79699999978766,
+        "metrics": {
+          "pipeline": "evidence_first_v1",
+          "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+          "source_fingerprint": "21f278be6fa54f7b5d68660180afdee1e38fb54a914e7521ac05cea4428e356e",
+          "source_region_count": 242,
+          "covered_source_region_count": 242,
+          "load_seconds": 46.79700000025332,
+          "preparation_seconds": 0.0,
+          "native_seconds": 55.4519999998156,
+          "consolidation_validation_seconds": 0.0,
+          "calls": [
+            {
+              "source_ids": [
+                "r1",
+                "r2",
+                "r3",
+                "r4",
+                "r5",
+                "r6",
+                "r7",
+                "r8",
+                "r9",
+                "r10",
+                "r11",
+                "r12",
+                "r13",
+                "r14",
+                "r15",
+                "r16",
+                "r17",
+                "r18",
+                "r19",
+                "r20",
+                "r21",
+                "r22",
+                "r23",
+                "r24",
+                "r25",
+                "r26",
+                "r27",
+                "r28",
+                "r29",
+                "r30",
+                "r31",
+                "r32"
+              ],
+              "source_slot_map": {
+                "s0": "r1",
+                "s1": "r2",
+                "s2": "r3",
+                "s3": "r4",
+                "s4": "r5",
+                "s5": "r6",
+                "s6": "r7",
+                "s7": "r8",
+                "s8": "r9",
+                "s9": "r10",
+                "s10": "r11",
+                "s11": "r12",
+                "s12": "r13",
+                "s13": "r14",
+                "s14": "r15",
+                "s15": "r16",
+                "s16": "r17",
+                "s17": "r18",
+                "s18": "r19",
+                "s19": "r20",
+                "s20": "r21",
+                "s21": "r22",
+                "s22": "r23",
+                "s23": "r24",
+                "s24": "r25",
+                "s25": "r26",
+                "s26": "r27",
+                "s27": "r28",
+                "s28": "r29",
+                "s29": "r30",
+                "s30": "r31",
+                "s31": "r32"
+              },
+              "input_tokens": 2109,
+              "output_token_estimate_with_margin": 525,
+              "native_seconds": 7.5939999998081475,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 2109,
+                  "prompt_ms": 1416.118,
+                  "prompt_per_token_ms": 0.6714642010431484,
+                  "prompt_per_second": 1489.2826727716194,
+                  "predicted_n": 307,
+                  "predicted_ms": 6151.527,
+                  "predicted_per_token_ms": 20.103029411764705,
+                  "predicted_per_second": 49.74374655268521
+                },
+                "tokens_evaluated": 2109,
+                "truncated": false
+              },
+              "schema_sha256": "67edcc8af1354860e02f8371350d6eb4cceec7cfca3e6cdaf1d0efe80d8cf90c",
+              "raw": {
+                "labels": {
+                  "s0": "no_decision",
+                  "s1": "no_decision",
+                  "s2": "no_decision",
+                  "s3": "no_decision",
+                  "s4": "no_decision",
+                  "s5": "no_decision",
+                  "s6": "no_decision",
+                  "s7": "no_decision",
+                  "s8": "no_decision",
+                  "s9": "no_decision",
+                  "s10": "no_decision",
+                  "s11": "no_decision",
+                  "s12": "no_decision",
+                  "s13": "no_decision",
+                  "s14": "no_decision",
+                  "s15": "no_decision",
+                  "s16": "no_decision",
+                  "s17": "no_decision",
+                  "s18": "no_decision",
+                  "s19": "no_decision",
+                  "s20": "no_decision",
+                  "s21": "no_decision",
+                  "s22": "no_decision",
+                  "s23": "no_decision",
+                  "s24": "no_decision",
+                  "s25": "no_decision",
+                  "s26": "no_decision",
+                  "s27": "no_decision",
+                  "s28": "no_decision",
+                  "s29": "no_decision",
+                  "s30": "no_decision",
+                  "s31": "no_decision"
+                },
+                "topic_ids": [
+                  "s31",
+                  "s30",
+                  "s29",
+                  "s28"
+                ]
+              }
+            },
+            {
+              "source_ids": [
+                "r33",
+                "r34",
+                "r35",
+                "r36",
+                "r37",
+                "r38",
+                "r39",
+                "r40",
+                "r41",
+                "r42",
+                "r43",
+                "r44",
+                "r45",
+                "r46",
+                "r47",
+                "r48",
+                "r49",
+                "r50",
+                "r51",
+                "r52",
+                "r53",
+                "r54",
+                "r55",
+                "r56",
+                "r57",
+                "r58",
+                "r59",
+                "r60",
+                "r61",
+                "r62",
+                "r63",
+                "r64"
+              ],
+              "source_slot_map": {
+                "s0": "r33",
+                "s1": "r34",
+                "s2": "r35",
+                "s3": "r36",
+                "s4": "r37",
+                "s5": "r38",
+                "s6": "r39",
+                "s7": "r40",
+                "s8": "r41",
+                "s9": "r42",
+                "s10": "r43",
+                "s11": "r44",
+                "s12": "r45",
+                "s13": "r46",
+                "s14": "r47",
+                "s15": "r48",
+                "s16": "r49",
+                "s17": "r50",
+                "s18": "r51",
+                "s19": "r52",
+                "s20": "r53",
+                "s21": "r54",
+                "s22": "r55",
+                "s23": "r56",
+                "s24": "r57",
+                "s25": "r58",
+                "s26": "r59",
+                "s27": "r60",
+                "s28": "r61",
+                "s29": "r62",
+                "s30": "r63",
+                "s31": "r64"
+              },
+              "input_tokens": 2155,
+              "output_token_estimate_with_margin": 525,
+              "native_seconds": 7.233999999938533,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 2155,
+                  "prompt_ms": 1462.335,
+                  "prompt_per_token_ms": 0.6785777262180974,
+                  "prompt_per_second": 1473.670533769622,
+                  "predicted_n": 288,
+                  "predicted_ms": 5751.026,
+                  "predicted_per_token_ms": 20.038418118466897,
+                  "predicted_per_second": 49.90413884409495
+                },
+                "tokens_evaluated": 2155,
+                "truncated": false
+              },
+              "schema_sha256": "67edcc8af1354860e02f8371350d6eb4cceec7cfca3e6cdaf1d0efe80d8cf90c",
+              "raw": {
+                "labels": {
+                  "s0": "no_decision",
+                  "s1": "no_decision",
+                  "s2": "no_decision",
+                  "s3": "no_decision",
+                  "s4": "no_decision",
+                  "s5": "no_decision",
+                  "s6": "no_decision",
+                  "s7": "no_decision",
+                  "s8": "no_decision",
+                  "s9": "no_decision",
+                  "s10": "no_decision",
+                  "s11": "no_decision",
+                  "s12": "no_decision",
+                  "s13": "no_decision",
+                  "s14": "no_decision",
+                  "s15": "no_decision",
+                  "s16": "no_decision",
+                  "s17": "no_decision",
+                  "s18": "no_decision",
+                  "s19": "no_decision",
+                  "s20": "no_decision",
+                  "s21": "no_decision",
+                  "s22": "no_decision",
+                  "s23": "no_decision",
+                  "s24": "no_decision",
+                  "s25": "no_decision",
+                  "s26": "no_decision",
+                  "s27": "no_decision",
+                  "s28": "no_decision",
+                  "s29": "no_decision",
+                  "s30": "no_decision",
+                  "s31": "no_decision"
+                },
+                "topic_ids": []
+              }
+            },
+            {
+              "source_ids": [
+                "r65",
+                "r66",
+                "r67",
+                "r68",
+                "r69",
+                "r70",
+                "r71",
+                "r72",
+                "r73",
+                "r74",
+                "r75",
+                "r76",
+                "r77",
+                "r78",
+                "r79",
+                "r80",
+                "r81",
+                "r82",
+                "r83",
+                "r84",
+                "r85",
+                "r86",
+                "r87",
+                "r88",
+                "r89",
+                "r90",
+                "r91",
+                "r92",
+                "r93",
+                "r94",
+                "r95",
+                "r96"
+              ],
+              "source_slot_map": {
+                "s0": "r65",
+                "s1": "r66",
+                "s2": "r67",
+                "s3": "r68",
+                "s4": "r69",
+                "s5": "r70",
+                "s6": "r71",
+                "s7": "r72",
+                "s8": "r73",
+                "s9": "r74",
+                "s10": "r75",
+                "s11": "r76",
+                "s12": "r77",
+                "s13": "r78",
+                "s14": "r79",
+                "s15": "r80",
+                "s16": "r81",
+                "s17": "r82",
+                "s18": "r83",
+                "s19": "r84",
+                "s20": "r85",
+                "s21": "r86",
+                "s22": "r87",
+                "s23": "r88",
+                "s24": "r89",
+                "s25": "r90",
+                "s26": "r91",
+                "s27": "r92",
+                "s28": "r93",
+                "s29": "r94",
+                "s30": "r95",
+                "s31": "r96"
+              },
+              "input_tokens": 2155,
+              "output_token_estimate_with_margin": 525,
+              "native_seconds": 7.25,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 2155,
+                  "prompt_ms": 1467.549,
+                  "prompt_per_token_ms": 0.6809972157772621,
+                  "prompt_per_second": 1468.4347848010527,
+                  "predicted_n": 288,
+                  "predicted_ms": 5760.763,
+                  "predicted_per_token_ms": 20.072344947735193,
+                  "predicted_per_second": 49.819789496634385
+                },
+                "tokens_evaluated": 2155,
+                "truncated": false
+              },
+              "schema_sha256": "67edcc8af1354860e02f8371350d6eb4cceec7cfca3e6cdaf1d0efe80d8cf90c",
+              "raw": {
+                "labels": {
+                  "s0": "no_decision",
+                  "s1": "no_decision",
+                  "s2": "no_decision",
+                  "s3": "no_decision",
+                  "s4": "no_decision",
+                  "s5": "no_decision",
+                  "s6": "no_decision",
+                  "s7": "no_decision",
+                  "s8": "no_decision",
+                  "s9": "no_decision",
+                  "s10": "no_decision",
+                  "s11": "no_decision",
+                  "s12": "no_decision",
+                  "s13": "no_decision",
+                  "s14": "no_decision",
+                  "s15": "no_decision",
+                  "s16": "no_decision",
+                  "s17": "no_decision",
+                  "s18": "no_decision",
+                  "s19": "no_decision",
+                  "s20": "no_decision",
+                  "s21": "no_decision",
+                  "s22": "no_decision",
+                  "s23": "no_decision",
+                  "s24": "no_decision",
+                  "s25": "no_decision",
+                  "s26": "no_decision",
+                  "s27": "no_decision",
+                  "s28": "no_decision",
+                  "s29": "no_decision",
+                  "s30": "no_decision",
+                  "s31": "no_decision"
+                },
+                "topic_ids": []
+              }
+            },
+            {
+              "source_ids": [
+                "r97",
+                "r98",
+                "r99",
+                "r100",
+                "r101",
+                "r102",
+                "r103",
+                "r104",
+                "r105",
+                "r106",
+                "r107",
+                "r108",
+                "r109",
+                "r110",
+                "r111",
+                "r112",
+                "r113",
+                "r114",
+                "r115",
+                "r116",
+                "r117",
+                "r118",
+                "r119",
+                "r120",
+                "r121",
+                "r122",
+                "r123",
+                "r124",
+                "r125",
+                "r126",
+                "r127",
+                "r128"
+              ],
+              "source_slot_map": {
+                "s0": "r97",
+                "s1": "r98",
+                "s2": "r99",
+                "s3": "r100",
+                "s4": "r101",
+                "s5": "r102",
+                "s6": "r103",
+                "s7": "r104",
+                "s8": "r105",
+                "s9": "r106",
+                "s10": "r107",
+                "s11": "r108",
+                "s12": "r109",
+                "s13": "r110",
+                "s14": "r111",
+                "s15": "r112",
+                "s16": "r113",
+                "s17": "r114",
+                "s18": "r115",
+                "s19": "r116",
+                "s20": "r117",
+                "s21": "r118",
+                "s22": "r119",
+                "s23": "r120",
+                "s24": "r121",
+                "s25": "r122",
+                "s26": "r123",
+                "s27": "r124",
+                "s28": "r125",
+                "s29": "r126",
+                "s30": "r127",
+                "s31": "r128"
+              },
+              "input_tokens": 2185,
+              "output_token_estimate_with_margin": 525,
+              "native_seconds": 7.296000000089407,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 2185,
+                  "prompt_ms": 1502.507,
+                  "prompt_per_token_ms": 0.687646224256293,
+                  "prompt_per_second": 1454.2361533091027,
+                  "predicted_n": 288,
+                  "predicted_ms": 5770.292,
+                  "predicted_per_token_ms": 20.105547038327526,
+                  "predicted_per_second": 49.73751761609291
+                },
+                "tokens_evaluated": 2185,
+                "truncated": false
+              },
+              "schema_sha256": "67edcc8af1354860e02f8371350d6eb4cceec7cfca3e6cdaf1d0efe80d8cf90c",
+              "raw": {
+                "labels": {
+                  "s0": "no_decision",
+                  "s1": "no_decision",
+                  "s2": "no_decision",
+                  "s3": "no_decision",
+                  "s4": "no_decision",
+                  "s5": "no_decision",
+                  "s6": "no_decision",
+                  "s7": "no_decision",
+                  "s8": "no_decision",
+                  "s9": "no_decision",
+                  "s10": "no_decision",
+                  "s11": "no_decision",
+                  "s12": "no_decision",
+                  "s13": "no_decision",
+                  "s14": "no_decision",
+                  "s15": "no_decision",
+                  "s16": "no_decision",
+                  "s17": "no_decision",
+                  "s18": "no_decision",
+                  "s19": "no_decision",
+                  "s20": "no_decision",
+                  "s21": "no_decision",
+                  "s22": "no_decision",
+                  "s23": "no_decision",
+                  "s24": "no_decision",
+                  "s25": "no_decision",
+                  "s26": "no_decision",
+                  "s27": "no_decision",
+                  "s28": "no_decision",
+                  "s29": "no_decision",
+                  "s30": "no_decision",
+                  "s31": "no_decision"
+                },
+                "topic_ids": []
+              }
+            },
+            {
+              "source_ids": [
+                "r129",
+                "r130",
+                "r131",
+                "r132",
+                "r133",
+                "r134",
+                "r135",
+                "r136",
+                "r137",
+                "r138",
+                "r139",
+                "r140",
+                "r141",
+                "r142",
+                "r143",
+                "r144",
+                "r145",
+                "r146",
+                "r147",
+                "r148",
+                "r149",
+                "r150",
+                "r151",
+                "r152",
+                "r153",
+                "r154",
+                "r155",
+                "r156",
+                "r157",
+                "r158",
+                "r159",
+                "r160"
+              ],
+              "source_slot_map": {
+                "s0": "r129",
+                "s1": "r130",
+                "s2": "r131",
+                "s3": "r132",
+                "s4": "r133",
+                "s5": "r134",
+                "s6": "r135",
+                "s7": "r136",
+                "s8": "r137",
+                "s9": "r138",
+                "s10": "r139",
+                "s11": "r140",
+                "s12": "r141",
+                "s13": "r142",
+                "s14": "r143",
+                "s15": "r144",
+                "s16": "r145",
+                "s17": "r146",
+                "s18": "r147",
+                "s19": "r148",
+                "s20": "r149",
+                "s21": "r150",
+                "s22": "r151",
+                "s23": "r152",
+                "s24": "r153",
+                "s25": "r154",
+                "s26": "r155",
+                "s27": "r156",
+                "s28": "r157",
+                "s29": "r158",
+                "s30": "r159",
+                "s31": "r160"
+              },
+              "input_tokens": 2189,
+              "output_token_estimate_with_margin": 525,
+              "native_seconds": 7.297000000020489,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 2189,
+                  "prompt_ms": 1502.427,
+                  "prompt_per_token_ms": 0.6863531292827775,
+                  "prompt_per_second": 1456.9759462522973,
+                  "predicted_n": 288,
+                  "predicted_ms": 5782.277,
+                  "predicted_per_token_ms": 20.147306620209058,
+                  "predicted_per_second": 49.63442602282803
+                },
+                "tokens_evaluated": 2189,
+                "truncated": false
+              },
+              "schema_sha256": "67edcc8af1354860e02f8371350d6eb4cceec7cfca3e6cdaf1d0efe80d8cf90c",
+              "raw": {
+                "labels": {
+                  "s0": "no_decision",
+                  "s1": "no_decision",
+                  "s2": "no_decision",
+                  "s3": "no_decision",
+                  "s4": "no_decision",
+                  "s5": "no_decision",
+                  "s6": "no_decision",
+                  "s7": "no_decision",
+                  "s8": "no_decision",
+                  "s9": "no_decision",
+                  "s10": "no_decision",
+                  "s11": "no_decision",
+                  "s12": "no_decision",
+                  "s13": "no_decision",
+                  "s14": "no_decision",
+                  "s15": "no_decision",
+                  "s16": "no_decision",
+                  "s17": "no_decision",
+                  "s18": "no_decision",
+                  "s19": "no_decision",
+                  "s20": "no_decision",
+                  "s21": "no_decision",
+                  "s22": "no_decision",
+                  "s23": "no_decision",
+                  "s24": "no_decision",
+                  "s25": "no_decision",
+                  "s26": "no_decision",
+                  "s27": "no_decision",
+                  "s28": "no_decision",
+                  "s29": "no_decision",
+                  "s30": "no_decision",
+                  "s31": "no_decision"
+                },
+                "topic_ids": []
+              }
+            },
+            {
+              "source_ids": [
+                "r161",
+                "r162",
+                "r163",
+                "r164",
+                "r165",
+                "r166",
+                "r167",
+                "r168",
+                "r169",
+                "r170",
+                "r171",
+                "r172",
+                "r173",
+                "r174",
+                "r175",
+                "r176",
+                "r177",
+                "r178",
+                "r179",
+                "r180",
+                "r181",
+                "r182",
+                "r183",
+                "r184",
+                "r185",
+                "r186",
+                "r187",
+                "r188",
+                "r189",
+                "r190",
+                "r191",
+                "r192"
+              ],
+              "source_slot_map": {
+                "s0": "r161",
+                "s1": "r162",
+                "s2": "r163",
+                "s3": "r164",
+                "s4": "r165",
+                "s5": "r166",
+                "s6": "r167",
+                "s7": "r168",
+                "s8": "r169",
+                "s9": "r170",
+                "s10": "r171",
+                "s11": "r172",
+                "s12": "r173",
+                "s13": "r174",
+                "s14": "r175",
+                "s15": "r176",
+                "s16": "r177",
+                "s17": "r178",
+                "s18": "r179",
+                "s19": "r180",
+                "s20": "r181",
+                "s21": "r182",
+                "s22": "r183",
+                "s23": "r184",
+                "s24": "r185",
+                "s25": "r186",
+                "s26": "r187",
+                "s27": "r188",
+                "s28": "r189",
+                "s29": "r190",
+                "s30": "r191",
+                "s31": "r192"
+              },
+              "input_tokens": 2189,
+              "output_token_estimate_with_margin": 525,
+              "native_seconds": 7.297000000020489,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 2189,
+                  "prompt_ms": 1504.519,
+                  "prompt_per_token_ms": 0.6873088168113294,
+                  "prompt_per_second": 1454.9500538045716,
+                  "predicted_n": 288,
+                  "predicted_ms": 5778.743,
+                  "predicted_per_token_ms": 20.134993031358885,
+                  "predicted_per_second": 49.66478003953454
+                },
+                "tokens_evaluated": 2189,
+                "truncated": false
+              },
+              "schema_sha256": "67edcc8af1354860e02f8371350d6eb4cceec7cfca3e6cdaf1d0efe80d8cf90c",
+              "raw": {
+                "labels": {
+                  "s0": "no_decision",
+                  "s1": "no_decision",
+                  "s2": "no_decision",
+                  "s3": "no_decision",
+                  "s4": "no_decision",
+                  "s5": "no_decision",
+                  "s6": "no_decision",
+                  "s7": "no_decision",
+                  "s8": "no_decision",
+                  "s9": "no_decision",
+                  "s10": "no_decision",
+                  "s11": "no_decision",
+                  "s12": "no_decision",
+                  "s13": "no_decision",
+                  "s14": "no_decision",
+                  "s15": "no_decision",
+                  "s16": "no_decision",
+                  "s17": "no_decision",
+                  "s18": "no_decision",
+                  "s19": "no_decision",
+                  "s20": "no_decision",
+                  "s21": "no_decision",
+                  "s22": "no_decision",
+                  "s23": "no_decision",
+                  "s24": "no_decision",
+                  "s25": "no_decision",
+                  "s26": "no_decision",
+                  "s27": "no_decision",
+                  "s28": "no_decision",
+                  "s29": "no_decision",
+                  "s30": "no_decision",
+                  "s31": "no_decision"
+                },
+                "topic_ids": []
+              }
+            },
+            {
+              "source_ids": [
+                "r193",
+                "r194",
+                "r195",
+                "r196",
+                "r197",
+                "r198",
+                "r199",
+                "r200",
+                "r201",
+                "r202",
+                "r203",
+                "r204",
+                "r205",
+                "r206",
+                "r207",
+                "r208",
+                "r209",
+                "r210",
+                "r211",
+                "r212",
+                "r213",
+                "r214",
+                "r215",
+                "r216",
+                "r217",
+                "r218",
+                "r219",
+                "r220",
+                "r221",
+                "r222",
+                "r223",
+                "r224"
+              ],
+              "source_slot_map": {
+                "s0": "r193",
+                "s1": "r194",
+                "s2": "r195",
+                "s3": "r196",
+                "s4": "r197",
+                "s5": "r198",
+                "s6": "r199",
+                "s7": "r200",
+                "s8": "r201",
+                "s9": "r202",
+                "s10": "r203",
+                "s11": "r204",
+                "s12": "r205",
+                "s13": "r206",
+                "s14": "r207",
+                "s15": "r208",
+                "s16": "r209",
+                "s17": "r210",
+                "s18": "r211",
+                "s19": "r212",
+                "s20": "r213",
+                "s21": "r214",
+                "s22": "r215",
+                "s23": "r216",
+                "s24": "r217",
+                "s25": "r218",
+                "s26": "r219",
+                "s27": "r220",
+                "s28": "r221",
+                "s29": "r222",
+                "s30": "r223",
+                "s31": "r224"
+              },
+              "input_tokens": 2189,
+              "output_token_estimate_with_margin": 525,
+              "native_seconds": 7.311999999918044,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 2189,
+                  "prompt_ms": 1509.114,
+                  "prompt_per_token_ms": 0.6894079488350845,
+                  "prompt_per_second": 1450.5199739714826,
+                  "predicted_n": 288,
+                  "predicted_ms": 5787.79,
+                  "predicted_per_token_ms": 20.166515679442508,
+                  "predicted_per_second": 49.5871481169842
+                },
+                "tokens_evaluated": 2189,
+                "truncated": false
+              },
+              "schema_sha256": "67edcc8af1354860e02f8371350d6eb4cceec7cfca3e6cdaf1d0efe80d8cf90c",
+              "raw": {
+                "labels": {
+                  "s0": "no_decision",
+                  "s1": "no_decision",
+                  "s2": "no_decision",
+                  "s3": "no_decision",
+                  "s4": "no_decision",
+                  "s5": "no_decision",
+                  "s6": "no_decision",
+                  "s7": "no_decision",
+                  "s8": "no_decision",
+                  "s9": "no_decision",
+                  "s10": "no_decision",
+                  "s11": "no_decision",
+                  "s12": "no_decision",
+                  "s13": "no_decision",
+                  "s14": "no_decision",
+                  "s15": "no_decision",
+                  "s16": "no_decision",
+                  "s17": "no_decision",
+                  "s18": "no_decision",
+                  "s19": "no_decision",
+                  "s20": "no_decision",
+                  "s21": "no_decision",
+                  "s22": "no_decision",
+                  "s23": "no_decision",
+                  "s24": "no_decision",
+                  "s25": "no_decision",
+                  "s26": "no_decision",
+                  "s27": "no_decision",
+                  "s28": "no_decision",
+                  "s29": "no_decision",
+                  "s30": "no_decision",
+                  "s31": "no_decision"
+                },
+                "topic_ids": []
+              }
+            },
+            {
+              "source_ids": [
+                "r225",
+                "r226",
+                "r227",
+                "r228",
+                "r229",
+                "r230",
+                "r231",
+                "r232",
+                "r233",
+                "r234",
+                "r235",
+                "r236",
+                "r237",
+                "r238",
+                "r239",
+                "r240",
+                "r241",
+                "r242"
+              ],
+              "source_slot_map": {
+                "s0": "r225",
+                "s1": "r226",
+                "s2": "r227",
+                "s3": "r228",
+                "s4": "r229",
+                "s5": "r230",
+                "s6": "r231",
+                "s7": "r232",
+                "s8": "r233",
+                "s9": "r234",
+                "s10": "r235",
+                "s11": "r236",
+                "s12": "r237",
+                "s13": "r238",
+                "s14": "r239",
+                "s15": "r240",
+                "s16": "r241",
+                "s17": "r242"
+              },
+              "input_tokens": 1313,
+              "output_token_estimate_with_margin": 315,
+              "native_seconds": 4.172000000020489,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 1313,
+                  "prompt_ms": 886.584,
+                  "prompt_per_token_ms": 0.6752353389185072,
+                  "prompt_per_second": 1480.9651426148002,
+                  "predicted_n": 168,
+                  "predicted_ms": 3275.558,
+                  "predicted_per_token_ms": 19.614119760479042,
+                  "predicted_per_second": 50.983679727240364
+                },
+                "tokens_evaluated": 1313,
+                "truncated": false
+              },
+              "schema_sha256": "b06bde16d21afb5a8151533937ca73c711a31b9b1e14012bdf20bf4970612383",
+              "raw": {
+                "labels": {
+                  "s0": "no_decision",
+                  "s1": "no_decision",
+                  "s2": "no_decision",
+                  "s3": "no_decision",
+                  "s4": "no_decision",
+                  "s5": "no_decision",
+                  "s6": "no_decision",
+                  "s7": "no_decision",
+                  "s8": "no_decision",
+                  "s9": "no_decision",
+                  "s10": "no_decision",
+                  "s11": "no_decision",
+                  "s12": "no_decision",
+                  "s13": "no_decision",
+                  "s14": "no_decision",
+                  "s15": "no_decision",
+                  "s16": "decision",
+                  "s17": "task"
+                },
+                "topic_ids": [
+                  "s16",
+                  "s17"
+                ]
+              }
+            }
+          ],
+          "inference_call_count": 8,
+          "runtime_process_count": 8,
+          "resource_cycles": [
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2937159680,
+              "peak_private_bytes": 3722035200,
+              "minimum_system_available_bytes": 2518605824,
+              "ram_sample_count": 49,
+              "gpu_sample_count": 49,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935369728,
+              "peak_private_bytes": 3723595776,
+              "minimum_system_available_bytes": 2569121792,
+              "ram_sample_count": 47,
+              "gpu_sample_count": 47,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2937266176,
+              "peak_private_bytes": 3723620352,
+              "minimum_system_available_bytes": 2577326080,
+              "ram_sample_count": 47,
+              "gpu_sample_count": 47,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935590912,
+              "peak_private_bytes": 3723059200,
+              "minimum_system_available_bytes": 2609315840,
+              "ram_sample_count": 47,
+              "gpu_sample_count": 47,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2951409664,
+              "peak_private_bytes": 3721789440,
+              "minimum_system_available_bytes": 2602569728,
+              "ram_sample_count": 47,
+              "gpu_sample_count": 47,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935697408,
+              "peak_private_bytes": 3722010624,
+              "minimum_system_available_bytes": 2576195584,
+              "ram_sample_count": 48,
+              "gpu_sample_count": 47,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2946531328,
+              "peak_private_bytes": 3722375168,
+              "minimum_system_available_bytes": 2572320768,
+              "ram_sample_count": 47,
+              "gpu_sample_count": 47,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            },
+            {
+              "peak_gpu_mib": 3063.0,
+              "peak_ram_bytes": 2935373824,
+              "peak_private_bytes": 3723538432,
+              "minimum_system_available_bytes": 2541674496,
+              "ram_sample_count": 32,
+              "gpu_sample_count": 32,
+              "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+            }
+          ],
+          "placement": [
+            [
+              "37",
+              "37"
+            ]
+          ],
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2951409664,
+          "peak_private_bytes": 3723620352,
+          "minimum_system_available_bytes": 2518605824,
+          "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+          "reconciliation_seconds": 0.0,
+          "summary_and_report_render_seconds": 0.0,
+          "evidence_validation_seconds": 0.0,
+          "prompt_evaluation_seconds": 11.251153,
+          "token_generation_seconds": 44.057976,
+          "generated_tokens": 2203,
+          "total_seconds": 110.79699999978766
+        },
+        "source_citation_regions": 242,
+        "source_region_count": 242,
+        "citation_ids_and_quotes_valid": true,
+        "active_decision_count": 1,
+        "historical_and_active_decision_facts": 1,
+        "findings_count": 242
+      }
+    }
+  ],
+  "independent_human_review": "pending",
+  "semantic_metrics": {
+    "decision_precision": null,
+    "decision_recall": null,
+    "action_precision": null,
+    "action_recall": null,
+    "owner_accuracy": null,
+    "deadline_accuracy": null,
+    "topic_coverage": null,
+    "unsupported_claim_rate": null,
+    "semantic_evidence_support": null
+  },
+  "topic_reference_limit": "reference_topics are case titles, not semantic topic spans",
+  "resource_thresholds_unchanged": {
+    "vram_max_mib": 3584,
+    "system_available_min_bytes": 2147483648
+  }
+}

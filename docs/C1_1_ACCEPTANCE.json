@@ -1,0 +1,30 @@
+{
+  "acceptance": "foundation only; deterministic mock; no summarization quality claim",
+  "source_status": "D:\\PersianASR\\outputs\\accuracy-phase6-20261103\\5minute\\studio-data\\3e765ffa-c3b4-4ad9-b7a5-7022fd48d84b\\status.json",
+  "source_job_id": "3e765ffa-c3b4-4ad9-b7a5-7022fd48d84b",
+  "source_asr_model": "faster-whisper/large-v3-turbo",
+  "source_asr_simulated": false,
+  "source_duration_seconds": 300.0,
+  "isolated_store": "D:\\PersianASR\\.test-temp\\c11-existing-acceptance",
+  "source_fingerprint": "5f1b8ff40fb868fbc779be0feb8b73399c45dc0e3def5a9e762dc9073e60efeb",
+  "source_region_count": 28,
+  "report_id": "4889193b-6e24-4e12-bfdb-f751b4321758",
+  "report_revision": 2,
+  "report_provider": {
+    "provider": "deterministic-test",
+    "model": "mock",
+    "revision": "1",
+    "simulated": true
+  },
+  "checks": {
+    "completed_historical_job": true,
+    "evidence_validated": true,
+    "atomic_history_saved": true,
+    "second_store_reload_equal": true,
+    "manual_review_saved": true,
+    "original_status_unchanged": true,
+    "isolated_asr_status_unchanged": true,
+    "production_transcript_writes": false
+  },
+  "original_status_sha256": "bcfe559890de3bfcf2e637111e3e2cf73063a80aebedfdd5e3e5c4e13b1a5747"
+}

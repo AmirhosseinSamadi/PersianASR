@@ -1,0 +1,521 @@
+{
+  "status": "technical API acceptance passed",
+  "store": "D:\\PersianASR\\.test-temp\\c12h-studio",
+  "job_id": "1e717152-4824-4705-92c2-afcf88c687b4",
+  "source_kind": "existing completed real ASR job; single-speaker software test",
+  "new_asr_inference_run": false,
+  "historical_asr_files_unchanged": true,
+  "asr_file_sha256": {
+    "execution.json": "c137e3d1f36075c81b317d6012e677198d6e496c1e60eb570bfd95e8a9ab8521",
+    "input.wav": "9053cbba7047109a09e06cab800833ef6c0406969e1d81f5490d58de803f7107",
+    "routing-request.json": "526414df9dff2e6e4d3b53aa58e800a05ac9daf0e710ddae060272a2c1552557",
+    "routing.json": "3064f3219d047d15c22ea8e485cd902c83a371fc89096f257191506fd15f9ce2",
+    "status.json": "d55334a3dcb334a0c95b857216d4e35721edcbffe703b3a1416ff7185420c33f",
+    "transcript.v1.json": "51b1e0d733bcd9f03a96b0b6d31f901430c5576307cedc5c93e1bcfdc1e1a6f5",
+    "checkpoints.v1\\chunk-00000.json": "f7672570cae4be616043c8b7f3332fabb8f8dded44bc068185f0ec7b4d327601",
+    "checkpoints.v1\\chunk-00001.json": "9cafa4852e2960b063f1318956857626ec60a19fa6040fb4ebd913628bb191fc",
+    "checkpoints.v1\\chunk-00002.json": "bc5d228f54707602eeab916dad3479a8088a057a9b0d864c4ad7123d806a3fb3",
+    "checkpoints.v1\\chunk-00003.json": "62d7b27d11758158aeb5cff9610404df678aa749d3c31bed16893cbe94296f83",
+    "checkpoints.v1\\chunk-00004.json": "2dab6063e3de5bf16eace9d5efa667584a4f2fe08ef85bba035822c6d4a1015c",
+    "checkpoints.v1\\chunk-00005.json": "d29beb6faaacf1f6aaea7e39ac209f03832393b67b5269ef99c34b331abbfbe8",
+    "checkpoints.v1\\chunk-00006.json": "7cbcded4c2b5630d60e36a7a5ce75f4540d0ff7b617b341b58b8919cea560d48",
+    "checkpoints.v1\\manifest.json": "b894e07ca19eeeeb14b6f267a4e4e1af7c2ebbfa35bab711f2023e2bca1570f9",
+    "exports\\400925c2-ab98-4877-9c43-f889b0bfb394.chunks.json": "c29f8845c874d852558bb3f5ebb45f944ee761cfa0b52c550a56271d8e59dda8",
+    "exports\\400925c2-ab98-4877-9c43-f889b0bfb394.json": "acc5c4fcd1aa5a74b5a421bedf4fa6f51082e676f3b720a82fbd0a0cedc474cd",
+    "exports\\400925c2-ab98-4877-9c43-f889b0bfb394.srt": "b8da925dcb001a1dbf8a35956ff0cafb9a10e92622e0ab334b237792799c6d80",
+    "exports\\400925c2-ab98-4877-9c43-f889b0bfb394.txt": "ffaf596e96aaaf67d27307ea59b3955114adb0814f68c8dd03772b346c9189d3"
+  },
+  "initial_review_status": "needs_review",
+  "saved_revision": 2,
+  "saved_review_status": "edited",
+  "independent_human_review": "pending",
+  "model": {
+    "provider": "local-llama.cpp",
+    "model": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "revision": "gguf-sha256:7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5;runtime-sha256:dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+    "simulated": false
+  },
+  "analysis": {
+    "status": "completed",
+    "model": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "source_fingerprint": "c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb",
+    "stage": "saved",
+    "batch": 1,
+    "source_regions_done": 0,
+    "source_regions_total": 24,
+    "attempt": 2,
+    "metrics": {
+      "pipeline": "evidence_first_v1",
+      "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+      "source_fingerprint": "c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb",
+      "source_region_count": 24,
+      "covered_source_region_count": 24,
+      "load_seconds": 6.4060000000026776,
+      "preparation_seconds": 0.0,
+      "native_seconds": 48.454000000012456,
+      "consolidation_validation_seconds": 0.0,
+      "calls": [
+        {
+          "source_ids": [
+            "r-90ccf1e5acea5346bed581e7ee605a06",
+            "r-006eece808b553e59c0589e392d2a531",
+            "r-0bfcf28252ec5446869425cd8effef6c",
+            "r-a37f34e850e35ac396a6852e6637d4d3",
+            "r-6bf9ed3654c55571a5fe5dc1040dc055",
+            "r-dc4d70472e1b5d9aaf444678cf5ee5a5",
+            "r-2be5ef1246815b46b4179a6d7b2eeb7e",
+            "r-80c50edff2be54f9abf033012bd64cc3",
+            "r-0121a38bfcfe5c708f10bbaad32f13f4",
+            "r-9b0dc1e34cfb5008a787cf2ace162fa3",
+            "r-c3deb4f41a6b5788b9edc9f78aba93c8",
+            "r-fb9aacc1f35557c9bf1132f27211f589",
+            "r-5adec26a3af1530ab0b3bf9c56af886e",
+            "r-38bc116494045dd48c7ddfda55f286f1",
+            "r-4e6dd3b93dbb542aacc50046dec0e5b5",
+            "r-91df39ef213a55f3a22d8b55508db26a",
+            "r-38c6b44b04f256f99e7bdc3e38a1e919",
+            "r-a9093ee15ee859c394c468622ff66e10",
+            "r-d574619064325855bbe33f1a9b394134",
+            "r-99375a9ca14a52fe9412387d536702dd",
+            "r-03ff88258de4548b9ddb54f907324ee5",
+            "r-b4c7633f5bde543abd7195d82e5403fc",
+            "r-39ee0d49b6fe52739d7489b90815c4ee",
+            "r-896462d7bb0957318e0e1e15ef68e603"
+          ],
+          "source_slot_map": {
+            "s0": "r-90ccf1e5acea5346bed581e7ee605a06",
+            "s1": "r-006eece808b553e59c0589e392d2a531",
+            "s2": "r-0bfcf28252ec5446869425cd8effef6c",
+            "s3": "r-a37f34e850e35ac396a6852e6637d4d3",
+            "s4": "r-6bf9ed3654c55571a5fe5dc1040dc055",
+            "s5": "r-dc4d70472e1b5d9aaf444678cf5ee5a5",
+            "s6": "r-2be5ef1246815b46b4179a6d7b2eeb7e",
+            "s7": "r-80c50edff2be54f9abf033012bd64cc3",
+            "s8": "r-0121a38bfcfe5c708f10bbaad32f13f4",
+            "s9": "r-9b0dc1e34cfb5008a787cf2ace162fa3",
+            "s10": "r-c3deb4f41a6b5788b9edc9f78aba93c8",
+            "s11": "r-fb9aacc1f35557c9bf1132f27211f589",
+            "s12": "r-5adec26a3af1530ab0b3bf9c56af886e",
+            "s13": "r-38bc116494045dd48c7ddfda55f286f1",
+            "s14": "r-4e6dd3b93dbb542aacc50046dec0e5b5",
+            "s15": "r-91df39ef213a55f3a22d8b55508db26a",
+            "s16": "r-38c6b44b04f256f99e7bdc3e38a1e919",
+            "s17": "r-a9093ee15ee859c394c468622ff66e10",
+            "s18": "r-d574619064325855bbe33f1a9b394134",
+            "s19": "r-99375a9ca14a52fe9412387d536702dd",
+            "s20": "r-03ff88258de4548b9ddb54f907324ee5",
+            "s21": "r-b4c7633f5bde543abd7195d82e5403fc",
+            "s22": "r-39ee0d49b6fe52739d7489b90815c4ee",
+            "s23": "r-896462d7bb0957318e0e1e15ef68e603"
+          },
+          "input_tokens": 1906,
+          "output_token_estimate_with_margin": 405,
+          "native_seconds": 6.157000000006519,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1906,
+              "prompt_ms": 1279.594,
+              "prompt_per_token_ms": 0.6713504721930745,
+              "prompt_per_second": 1489.5349618707182,
+              "predicted_n": 247,
+              "predicted_ms": 4848.379,
+              "predicted_per_token_ms": 19.708857723577236,
+              "predicted_per_second": 50.73860768722908
+            },
+            "tokens_evaluated": 1906,
+            "truncated": false
+          },
+          "schema_sha256": "e6876ac101b2c2542ca0bfd6db39a8e171012e4289a27d88e81830097b7f0404",
+          "raw": {
+            "labels": {
+              "s0": "uncertain",
+              "s1": "discussion",
+              "s2": "discussion",
+              "s3": "proposal",
+              "s4": "proposal",
+              "s5": "discussion",
+              "s6": "discussion",
+              "s7": "discussion",
+              "s8": "discussion",
+              "s9": "discussion",
+              "s10": "uncertain",
+              "s11": "uncertain",
+              "s12": "discussion",
+              "s13": "proposal",
+              "s14": "proposal",
+              "s15": "discussion",
+              "s16": "discussion",
+              "s17": "discussion",
+              "s18": "uncertain",
+              "s19": "uncertain",
+              "s20": "tentative",
+              "s21": "tentative",
+              "s22": "discussion",
+              "s23": "discussion"
+            },
+            "topic_ids": [
+              "s3",
+              "s13",
+              "s14",
+              "s20"
+            ]
+          }
+        }
+      ],
+      "inference_call_count": 3,
+      "runtime_process_count": 1,
+      "resource_cycles": [
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 767483904,
+          "peak_private_bytes": 4039774208,
+          "minimum_system_available_bytes": 4184809472,
+          "ram_sample_count": 246,
+          "gpu_sample_count": 246,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        }
+      ],
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "peak_gpu_mib": 3063.0,
+      "peak_ram_bytes": 767483904,
+      "peak_private_bytes": 4039774208,
+      "minimum_system_available_bytes": 4184809472,
+      "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+      "synthesis": {
+        "status": "fallback_needs_review",
+        "calls": [
+          {
+            "stage": "synthesis",
+            "input_tokens": 2114,
+            "output_budget": 1024,
+            "status": "failed",
+            "error": "Model output/context limit reached; no partial report committed",
+            "raw": "{\n  \"topics\": [\n    {\n      \"text\": \"تکرار شدن سگمنت بندی در زمان پردازش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تغییر در روش پردازش و افزایش قابلیت ها\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تکرار محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تکرار محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تکرار محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    }\n  ],\n  \"sentences\": [\n    {\n      \"text\": \"تکرار شدن سگمنت بندی در زمان پردازش به دلیل محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش ایجاد شده است.\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"محدودیت زمانی در پردازش به دلیل تأثیر بر نتیجه نمایش و افزایش قابلیت ها در این دفعه ایجاد شده است.\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تغییر در روش پردازش و افزایش قابلیت ها به دلیل محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش ایجاد شده است.\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تکرار محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش به دلیل تغییر در روش پردازش و افزایش قابلیت ها ایجاد شده است.\",\n      \"ids\": [\"g9\", \"",
+            "seconds": 22.264999999999418,
+            "completion": {
+              "stop_type": "limit",
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 2114,
+                "prompt_ms": 1433.191,
+                "prompt_per_token_ms": 0.6779522232734153,
+                "prompt_per_second": 1475.030194858885,
+                "predicted_n": 1024,
+                "predicted_ms": 20812.111,
+                "predicted_per_token_ms": 20.344194525904204,
+                "predicted_per_second": 49.15407187670679
+              },
+              "tokens_evaluated": 2114,
+              "truncated": false
+            }
+          },
+          {
+            "stage": "synthesis",
+            "input_tokens": 2187,
+            "output_budget": 1024,
+            "status": "completed",
+            "raw": {
+              "topics": [
+                {
+                  "text": "مهمتی اینکه این سگمنت بندیه یعنی تک تک شدن مد نمایی قطعات ما رو نداشتیم و مد به صورت یک پارچه نمایش داده می شد و این که پردازش هم",
+                  "ids": [
+                    "g3",
+                    "g11"
+                  ]
+                },
+                {
+                  "text": "زمان پردازش خیلی زیاد بود و همین باز می شد که user friendly نباشه این در مفضار ما",
+                  "ids": [
+                    "g4"
+                  ]
+                },
+                {
+                  "text": "الان سعیم دقیقا اینه که ببینم این قابلیت ها اضافه شده و این مشکلات بردرف شده یا نه",
+                  "ids": [
+                    "g7"
+                  ]
+                },
+                {
+                  "text": "الان میخوام از سی ثانی بیشتر برم خیلی بیشتر",
+                  "ids": [
+                    "g2"
+                  ]
+                },
+                {
+                  "text": "حالا این دفعه که الان از یک دقیقه و سی ثانیه گذشته باید ببینیم که به چه صورت عمل می کنه نرم افزار",
+                  "ids": [
+                    "g13"
+                  ]
+                },
+                {
+                  "text": "پررازشی طولانی میشه یعنی زمان پردازش خیلی سریع مثلا دود دو ثانی فکر کنم صورت گرفت چون جی پیو اضافه شده",
+                  "ids": [
+                    "g11",
+                    "g15"
+                  ]
+                }
+              ],
+              "sentences": [
+                {
+                  "text": "زمان پردازش خیلی زیاد بود و همین باز می شد که user friendly نباشه این در مفضار ما",
+                  "ids": [
+                    "g4"
+                  ]
+                },
+                {
+                  "text": "الان سعیم دقیقا اینه که ببینم این قابلیت ها اضافه شده و این مشکلات بردرف شده یا نه",
+                  "ids": [
+                    "g7"
+                  ]
+                },
+                {
+                  "text": "الان میخوام از سی ثانی بیشتر برم خیلی بیشتر",
+                  "ids": [
+                    "g2"
+                  ]
+                },
+                {
+                  "text": "حالا این دفعه که الان از یک دقیقه و سی ثانیه گذشته باید ببینیم که به چه صورت عمل می کنه نرم افزار",
+                  "ids": [
+                    "g13"
+                  ]
+                },
+                {
+                  "text": "پررازشی طولانی میشه یعنی زمان پردازش خیلی سریع مثلا دود دو ثانی فکر کنم صورت گرفت چون جی پیو اضافه شده",
+                  "ids": [
+                    "g11",
+                    "g15"
+                  ]
+                },
+                {
+                  "text": "مهمتی اینکه این سگمنت بندیه یعنی تک تک شدن مد نمایی قطعات ما رو نداشتیم و مد به صورت یک پارچه نمایش داده می شد و این که پردازش هم",
+                  "ids": [
+                    "g3",
+                    "g11"
+                  ]
+                }
+              ]
+            },
+            "seconds": 20.03200000000652,
+            "completion": {
+              "stop_type": "eos",
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 2187,
+                "prompt_ms": 1504.79,
+                "prompt_per_token_ms": 0.6880612711476909,
+                "prompt_per_second": 1453.3589404501627,
+                "predicted_n": 900,
+                "predicted_ms": 18519.093,
+                "predicted_per_token_ms": 20.59965850945495,
+                "predicted_per_second": 48.544494052705495
+              },
+              "tokens_evaluated": 2187,
+              "truncated": false
+            }
+          }
+        ],
+        "errors": [
+          "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+        ],
+        "rejected_attempts": [
+          "Model output/context limit reached; no partial report committed",
+          "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+        ],
+        "validation_records": [
+          {
+            "attempt": 2,
+            "claims": [
+              {
+                "id": "t0",
+                "text": "مهمتی اینکه این سگمنت بندیه یعنی تک تک شدن مد نمایی قطعات ما رو نداشتیم و مد به صورت یک پارچه نمایش داده می شد و این که پردازش هم",
+                "ids": [
+                  "g3",
+                  "g11"
+                ],
+                "errors": []
+              },
+              {
+                "id": "t1",
+                "text": "زمان پردازش خیلی زیاد بود و همین باز می شد که user friendly نباشه این در مفضار ما",
+                "ids": [
+                  "g4"
+                ],
+                "errors": []
+              },
+              {
+                "id": "t2",
+                "text": "الان سعیم دقیقا اینه که ببینم این قابلیت ها اضافه شده و این مشکلات بردرف شده یا نه",
+                "ids": [
+                  "g7"
+                ],
+                "errors": []
+              },
+              {
+                "id": "t3",
+                "text": "الان میخوام از سی ثانی بیشتر برم خیلی بیشتر",
+                "ids": [
+                  "g2"
+                ],
+                "errors": []
+              },
+              {
+                "id": "t4",
+                "text": "حالا این دفعه که الان از یک دقیقه و سی ثانیه گذشته باید ببینیم که به چه صورت عمل می کنه نرم افزار",
+                "ids": [
+                  "g13"
+                ],
+                "errors": []
+              },
+              {
+                "id": "t5",
+                "text": "پررازشی طولانی میشه یعنی زمان پردازش خیلی سریع مثلا دود دو ثانی فکر کنم صورت گرفت چون جی پیو اضافه شده",
+                "ids": [
+                  "g11",
+                  "g15"
+                ],
+                "errors": []
+              },
+              {
+                "id": "s0",
+                "text": "زمان پردازش خیلی زیاد بود و همین باز می شد که user friendly نباشه این در مفضار ما",
+                "ids": [
+                  "g4"
+                ],
+                "errors": []
+              },
+              {
+                "id": "s1",
+                "text": "الان سعیم دقیقا اینه که ببینم این قابلیت ها اضافه شده و این مشکلات بردرف شده یا نه",
+                "ids": [
+                  "g7"
+                ],
+                "errors": []
+              },
+              {
+                "id": "s2",
+                "text": "الان میخوام از سی ثانی بیشتر برم خیلی بیشتر",
+                "ids": [
+                  "g2"
+                ],
+                "errors": []
+              },
+              {
+                "id": "s3",
+                "text": "حالا این دفعه که الان از یک دقیقه و سی ثانیه گذشته باید ببینیم که به چه صورت عمل می کنه نرم افزار",
+                "ids": [
+                  "g13"
+                ],
+                "errors": []
+              },
+              {
+                "id": "s4",
+                "text": "پررازشی طولانی میشه یعنی زمان پردازش خیلی سریع مثلا دود دو ثانی فکر کنم صورت گرفت چون جی پیو اضافه شده",
+                "ids": [
+                  "g11",
+                  "g15"
+                ],
+                "errors": [
+                  "explicit uncertainty/condition lost"
+                ]
+              },
+              {
+                "id": "s5",
+                "text": "مهمتی اینکه این سگمنت بندیه یعنی تک تک شدن مد نمایی قطعات ما رو نداشتیم و مد به صورت یک پارچه نمایش داده می شد و این که پردازش هم",
+                "ids": [
+                  "g3",
+                  "g11"
+                ],
+                "errors": [
+                  "explicit uncertainty/condition lost"
+                ]
+              }
+            ],
+            "identical_topic_titles_merged": 0,
+            "errors": [
+              "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost",
+              "sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost",
+              "topic coverage incomplete: g0,g1,g14,g17,g8,g9",
+              "required source numbers/alternatives omitted: g9 values=100,3600,6"
+            ]
+          }
+        ],
+        "seconds": 42.38999999999942,
+        "input_unit_count": 13,
+        "unit_sources": {
+          "g0": [
+            "r-90ccf1e5acea5346bed581e7ee605a06"
+          ],
+          "g1": [
+            "r-006eece808b553e59c0589e392d2a531"
+          ],
+          "g2": [
+            "r-0bfcf28252ec5446869425cd8effef6c"
+          ],
+          "g3": [
+            "r-a37f34e850e35ac396a6852e6637d4d3",
+            "r-6bf9ed3654c55571a5fe5dc1040dc055"
+          ],
+          "g4": [
+            "r-dc4d70472e1b5d9aaf444678cf5ee5a5",
+            "r-2be5ef1246815b46b4179a6d7b2eeb7e",
+            "r-80c50edff2be54f9abf033012bd64cc3",
+            "r-0121a38bfcfe5c708f10bbaad32f13f4"
+          ],
+          "g7": [
+            "r-9b0dc1e34cfb5008a787cf2ace162fa3",
+            "r-c3deb4f41a6b5788b9edc9f78aba93c8",
+            "r-fb9aacc1f35557c9bf1132f27211f589"
+          ],
+          "g8": [
+            "r-5adec26a3af1530ab0b3bf9c56af886e"
+          ],
+          "g9": [
+            "r-38bc116494045dd48c7ddfda55f286f1",
+            "r-4e6dd3b93dbb542aacc50046dec0e5b5",
+            "r-91df39ef213a55f3a22d8b55508db26a"
+          ],
+          "g11": [
+            "r-38c6b44b04f256f99e7bdc3e38a1e919",
+            "r-a9093ee15ee859c394c468622ff66e10"
+          ],
+          "g13": [
+            "r-d574619064325855bbe33f1a9b394134"
+          ],
+          "g14": [
+            "r-99375a9ca14a52fe9412387d536702dd"
+          ],
+          "g15": [
+            "r-03ff88258de4548b9ddb54f907324ee5",
+            "r-b4c7633f5bde543abd7195d82e5403fc",
+            "r-39ee0d49b6fe52739d7489b90815c4ee"
+          ],
+          "g17": [
+            "r-896462d7bb0957318e0e1e15ef68e603"
+          ]
+        },
+        "independent_human_review": "pending",
+        "pre_call_available_ram": [
+          4255662080,
+          4238761984
+        ],
+        "resource_gate_passed": true
+      },
+      "prompt_evaluation_seconds": 4.217575,
+      "token_generation_seconds": 44.17958300000001,
+      "generated_tokens": 2171,
+      "total_seconds": 55.21899999999732,
+      "synthesis_seconds": 42.38999999999942,
+      "persistence_seconds": 0.0
+    }
+  },
+  "workflow_seconds": 55.671000000002095,
+  "default_configuration_restart_readback": true
+}

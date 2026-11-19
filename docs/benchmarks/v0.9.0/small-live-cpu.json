@@ -1,0 +1,245 @@
+{
+  "schema_version": "stream-benchmark-1.0",
+  "source_kind": "real-asr",
+  "status": "complete",
+  "headline_eligible": true,
+  "configuration": {
+    "audio": {
+      "max_bytes": 104857600,
+      "max_duration_seconds": 3600.0,
+      "max_channels": 2,
+      "max_sample_rate": 192000
+    },
+    "inference": {
+      "language": "fa",
+      "device": "cpu",
+      "timestamps": "segment",
+      "vad": false,
+      "diarization": false,
+      "beam_size": 1
+    },
+    "whisper": {
+      "model_directory": "<local-assets-identified-by-digests>"
+    },
+    "faster_whisper": {
+      "enabled": true,
+      "model_size": "small",
+      "model_directory": "<local-assets-identified-by-digests>",
+      "device": "auto",
+      "compute_type": "auto",
+      "allow_cpu_fallback": true,
+      "experimental_medium": false,
+      "cpu_threads": 4
+    },
+    "streaming": {
+      "enabled": true,
+      "backend": "faster-whisper/small",
+      "max_session_seconds": 1800,
+      "queue_frames": 32,
+      "inference_interval_ms": 800,
+      "adaptive_scheduling": true,
+      "context_seconds": 10,
+      "speech_threshold": 0.5,
+      "min_speech_ms": 160,
+      "min_silence_ms": 600,
+      "pre_speech_ms": 320,
+      "post_speech_ms": 160,
+      "beam_size": 1
+    },
+    "long_audio": {
+      "chunk_seconds": 20.0,
+      "max_chunks": 360
+    },
+    "max_concurrent_jobs": 1
+  },
+  "source": {
+    "git_revision": "4d5f2b0930e0cb78786c0dcfca2498e93c4e51b2",
+    "git_dirty": true,
+    "source_fingerprint": "35e3c849eebfa612916e667de4e011c6ee4688cfc865b9b157d5d4ea53e90274",
+    "source_files": {
+      "pyproject.toml": "e72a84834e4c2d6b12d3ae9bc57816eaaa79abb347c294beed1922a7acceb260",
+      "requirements-dev.lock": "b7a04b0fa820ad3928d1d395b4ca4a3a22b3d9e5e3de3340592f945fbfc465b1",
+      "requirements-whisper-cpu.lock": "639727ded6d873ee5f48ec5044b5b4237723cde4aaa3e95d159ae7de186ac230",
+      "src/persianasr/__init__.py": "1736da779b0ba8f89a013d668f4ba232ef609111cead016441f2d8416b6a8b00",
+      "src/persianasr/__main__.py": "92ad5768091487654d35fad0d3d6cd2d417c1cb6390092f0be2d1c7e6d3ef315",
+      "src/persianasr/accelerator_diagnostics.py": "a675290448e5139396d10297b3eb7ebba77f3a657c6cc66b26e6832fe27992e7",
+      "src/persianasr/audio/__init__.py": "8937604b6e4149bcd46e113bba563f5a3244a41656082c9ac8c6d44cee57764a",
+      "src/persianasr/audio/inspection.py": "1ee85bcdf62768cbea96154baeee2140f63e9dc29d3dd16c1d8d7c9e6e98d1d4",
+      "src/persianasr/audio/media.py": "5fde5e7f9102aed6c73e9a5210c07330a8c3fe6d4cd44f78b75fec72ee745049",
+      "src/persianasr/audio/preparation.py": "1dbbf14256773c84568bd7d427f75d8abed4e95c3f669087063c9898b03e7ee7",
+      "src/persianasr/audio/waveform.py": "51742ccc80d42cb4a5f0d8e9f59ad3092cb8c1f11875d04a63b609c64cf1de97",
+      "src/persianasr/backends/__init__.py": "26f45e8031224f80e71c8a3220f24008171928fda68d33e3346a75c5d38b3bd5",
+      "src/persianasr/backends/accelerated.py": "bdc0d1d47a2ab69a69c6f420cec99defcc1acf7c5193fcc611461838a7367d46",
+      "src/persianasr/backends/accelerated_assets.py": "300d65157b17fee6a5e49f18305cfdea12b39104a3a2cc996295a7eb15efadd9",
+      "src/persianasr/backends/mock.py": "8589a6a66313cfb4149b1315671f5dd141c5d9fc8fe06274ad3c8040f47152d0",
+      "src/persianasr/backends/whisper-trusted-assets.json": "5452f8779537ffcf5c67d86a9da7f984905dd099f8895fd0dc941d7649cb956e",
+      "src/persianasr/backends/whisper.py": "4f394d90b671e9318cdcbb742b9662cf203f81f7c57259839e0a01619a1079d1",
+      "src/persianasr/backends/whisper_assets.py": "2c14b9630c06a456499e10e68c70feb897cedf4890adc3c24029fba5a21ed90b",
+      "src/persianasr/capture-worklet.js": "2ea1429cd00a20e6b05587efd4d683265ef3d4c494a77f5532a92dbdcb5c710f",
+      "src/persianasr/cli.py": "388cd80403ebe542c5e270c28c4db883e15f7d27e5ec67c2718b1d10aa5357c6",
+      "src/persianasr/config.py": "e0e6c95d626b69e39412a892370adefd401c5ebe39bd7ceb960043eb223d6cbc",
+      "src/persianasr/doctor.py": "2fb032a62c9bb5a6db483dfaafb21f60c4035d41968a5399aced4530ac879de7",
+      "src/persianasr/drafts.js": "4392168b2a7753904cc28a2617d955b5fe69241c5f9a967458b7815222a07520",
+      "src/persianasr/errors.py": "911f730b40ba59d9199c1af6799b83f815a34dc6b2886319b842fa992bc29a4d",
+      "src/persianasr/evaluation/__init__.py": "aafccc20aef19bbd619ef6ef0fa8c3916f23a817ea7d1d7a327ed170b79b45ec",
+      "src/persianasr/evaluation/alignment.py": "a45ddebd41ca864e0f2d1582495311fe5b02a8b5fb3ef535be3c19d2365bedbf",
+      "src/persianasr/evaluation/benchmark.py": "cb41849f964ac9f0efee5d143f77e2b8305d11bec4064c420300e2d1cce9d55c",
+      "src/persianasr/evaluation/datasets.py": "f60918cca780037e65bd5316ef249d3a14605ca870eae2fe652b21557bada1ee",
+      "src/persianasr/evaluation/experiment.py": "23b62dbf9086dee288b3c474e5dc4d12f78d50b2bb2f3dbc5846a8cdee2a0ae1",
+      "src/persianasr/evaluation/inputs.py": "6ec61d56f5f97f5a0bae198d06a6ca8f38709ffdd5588fb0d720ed03f5b100aa",
+      "src/persianasr/evaluation/offline.py": "17862b7f381afe4f04b270217e132c276b477f05876250446168f7532372bd6d",
+      "src/persianasr/evaluation/streaming.py": "cafb9c0abd31a8b52563ccd43bdcc6ff8066b0a7193518ed990d42643f70e599",
+      "src/persianasr/exporters/__init__.py": "d033a18860164198b559e711af5ca84f4ffc515414056c110f3660c17742d7d0",
+      "src/persianasr/live-ui.js": "8a7df394cf8ddec33bf967ea42dbc8a337b3bd15bbfd0cf11d67c8f4a63a4816",
+      "src/persianasr/live-worklet.js": "ac84854b16d68d5e9160136338dbc57e5367d58bc44953736c305bfab56e0931",
+      "src/persianasr/live.js": "7f1e506fda4fb7639d8e0885959249418f86c483262b97482f703635f93cbb75",
+      "src/persianasr/pipeline/__init__.py": "abe0cd5de11f1d413f67a94ed8aef81cc3d4105ff592354cea6df8cf8ca6b1e6",
+      "src/persianasr/pipeline/long_audio.py": "959e287f06bede7ff1b2005dbe6cb72f27d7fe65b01b949f8c6b51ade063f391",
+      "src/persianasr/recorder.js": "558503ed17bc2506b9be3e2d9f0e50e6b1d3219616da2117345c6e35f3d9ef7d",
+      "src/persianasr/registry/__init__.py": "5f140b114d60e9947df62e2266d949559709120503e93d533bc86dcfe612051f",
+      "src/persianasr/schemas/__init__.py": "08e2965a12bd9bdeeccde9fd319671c117f13f40cd2615e4d1bc8165a83d5f2b",
+      "src/persianasr/streaming.py": "71e68d16e7c5acb4f3e0d0eaafcbafa1ea6d5a0b1d302ac531a819e0ba5d600a",
+      "src/persianasr/studio.html": "40f8c6c71fb80171c29a30e227104c14a1b8c5f1a7e77cb92c1457a5e88bc914",
+      "src/persianasr/studio.js": "6695d034d761c86b2a3e06e38065eec3ebead17730aadca1593287604c222deb",
+      "src/persianasr/studio.py": "d1591ef7a354e4b435a87524fd13499508132eee322c4cc6f316e2bcb28e905a",
+      "src/persianasr/studio_launcher.py": "f995748b6097229c3b4273e6b28068a9bc566faebacf5672ddb84797aeb69106",
+      "src/persianasr/studio_storage.py": "1d74031f24b97b21e6fecf1c22bc3d5f5109964ebac30e06bb99dd9965e3c612",
+      "src/persianasr/studio_stream.py": "d3b3935490fbc0a8afcee5fb9d6efb36b759a8e5931f512e3f5108586d7fdcec",
+      "src/persianasr/text/__init__.py": "5c8a6bc734c8d69fd27c7676711625fb3a172f2503da95f30f5734446a35a38a"
+    }
+  },
+  "audio_pcm_sha256": "c0c86d8a8e894c1adf8390f8a38c417ca9448175f0f1a753584cd8fdad98e06f",
+  "timing_scope": "paced file capture to Python socket receive; browser render NOT measured",
+  "browser_visible_latency_ms": null,
+  "input_audio_seconds": 11.22,
+  "sent_audio_seconds": 11.22,
+  "processed_audio_seconds": 11.22,
+  "time_to_first_partial_ms": 4157.0,
+  "finalization_latency_ms": 2062.0,
+  "latency_ms": {
+    "p50": 2510.0,
+    "p95": 7705.999999999999,
+    "observations": 5,
+    "values": [
+      2045.0000001192093,
+      2179.0,
+      8514.0,
+      2510.0,
+      4474.0
+    ]
+  },
+  "inference_seconds": 9.009201899985783,
+  "streaming_rtf": 0.8029591711217274,
+  "peak_queue_depth": 24,
+  "rejected_frames": 0,
+  "accepted_frames": 113,
+  "sent_frames": 113,
+  "unaccounted_frames": 0,
+  "dropped_frames": 0,
+  "duplicate_segment_ids": 0,
+  "stability_errors": 0,
+  "execution": {
+    "model": {
+      "id": "faster-whisper/small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+      "runtime": "faster-whisper/ctranslate2",
+      "runtime_version": "1.2.1",
+      "simulated": false
+    },
+    "capabilities": {
+      "languages": [
+        "fa"
+      ],
+      "devices": [
+        "cpu",
+        "cuda"
+      ],
+      "segment_timestamps": true,
+      "word_timestamps": true,
+      "batch": false,
+      "streaming": true,
+      "vad": false,
+      "diarization": false,
+      "decoding_options": [
+        "beam_size"
+      ]
+    },
+    "device": "cpu",
+    "precision": "int8",
+    "warnings": [
+      "CUDA unavailable or incompatible; explicit CPU int8 fallback selected"
+    ],
+    "beam_size": 1
+  },
+  "hardware": {
+    "schema_version": "accelerator-diagnostics-1.0",
+    "gpu": {
+      "available": false,
+      "error": "nvidia_smi_access_failed",
+      "devices": []
+    },
+    "versions": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.6.2",
+      "onnxruntime": "1.23.2",
+      "websockets": "15.0.1"
+    },
+    "cuda_device_count": 0,
+    "supported_compute_types": {
+      "cpu": [
+        "float32",
+        "int16",
+        "int8",
+        "int8_float32"
+      ]
+    },
+    "libraries": {
+      "cudart64_12.dll": {
+        "loadable": false,
+        "version": null
+      },
+      "cublas64_12.dll": {
+        "loadable": false,
+        "version": null
+      },
+      "cudnn64_9.dll": {
+        "loadable": true,
+        "version": null
+      }
+    },
+    "hardware_acceptance": "unverified"
+  },
+  "gpu_memory": {
+    "peak_gpu_memory_mib_sampled": null,
+    "samples": 0,
+    "scope": "sum across all devices; sampled whole-device usage, not exact process peak",
+    "sample_interval_seconds": 0.5
+  },
+  "scores": {
+    "wer": {
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 4,
+      "reference_units": 15,
+      "errors": 10,
+      "rate": 0.6666666666666666
+    },
+    "raw_cer": {
+      "substitutions": 10,
+      "deletions": 1,
+      "insertions": 8,
+      "reference_units": 80,
+      "errors": 19,
+      "rate": 0.2375
+    },
+    "normalized_cer": {
+      "substitutions": 10,
+      "deletions": 1,
+      "insertions": 8,
+      "reference_units": 80,
+      "errors": 19,
+      "rate": 0.2375
+    }
+  },
+  "errors": []
+}

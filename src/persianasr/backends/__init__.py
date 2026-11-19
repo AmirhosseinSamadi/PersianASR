@@ -8,15 +8,18 @@ from persianasr.audio import DecodedAudio
 from persianasr.config import InferenceConfig
 from persianasr.errors import CapabilityError
 from persianasr.schemas import Contract, ExecutionSettings, ModelCapabilities, ModelInfo, Segment
+from persianasr.transcript import Candidate
 
 
 class BackendOutput(Contract):
     raw_text: str
+    alignment_candidates: tuple[Candidate, ...] | None = None
     segments: tuple[Segment, ...] = ()
     warnings: tuple[str, ...] = ()
     inference_seconds: float | None = Field(default=None, ge=0)
     precision: str = "not-applicable"
     execution: ExecutionSettings | None = None
+    device: str | None = None
 
 
 class ASRBackend(ABC):

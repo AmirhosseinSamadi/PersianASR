@@ -1,0 +1,2338 @@
+[
+  {
+    "file": "configs\\audio-preparation.json",
+    "sha256": "3d709fa3a7bd36eebed5e6816eb4d9b73ec5e310d1747f3aa9cb75e6a56de357"
+  },
+  {
+    "file": "configs\\benchmark-faster-cpu.json",
+    "sha256": "97104991b9c89cfde0f7672e4891667321efacbd24c6fd78fa964bac5dab6317"
+  },
+  {
+    "file": "configs\\benchmark-faster-cuda.json",
+    "sha256": "b7cb156360bed2119e1caf297d6ae67e7d3f2e50da81cdf09f9dfd20280b4b03"
+  },
+  {
+    "file": "configs\\benchmark-mock.json",
+    "sha256": "8f31b8349f5e3f84d608e1c8383f3e3d2fcd48844ebc7127979a12f2b1071667"
+  },
+  {
+    "file": "configs\\benchmark-whisper-cpu.json",
+    "sha256": "b9311f8ba439b2f0cc71578f299a7d1631385c43c231face585055a05a1d12ae"
+  },
+  {
+    "file": "configs\\dataset-limits.json",
+    "sha256": "b5a14607ec9f1e685902047ba7091de67af39218216ddf6cf9a24c8ed9ed66fe"
+  },
+  {
+    "file": "configs\\default.json",
+    "sha256": "e162db8ebb01aa9a721ab139f55b5a3c3010cf44ce5743fb499add666e218c41"
+  },
+  {
+    "file": "configs\\evaluation-limits.json",
+    "sha256": "2d80fcaab29727444dfc46792503a840630d70bac566f3029c25c51626c92b6d"
+  },
+  {
+    "file": "configs\\evaluation-normalization.json",
+    "sha256": "cdca113740661e7d591f29c9225d8d14f21b01707a9594999800805875a161bb"
+  },
+  {
+    "file": "configs\\meeting-local.example.json",
+    "sha256": "2b84536828afc792798baf7f3c768c2015da3b1a4e6661ad519977331aed5867"
+  },
+  {
+    "file": "configs\\studio-live-auto.json",
+    "sha256": "52b277b643a15917bac7cceaccc8a6a48bae5911f9c9ad9cc76a0fcd7c60ee5f"
+  },
+  {
+    "file": "configs\\studio-live-cpu.json",
+    "sha256": "63eec8743d8215c2716d7554dfb03f290a26f6d345ac62bacc59aa69e0832fa5"
+  },
+  {
+    "file": "configs\\studio-live-cuda-experimental.json",
+    "sha256": "fd4b848fd4709e98b4da1c042f487c9cff87bf7975f13734dd3c6f9dd4d4d350"
+  },
+  {
+    "file": "configs\\studio-live-existing-cpu.json",
+    "sha256": "c201ccc07d065ebb7a06e1e399df93f4105d6d2be025704d1cced86b504b3289"
+  },
+  {
+    "file": "configs\\studio-live-hybrid-cuda-experimental.json",
+    "sha256": "88cac0c83de9be3bc088b5bc2a17e083290ec64d734a18ebea26ea25b1be6534"
+  },
+  {
+    "file": "configs\\studio-live-hybrid-turbo-cuda-experimental.json",
+    "sha256": "eeeaf09724eae65d9ab78cd0fff752212cc5b64274d951937129b00013b1184f"
+  },
+  {
+    "file": "configs\\studio-storage-limits.json",
+    "sha256": "90fe3d4fe7d25045f8b9a31968cce14de5f397e90049f0198141ce3fa8e040cd"
+  },
+  {
+    "file": "configs\\whisper-cpu.json",
+    "sha256": "20ba067b8b56c8218f17e6b83486a6aee6bb1cecca3e77e843a14fe0c0842839"
+  },
+  {
+    "file": "configs\\whisper-long-cpu.json",
+    "sha256": "2fc0c8d52091b008d07c96d71d7e74a17e0c9c3ba24eabfe68bb3ad5e58231a9"
+  },
+  {
+    "file": "docs\\C1_2F_BEFORE_AFTER.fa.md",
+    "sha256": "d1cee458f993e3c7b0503dd8791ad8f768e22e2fdcd901547d17a9daa2d1eb40"
+  },
+  {
+    "file": "docs\\C1_2F_QUALITY_RECOVERY.md",
+    "sha256": "7b59d9bbc43216629136154fe69a27c008a6b1fd21ff64486a433cbe2caa9f01"
+  },
+  {
+    "file": "docs\\C1_2F_REVIEW_GUIDE.fa.md",
+    "sha256": "806c023154b3db278f90cbd04903d3a07ebf432d8f27382a16bc567abf5db58e"
+  },
+  {
+    "file": "docs\\C1_2F_STATUS.json",
+    "sha256": "06c8adec9796f1fa4ba3acb323fbcbc294108058a07b9422e7d8c3d2b9c1b57c"
+  },
+  {
+    "file": "docs\\C1_2G_MEMORY_FEASIBILITY.md",
+    "sha256": "98568a802152fdaea54dea9666f322c315629bdd8da0ac08a59dea58fc84c514"
+  },
+  {
+    "file": "docs\\C1_2G_STATUS.json",
+    "sha256": "849f82b08a125861adf72f44ccb3b9226a074e889322a8a3e13f52179332c35f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\ambiguous.json",
+    "sha256": "8aab6957d6888381b238a34cd2503ee26838f41e00c383628c7ef285405b0095"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\asr_errors.json",
+    "sha256": "b1551741c95742fb6417d0ae676141cd393370bc5ca9ba26ce12d0779710f5ab"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\long.json",
+    "sha256": "adb74ab6d7c5c1b9023edf15664aaff9e451cec5e5abad16a8e4ff216c0a7404"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\manifest.json",
+    "sha256": "1f7a36541e9de489a58e3707730c5bfac260a72dcc4794fbf68854bb6a759804"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\meeting-evaluation.fa.json",
+    "sha256": "2e9514bb15f64b03d7de4ff3408b41378a1b063b00791a3a1fc67ce481061782"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\meeting.js",
+    "sha256": "cb4f9700f7f65e3810a5e6ec8c4e9df6b9e5081a38fbad0212d45c6ab0d502b5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\meeting.py",
+    "sha256": "68c3d5b2f71248525ae3ffa09ab059abf6eb8e15e64398eb6b0d3766cf4ad72b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\meeting_facts.py",
+    "sha256": "88b836b34b8d65a70043502079395f63a1f6f60bf4439d7a197edd3e8fd4a49a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\meeting_local.py",
+    "sha256": "28198ebc05a3eba55266051fe7415331267ac6acbfd06623e16eac047f1d2aa2"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\multi_topic.json",
+    "sha256": "36928d1fbfd6f0d165d73d674bbc14337e758665e5a6f5920e0f6f0131f7bc79"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\no_decisions.json",
+    "sha256": "62b0ff35eb0954eea5cab84c7e755ee938b6a0008c72719a505defd00472f822"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\real_asr.json",
+    "sha256": "22ca54160223a90ee06f14d34f7c2b606893ab36705213255485514de7d1920b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\revised.json",
+    "sha256": "615a83a15e536471178b6f2f54eb723f9f45fbc75eb98d11c20b5f18f6ce898a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\short.json",
+    "sha256": "94d2b9d2c9a733fee9bfd2aa244307076a0413fb5300acdcc758f362d4873404"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\studio_meeting.py",
+    "sha256": "64b8650a6f9e23006e51bd29710290102750ede931cde0ec6ed90e117db4c4ec"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\baseline\\unaligned.json",
+    "sha256": "31e34d078a16ad0535d0da4f426aadc7c0040c73dfe01e1f1d65c8c09b957e51"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\cpu-rollback-final.txt",
+    "sha256": "acbdf9b7a6387ca87966c5cac0163f0fa6cde39306b614ea6edf75d7af914a3b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\cpu-rollback.txt",
+    "sha256": "36a3277bb6b98fad08735df537f8ea16a226c9377896cb96ab7fd1b7179d10cc"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\deliverable-manifest.json",
+    "sha256": "2ed1d2db1c1b7524b48136e53b1cf8836cadabf8ed174347be9490637498f8b3"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-source\\manifest.json",
+    "sha256": "4bf6763684ce7103d4d712450a570dd307353aa8276c2381745875c4a5c08aa9"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-source\\meeting-quality-regressions.fa.json",
+    "sha256": "a90b4bf888b2360325378b475f5ac52d5e46d361aba42558d6dd6643e154c2a5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-source\\meeting.js",
+    "sha256": "17fb8747133e8e01708f742f207d789961ff53c29dfd125b6d39e64260a13a82"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-source\\meeting.py",
+    "sha256": "8e366e70bfa1e40d6f35c1ff838b6169150fa7ef4545f6a0ab32b3ee0d3efdce"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-source\\meeting_facts.py",
+    "sha256": "e6d0b75abd4fa86811b87fefd29291094fe055df936d0810c8c2a3c01fe51c82"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-source\\meeting_local.py",
+    "sha256": "6245a45cc6c916d2a5b2c8bdea7c3899ec4afc855b611a2b1c03a66da6107ec7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-source\\meeting_synthesis.py",
+    "sha256": "39e5dfde6f80d37b96e3befcb77928f5e7af5408390880c76280ba556b60e021"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-source\\studio_meeting.py",
+    "sha256": "e908f6a4cb59cc1ebaeb2964b467577f45874de022dfab9036d33a0a6a0a9d7d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-source\\validate_meeting_quality.py",
+    "sha256": "3dd45f8341dcea852dd7aff879d39aa489d00dba9431442b4645a255c03b88d8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\ambiguous.json",
+    "sha256": "47e822c5255e99def56e6a4c9c88a4deb1b91ea7e5c0cd863b96c798af2b6a52"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\asr_errors.json",
+    "sha256": "790d9d4f4d25ff850813bed27a42907c34686d96cf2c61429d00902a372cc127"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\long.json",
+    "sha256": "e31b697206fe29c192ea6b285aba1b9720fbf556057b7081540e232505228418"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\multi_topic.json",
+    "sha256": "9b8562a5a71dc7e8d024d9a51cec68563bbb9603d53e5f877bff4bc2fbc1ee0d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\0071cde7-f8db-4da3-a7a9-2e5d0adf6114-gpu.csv",
+    "sha256": "ef9c797c9158b9d7f94f26205a7c58576937536378d7a487c5c2a703e38a2992"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\0071cde7-f8db-4da3-a7a9-2e5d0adf6114-resources.json",
+    "sha256": "5502d5ba5cc66575d15d281cf6a1b0ee73f787b9e24af3be7c8ab700c58cc02a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\031ef968-67e2-49c4-9fb9-67c4f8180c2b-gpu.csv",
+    "sha256": "6c4d806dd9ecb469b30bf498e7cedd975fbba9c703ebb2bf04e8d4a7afb4c32c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\031ef968-67e2-49c4-9fb9-67c4f8180c2b-resources.json",
+    "sha256": "77bfc65239e6367ad9ba31d278db892958ac7d4086333f62fa234a26488cf4a1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\068f9084-f0d9-4059-a083-7bf2e23364de.log",
+    "sha256": "bd0c22b3f2c97a6ffb19bff36f86a9d9fe3d0fc520685ac8c612b49126b29937"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\0b77acbc-5ee1-48aa-bd79-2628ef776dcb-facts.json",
+    "sha256": "1616715e43fe290f74df27ef3c8be58eabfe26210ec89e1a917eef6b1af63c6d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\0f016280-fc83-4112-9889-33713b6611ca.log",
+    "sha256": "80dd368be94f116548eac28bef60dce7935b5e7f6ffba020c38cccb639eeaa4b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\0f2c3f61-adc8-403c-b1ad-1d640cbcdf2d.log",
+    "sha256": "a9a6fed319b207c8935b5e5b2a98fad1bbdf84a23f0715fc1d30e6f2b726c3c1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\123b19a3-cece-43ec-b434-2ed0d307d885-gpu.csv",
+    "sha256": "483f6e9e4fe5207c9e491da49eae67d5c8e559fea0a7be65faa4b0c2a5fef3ff"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\123b19a3-cece-43ec-b434-2ed0d307d885-resources.json",
+    "sha256": "5cd3e1eec46a81da1b71e6c86f15f04a1dedcc5a6137baa7b9e3e1836e563c3f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\164ade27-f616-485d-8922-78284e4e5aeb.log",
+    "sha256": "f986f165c77b7b81942ed26608f9478354a9b0c998cc804a0e85e36c5c08b2a5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\1e19c4ff-6fe7-4240-969a-1308db1e202a.log",
+    "sha256": "c8b57938041c4aee8595c464870515df01b4dbdcc0658bdb3f88d1a442738782"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\255a3db0-9232-4a43-9f22-5f5e72c6456d.log",
+    "sha256": "551ae1c02c25ec2d771cf8c57865bd21bd5a38f0aad73039591e3a37476bf353"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\25aee34c-44d5-42f6-b50e-460c10548eaa-gpu.csv",
+    "sha256": "1e733d336d1d4a582eceafb1f2b7058cd7b320041a74996efae015ab92cb2155"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\25aee34c-44d5-42f6-b50e-460c10548eaa-resources.json",
+    "sha256": "8dba097658ab4c03ea485d7be5cd5387ec63b1993fcb2d243687f82b4f9b7914"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\2b1a5aa7-5659-4e29-848a-bec90c2157dd-facts.json",
+    "sha256": "5996cb628230664dbe97b44923cf41693bda0e0740e8fd0bef4a94cb85aab604"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\2ba75559-c40c-4ea6-bb72-06dc9d2b090e-gpu.csv",
+    "sha256": "d9f283c69665b32a39990d8574f20d71558f36139867e7d9d8cfee3a959aa557"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\2ba75559-c40c-4ea6-bb72-06dc9d2b090e-resources.json",
+    "sha256": "33003afb0cfa5ed8a7cf5e015905797b1038a650e4511bcc20e36386587ff019"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\34381666-b995-4699-93d3-2e68fbb1b967-gpu.csv",
+    "sha256": "423af052d13297dd6bf49cd40c00d41ea7f2d021f783077e919ce5abc8730739"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\34381666-b995-4699-93d3-2e68fbb1b967-resources.json",
+    "sha256": "7f2802e4a9e8fb9f4dc590cb043e9834da0f04f4badcead9360387a1539a405c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\3c765d85-00cb-44ca-a01f-affb6d0abfdd-facts.json",
+    "sha256": "996b7362c47c172286925363ae1b0dd1e0d836d563a06e4647a19e5670380ddf"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\419aeb77-8590-41f1-9671-183bd1e5cdc7.log",
+    "sha256": "cfd8e7e665daad4bd220b479a615e6d0d2ad9e31a30253a3e29215b0d087a3b5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\4589cf8a-868c-408f-b3d2-1f25d931b300.log",
+    "sha256": "e35d5a9ad1328f76a0e00d64e68b3981367bbc897d9a422820cd0ae2e237640b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\5438888a-0264-4f74-b15e-d8e4f40bf8b5.log",
+    "sha256": "9f64698a12d53f9f34e8eaa59bde6deb3160a0aa04664110013b2dd179b8627c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\668e6eee-a574-40ac-9883-0fbfb0317d63-facts.json",
+    "sha256": "4563234ddd00ef831753bf2d5938cc0db168f4f3b1a516b5d5d9d3e8ed6edde8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\69a2a126-1376-4f42-b1b0-0c829f059e1e-facts.json",
+    "sha256": "e1431571051560cb4eb6b18a5e66dde7620bc8b253909ba695428c87e39441ae"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\707dbc26-1c30-4199-a250-4b987cb9bc75-gpu.csv",
+    "sha256": "75bc3a2f743f961d4e78c8ec9146b0deeafeb8b5b11432998895b3ec1b7eb62d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\707dbc26-1c30-4199-a250-4b987cb9bc75-resources.json",
+    "sha256": "8f96b2aa45052e368f9ce7af9052693a3328dd15e06adcb7627f94e7fa5ce02c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\757433e8-7c2e-4d24-8119-66a276bedf50-gpu.csv",
+    "sha256": "9fd7e725804d9a1eaa9ae2d465eb0e57605f708208b71a10962639c3bc3a4aa7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\757433e8-7c2e-4d24-8119-66a276bedf50-resources.json",
+    "sha256": "df1b5b80da8b17fcd503a7376e4675f44c03693c8df79a7c80e32cb725f36e6a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\79d2c15b-7ae9-4805-8c26-07c100edcd04-facts.json",
+    "sha256": "10e0a1b273986a3f613e86a636ddcd2495ef03578f632b53fcbe61e152ddd743"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\7d7dd480-7731-4dd4-a6ad-f30b1ccc0013-gpu.csv",
+    "sha256": "ac40dc9997e87791036e7dd302dcc1014ab71ef678f7aa49b4440a73c557d854"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\7d7dd480-7731-4dd4-a6ad-f30b1ccc0013-resources.json",
+    "sha256": "3eeafcff78736fff6c6c09133a8486d67be3118a597b3bb58d2b80bd9274fed4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\8170e397-d501-42ef-8354-93fa17765d83-facts.json",
+    "sha256": "98dfd1c7fe485cf010f86dbecee1927bc18814cf2bc368e67568295f71d3d57a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\8ce678d0-eb95-4f79-8f51-f48529f59245.log",
+    "sha256": "7e5c237902c0f927599ae548215b57c30eda32939b29fed5e420f9036482cd53"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\8eb37007-fe26-4e8e-ac36-7c7e9f60dfdb-gpu.csv",
+    "sha256": "f3081d9c98fdaaa740a9ee661a0161f005be4ed1483fae29cad813c25568d6f3"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\8eb37007-fe26-4e8e-ac36-7c7e9f60dfdb-resources.json",
+    "sha256": "941f53f2e126f425d53d167e57a3c25e79ac23999678e9ecc350c13cb0212a0a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\94e4dac4-de32-4abb-9355-54b65319d758.log",
+    "sha256": "94a6f2841d2f5f5d6da63dec629bb83779cb9d44485b5a6ec6e87389b2643031"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\97bec906-60a9-4613-8f78-dc5dcbd65ecd-facts.json",
+    "sha256": "a384b27347a3e0a7cb79bc249b4888f558f93170d85ec8c348a3b91154987e4f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\a6b04d30-3dc3-4e4f-9017-f09ab9e482fd.log",
+    "sha256": "8312433d5cfe0caf212469df2582897410c7fe8b0d93ceb31f35fb63d95c8f7a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\adefbb63-efd0-4b51-97c2-413ca2d98f1e-gpu.csv",
+    "sha256": "657e180f28d31fde2f49c0d2b05d2d27c389b67177ad443df000ca72e133dde0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\adefbb63-efd0-4b51-97c2-413ca2d98f1e-resources.json",
+    "sha256": "05c80bd5e4c50fcdb44fd82f03011a56cb29d5385a77b1aa89e8d8ac4f3dcd14"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\aeba6a34-3022-4405-bdf3-69afb68e2390.log",
+    "sha256": "b16ddc263fbd3be302d1c1af27bb3f65485b6df0948037bf37ff1415ab734755"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\b3c9ba40-5642-4da2-b524-e847c7a8d67c-gpu.csv",
+    "sha256": "89d28c9eb236820c3400218e3c33040ab5fd14fdb6c7de6ac1f5b48dc9084580"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\b3c9ba40-5642-4da2-b524-e847c7a8d67c-resources.json",
+    "sha256": "993442b784c9166f5a5ddf0d07c3053cb845338d7650ba17732119bcaa9de068"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\bda9c642-9138-401f-9d0b-e3a010baaa9c-gpu.csv",
+    "sha256": "718c72cbeca4416e528be5dc33b49a88b366674c3b0b3348934d044c2bc4adc2"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\bda9c642-9138-401f-9d0b-e3a010baaa9c-resources.json",
+    "sha256": "14e1efabb14bf6769f709a922b0f1f4b6e0aa91cc4b5f7b1f282da2780db1132"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\c42ea8b6-7d5b-4055-b944-419c27aca00b.log",
+    "sha256": "54fccb35a04c8127244d3dcad9709143f32516c399bc251de947a462614d179e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\c54555d8-f15d-424a-b348-b988b9206cdc-facts.json",
+    "sha256": "48703fb627aff7f81ec57733f93f737040194f5cdd831ea464602a372d221486"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\cfc82ca5-556f-4958-994c-339044b5c8d0.log",
+    "sha256": "17c483f1886456f994b51c5630f92130cc27aa76d90144390101ce6080e1bc19"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\e33835b4-9972-4f54-bd14-c2f634108eec-gpu.csv",
+    "sha256": "edaed351976e22c1159c6769e62058314acb7c43ce25bc3a8618603c30229e80"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\e33835b4-9972-4f54-bd14-c2f634108eec-resources.json",
+    "sha256": "4e5d4159d8fec983565ed36e5012720fbf7c801585f976a769eec55d39635415"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\e57d3fc2-2a41-4382-8f03-d4deae92d70e-gpu.csv",
+    "sha256": "a68fab6edfe9c0bd9a1d1db212d76069450525c28fe38e86de9ba7ac231f37a8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\e57d3fc2-2a41-4382-8f03-d4deae92d70e-resources.json",
+    "sha256": "c35c91b95bd1d22e7104e3ee76774c94ab3a41f9a6c349fd09b5e3fa3233e45f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\eee35f3c-55b4-4467-86bb-8a34404920b6-gpu.csv",
+    "sha256": "ad31eaa2463cc1896224cbf3e6917c19d4dff1a1f9d6afd3b463ee6504831ee3"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\eee35f3c-55b4-4467-86bb-8a34404920b6-resources.json",
+    "sha256": "ac75b86947273a6b6bfc1be3bdb615b5da0aa3003ef826d529bf6910545fc51c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\ef047630-efde-427e-baaf-ce787f6782a6.log",
+    "sha256": "74e1fcef888253b85a935470a4f6e15081a0e6f07041d1b7ef4c21834d00e6dc"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\f185172e-1ea2-4500-a58b-342127c2a832-gpu.csv",
+    "sha256": "b8d672c6585c02a0bccdab71c4d1ad1c565fa675b13be905b3e213dca8d1564a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\f185172e-1ea2-4500-a58b-342127c2a832-resources.json",
+    "sha256": "733942d0dbefaecacd7617cad55690bb031002f845fb2b433fde50d9138cb872"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\f4b9052d-538a-41a7-826e-34355e082f10.log",
+    "sha256": "95d6055512f5c01b7dacdc4caf4d83146253c3564f21e9b441195f3b7022d40f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\native\\f9d18bae-d5a3-4187-b799-2538a8daa4aa-facts.json",
+    "sha256": "530cbbfac482f0a6ac1ecd87463b82cb3a8aef5b2dee6e90d8dca7ef356b56cc"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\no_decisions.json",
+    "sha256": "9ea090bbc0fa716f85ee7492a424ab548cd55c15f3970282e311f72a29ab8f6a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\provider.json",
+    "sha256": "2896260539f6a6174dfd299b9edb5e5bbb253ba1150ec99e72b78c08567cb427"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\real_asr.json",
+    "sha256": "9136165f24d257c71d0b6568b592f8cac43c54810591a83c4818229e62ab08cd"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\revised.json",
+    "sha256": "f6e0a06ad531472548ed547fea7e11fb7e10c1ef8084762c92d4aac511459213"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\short.json",
+    "sha256": "3d21d573450d19c6e01a966516e7b4ddab30e2794b601deae5322b9d54f2d800"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1\\unaligned.json",
+    "sha256": "f9adcb5c3901e197897b66483fb76bb7877dcece7fc0dc1b23847a67f1739e95"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1-console.txt",
+    "sha256": "4df65878b3c857fc0d41d591a24153df58cf61fbb173045b90a3d9967c0b17e0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1-review\\comparison.json",
+    "sha256": "635cf9f13c0f6913001c12e211719e1d0fff28a2175d76d85cf55653a43d1e7e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1-review\\index.html",
+    "sha256": "15ad26a8b9a382b1ca756bde56b587ae3682d70e537f446dfcc7c0ed9c2420c4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1-review\\manifest.json",
+    "sha256": "c866b67ed521e361cd58c319c762b6610cc0f24d386bf6be762810647b112fda"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1-review\\raw-cases.json",
+    "sha256": "5dabf97876921b2c5dc307260b1242182e5d30e11dc7249a9d233931ab7416fb"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v1-review\\reviewer-responses.blank.json",
+    "sha256": "4cd016bf6d68042dac60fe2657395f77631b227a8f5e20658d42f9827a0e4673"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\ambiguous.json",
+    "sha256": "0761e21e52b49da0b6bc3654448536500d18caf0815b8b889303a1aa15c443f7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\asr_errors.json",
+    "sha256": "d7ee8f484f696baec64cc87d295d08ed5b794b2254ed515f808d5faa3ab73d09"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\long.json",
+    "sha256": "853252bdd63ccfe4995b4c71891310062ff2293db1d572f25a5fe1b71ea064ba"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\multi_topic.json",
+    "sha256": "75e4fd8e273832aa8b6454290e4aaed35be8ee741e9281c1c8900675ff234396"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\09f9af75-48d0-4331-b34c-603b40ed78fb-facts.json",
+    "sha256": "90417f75a1a7c70a1f37bbee15b22c4826b766cc5e69bfaf245fc69e5421914c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\0bd795fb-0a79-4639-9355-9d004bb86f35-gpu.csv",
+    "sha256": "3896df8c09fcfa23963feaa8e55b4e66590ab0bdde806f2de948208d9c68ae24"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\0bd795fb-0a79-4639-9355-9d004bb86f35-resources.json",
+    "sha256": "78ebdaaac36348241d1e81cac0a57636b019ba3bea58d08af2a850eaf8fd80e2"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\0d58c8db-270a-4479-9bd0-0ef32c2ff029.log",
+    "sha256": "95b6be816a77a6bd8b7c64f5d7add1a405a012281fe6e3e50fdc44dc8737b774"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\0ed2e58f-b4fc-4445-8656-717b9eadf2b0-gpu.csv",
+    "sha256": "b8023633e177ab07a0b70ccee7ec55fc370156dcfda4479319c6de1bd145b3ba"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\0ed2e58f-b4fc-4445-8656-717b9eadf2b0-resources.json",
+    "sha256": "66aff4b56a17caf8c65d5d1e291c9a76cfb2027992d3c2c8eafecd0f4e8072ec"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\150c6862-dcbc-498b-936c-82198eee7d70-gpu.csv",
+    "sha256": "79ff341f5ccbdb2331398c443d9e7ceab7477aeb1c7f64cb11300580f21ebd94"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\150c6862-dcbc-498b-936c-82198eee7d70-resources.json",
+    "sha256": "4699177b2c6fbe00ac4ac43ea2dddc4fce716447aaa502da18865b1fe1a8602c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\15919f18-599b-47ca-a592-9897a620265f-facts.json",
+    "sha256": "cd7e7672a2212d3f69b9dc388db54101884c617fc83dcb84b9dd566b2e787afa"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\18f8484c-b236-42a6-98c9-c91d9bdc1d18-facts.json",
+    "sha256": "eb6d2a5b1383c61bb9c596b45183da72885b638aba470957c958346045ec05ae"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\1bf802d1-094f-4bd1-90ff-cd9d206f32bc-facts.json",
+    "sha256": "3ccef34fd9fbc7d6dbb75181490e0f6365a862878994c7f73ad05ba89801d638"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\1f0910e3-3c8b-4e02-9b2c-97331fc33d6a-gpu.csv",
+    "sha256": "b4de94b09d779c9fbd163e3f917cc2240dbc0821136179cf3dffdcc16f65ba80"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\1f0910e3-3c8b-4e02-9b2c-97331fc33d6a-resources.json",
+    "sha256": "37be6e8b4fc45ef7c76aab58e2744a17d688c5c428cc2a614850d1af59855d93"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\27afa734-1348-415d-95eb-42cd9f21eb08-gpu.csv",
+    "sha256": "22410d02dbdf8bdfdd3000051b139f020c13f2f06073db06530c91668c629835"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\27afa734-1348-415d-95eb-42cd9f21eb08-resources.json",
+    "sha256": "3850d727c9587646e99f1daac3cf2fd3a9c8f4ad4ba6ae02400299aefa85f75d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\334078de-3261-4cfa-a917-a4551c3b38e5-gpu.csv",
+    "sha256": "64b0abe27db29046081f11f0002854d59228edf0fbd56e64c1c160e5fbdb3b7d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\334078de-3261-4cfa-a917-a4551c3b38e5-resources.json",
+    "sha256": "28e27e2e2e4accfe5cead88fa50c28ad520d41bd8358d1703c1ca55470910bc3"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\36819d9b-a531-4c42-adb3-39fc6e24be3a-gpu.csv",
+    "sha256": "21fb346eedadb5c16003495ae3cb386e7e3f87d70c558a6e806182d7f1d11da9"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\36819d9b-a531-4c42-adb3-39fc6e24be3a-resources.json",
+    "sha256": "0f0a34286c0c1c0e51d62455d48a4ba9d409c2181309a4e5cd6278d446261bd6"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\37e35713-c1b1-4348-8bca-f0cba5b9e507.log",
+    "sha256": "e33bb0c48b1c1fbef33f1486741d05ccf105babb678f4efa3a57fd0a8bb97883"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\3812a4ca-dd6a-48db-ab39-703b9c1322ad-facts.json",
+    "sha256": "03141cd6195efa8816cda0622acaad4648f83406f450477326c8f12f0c94f0e8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\3f4a36ed-ef27-4c23-b478-2615f13cc340-gpu.csv",
+    "sha256": "5ce60122e4b1c5ab35d294e087632bdc284fadf0c063379cefa4f792e5a3d29d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\3f4a36ed-ef27-4c23-b478-2615f13cc340-resources.json",
+    "sha256": "714e2c966bb62f9e8700a883c7098cb32e5ed0f37e2667c4b9e8a6c52058c9e8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\4c22d40c-eede-4219-b070-59769a202059-facts.json",
+    "sha256": "fe4bf182c509e134ab4321a7dd4b66c9b726bf27d6c45b66c7bbd541cca6f27c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\53bd0e98-6ba5-4d92-a5bb-993b1e91ef8c-gpu.csv",
+    "sha256": "83c09c03908fc24f6cb48d16136c107408b4aba089bd51413286724f3215f4ad"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\53bd0e98-6ba5-4d92-a5bb-993b1e91ef8c-resources.json",
+    "sha256": "c61c7c794ce84e2db97e19d73e1937ffcfbf5496864f13682fd90b0bd35fe990"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\5407c0a8-2f4b-4877-8dad-825d9a050cb6.log",
+    "sha256": "6a186f36ccc92275ea872070ab8e3508b7817873f4a6997776891dc19bb1b7b4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\628576e4-cfd8-4a1a-888c-c023a09eb06e-gpu.csv",
+    "sha256": "0c37761c51fa5f6e78bd80ff6b86ee2ee5bc5e115dad4bd47fc095c3d01f1890"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\628576e4-cfd8-4a1a-888c-c023a09eb06e-resources.json",
+    "sha256": "f1551710d2789b6665415415fc5a5433ded3463176c37f67b8d269844d8a49fe"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\633cc2cf-f071-4f5d-bf24-ebd9e19973b9.log",
+    "sha256": "ef3e10ca7a91e38cb74e8b33cf0b78c4edc740cf40fc1131907f946df617424c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\77abd9eb-590f-4316-abf5-1a400b0c863c.log",
+    "sha256": "ba47626250363b37482174bb8be04f3ede677a1828042b04c9d9bd0cfcf797a5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\79f7c9a8-5a9d-458c-8443-ad009145cf3f.log",
+    "sha256": "d12c54e4520b829122d425dcf3cda939afede2ddf484685d5849f9051df163b9"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\7a585fde-d982-40a9-8f86-11f191174122.log",
+    "sha256": "218cc16162b59af3eecc1bf7c658dfbcfba47aad35971e12b9d59d9e63ba446e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\7f6f572d-e31e-45b1-97d1-fcf14a09ce56-gpu.csv",
+    "sha256": "dd37b1c32b1b46c252774e467ce9aa11569548061b626479d4084d3aea09be84"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\7f6f572d-e31e-45b1-97d1-fcf14a09ce56-resources.json",
+    "sha256": "d6f4b06e2504ad4d3c58358f16590d1b9365c642699d70664fbe6973316205c1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\8834edbb-4781-4ddb-b98b-ab882a3ed980-facts.json",
+    "sha256": "b1a43310e3ee2e8cf7703dae96aea44ba7d15a64bb7f7ef85a88df9a6ba96b28"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\88640941-eaeb-4403-9801-cbc1d2342396-gpu.csv",
+    "sha256": "da745f83dcdba5778926499fcf4df3b6ba73dcb68471409e2c7b7a4319de8293"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\88640941-eaeb-4403-9801-cbc1d2342396-resources.json",
+    "sha256": "eb684d4d58b3ba471792ef8eb066c2b55708f9b5c35813c3ad10bfe70b73a943"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\89d383f4-b548-40f1-a882-621ea1478d2b.log",
+    "sha256": "04b8b9c5728852b070f07eb937466a6b89f6a436c22acb61d2438bccfdd1f972"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\9c38da99-f01e-401c-8586-3a72774e847f.log",
+    "sha256": "84781831b3b5526352daaba6bd1b3e65dd0399afb203ba663ea3f1b46081c269"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\9d14f69f-011d-4e4a-87db-a96bdcd2fa27.log",
+    "sha256": "a1a63da675d969ebf35dfe6cdb4b2874e93121ad6225af29aa685f58df7d9a60"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\ab38740b-9d3b-420f-8f01-6ab0462d5b9a-facts.json",
+    "sha256": "4ea0fbf6d18b068c479f3f4de70b045ba05554b411d6f8bcb8806daab6815f44"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\b34bccd7-b03a-4304-9f06-1e61af439bb8-gpu.csv",
+    "sha256": "5be77d6cd8d8ae9c6079a82fee97ade805ee02f661e698aa540e42b1b46c3090"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\b34bccd7-b03a-4304-9f06-1e61af439bb8-resources.json",
+    "sha256": "4738a92f47dbbf29ff6889af44a9bea654dc3ad0ab0ae86055ce26b0b55e1bb7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\b5d8d5e8-1e70-4d72-b6d9-f09b1869f29d.log",
+    "sha256": "fb957be7049e9e72c4f7583f6c148e45f60b1f7c7804df71e74f2549b6bf1887"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\b6fe7e64-4631-41ff-8705-c52068224a8a.log",
+    "sha256": "afadab9ffee07032c2fa3d066160fe0de63cea53d98b993df0cafee479258e2e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\b8c1963a-40a5-4f65-a1c7-611f42f356e9-facts.json",
+    "sha256": "8a7fdcbffbbcfaf394a4860f644284dbdf6b2d7a4a58a2ae022b1fb033acc934"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\bd817a55-3676-4bcf-ba8c-06da85738074-gpu.csv",
+    "sha256": "f087f20c9036b031a92897f21c01d3d99d6835b3ff0920c4e506b387519be2dc"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\bd817a55-3676-4bcf-ba8c-06da85738074-resources.json",
+    "sha256": "dd03ece2b860c376774aabbd8939ab9b286f25354fbb0829740c8af56f4b76fd"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\c5924f99-5190-4f91-b81d-0c399aa8850b.log",
+    "sha256": "42314e14758592338df910ed3d11267e82cdb38ebdaca35f9abdd07ac52831cf"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\d4fb8c88-140c-4464-9d2b-abc33b6bddc7-gpu.csv",
+    "sha256": "a1728f7dc6c58e06252b44dfd4e12b2b85287b4be8dd7791cdd9b85cc168b29e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\d4fb8c88-140c-4464-9d2b-abc33b6bddc7-resources.json",
+    "sha256": "aeca14402ff6b07d52494a3dc147d70545cc8708a53e3237b89edb611d6a951b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\da501473-469b-4664-8832-e504c410ed48.log",
+    "sha256": "8001ff6d7b55ce96ef429fb16f02156baaf776c47760950fc5e42dbac328b2c1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\dd40bc14-0884-4367-b9a8-f0154ecbc173.log",
+    "sha256": "e47548a7f1b9c58a507704aeaf4e96b2e25372030685fb4474b9a690171713bd"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\e02354d5-b609-49d0-a2c3-8494ffaf7649.log",
+    "sha256": "d8d34b03db697edfbb5a649a14b38cfebf37473d11a0e2e99ddb7456fc1245f9"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\e0c5dd45-024d-4209-a905-557ef541ff68.log",
+    "sha256": "7c1cc7b52a4c0d6921684e104f540c9d4038f2fd2604f049974230b35f518c0f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\e39c761a-e4ed-48e8-b24a-6884dd685217-facts.json",
+    "sha256": "463a072ed805ae4e1c8db3a775221116efa41e9b61ac3f6be2376d0dc582ae67"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\ea1c691d-114d-48d3-99d5-f3aef3a49f42-gpu.csv",
+    "sha256": "6f8526ffb9d99f6314e9039a30a34ced62a869eccbfb720b769c7b43bb48d51e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\ea1c691d-114d-48d3-99d5-f3aef3a49f42-resources.json",
+    "sha256": "044e64dd517d08d1f2efb62704ac367bc0df7ab1b7a18eaac251b7977e9c31f4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\fbe37bc4-0a2e-4710-ad72-00144dd362b7-gpu.csv",
+    "sha256": "0730dad8631a195662fe776b294d9be32908e5a6e22858e3e9846772b220b8b5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\native\\fbe37bc4-0a2e-4710-ad72-00144dd362b7-resources.json",
+    "sha256": "1252d1e535f8d521cc3cc6da141689790810fea5a7ac2fcc487b247a725280a4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\no_decisions.json",
+    "sha256": "4715c1ef0ef73f7230fde2f2ce12405cac253b219fc58481669a11013675213f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\provider.json",
+    "sha256": "a7fc37bb757177eb72707f9c7718285cdfa1074a70f2628a9591026337eac508"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\real_asr.json",
+    "sha256": "8d04d31d1704349b59125330dce06897f96e3b54fcf7665ec75e51c5ed80eb30"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\revised.json",
+    "sha256": "e476f7aac91bab5cc1098d6ffc798049b45d714fed1631e6c7666beec95cb091"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\short.json",
+    "sha256": "096916392e44a03d33594b5298911f948c6a806f4623460a689aae7e7e3678ff"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2\\unaligned.json",
+    "sha256": "9debeda043f4dffc0251a34bd62acc220bfd935e5880f1f16ecea26a03b2da0f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-console.txt",
+    "sha256": "9297f49ecd1bfdabc41d338677bed2d82500c92bc0f9dce749eee11e368e94cf"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-human-review\\before-after.fa.md",
+    "sha256": "d1cee458f993e3c7b0503dd8791ad8f768e22e2fdcd901547d17a9daa2d1eb40"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-human-review\\comparison.json",
+    "sha256": "513cb6773eac01b111bda3fa85d3320ea351deff6380a1354d854e18bfd543c7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-human-review\\index.html",
+    "sha256": "9979688f562b0ef592b31c9538c23b8a8e89bf32e6231723cb808df21f29d853"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-human-review\\manifest.json",
+    "sha256": "36f7bfe2999e064247331a788937a6d87761262e4ad71dcdc56941e06982afa6"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-human-review\\raw-cases.json",
+    "sha256": "00629f7b22ee768f6f2c0118f96218863e20b6120395b20018133b6e0b55619b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-human-review\\reviewer-responses.blank.json",
+    "sha256": "4cd016bf6d68042dac60fe2657395f77631b227a8f5e20658d42f9827a0e4673"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-review\\before-after.fa.md",
+    "sha256": "d1cee458f993e3c7b0503dd8791ad8f768e22e2fdcd901547d17a9daa2d1eb40"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-review\\comparison.json",
+    "sha256": "513cb6773eac01b111bda3fa85d3320ea351deff6380a1354d854e18bfd543c7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-review\\index.html",
+    "sha256": "0b75bd89ea19cc7cb6f72d67ac4556ea1dff69332802cf088176a9fdd5b67592"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-review\\manifest.json",
+    "sha256": "36f7bfe2999e064247331a788937a6d87761262e4ad71dcdc56941e06982afa6"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-review\\raw-cases.json",
+    "sha256": "00629f7b22ee768f6f2c0118f96218863e20b6120395b20018133b6e0b55619b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\final-v2-review\\reviewer-responses.blank.json",
+    "sha256": "4cd016bf6d68042dac60fe2657395f77631b227a8f5e20658d42f9827a0e4673"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\158e3abd-74b1-4539-905c-7b63ad29f350.log",
+    "sha256": "63ffdde657ceb363bd88bf3e4b56ffe5d731b80e2e37c5527b97b8e8d6aaf1a7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\1b6eb97b-3a1e-4dcc-97f0-e4f543fc09c8-facts.json",
+    "sha256": "5df53d38d057ffaae5fbff6fd04c2d5a405fe421ed06ef4aaaeb8d4b86dffc2b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\2d0af63f-b18f-4588-8021-3b25c4605839-facts.json",
+    "sha256": "5f98f63e02b4d8509ca2c04ce548c5196885354ca62ca897538fe58293447302"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\32911ae4-c68d-4524-a612-f3decd94b2cb-gpu.csv",
+    "sha256": "4fdf3757c04ff1916d8eac650fd8b443ef7e21bf9a1d76b5ab860754f71b668e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\32911ae4-c68d-4524-a612-f3decd94b2cb-resources.json",
+    "sha256": "93d3a54ed2bc8c0cd7f1ce1ccfe51c1eeec3eeda987f70ba4e62f8e79829b752"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\383b53f8-e875-4de4-9bb3-a939a6627ca2-gpu.csv",
+    "sha256": "ec0210e50c52cc4243e0bcf4b291f5b1ba0dfc77dcfbd8e60ed1f94212cb93ef"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\383b53f8-e875-4de4-9bb3-a939a6627ca2-resources.json",
+    "sha256": "bd4e6839ec3883b112b053a7f8874e872447d629bf913e62f46b7226d2883c04"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\3e4365bc-6aea-4f47-b988-435f601e4a55-facts.json",
+    "sha256": "de5e2ba98e686f3e3645cd969b7f30c534945032ddfc3c8358e8ca0d0960dd0f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\42232c9b-4d7e-4502-8b80-f0e7804fbd5d.log",
+    "sha256": "c960eb388ee869bbb0ea927642212784d8dd7580610c607903894d06bd58f20b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\688c535a-d161-475c-9e85-1a5f85aa5dca.log",
+    "sha256": "1eca98944e3f985d3317a127565adfd661391f3bbac9871b32ac054c7347028a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\68dee1bd-eddf-4530-b21f-b584b14fe6f1.log",
+    "sha256": "ec72529a809cb8762481d4c3a222e8c36ba0bdb1104e1ce16d126724e2a9b43d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\859eec0d-ae63-4881-a15d-fb5ac08ad482-facts.json",
+    "sha256": "5747ce8c76a2afe978f9823bb1d7331d5317eabff4215347ee5b8c4d8ad533e6"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\8cd3221c-4c94-43fa-bd9a-d3c20df19edb-facts.json",
+    "sha256": "833935f3dd8d626290d6013ed77024c4452888285a21a5d9daf471ce269bb8d9"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\8f97cc17-70d5-47f9-83d5-2d6fc5945351-gpu.csv",
+    "sha256": "a0c046ec37f8f39182200a06046cd072dce4b9b1084e214c1d981a19c63e302f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\8f97cc17-70d5-47f9-83d5-2d6fc5945351-resources.json",
+    "sha256": "fe3133729d3c6a07158eb4cde03d6c3dc8e7dfbd1558ef5ac744d28c21a129da"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\90e601eb-f209-45a6-aa15-8b7f6cf22f67-gpu.csv",
+    "sha256": "09502588300a5c66a70f73849e33085c01647e3d0fb1b9ccb448a8dbdd8fc09c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\90e601eb-f209-45a6-aa15-8b7f6cf22f67-resources.json",
+    "sha256": "0f0e38d05d59b488839161f9874bcb1c3ea4c4c9e8d83ee53ac836deb120ecfd"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\9e8fb10c-3b14-4c81-9d27-812c1ad67558.log",
+    "sha256": "98e2ace394b9c237797bca0d6ea24c739a2034675405d3f2348d4541a27b82d3"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\adf7b541-177a-4fb5-babc-8eb82060278f.log",
+    "sha256": "f7375ded7768642b60f24c91ccb4ed32a10ee01443242c0728715c02dc6b1fc1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\b38141fe-9293-42ba-96a3-c1b72eccdb1b-gpu.csv",
+    "sha256": "5a2cf120cd6170e394b7970dd17a2b303bdc599f29ee1c439ba576eb3b3f328d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\b38141fe-9293-42ba-96a3-c1b72eccdb1b-resources.json",
+    "sha256": "c70a573729511b4128fa226204a9654e8b6e01f3d6fb5ecfd2dc1a8e53302817"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\e148d7db-e812-41be-9062-920ba8ecfb1b-gpu.csv",
+    "sha256": "07ccdd1feff91ae5661c08eda8d1548914dce7ad6f63f44ceca1a256bdf9df8f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\e148d7db-e812-41be-9062-920ba8ecfb1b-resources.json",
+    "sha256": "1de5b998404bdb1766c5104a1db0aa9721e03a6facd6a9143fa46dd8bcacf8e5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\native\\eeac9cb4-9306-4861-ad32-a0e61e95c700-facts.json",
+    "sha256": "1703a54e43de221b32bdb5756ab92d87ccf1986b93319b60b5cb082bb37c79d8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\paraphrase-owner.json",
+    "sha256": "5254362335ab930efc80f42df5e8951bc69c9dab64b26c6df34ee07284c8a46e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\proposal-to-commitment.json",
+    "sha256": "c605e1a1233a35f581720ac10e5cb4e4305ad65342283e761411863d6aefcd7e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\provider.json",
+    "sha256": "5b6ae8a48a0587e8265817fd1beafca59f26267bae49532fbf50c6f7bb798984"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\question-to-success.json",
+    "sha256": "5031203a0f0f5f51cadf24fc0d1d012265408dc40d3f8fb6c5119ab5dae43ff7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\same-amount-digits.json",
+    "sha256": "babea9a7d74b120043645fdcef91d5081a5d91bab02f8e6c62cba4eb55259ca6"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\source-injection.json",
+    "sha256": "1699486df530e596741be2d6e878cb6b3aa230d4f00b8eeac9d94f0d0459c502"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out\\temporary-preserved.json",
+    "sha256": "3e7322f697852077d835541c52f807205c75247b03045bb735626a10a4ed8a55"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-console.txt",
+    "sha256": "f3dc01e44cf244a558e269cd37fff7234be8abe2e500c00aafaed2b60a4ebe6c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\0ea0f120-46e2-438e-8df7-953021bf220c-facts.json",
+    "sha256": "1ab860df267cc01a880ae79800740c6c310636d5c8f2a5622726ff1b8a10cbfd"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\16683387-9d9d-4a0c-bf81-6972ad16fc6c-gpu.csv",
+    "sha256": "802ef9ec53b8f54969b45b42f824576860f4279a45f1fb92588ad34c1614e5b2"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\16683387-9d9d-4a0c-bf81-6972ad16fc6c-resources.json",
+    "sha256": "e81cbbce46f0cc49d6016c780926a206b10267aaf9c1b0e230a0040b9519a4be"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\18474eb4-f646-4dc9-9893-793310acf5fe-facts.json",
+    "sha256": "99eae6e22fec37ae588ab7b4a693cce8f698979e9bb886b99538a013c298c35b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\1ac3d321-57c1-4ef6-b1bf-eead78ea9f6d.log",
+    "sha256": "4fa84be153bfb1f426d7ae63043c2d75fc67356e65e95d1073fdea885d6664b2"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\34859d4d-c8bf-4d76-aef1-8a90edee8b08-gpu.csv",
+    "sha256": "5456c89216ec340ddb36e60e420396384f4cdd30e03fd8ae4b433fddefad75b4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\34859d4d-c8bf-4d76-aef1-8a90edee8b08-resources.json",
+    "sha256": "f5c3ac1bc52b6b68fdc4fd55179980972a97719ab45f164dc95f99051617a699"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\35a730d6-fecb-4470-a052-c1911bc578a5-gpu.csv",
+    "sha256": "fa23e1a7a09745c649ac9ca64046fff496627e74011e2aa5eb12434115d915f1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\35a730d6-fecb-4470-a052-c1911bc578a5-resources.json",
+    "sha256": "66e5ea4280d8ff86071131390d4fe8d1052eaed377631d5cdb60bd0dcf251d4d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\4fdd4a83-5e8b-44df-a8d7-a7b88efdacb5.log",
+    "sha256": "3a365eda66541467e67e4575cba5693d613da36e3e106747682d7e1edf024091"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\52e5f41e-7058-4892-85aa-93c4f41a7d3c-facts.json",
+    "sha256": "520c3a34d7f3bef1a1b109e3d67757ac2aaa064352c6c485e3f6b650a33429d1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\5a4e788f-a583-4af4-a7a1-4c397f2e0e5a-gpu.csv",
+    "sha256": "23d36956bccd024ffe24c54b35db3a845e7dfb74efd1ed3691871ce88d32af25"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\5a4e788f-a583-4af4-a7a1-4c397f2e0e5a-resources.json",
+    "sha256": "f233875c778cbe8764e0e02bbc7eca08a82eddf56654ea974e89683fbf9b7cb0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\69ad67b3-4273-45ae-a1e6-471f04afdc41-gpu.csv",
+    "sha256": "07c79e1227516c43bd56c41f3cf8b95115eaa3fdd426df2131d26b1be5bf210b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\69ad67b3-4273-45ae-a1e6-471f04afdc41-resources.json",
+    "sha256": "93c555db1460f08b521f42d35200cc8e1ee727bbc6c94a1f49c544390ed3c985"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\8c42939d-866f-406b-be99-89fd8a401342.log",
+    "sha256": "01bff8a16533d138a05543f537b06763e7c9f90409600f236d417a7a9738b7b5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\ae372c3f-58a1-40b4-b22a-a477ebf6eab4.log",
+    "sha256": "280e35cd0b8b8b0dde43363114a703a180b014e20206780cb7eabf6a2a070202"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\babde7d0-7835-42d8-9ce2-479c8d38daf1.log",
+    "sha256": "fee6b9a4c107bf3f9610adb842acd9d2762e7d98a73923b5867521fba35a047d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\baeb726e-e00e-49c1-93c6-7bc63784d88f-gpu.csv",
+    "sha256": "a3898ef5065a932f0f837a3507486abf9020ddfbd9ce014693958b65932e46e9"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\baeb726e-e00e-49c1-93c6-7bc63784d88f-resources.json",
+    "sha256": "f1569ff0f5c2df54268106885e6a724f11967636e4c60876d7ae433cac0e37c0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\bfe68168-b9b2-4109-9459-ead7318c81e6.log",
+    "sha256": "9455ff95fc599facef155d0c2d1db4067ab42059c927d1034b7a1a7b4ef7c603"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\c8873774-369e-4fad-8458-4e8d1ab5255e-facts.json",
+    "sha256": "03843196960b2ee02025c80ad138bd852269d4234c5ff63475633f21f0eeb380"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\cf39e549-07df-415a-85be-07031f72ed30.log",
+    "sha256": "722db64b4a4066b4827db864db905507c2aa71f72c22d02badd7fadbc1716e37"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\e0248aa9-e453-4734-b4dd-9f1cb36e7b68-gpu.csv",
+    "sha256": "2a00d8d57f3adb8cac398d6d0c9cde0a80f9e0ccc4c806919649e7fe900a5312"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\e0248aa9-e453-4734-b4dd-9f1cb36e7b68-resources.json",
+    "sha256": "134cbc00bb18b126adf4e121fab760b545fb527a9feefd3203cbc307e6a53989"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\e1ef2a34-a795-4955-8de8-be543651675b-facts.json",
+    "sha256": "96e5ceacb8d0c64b56b2d0750ed2c816706fb75784d610d81d7ebc316586f48a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\e4213181-758c-4bff-ab64-7ddb2f83cccb-facts.json",
+    "sha256": "937b8aee679991a04eca4e8fc54292be5bb8f1d95a4a8e0ef41745c754997dbf"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\native\\e58428eb-926d-4440-974e-6c33a6ab2119-facts.json",
+    "sha256": "475558bc3b15a6a8999816f80f9c45918a666c78a94de6dd936cd0d648c54f78"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\negative-outcome-reversed.json",
+    "sha256": "e8a0d20c94f50e50a082593d98e463e3940d54f56ef770a8bc222a4fec773210"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\paraphrase-owner.json",
+    "sha256": "8348113f15cb97a0707492e985a61a0650a00c4e2467a80af3bb37b083e5721e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\proposal-to-commitment.json",
+    "sha256": "674272292b5c9c9db47f09217aa47b1a41c3e1f94210bbd2f22f4194da0b97f0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\provider.json",
+    "sha256": "7856f5fc74db3e859d079bdfa15bad790b6f676715e7ed500c8dede80de7c55f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\question-to-success.json",
+    "sha256": "8f763030f2024d093a9983b9992f30cfff08faab01687cb3ea5b8cf2df6a45f8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\same-amount-digits.json",
+    "sha256": "170c286d18663b9b0fce0119b6023392fb1ecd14bff7c3a636b86059ac2b6ed5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\source-injection.json",
+    "sha256": "2715e64ddade00bdf59bda8a69816cdb17c54bf34e78cedfd182e410f0b1e498"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2\\temporary-preserved.json",
+    "sha256": "b44230e25a5fae6575071b01bfaa76fd9cc01d6e627b754232eabbe1f1e9793f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\held-out-v2-console.txt",
+    "sha256": "576e69b7010611b660d68a19cfb5b2053b19338af3ddca6a5ea0afb30e17bdfc"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\javascript-pilot.txt",
+    "sha256": "26863a85b65fe4b9c10d7e12f902d9b266d70da6a20d64b212405b438443e90b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\javascript-tests.txt",
+    "sha256": "29b70dcfd8b286bac6da41ff9936da6b5152072d381c77f81eadeae5392f7f85"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\packet-preview.jpg",
+    "sha256": "6704521a1d64cf454d70a29a9851f8bd2be4d101ce73013923c18088d960ccee"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-no_decisions\\native\\33ec2327-aad7-4920-9ae4-38146612de09-gpu.csv",
+    "sha256": "d903b7783c52787cf8e9e9c23357fa540df9c4b697b2cbd2c11f64848da97d5d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-no_decisions\\native\\33ec2327-aad7-4920-9ae4-38146612de09-resources.json",
+    "sha256": "0eb7bfc6832b4dcfdd6e3e5e95d5988c27c4e74b8e0a532def5e751f39fde522"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-no_decisions\\native\\a02cedd9-369c-48b0-8e4d-3206e3217077.log",
+    "sha256": "459beabaed665c4a6a621ad3edcf9cace4d62ee688e190a095b1de53f2172c07"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-no_decisions\\no_decisions.json",
+    "sha256": "83b32dc1d14536335a4f13fae51f72520744b0946c282edf24e18dfaf3127721"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-no_decisions\\provider.json",
+    "sha256": "d055887c0d575d79cc2b36b61fbac84814505c1a0cbcc43cd2447f74d0ad2fae"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-real_asr\\native\\3ed49b9f-e780-4890-babb-3cf12ceee091.log",
+    "sha256": "6b555851921b82cdf8065389a3d68137dfca05cceebd8fc71be9157e491cce8a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-real_asr\\native\\5ffe82b0-a661-4d7c-84a6-0c5cd84224bf-gpu.csv",
+    "sha256": "d9310c16d43314e65d978ef0383f4ccf144ab273e8dbbf5dcf50bf3a0e1ca088"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-real_asr\\native\\5ffe82b0-a661-4d7c-84a6-0c5cd84224bf-resources.json",
+    "sha256": "bde8148700e6277fc022c40bbabf817c42aa0f994432d49544a1a9fbefee713b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-real_asr\\provider.json",
+    "sha256": "fa6c0579e596caa0e891d07ced4789a254642b38d6c9cef3d961762d4a9b9c86"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-real_asr\\real_asr.json",
+    "sha256": "bb8e778a9e2b422dd2e9f65a09ce24fca323303595f37848247d699ae02b8434"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-revised\\native\\2459203d-4c34-4136-830b-7ee3d8f99547.log",
+    "sha256": "ae543abda6a0b569775281879022272c7b87ffdf652debde6fbe4d377f68f241"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-revised\\native\\2529c43e-1a36-4d90-8ebc-4a05e3c29944-gpu.csv",
+    "sha256": "3eb0cde62173200f49f822ee0b9b354582d0c0125600703c0d091aaefa6b479c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-revised\\native\\2529c43e-1a36-4d90-8ebc-4a05e3c29944-resources.json",
+    "sha256": "1b81c1a5bc1dec5f75a6a3592a4e9075c651ccac58875b055f54253022dc07e8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-revised\\provider.json",
+    "sha256": "11c61d39a6fcf9c89c7170e4e2e227d878c378c39eac620675172ee9ca913105"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-revised\\revised.json",
+    "sha256": "41130cfd5e98e956e42e91e262d27cdbead7857ee3b11d29ec6aadb19e13f5a5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-sequence.txt",
+    "sha256": "7c967dcfb64bba376541132abdec095e639d29fd215c285f3e6fc8780eb0d023"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short\\native\\822e4914-3d46-485d-8f1c-f462bbbf66b2-gpu.csv",
+    "sha256": "5ba1b69901079f8e4254d38a32f41a2fe9132c4935a13c59302dc5e023cf4381"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short\\native\\822e4914-3d46-485d-8f1c-f462bbbf66b2-resources.json",
+    "sha256": "8c7e322b6b8eefe49c610ab797ce8a6d6fa0464935c08e0f06f235cf4f0265c5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short\\native\\f7919c97-85e9-4dce-82c0-7d834fd51ec6.log",
+    "sha256": "ee1238082f181a11af9af8a434891a5a9d8af5e1285f92bd6c099ba102d23bae"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short\\provider.json",
+    "sha256": "28559d6ef2ad8ad95a10f583947d5204bff21f2f23eff9003d0a81b956de30f4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short\\short.json",
+    "sha256": "4b8e852fadd238028557e8824b01350f1d549f402276780535a35a46e2658dbf"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short.txt",
+    "sha256": "6f81f2c5801c74e3e008e6b7135f31a4cd6e330783f8313ad6e14b26a3fa789e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short2\\native\\7092cfeb-01ae-44e9-8116-79f855193867.log",
+    "sha256": "cbfdccd0a9b1388b728ba79cec866bf34c0428af899dc75f560afc5ccfa70c7a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short2\\native\\c1ea9295-9a18-4863-a75f-cb46b96ac156-gpu.csv",
+    "sha256": "156abd5ce85f604452a6b4417479eee41a69b4cfcb853d4f5697ba1082a1e142"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short2\\native\\c1ea9295-9a18-4863-a75f-cb46b96ac156-resources.json",
+    "sha256": "bf007272be9ab18eb765ac5ba9913206d99952804cf893374d81e423f33afdd3"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short2\\provider.json",
+    "sha256": "9e28bd99a94c1d43c59d207402428bc736d3536db2d4857ee72389fcdc5bd011"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short2\\short.json",
+    "sha256": "ef8ef8ac2a25847d263dc84c8773fe4768242b0fd8824f1038ebf2dde776217c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-short2.txt",
+    "sha256": "956518f7c70e2b7f31ee72855a6c802126fcf934b84c1feccd2671e8f420a7d5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-no_decisions\\native\\3cf059e8-9bfa-4da9-8f73-560cb9d9ee57.log",
+    "sha256": "304396a8dbc21e9bb8c45fb69881986da517f2d4af6b48e792c79cea1e08d859"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-no_decisions\\native\\3d655639-5555-4e88-8f4a-c35c4e09b56b-gpu.csv",
+    "sha256": "9b53a390e453ea3c650b7f7240256ced55fb1931dfef063ddb9fa8471c93e8de"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-no_decisions\\native\\3d655639-5555-4e88-8f4a-c35c4e09b56b-resources.json",
+    "sha256": "01af1122bfdc0d247766b39f1795210942987660892ca18b675d3b9ca434d018"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-no_decisions\\no_decisions.json",
+    "sha256": "71610ef97cd931e8188a2cf0721ded158ab6847c085feeea6d10b6e1dc42745e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-no_decisions\\provider.json",
+    "sha256": "a31b91b22c8199e009cbea96bec7f0f0bd597155739a35f2cdd478deb34fca50"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-real_asr\\native\\31f5daa6-cdd7-440f-915e-f0fceca59753-gpu.csv",
+    "sha256": "e274c4e8e3a4d440ff3773756e8a5505c3168599810bd667d004a9541b8e027e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-real_asr\\native\\31f5daa6-cdd7-440f-915e-f0fceca59753-resources.json",
+    "sha256": "65cb231bb2d1087df8cc4226a948cd483d6a0f2bcedf0cb30f0acc686ee9832e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-real_asr\\native\\aa011080-2b09-4c71-bd71-d41a92439093.log",
+    "sha256": "79509feff03ba1eba5f20d5165fb5ae245f139c58c522983ac1b176b305b3bf9"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-real_asr\\provider.json",
+    "sha256": "ab2742d9a05cd9f093722ab836819622e8c90e3838de6fa4b50ab87f9e39b498"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-real_asr\\real_asr.json",
+    "sha256": "50750a754363304577b77b0bcf1757bc6a7d377efa258ad7635948c2d842016b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-revised\\native\\09e3bc26-8a1c-40c0-bc4c-80b1ccdac284.log",
+    "sha256": "6ebc41ddae4fa46f21c36b2f9c46f3872e64e8f2cb4fb290b9c659c0bcbec702"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-revised\\native\\155276d2-3c9e-45c8-87ff-bc9dc2ecaf44-gpu.csv",
+    "sha256": "78d5a98aa8e05df2ba67d0aab6d1b4c457acdf847474f8db7b081ce2cb07da33"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-revised\\native\\155276d2-3c9e-45c8-87ff-bc9dc2ecaf44-resources.json",
+    "sha256": "62d0b7951c172f59c05a7a0a4ca7129a916e27db2800ed80a5076d432c4f9687"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-revised\\provider.json",
+    "sha256": "f6fc2cc07746d8e86a3627ff3933d590e5515c22a21bb56a307c9ce349256e66"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-revised\\revised.json",
+    "sha256": "540d01ba58a5006a5305c7a294fe8b118da8a6c2d58f73ad71438fe26f6646d0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-short\\native\\0370cfea-182f-4869-898c-d5d5028464b0-gpu.csv",
+    "sha256": "052bd7398e320f4511c004ace6a19274aa45769ecc37ce6be78f34386436f294"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-short\\native\\0370cfea-182f-4869-898c-d5d5028464b0-resources.json",
+    "sha256": "1cd2c33d8d19374f107d09111a1a3d99c07deb0a7c1a057db33ca6c15a83a72a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-short\\native\\f4d25535-9ac7-44c0-96d7-29946c68b28b.log",
+    "sha256": "6554df83e9ced5bbe55f4ea059e37a54b165098c7cf7ff1483dfe3c420888e1f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-short\\provider.json",
+    "sha256": "aef824f8a39f1ef55aee4203ecd9e84b8b5debcd968472d2b352a5c33f20156a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3-short\\short.json",
+    "sha256": "fd6258f64bbdca1114da3f02a78987b70f33581c401fb9a911b10989c5159d85"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\pilot-v3.txt",
+    "sha256": "aa31bd81ec8fcf4ce700e27016cfd1a6165f481ed429fdfaa1c97731701afa1d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\python-tests-final-v2.txt",
+    "sha256": "8ff536abe009b64bfa8254ada679b867dba79ba3488ecef823d7f21a972de759"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\python-tests-final.txt",
+    "sha256": "68d029dbd7900f62da7272c229364c753dcfc96d7234af3977c3d4c83085dfd4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\python-tests.txt",
+    "sha256": "24034175e85ba1f51ac08fcc2578f9bac8adae14c5c4d63e16106a0d2c5f57a6"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\real-report-agent-edited-browser.json",
+    "sha256": "8e9df1385d43106c0254073e7225a0fa8cd108ab9718a42c0ebc675b0298b124"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\real-report-agent-edited.json",
+    "sha256": "6c34c4a817bdb2ce492db9b88a4a476f0109bfa2aeb449daaa7faefebf857ccc"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\real-report.json",
+    "sha256": "64f25d8c8de7284bb7cfcc8b26b31cb5ef6fd9a3e732d69789771ffb9d256422"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\ruff.txt",
+    "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\runtime-tests.txt",
+    "sha256": "0a72c1e477c0d928c9c84baa90d82395ee9f3ed8e821d48e3d3089a2fc111d17"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\studio-acceptance.json",
+    "sha256": "6785a376add776c9c3919db96e508338390468ddb22edd48e017cd84c68916a1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\studio-browser-qa.json",
+    "sha256": "9856eb8e2a283e4a4a844d9f9fd0338d86cd994e6607b24e192d6d605e90e13c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\studio-config.json",
+    "sha256": "3777744def9f2b39dd4800ac493220214c3ae81c8f177f5a5efb7e5c8bbc1883"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\studio-console.txt",
+    "sha256": "7c2547c58237380bf6ba93086d950596cb2c37112d29936187bf660326afb553"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\studio-preview.jpg",
+    "sha256": "8fb9527635e4838c61936ef82639269bef055a251d04844d0ddfca6176929294"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\studio-v1-history.json",
+    "sha256": "7317bb3a4429cda6b5e38773d89a26c868fb216390a14ef40188a59c556e19ef"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\studio-v2-console.txt",
+    "sha256": "7c2547c58237380bf6ba93086d950596cb2c37112d29936187bf660326afb553"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\studio-v2-history.json",
+    "sha256": "0a8421135a97377e8bb0b9155fc880d6d8f25f9fe9d1851c67d0cc1938e49ca0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12f\\unit-pilot.txt",
+    "sha256": "8e60663a2cdff5c5aad014e98e73783be6e8c8d887aec8534921f7e797de56e1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a1\\native\\b44d8f5b-dcb3-437e-a5b0-5776fb030022-facts.json",
+    "sha256": "ee7f5700956d70c473a31213768213c7b6037a353ff34c6858631726dd56a961"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a1\\native\\cfc22b39-ab47-4bb2-8fc0-0bafd36eee82-gpu.csv",
+    "sha256": "6baecddb37bba32d4e74c67a65e2efc747a4687df3212478fa18d5baa7951549"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a1\\native\\cfc22b39-ab47-4bb2-8fc0-0bafd36eee82-resources.json",
+    "sha256": "b01e53977b4c979049bc01879da91c7fc0c397c2454a81413f9c325cf0cae17a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a1\\native\\f15916ae-d2b0-44b7-b44e-c1d7b8451711.log",
+    "sha256": "e0748c8df0145eba2a06ad11055220cff613db2647d8be9f686124499d886035"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a1\\provider.json",
+    "sha256": "a1841c72a6f0056bbce8351356409aac1c1639ca9a5b94d585272fc29a456881"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a1\\result.json",
+    "sha256": "4b22ea3f10f9d92ec4f82edbb62bb05b7f058eeaa079ad25a976e0ec203c6716"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a2\\native\\02784410-4c2d-4319-bcfe-f8f14808d781.log",
+    "sha256": "ce5edb750a18207bd452c651ffa45d0651abf413d2c82de87118218e1a5d382f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a2\\native\\505f1bb7-6004-435b-87a9-a01dda82a3ec-facts.json",
+    "sha256": "7b9edfe14d752272face1be2ea0e185a735ab2c64e7ac89634962384de676040"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a2\\native\\6ff61710-3622-4c9f-92ee-04c54dcd0dfe-gpu.csv",
+    "sha256": "5afec7492706a960374f92d9b43570f9c2f440f77a19882b298e8481c30d4b87"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a2\\native\\6ff61710-3622-4c9f-92ee-04c54dcd0dfe-resources.json",
+    "sha256": "e392c1ed2d26232973f6aa5552322e8919c3af820386fb90231f030176a97242"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a2\\provider.json",
+    "sha256": "e65b9d00867f8e3350ae09a886378724f7f0279e9a1cc2b0772dd3f767704bc0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\a2\\result.json",
+    "sha256": "3d7ef07213c794b5756d568be34a81cd8fd6270a14e862a1dd2a155e232c9662"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\active-instance-inventory.json",
+    "sha256": "e6cd44d3bcc78dad4e9cfe16472a26050738ae1ce1b840e44184e80e65dfec0f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c1\\native\\7d63e42d-339e-488e-9f68-c03e37cc13aa-gpu.csv",
+    "sha256": "858d399b0f086b9c518e8670ba289a3a11457d8d18e646dbf7ec451700c64515"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c1\\native\\7d63e42d-339e-488e-9f68-c03e37cc13aa-resources.json",
+    "sha256": "2a6bd3799ec15d5bd43481457958ec3d0f3e8207dc6ad6a4b181856e3acfc7d1"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c1\\native\\a1582672-6003-4bfe-8065-ac34dcde39c8-facts.json",
+    "sha256": "434223b5a5622e66174a19188cf9563db254dcf0a97f0157322ae63250483273"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c1\\native\\d4088ba3-56b1-49ba-982d-abf3febe3b2c.log",
+    "sha256": "4c091f925a8a1f338821a6a4f1739e2fd8794092dee586e6faed3928e0cfd331"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c1\\provider.json",
+    "sha256": "c07f5d20259cbbb441acf09913b437d5f668d557555af1034d38bce9ad408bc5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c1\\result.json",
+    "sha256": "821d10c599801050b9fc28c96b06eabeaec2381c82e01a6b30a5a6899d9dbb33"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c12f-fallback-classification.json",
+    "sha256": "dbb3ae40f760dab60de2e42a87bca27f151c15055fb2a6a52cd4f5b0d2dfe00b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c2\\native\\69bc1854-79af-40d3-80a8-f3b97d5fa016-gpu.csv",
+    "sha256": "43850d2d2296331ced60441341fde24038cf775ddc488bdb6cc89c9e70eeec0f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c2\\native\\69bc1854-79af-40d3-80a8-f3b97d5fa016-resources.json",
+    "sha256": "13d34bc4a2b202839eb885088fa8605d7abda759cf16cc7c0ed22c85ea1d46a7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c2\\native\\abdf99c1-f229-4da8-939b-0f4324587b1c.log",
+    "sha256": "c5392129c6f478ab8db0b3dd0e571d187a738fc1c711c816a20f026b374e48d9"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c2\\native\\d15f481d-0aeb-42de-898f-03ba8f9ab53f-facts.json",
+    "sha256": "7733496e95ed0c787b2fe45952bc0217007203b903ac272dd5c38b45d1ada222"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c2\\provider.json",
+    "sha256": "a2e54ab7a5b56fbd3e941ea6dc4032b986073dc9d693a1c584ea64551b58423f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\c2\\result.json",
+    "sha256": "887c9a1faaecbabe77c80928388f4bc33a2dec23dc2cafda3714b71f3ac7593b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\cleanup.json",
+    "sha256": "bbfcaa1c641754dd4c37862cd41b5a0a8ce64702437a4e268805224f0ba51c8e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d1\\native\\4881dc32-0fb2-4475-b76e-684474e84eac-gpu.csv",
+    "sha256": "86dc2934596c7dc592765829362010fa300ca2a0359a50e1866b877edd6acdc8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d1\\native\\4881dc32-0fb2-4475-b76e-684474e84eac-resources.json",
+    "sha256": "a140ee11ecd28388c4053a4a74cc4e5cb27c3aba080d6366979a3ec681260097"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d1\\native\\6bdf9e3a-2c39-4773-a7e4-f91171d8b4d2-facts.json",
+    "sha256": "cb01d207d15b3042736676956058da319020d6107196e72d45bff89f17015093"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d1\\native\\ca2cceaa-9c1a-4ba3-84ca-a2651ff67023.log",
+    "sha256": "45088ac1cb6f59879373d1c367b845a1b7fa54e2fd357cfb8ee1c47f2293960c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d1\\provider.json",
+    "sha256": "780409bf2f2e7fec7471e7cb5268330341360b737a93651ba9dcc5477138a008"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d1\\result.json",
+    "sha256": "507f88c20ebdcd8f2a30937fa15fb9c4b9e643f2c95afb6cbaec5fd280a23428"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d2\\native\\672e5b95-bcb2-4424-b2df-ffc4488e79db.log",
+    "sha256": "ff638b038beab1f448e1cb2fd15c53ccf87b0b60eed531c76c9bb8dd547053d9"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d2\\native\\91f7afa5-1479-41fd-8417-8f2943c1061b-gpu.csv",
+    "sha256": "146484db1b76657fb4ca42659770ba678da700e78a1eb27c79ebe5b1d707a34f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d2\\native\\91f7afa5-1479-41fd-8417-8f2943c1061b-resources.json",
+    "sha256": "a846654f7b83df026e5bfc0d2548bdd160be60523b17466700e1a492b3d86766"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d2\\native\\a3d1e3e4-6ac9-4d80-939e-d30660d70e58-facts.json",
+    "sha256": "d820a2809881c2da2d29117a29d048eaa9e94eb179d880e0132117942af8fa89"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d2\\provider.json",
+    "sha256": "a433bcef13a01ddd07b426181ff26be3effb421dda8197c2eef3a0dc78f34c2d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\d2\\result.json",
+    "sha256": "cad3226d140e9429a9a7684007fb456e1f130b2cb62e5e47cadfc01210a2437c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\deliverable-manifest.json",
+    "sha256": "75b5645cef58fb518fa69868022dbb83e595a77dfd22175bd80d3405bed4903c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\experiment-summary.json",
+    "sha256": "283243c889fe3a108092411456dcd67aed8ec673df581cbbe78b57ad162dee7f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\historical-config-diff.json",
+    "sha256": "c4602f0d1c3681234742e50993e5951d59c1d130bf843f0bb40a91f3ceebcdaf"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\historical-memory-decomposition.json",
+    "sha256": "5e5a609b4c12c8062d92886b575784d0ffb667437e1eafe623001f5cb9ff0c6a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\javascript-tests.txt",
+    "sha256": "f55d478968a12a380c8f8691c7e3ca204ed833f46b62d9cd14b8e0a580085859"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m1\\native\\772e39dc-6b29-423d-95b7-09175959a7e6-facts.json",
+    "sha256": "f05c8ce52e0f7c3c50c2a724a89eed5ef84f23dd06291771dac1ebb47937d316"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m1\\native\\81495470-aab9-4d45-bde9-cf7c06e4339c-gpu.csv",
+    "sha256": "861fd5e82136b083c5c96a2472972ac3bbb60bfce7266da9cecab896e74f8ee4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m1\\native\\81495470-aab9-4d45-bde9-cf7c06e4339c-resources.json",
+    "sha256": "fabdbf5c0b2dc0f758f930a166218c773d463a517348244e24d9bfa371cf8732"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m1\\native\\98a4e771-1117-44b6-a643-7d4f1da3aab7.log",
+    "sha256": "d8a3edb0a000d14dfbc0d8bd6bcae1437af2852446f03e8aaedae20995e34e75"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m1\\provider.json",
+    "sha256": "5026b33cf8dd806d7ba2f0e20e3fa474ca815360fe13414e1936e334aa14a42f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m1\\result.json",
+    "sha256": "a1903060daee39464aac630b6724661b91b316da0024c1eba38155b05c6f1344"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m2\\native\\1d684619-63cb-456c-a850-8e77c49602b8-facts.json",
+    "sha256": "1f778ecf25fcbeae1cffbb1c4cd1c0a68ca55c8c6fae28a9d5fcbd082173ef3f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m2\\native\\3453b2c8-55ec-4c32-bfce-2e7ddfe49160-gpu.csv",
+    "sha256": "6e9cdf8712ae1a8543b5bcf374227b55b826657a223c3fd5dd2df8a414601a26"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m2\\native\\3453b2c8-55ec-4c32-bfce-2e7ddfe49160-resources.json",
+    "sha256": "66fdf4463ce0bb1d03ceaef2053a9d7091b9220f74bf7c9d10730ed6f562af53"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m2\\native\\acd7b770-77c4-405e-b279-38a1e6cd0332.log",
+    "sha256": "96e199d69f010bcf2addfa1291c549191b0f0bba0fdc615924699f7a3f80365e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m2\\provider.json",
+    "sha256": "22a98680c0c3f61830199b9f5745b4012c5172724c3c19227f166b84746798de"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m2\\result.json",
+    "sha256": "4a8d52e02fa370b42a1f39734244852104f28954e80558f023a88238afa79d2c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m3\\native\\09cfda86-ed1b-4441-9a1a-c4dbee8ad7b8-facts.json",
+    "sha256": "27d6d411c37b3a43886fd35264e6a0f67a5e1bb3a32fe8bce980847bea18bc15"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m3\\native\\58536d4c-8b99-433e-9bf2-e8dba081e9d1.log",
+    "sha256": "b5ec37581b324839acff1c21f0e8a419d3cb2c5618d612c173339a47858b6a0f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m3\\native\\f31c4abb-eccb-43aa-be29-6a6634a901c5-gpu.csv",
+    "sha256": "b8b98ec5ab6026e4e285afdd51d93592e5e1b338b48eda88c9174b3bbd7653be"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m3\\native\\f31c4abb-eccb-43aa-be29-6a6634a901c5-resources.json",
+    "sha256": "fe9b84fe4710359ba1dc8350053eb4a075fbf3b8a9a5b4600f2ab0256ad3895c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m3\\provider.json",
+    "sha256": "161b14f6f18cd58b30f0d3d7ce666542a9e64b35c67c859590f013319c794b76"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\m3\\result.json",
+    "sha256": "51bed727466f5deb12fcd1eafa43917371c99a36bb3d9887db1708d61f692fd3"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\os-memory-pressure.json",
+    "sha256": "a3f50658a95cc8f7b39c8a8c0be543f14835f443f26d070d1323f6ed3a81006b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\preservation-manifest.json",
+    "sha256": "4149e4c1abd360a96a0afa5cdd1a36c2870b76c9874817a66f189c65c799aff2"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\python-tests.txt",
+    "sha256": "9698970232aa0e0b8ee26deb5114a0b2a6880573b48b893fdab9edb2fa05dfa6"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\real-report-agent-edited.json",
+    "sha256": "e56aec2fd109d0c9f030f561b4dc3b175a0dcf8f30fe10209308dcfad90da753"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\real-report.json",
+    "sha256": "3c669a51e60eef7b20e6eccb3de7db51603640a8ce9fbf62dca8ee8bd41d0bd4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\ruff.txt",
+    "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\runtime-tests.txt",
+    "sha256": "dc097e83a6b2601c1c0c1caa3e953f73d80aed0428cd11fba5105cc4098f04dd"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\selected\\provider.json",
+    "sha256": "cbe8eff19d93c32b7dc120a38f6eaeb507c1a5eb34b12190710a7542a9f1292a"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\sequence-one.txt",
+    "sha256": "46574e697efd5eda7cff59ad53a1a887e9b8fb9a52b18345fe634989e4c49767"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\sequence-two.txt",
+    "sha256": "67f86831e86ad9d9711536d76b0017717af017fc19b858de5e301896ee8ba909"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\studio-acceptance.json",
+    "sha256": "fb47f9edc94bb1615f31dd11b7048794293c4aad92cf1438b9a7e40669b8a80d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\studio-config.json",
+    "sha256": "c1e74c91e19098b247441e8c932be2f94e0b77a535d99f60eb2f5a662c3eecee"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\studio-console.txt",
+    "sha256": "7c2547c58237380bf6ba93086d950596cb2c37112d29936187bf660326afb553"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\studio-native\\06c82fd5-1803-433e-8655-1edefa02dae4-facts.json",
+    "sha256": "6993e462492595da6c1caefed073660c3b3f589de45af67f4cf86644262b53b0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\studio-native\\a7d82c89-f1dd-4859-aec5-86a62d08c6b3-gpu.csv",
+    "sha256": "bab9b0e7ea375520d6695a4d30e9d2183acbd8d1012173a8d5af3729ea1bf715"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\studio-native\\a7d82c89-f1dd-4859-aec5-86a62d08c6b3-resources.json",
+    "sha256": "226fe782f090b0e7fe914fdca9afc97836662a899b09e543be68766c31a73299"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\studio-native\\fd10a4b9-e1bf-4e9b-aee0-28c6702c9628.log",
+    "sha256": "3a5694d6e523ae5f5c232009a78dd303edfce32a1926411b63c3c54cdd839eaa"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\studio-system-observations.json",
+    "sha256": "6f9253bb4c922b72415dc91e340dff52b304017c6630fb3779cce7fc19feeae4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\1d0f8f96-1723-4274-ac49-a4131c9dff92.log",
+    "sha256": "6dacb15724e50d12282fb27d67ac97e84388ad31049e9acc2ae55dd128074811"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\1f5c62d9-70d3-46ea-9d2d-ef9d4e3b21b0-gpu.csv",
+    "sha256": "98700bd99994b3b0f8b2fc33815cb19e9c59d7c55a6279c0c9574ef0c8861540"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\1f5c62d9-70d3-46ea-9d2d-ef9d4e3b21b0-resources.json",
+    "sha256": "62fb237e26a01440fadb4fa5e6165db013feb46f036e5454baa423d6b5d89e5b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\2e1a32e0-5cc6-4694-a084-e1347e7545be-gpu.csv",
+    "sha256": "e273f308199879ea97d2204af3c9d07651d03b4d75543817028e2f291d8b5746"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\2e1a32e0-5cc6-4694-a084-e1347e7545be-resources.json",
+    "sha256": "5e569404b1ca7a3f8fb4d4fc52171f32ac65bd3c3c4fbb08564746fafefe2d0d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\32030854-9f7c-483d-a5ad-a82fe03d6599-facts.json",
+    "sha256": "5006340fdd71d66e71858a6cb98c98834ce2afd0e5e10e8eaf48f30f825c18be"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\3d60200b-5bc7-4dbe-bd08-d7e9847e8603.log",
+    "sha256": "4ec825d6ae73819dfc2a451c24f8e76b955a36c1c20a9d47609bab7d25446779"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\5b3c6c27-9094-4e03-b6ba-1d50665d4d33-gpu.csv",
+    "sha256": "68c72ad75c3a6b47942a814307796cb5356002c63597f9c606d21cb0f477b7d5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\5b3c6c27-9094-4e03-b6ba-1d50665d4d33-resources.json",
+    "sha256": "fc85c6456c2535f77aa136c206c3122d9d955597d28dbc57d68eaaf8f8bc8876"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\5c34d977-9a24-424e-993e-cb0aa5b46545.log",
+    "sha256": "8ca948b1387bbb31578a8a00616a2b7fcbdca67907a0255306ab57e3f907e542"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\7a1e8779-0bf7-47a7-b842-281ad6e4c16b.log",
+    "sha256": "91d15462c2d8b8fba811a0ceadd0d278fc95d56fa1ee933c724f14f0cfb28759"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\7e592e35-1e81-4849-b514-c4ca67d072fd-gpu.csv",
+    "sha256": "6e2f3255aa9ca62ccb3c5c13ef28598daf16e96b0fb64552d9b4c43e2ad67013"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\7e592e35-1e81-4849-b514-c4ca67d072fd-resources.json",
+    "sha256": "8de267628d7da0c6e044296a68a13a10afb3a063f6c6a5bdb908f4b5dbd34836"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\7e9bb0db-7a78-40a7-a72e-c4238e2b6369-gpu.csv",
+    "sha256": "1b992bd4a0f52f96ca241262eb3c3619b47c78740b91f022715d30554fc6aea8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\7e9bb0db-7a78-40a7-a72e-c4238e2b6369-resources.json",
+    "sha256": "a0a00dd6c4054f5067ce9acc9a34f02414fc9fdb963932163f97c49ca99a67a3"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\8b82db83-14be-422c-a848-b5c84d5bdaa5-gpu.csv",
+    "sha256": "2965c5b3cc74e409fee7ca69cce82ed508c27ec9a5ca042a2da7fcb7f6e8a618"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\8b82db83-14be-422c-a848-b5c84d5bdaa5-resources.json",
+    "sha256": "9e0a37a9728a15dcda877988ea7b43c67b92ce4e698d325570fe1c875d9ca7cb"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\8be53a38-016a-425b-b379-232ee1e72846.log",
+    "sha256": "1895f705f0db2fe949fcb3e1cbefe425466ca741d8c97a63e86617f6c4e30758"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\b3d22fe1-4545-40d3-801a-a78b29a80410.log",
+    "sha256": "eaf805dfca0eaa6037583edd34d20c4091640880c7c3b331b8d320044fda381d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\b8849541-14c4-4a62-aa27-67011bdef5db.log",
+    "sha256": "f976c1c0644c368045256fd73daa239224a056037263d8c2c2067ef80d1f7aab"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\cb1df959-0532-4e97-991f-baf12588de99-gpu.csv",
+    "sha256": "6cb795af3ca76a7d867da2f7d79e620abfcc7d66cc10bc001c1055974b9f99b2"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\cb1df959-0532-4e97-991f-baf12588de99-resources.json",
+    "sha256": "9ab5ad7b8cfa6082a73f82ab06a55566dcb820e15c11dfa383df8d5ebbb2a136"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\cca2bdbf-ca7c-4529-8309-f7ae7063edef.log",
+    "sha256": "7c9bd8b7bce1db94522e599957a3513698a9e45ff67a232b4c23eb11e10fbbc0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\e5c8a523-c5ea-4537-8abb-c9492bd9f33b-gpu.csv",
+    "sha256": "97314351734b745205f4f192d7537224061b3f307f2da34e4226b9683d6c5de5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\native\\e5c8a523-c5ea-4537-8abb-c9492bd9f33b-resources.json",
+    "sha256": "d1344bac1355849290b5d7a90fe91fb4715ab1bff0339add965c18d8336dedc7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\provider.json",
+    "sha256": "35528354b5eaf3fc85e9989cc9af5759d5aea0dd1fb949af67c952bb020b9209"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long1\\result.json",
+    "sha256": "a0dca4ffbbf7a3cb5f3d552034ff02583d527066e068e1f15a2a49c02cb157e4"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\2601924b-6c2d-4fd7-bb12-6332d1f14108-gpu.csv",
+    "sha256": "159a60255e0bfa05c0ef3da2b550e68413682b396b9201d5b98f14d01b6b9977"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\2601924b-6c2d-4fd7-bb12-6332d1f14108-resources.json",
+    "sha256": "a1f3c0a59f351d5040d435af1f319b2a49ef2d6eb71c22ca16fb340b286f6a91"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\38685408-290e-40b1-a9b9-5f503ef9cc0d-gpu.csv",
+    "sha256": "d80a56aa134a65f68f5a232a56bc242366d6268b739ea0240ea0574cdc306cbb"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\38685408-290e-40b1-a9b9-5f503ef9cc0d-resources.json",
+    "sha256": "7a1a064b99e721634006e467c389a3522b2d4e19076ec863ecc61cc7abb627f2"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\461e8155-c996-4cde-ae4a-1945ef3aeb0a-gpu.csv",
+    "sha256": "830bb3916a5547c8960d3afca7ad2c89c8f8da5d219c4971ead92bcfdad5d513"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\461e8155-c996-4cde-ae4a-1945ef3aeb0a-resources.json",
+    "sha256": "994c08096a3b0f4fe5c94504a7c10879031d3949d776519579e3317ce413d798"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\4e69ab73-772e-4d0c-80f3-6ea0c4c5bef8.log",
+    "sha256": "e403a54aa992593e768a92396b41d6f785c0c7b88fedb54fd65bf57858df51a5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\5f93b07e-1ed4-40d0-bc71-1d2f085050d1-gpu.csv",
+    "sha256": "632ab58d064a67d6f6d0a3b858bdf55ea99ecd092ef60559192462a76045a588"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\5f93b07e-1ed4-40d0-bc71-1d2f085050d1-resources.json",
+    "sha256": "290ed072ac413d1146e8bfd4b2b0f278db3a927f545d420b0ed5f3362b2408c5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\65027d9c-9e2a-4406-bf6d-93dd25db48e6.log",
+    "sha256": "6914a121a93a0d7d31b7e7a3648495b6d4b57ac7c5503ea3cdb0cae22dad7c41"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\678d7c13-7b65-49cc-942b-2a6dd72f7333.log",
+    "sha256": "87ee95781fd5e396bb3e5bdfeb4bad0cbb720f17382da71da04a611b0c84fba5"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\6d1835fe-2149-499f-86d6-4fc3445195f0-gpu.csv",
+    "sha256": "e41581cc72ab226a4e0830152b2b68a009f16c4e34c4d85101bc38a4d3e4600b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\6d1835fe-2149-499f-86d6-4fc3445195f0-resources.json",
+    "sha256": "d8a0ebd5b7075eb75548966df834c1e8be812b2606fed3e3116104279263da28"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\99bf75b9-4c0e-46e9-9f6d-9ea61a888444.log",
+    "sha256": "8baf96601a477b783e40932e1f88022e9d5b146272547404ccd2c04907bea2e8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\9c9f9876-2472-40e6-9fd1-f841e604dda4.log",
+    "sha256": "28012a0fc7e357ae629aee38b51dda2ad738049c03fb667c184df014949f46f8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\b14ffb30-ee1e-4dc5-a271-694fc785743d.log",
+    "sha256": "a30517ae93233ad2cbde8787e7fb2dd248c41800ce71f29a7f0a35c8f9524174"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\db841f3d-2b6b-4a99-a13a-779d11d49cf3.log",
+    "sha256": "79debaeec06170eeac411202ac8db7b357ac43c95c196ae70c2d0c7a5cf1a50c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\ddb9b430-6333-4ece-9abe-c04e02f3b149-gpu.csv",
+    "sha256": "9298bb1f6df4c8eb3191f4e7c62a50ad606ee02515e0e356551f6a4c38065a60"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\ddb9b430-6333-4ece-9abe-c04e02f3b149-resources.json",
+    "sha256": "51b99a2cf98631f78f5e38db7a4652241fc1245a520290792669c9e0932a96ac"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\ded58177-4759-4e27-bf30-13199899b535.log",
+    "sha256": "a5477aef1db29c868cc2d95aec4c3d278bb08be8a60af124d6179420b77e2ec2"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\f632d39a-e4b7-471c-8e26-6b51b430079f-gpu.csv",
+    "sha256": "2fa65b7160bc769edf21ac979513c86773c7fae26eb83196bb9035ada15680d0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\f632d39a-e4b7-471c-8e26-6b51b430079f-resources.json",
+    "sha256": "186cce4b8c75eab30ba225c90ea7310a75875b5afced6b122fed84f9368016d8"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\f7f97bb5-5422-4b8b-8391-22a47005b1c2-gpu.csv",
+    "sha256": "4b3faa96d7f6ebebf40040c97a0a62dc4732a2e7f7fc2daeab207fe90f497e2f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\f7f97bb5-5422-4b8b-8391-22a47005b1c2-resources.json",
+    "sha256": "e9f58c4307c1ebbd3d1cfd1b8062ddd4dc7671b807cd1dc60c0fb1fcbb74671d"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\native\\fd0b12ae-196f-49f1-9efb-86d67ea71550-facts.json",
+    "sha256": "50e2553a1d4ea9e69eb40be986f97457a68c431cf048623d49a6709d30eb2fdc"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\provider.json",
+    "sha256": "6705309e94453528394f91a864b9bcfc512284a746fedf4bce2387afa63cd7ce"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-long2\\result.json",
+    "sha256": "acfc9e269c1f8030ad2ca001b92156f77ddfae08f3a543fff515641d0d449c61"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic1\\native\\7d3c80f5-9749-4614-8796-9815d30a97c2.log",
+    "sha256": "86dda2eb359ef7b8392582986e428eb5dccecafea89a988f24671b78efc71322"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic1\\native\\85bcd4c7-5076-4de9-84a5-82ade60ea1c3-facts.json",
+    "sha256": "1fb57df5b7652e9eeb25581f7fbcd05d337f188adce33e10c57b71df504db54e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic1\\native\\ea3b03f3-2dbd-47c9-814e-63d14e66f927-gpu.csv",
+    "sha256": "cf6199e628a8a3abc5030e63ca5be60cbd13d259a9ca0e52f8096b9e59507e4f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic1\\native\\ea3b03f3-2dbd-47c9-814e-63d14e66f927-resources.json",
+    "sha256": "88f8bdb98d57212023e4546e2ab8c403c2bd75abc4d928c11fc985a587c5520f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic1\\provider.json",
+    "sha256": "3715142941836f82db5d2e1987f9c19fc1fd55d514404939974c793b2801338f"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic1\\result.json",
+    "sha256": "c2d3a324e888ac9de3fdb852c1640ed18aa5719a4a395c8afcd55c277a7d79a7"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic2\\native\\7c837d16-70b2-4014-9bc8-d741b50df4ba-gpu.csv",
+    "sha256": "fb6e4cf009194d98fc1a597a12691cb43d57713952e7fe28c3be856679c8df24"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic2\\native\\7c837d16-70b2-4014-9bc8-d741b50df4ba-resources.json",
+    "sha256": "9f3f30b542b9fa5149f6fc89c6739f7129278e5e86f16a38c101a44348a16cef"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic2\\native\\88aefadd-7694-4d38-9e8c-6afac8fcf8ac.log",
+    "sha256": "6d1249176fcc0a4b8f95e95deaef57563334b7d48aa6f2e697ff2ca630498e43"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic2\\native\\e4b69ff8-57d5-4b32-9151-7bb2fbbe79f5-facts.json",
+    "sha256": "b39513f3ea8d69631800743e5b93f31d0eb8a8223fbdd562c008bd1a9ecad7cc"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic2\\provider.json",
+    "sha256": "61aebf5742470b6edcbc2bdde2079882a7139f8da05572a97b77bcb5b313288e"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u-topic2\\result.json",
+    "sha256": "d348af09cc2011618d27d99060060dec12eb6d374c9bbaf930f707ce1d3b1924"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u1\\native\\7a31c2e6-e36b-42ec-b9dd-a2c4881dcc97.log",
+    "sha256": "e42cde016db43440fe285f86186f4141d33f46b89d73b84a39875c1f255edf35"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u1\\native\\8c2c01f8-0f3e-4441-9a1a-850f9247d5f7-gpu.csv",
+    "sha256": "079761fe11478e0d308d999071b36ec383f322872e4249b8f51ea1e77e3b112b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u1\\native\\8c2c01f8-0f3e-4441-9a1a-850f9247d5f7-resources.json",
+    "sha256": "0456dc75b6e5c45141856ea8098e2cf939602e15adb2600a9427dc2a6ba4dcd0"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u1\\native\\bb64b36d-f1e4-43d1-b9bc-8cdaf50c8c22-facts.json",
+    "sha256": "1628b63785b209a9321bdb1096f94ffd10c2653160fd60f36db1df4052f4f1ab"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u1\\provider.json",
+    "sha256": "757d5bc69b0558189e15435e7bfc4a00883a50c82eda4d7286a35c4d5462c230"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u1\\result.json",
+    "sha256": "01a94f4ea3a53d5a75d771eeebd6c4a36761688f5fe15b215a0cd6bdfce1c148"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u2\\native\\12a9e10a-18e6-457a-a69d-863fa1f5055d-facts.json",
+    "sha256": "114b40caf1649f7172dc3d98fd192fcf575e0c4893a993a644cff00619f4875c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u2\\native\\660c5881-97b2-4bda-9674-b0c2779ed886-gpu.csv",
+    "sha256": "402ac86473ced669b088f75724022f22c7a2731e78d7e76befaeebf0047aebff"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u2\\native\\660c5881-97b2-4bda-9674-b0c2779ed886-resources.json",
+    "sha256": "00e781af772cee223b986bb50fa28058654dfbe6c661cda84367454a0928466b"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u2\\native\\8e79449b-2eed-4bcb-b590-e663d31cdb4c.log",
+    "sha256": "aba39e835e30fce9fb74ec8cd406f0e91892c46e7b837f7b3732b107d5da3d2c"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u2\\provider.json",
+    "sha256": "d90b2d60769ea759f748c455812b5b27f0371f665943239122733f8f07e11222"
+  },
+  {
+    "file": "external-assets\\diagnostics\\c12g\\u2\\result.json",
+    "sha256": "188c9670bf3889351ddfc7a457a393756e8ea0333c5f9b812598acac96908893"
+  },
+  {
+    "file": "src\\persianasr\\__init__.py",
+    "sha256": "1736da779b0ba8f89a013d668f4ba232ef609111cead016441f2d8416b6a8b00"
+  },
+  {
+    "file": "src\\persianasr\\__main__.py",
+    "sha256": "92ad5768091487654d35fad0d3d6cd2d417c1cb6390092f0be2d1c7e6d3ef315"
+  },
+  {
+    "file": "src\\persianasr\\accelerator_diagnostics.py",
+    "sha256": "bbd6f281d75c34aa11d5ce59cc46cc7d14af23f67bd3ba1f945b8bf2b560b7c7"
+  },
+  {
+    "file": "src\\persianasr\\audio\\__init__.py",
+    "sha256": "8937604b6e4149bcd46e113bba563f5a3244a41656082c9ac8c6d44cee57764a"
+  },
+  {
+    "file": "src\\persianasr\\audio\\inspection.py",
+    "sha256": "1ee85bcdf62768cbea96154baeee2140f63e9dc29d3dd16c1d8d7c9e6e98d1d4"
+  },
+  {
+    "file": "src\\persianasr\\audio\\media.py",
+    "sha256": "5fde5e7f9102aed6c73e9a5210c07330a8c3fe6d4cd44f78b75fec72ee745049"
+  },
+  {
+    "file": "src\\persianasr\\audio\\preparation.py",
+    "sha256": "1dbbf14256773c84568bd7d427f75d8abed4e95c3f669087063c9898b03e7ee7"
+  },
+  {
+    "file": "src\\persianasr\\audio\\waveform.py",
+    "sha256": "51742ccc80d42cb4a5f0d8e9f59ad3092cb8c1f11875d04a63b609c64cf1de97"
+  },
+  {
+    "file": "src\\persianasr\\backends\\__init__.py",
+    "sha256": "378ef030b09089f4d9961f56dc9eb9ec78da6044fe7e3b5d23b6be09473e840a"
+  },
+  {
+    "file": "src\\persianasr\\backends\\accelerated.py",
+    "sha256": "dc5184ab6a1345126d17283a49835104915bf6b9b3b7865f8b260dacbf585f71"
+  },
+  {
+    "file": "src\\persianasr\\backends\\accelerated_assets.py",
+    "sha256": "2080d0b0bad8417adc9398bfac929f93e2a5029e32334a3be8cac604a73f0203"
+  },
+  {
+    "file": "src\\persianasr\\backends\\mock.py",
+    "sha256": "8589a6a66313cfb4149b1315671f5dd141c5d9fc8fe06274ad3c8040f47152d0"
+  },
+  {
+    "file": "src\\persianasr\\backends\\whisper-trusted-assets.json",
+    "sha256": "5452f8779537ffcf5c67d86a9da7f984905dd099f8895fd0dc941d7649cb956e"
+  },
+  {
+    "file": "src\\persianasr\\backends\\whisper.py",
+    "sha256": "924d457b352cd2835663e00b18b7f3156d0c636eb12d176d2bc506d00f4189d7"
+  },
+  {
+    "file": "src\\persianasr\\backends\\whisper_assets.py",
+    "sha256": "2c14b9630c06a456499e10e68c70feb897cedf4890adc3c24029fba5a21ed90b"
+  },
+  {
+    "file": "src\\persianasr\\capture-worklet.js",
+    "sha256": "2ea1429cd00a20e6b05587efd4d683265ef3d4c494a77f5532a92dbdcb5c710f"
+  },
+  {
+    "file": "src\\persianasr\\checkpoints.py",
+    "sha256": "4c559a2a0cc796d1e92e2de9781b656d3de7e6d149946960b47a86ad24b8bb13"
+  },
+  {
+    "file": "src\\persianasr\\cli.py",
+    "sha256": "f388348b1ad88ade73351dbfba03ee30f0f0b8603ea5ac22e991f72765d56cbc"
+  },
+  {
+    "file": "src\\persianasr\\config.py",
+    "sha256": "e18b65b1e015b3913b645329f890383551e4b2e0656a42dba14e706f8cd084c4"
+  },
+  {
+    "file": "src\\persianasr\\cuda_runtime.py",
+    "sha256": "a35a242c08b107dc8b82e284d5cebc87a2b01685ee5b90e910747e1085d2c0c2"
+  },
+  {
+    "file": "src\\persianasr\\doctor.py",
+    "sha256": "2fb032a62c9bb5a6db483dfaafb21f60c4035d41968a5399aced4530ac879de7"
+  },
+  {
+    "file": "src\\persianasr\\drafts.js",
+    "sha256": "5227bedec3cfb1ad16d0871cbe634e7f0dd577887b180f1676b190c655332f04"
+  },
+  {
+    "file": "src\\persianasr\\errors.py",
+    "sha256": "911f730b40ba59d9199c1af6799b83f815a34dc6b2886319b842fa992bc29a4d"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\__init__.py",
+    "sha256": "aafccc20aef19bbd619ef6ef0fa8c3916f23a817ea7d1d7a327ed170b79b45ec"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\alignment.py",
+    "sha256": "a45ddebd41ca864e0f2d1582495311fe5b02a8b5fb3ef535be3c19d2365bedbf"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\benchmark.py",
+    "sha256": "cb41849f964ac9f0efee5d143f77e2b8305d11bec4064c420300e2d1cce9d55c"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\datasets.py",
+    "sha256": "f60918cca780037e65bd5316ef249d3a14605ca870eae2fe652b21557bada1ee"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\experiment.py",
+    "sha256": "23b62dbf9086dee288b3c474e5dc4d12f78d50b2bb2f3dbc5846a8cdee2a0ae1"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\inputs.py",
+    "sha256": "6ec61d56f5f97f5a0bae198d06a6ca8f38709ffdd5588fb0d720ed03f5b100aa"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\meeting.py",
+    "sha256": "94d9b31f0448a7f4e78f87835260b88b44cf9af04582d31ed40be3f7dea9d0f4"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\memory.py",
+    "sha256": "cb568342f5ad9887763d56df6e5b8adee07b764556b4b91b5f7a4cffce8267d8"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\offline.py",
+    "sha256": "17862b7f381afe4f04b270217e132c276b477f05876250446168f7532372bd6d"
+  },
+  {
+    "file": "src\\persianasr\\evaluation\\streaming.py",
+    "sha256": "ff746239a1b068171db581d7df4bc8ba70fe25b6468b427fb72c9b0ef428f3ae"
+  },
+  {
+    "file": "src\\persianasr\\exporters\\__init__.py",
+    "sha256": "205d9abd6d07a1a9f3fe4c5d72a9e74bfcd2c417ce4b708de011d11f0842b604"
+  },
+  {
+    "file": "src\\persianasr\\file_routing.py",
+    "sha256": "89ff0da2134ab420b3e3ca6bc7389e9e56c77d237e7db2688a530c4a99bc605b"
+  },
+  {
+    "file": "src\\persianasr\\hybrid_streaming.py",
+    "sha256": "fb614410821101af88e34a61abe0bf171c16db2999ca3bdda433d340319e279b"
+  },
+  {
+    "file": "src\\persianasr\\live-ui.js",
+    "sha256": "4cfbb897c703d1ea1cf634db328c5d26bfcc7a82008a3cfbd75dc89572810c38"
+  },
+  {
+    "file": "src\\persianasr\\live-worklet.js",
+    "sha256": "ac84854b16d68d5e9160136338dbc57e5367d58bc44953736c305bfab56e0931"
+  },
+  {
+    "file": "src\\persianasr\\live.js",
+    "sha256": "9fec579fccf85588bf5f4d47a1e8015f972f7622aa6659cae2df29e4af64b02b"
+  },
+  {
+    "file": "src\\persianasr\\meeting.js",
+    "sha256": "17fb8747133e8e01708f742f207d789961ff53c29dfd125b6d39e64260a13a82"
+  },
+  {
+    "file": "src\\persianasr\\meeting.py",
+    "sha256": "8e366e70bfa1e40d6f35c1ff838b6169150fa7ef4545f6a0ab32b3ee0d3efdce"
+  },
+  {
+    "file": "src\\persianasr\\meeting_facts.py",
+    "sha256": "e6d0b75abd4fa86811b87fefd29291094fe055df936d0810c8c2a3c01fe51c82"
+  },
+  {
+    "file": "src\\persianasr\\meeting_local.py",
+    "sha256": "6245a45cc6c916d2a5b2c8bdea7c3899ec4afc855b611a2b1c03a66da6107ec7"
+  },
+  {
+    "file": "src\\persianasr\\meeting_resources.py",
+    "sha256": "499842310528cb84caf6471b52e476a93c368e5a81ea946585712f229826e556"
+  },
+  {
+    "file": "src\\persianasr\\meeting_synthesis.py",
+    "sha256": "39e5dfde6f80d37b96e3befcb77928f5e7af5408390880c76280ba556b60e021"
+  },
+  {
+    "file": "src\\persianasr\\pipeline\\__init__.py",
+    "sha256": "550f0d6854a9abda34094dd3ecc2ce27555823df3989f13d906f0dbbd88b411b"
+  },
+  {
+    "file": "src\\persianasr\\pipeline\\long_audio.py",
+    "sha256": "498a14078c44b4f435a22dc6ca7620148c8387e2b6c527a77d0761afcce87cb0"
+  },
+  {
+    "file": "src\\persianasr\\profiles.py",
+    "sha256": "2bf36a6b9be14c4be07bc933cc8b64c9e04ce0d3e87e446b9ed9bacd515c9ba6"
+  },
+  {
+    "file": "src\\persianasr\\recorder.js",
+    "sha256": "1d485d7aefa74444f42ffae339d68c2b84709fc1f232ce3961bb0517cee69c1b"
+  },
+  {
+    "file": "src\\persianasr\\registry\\__init__.py",
+    "sha256": "451d63f887aa576f93e8423056e5081a4e17e11eb6d6d3a7813e448c92b79163"
+  },
+  {
+    "file": "src\\persianasr\\schemas\\__init__.py",
+    "sha256": "08e2965a12bd9bdeeccde9fd319671c117f13f40cd2615e4d1bc8165a83d5f2b"
+  },
+  {
+    "file": "src\\persianasr\\streaming.py",
+    "sha256": "5a6a37e80370e21df8f525751ea44045a00190d1125a11a846f5612b867c05fd"
+  },
+  {
+    "file": "src\\persianasr\\studio.css",
+    "sha256": "09ae5a0376caa17f394c9d56f879b5a478540193b0e8d3b89cae7b252c099d12"
+  },
+  {
+    "file": "src\\persianasr\\studio.html",
+    "sha256": "460156cd3b0f82719d9ee2acd574927891c954862003bed5bf7a279bad1e220f"
+  },
+  {
+    "file": "src\\persianasr\\studio.js",
+    "sha256": "18c5ee7da6a792479568915938e35a914fc8798bea53c4a60e4959cc2cc1ce72"
+  },
+  {
+    "file": "src\\persianasr\\studio.py",
+    "sha256": "472ac9c47a86123261381aafb8b884fcb4e728ffa5c67dd08f6a9d585249a209"
+  },
+  {
+    "file": "src\\persianasr\\studio_checkpoints.py",
+    "sha256": "d78b14c72e925e4f98cac873e237c3a45b0f02f794f0b560c3de38e2e000594f"
+  },
+  {
+    "file": "src\\persianasr\\studio_launcher.py",
+    "sha256": "f40e2cf9ebc0a2866928a58e08c971d0eb0175da715427df6ed0f8750b454d00"
+  },
+  {
+    "file": "src\\persianasr\\studio_meeting.py",
+    "sha256": "e908f6a4cb59cc1ebaeb2964b467577f45874de022dfab9036d33a0a6a0a9d7d"
+  },
+  {
+    "file": "src\\persianasr\\studio_meeting_service.py",
+    "sha256": "256a2801b46d9f571c7d86fc3172a0cee31c48984c11747564d5941a16e9d61e"
+  },
+  {
+    "file": "src\\persianasr\\studio_storage.py",
+    "sha256": "b77edd99beaa946d5f98bdeb52ee28ed0b7e9296875f2509e2a313b947c16ac8"
+  },
+  {
+    "file": "src\\persianasr\\studio_stream.py",
+    "sha256": "71615373e43eba987579215233917b8d35c55231f29720bd439b95b10cdaebf4"
+  },
+  {
+    "file": "src\\persianasr\\studio_transcript.py",
+    "sha256": "2dfe71db332427eb08de2ad5d586281949c5db243ad459a840277bd905f7f9ee"
+  },
+  {
+    "file": "src\\persianasr\\text\\__init__.py",
+    "sha256": "5c8a6bc734c8d69fd27c7676711625fb3a172f2503da95f30f5734446a35a38a"
+  },
+  {
+    "file": "src\\persianasr\\transcript.py",
+    "sha256": "83715a1570c2cfbbb68ee7402408b76539f5c59d39aeb28af9322da28d1f5c00"
+  },
+  {
+    "file": "src\\persianasr\\workspace.js",
+    "sha256": "d4385a5bc601cae31c0262515d1286780e2e4d86cd07dd3239fdb060f4995e2c"
+  },
+  {
+    "file": "src\\persianasr.egg-info\\dependency_links.txt",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "file": "src\\persianasr.egg-info\\entry_points.txt",
+    "sha256": "1cdeabeae9c4131d367046c475babf1d2dd2ef22df662a95a0d77e4101bedf14"
+  },
+  {
+    "file": "src\\persianasr.egg-info\\PKG-INFO",
+    "sha256": "163c3a390c0225f470d312bb9bf856c254c214866987507b42cdb0f15284ca34"
+  },
+  {
+    "file": "src\\persianasr.egg-info\\requires.txt",
+    "sha256": "6b41b702d11272c4b7f0b236a38722a786070f9955e5cf91f31eec1b60631353"
+  },
+  {
+    "file": "src\\persianasr.egg-info\\SOURCES.txt",
+    "sha256": "ad56efc08e7a31eee90a1c1cddbb1018c75484b601f6dc022922008c2fa745f7"
+  },
+  {
+    "file": "src\\persianasr.egg-info\\top_level.txt",
+    "sha256": "4419786940245263929970d89f7c7be08522b2b510febf49b35e942716cc9720"
+  },
+  {
+    "file": "tests\\fixtures\\meeting-quality-heldout-h.fa.json",
+    "sha256": "9b58b6fde24f79a45cb742cb175b988b3434ecc982db9b6490596f9bd729cda6"
+  },
+  {
+    "file": "tests\\fixtures\\meeting-quality-regressions.fa.json",
+    "sha256": "a90b4bf888b2360325378b475f5ac52d5e46d361aba42558d6dd6643e154c2a5"
+  }
+]

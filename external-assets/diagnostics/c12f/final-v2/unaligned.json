@@ -1,0 +1,282 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "جلسهٔ بعد از این نشست تایید شد و اعلام شد که آنلاین برگزار خواهد شد.",
+    "main_topics": [
+      {
+        "text": "تایید جلسهٔ بعد",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصویب شد جلسهٔ بعد آنلاین برگزار شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "تصویب شد جلسهٔ بعد آنلاین برگزار شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصویب شد جلسهٔ بعد آنلاین برگزار شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "action_items": [],
+    "warnings": [
+      "needs_review — طبقه‌بندی محلی و قواعد، تأیید معنایی یا انسانی نیستند.",
+      "خلاصه از نقل‌قول‌های منبع ساخته شده است؛ خطاهای ASR اصلاح یا تأیید نشده‌اند.",
+      "نثر پیشنهادی با کنترل خودکار ساخته شد؛ تأیید مستقل انسانی نیست.",
+      "رم آزاد کمتر از ۲ گیبی‌بایت بود؛ پذیرش منابع رد است و تولید عادی باید غیرفعال بماند.",
+      "حافظهٔ آزاد کمتر از ۲ گیبی‌بایت بود؛ معیار منابع نمایش صنعتی پاس نشده است."
+    ],
+    "findings": [
+      {
+        "text": "تصویب شد جلسهٔ بعد آنلاین برگزار شود.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصویب شد جلسهٔ بعد آنلاین برگزار شود."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-82f3e9c695dc6b8d1b11",
+        "kind": "decision",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "decision",
+        "superseded_by": []
+      }
+    ],
+    "summary_evidence": [
+      {
+        "text": "جلسهٔ بعد از این نشست تایید شد و اعلام شد که آنلاین برگزار خواهد شد.",
+        "evidence": [
+          {
+            "region_id": "r1",
+            "quote": "تصویب شد جلسهٔ بعد آنلاین برگزار شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "synthesis_status": "draft"
+  },
+  "case": "unaligned",
+  "source": {
+    "job_id": "1aec5945-c0d3-5bae-9ee8-80fc8c382552",
+    "transcript_id": "1aec5945-c0d3-5bae-9ee8-80fc8c382552",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "r1",
+        "text": "تصویب شد جلسهٔ بعد آنلاین برگزار شود.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "6c9e5974e0865b9a6079ab47a4cde46673e066b81586838af6ec894888ea3f96",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 5.906999999890104,
+    "preparation_seconds": 0.0,
+    "native_seconds": 3.8289999996777624,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1"
+        ],
+        "source_slot_map": {
+          "s0": "r1"
+        },
+        "input_tokens": 306,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.5939999998081475,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 306,
+            "prompt_ms": 215.385,
+            "prompt_per_token_ms": 0.7038725490196078,
+            "prompt_per_second": 1420.7117487290202,
+            "predicted_n": 17,
+            "predicted_ms": 360.344,
+            "predicted_per_token_ms": 22.5215,
+            "predicted_per_second": 44.40201585151966
+          },
+          "tokens_evaluated": 306,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "decision"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 3080720384,
+        "peak_private_bytes": 3852939264,
+        "minimum_system_available_bytes": 1755516928,
+        "ram_sample_count": 31,
+        "gpu_sample_count": 30,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 3080720384,
+    "peak_private_bytes": 3852939264,
+    "minimum_system_available_bytes": 1755516928,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 567,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تایید جلسهٔ بعد",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "جلسهٔ بعد از این نشست تایید شد و اعلام شد که آنلاین برگزار خواهد شد.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.359999999869615,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 567,
+              "prompt_ms": 373.753,
+              "prompt_per_token_ms": 0.6591763668430335,
+              "prompt_per_second": 1517.044679240033,
+              "predicted_n": 100,
+              "predicted_ms": 1942.641,
+              "predicted_per_token_ms": 19.622636363636364,
+              "predicted_per_second": 50.96155182558177
+            },
+            "tokens_evaluated": 567,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 362,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "s0": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 0.875,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 362,
+              "prompt_ms": 244.712,
+              "prompt_per_token_ms": 0.6759999999999999,
+              "prompt_per_second": 1479.2899408284025,
+              "predicted_n": 26,
+              "predicted_ms": 562.257,
+              "predicted_per_token_ms": 22.49028,
+              "predicted_per_second": 44.463652742429176
+            },
+            "tokens_evaluated": 362,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 3.297000000020489,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "r1"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1906429952,
+        1854046208
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 0.83385,
+    "token_generation_seconds": 2.865242,
+    "generated_tokens": 143,
+    "total_seconds": 11.046999999787658,
+    "synthesis_seconds": 3.297000000020489
+  },
+  "elapsed_seconds": 11.453000000212342,
+  "replayed_classifications": false,
+  "memory_before": {
+    "physical_total": 16952647680,
+    "available": 4860444672,
+    "physical_load_percent": 71,
+    "commit_limit": 23981465600,
+    "commit_available": 5052968960,
+    "commit_used": 18928496640
+  },
+  "memory_after": {
+    "physical_total": 16952647680,
+    "available": 4849070080,
+    "physical_load_percent": 71,
+    "commit_limit": 23981465600,
+    "commit_available": 5026119680,
+    "commit_used": 18955345920
+  },
+  "system_memory": {
+    "samples": 102,
+    "available_min": 1755443200,
+    "available_max": 4880633856,
+    "working_set_peak": null,
+    "private_peak": null,
+    "parent_working_set_peak": 42598400,
+    "physical_load_peak_percent": 89
+  },
+  "independent_human_review": "pending"
+}

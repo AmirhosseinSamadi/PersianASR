@@ -1,0 +1,206 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "b545eedb2716d81f1c9e7305dbd920326acde26bd858f445d73e7d2cea45f938",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 6.280999999959022,
+    "preparation_seconds": 0.0,
+    "native_seconds": 5.077999999979511,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "p0"
+        ],
+        "source_slot_map": {
+          "s0": "p0"
+        },
+        "input_tokens": 310,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.5940000000409782,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 310,
+            "prompt_ms": 217.64,
+            "prompt_per_token_ms": 0.7020645161290322,
+            "prompt_per_second": 1424.370520124977,
+            "predicted_n": 17,
+            "predicted_ms": 351.243,
+            "predicted_per_token_ms": 21.9526875,
+            "predicted_per_second": 45.5525092315007
+          },
+          "tokens_evaluated": 310,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "task"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2999361536,
+        "peak_private_bytes": 3785986048,
+        "minimum_system_available_bytes": 1903017984,
+        "ram_sample_count": 37,
+        "gpu_sample_count": 37,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2999361536,
+    "peak_private_bytes": 3785986048,
+    "minimum_system_available_bytes": 1903017984,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 581,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصیح مهلت",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "نگار اعلام کرد که راهنما تا پنجشنبه نوشته می‌شود.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.218000000109896,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 581,
+              "prompt_ms": 406.432,
+              "prompt_per_token_ms": 0.6995387263339071,
+              "prompt_per_second": 1429.5134241398314,
+              "predicted_n": 89,
+              "predicted_ms": 1775.265,
+              "predicted_per_token_ms": 20.17346590909091,
+              "predicted_per_second": 49.57006418760016
+            },
+            "tokens_evaluated": 581,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 638,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصیح مسئولیت",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "نگار اعلام کرد که راهنما را تا پنجشنبه می‌نویسد.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.2659999998286366,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 638,
+              "prompt_ms": 424.995,
+              "prompt_per_token_ms": 0.6661363636363636,
+              "prompt_per_second": 1501.194131695667,
+              "predicted_n": 92,
+              "predicted_ms": 1836.839,
+              "predicted_per_token_ms": 20.185043956043955,
+              "predicted_per_second": 49.54163103026449
+            },
+            "tokens_evaluated": 638,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "unsupported person/assignment; self-commitment weakened into an announcement without a personal doer"
+      ],
+      "rejected_attempts": [
+        "self-commitment weakened into an announcement without a personal doer",
+        "unsupported person/assignment; self-commitment weakened into an announcement without a personal doer"
+      ],
+      "seconds": 4.562999999849126,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "p0"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        2004377600,
+        1922666496
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 1.049067,
+    "token_generation_seconds": 3.963347,
+    "generated_tokens": 198,
+    "total_seconds": 12.062000000150874,
+    "synthesis_seconds": 4.562999999849126
+  },
+  "findings": [
+    {
+      "text": "نگار گفت من راهنما را تا پنجشنبه می‌نویسم.",
+      "evidence": [
+        {
+          "region_id": "p0",
+          "quote": "نگار گفت من راهنما را تا پنجشنبه می‌نویسم."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": "نگار",
+      "due_date": "پنجشنبه",
+      "finding_id": "f-169b5b823c62b64ca7e5",
+      "kind": "task",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "task",
+      "superseded_by": []
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "inputs": [
+    {
+      "case": "short",
+      "baseline": "external-assets\\diagnostics\\c12f\\baseline\\short.json",
+      "baseline_sha256": "94d2b9d2c9a733fee9bfd2aa244307076a0413fb5300acdcc758f362d4873404",
+      "candidate": "external-assets\\diagnostics\\c12f\\final-v1\\short.json",
+      "candidate_sha256": "3d21d573450d19c6e01a966516e7b4ddab30e2794b601deae5322b9d54f2d800"
+    },
+    {
+      "case": "no_decisions",
+      "baseline": "external-assets\\diagnostics\\c12f\\baseline\\no_decisions.json",
+      "baseline_sha256": "62b0ff35eb0954eea5cab84c7e755ee938b6a0008c72719a505defd00472f822",
+      "candidate": "external-assets\\diagnostics\\c12f\\final-v1\\no_decisions.json",
+      "candidate_sha256": "9ea090bbc0fa716f85ee7492a424ab548cd55c15f3970282e311f72a29ab8f6a"
+    },
+    {
+      "case": "ambiguous",
+      "baseline": "external-assets\\diagnostics\\c12f\\baseline\\ambiguous.json",
+      "baseline_sha256": "8aab6957d6888381b238a34cd2503ee26838f41e00c383628c7ef285405b0095",
+      "candidate": "external-assets\\diagnostics\\c12f\\final-v1\\ambiguous.json",
+      "candidate_sha256": "47e822c5255e99def56e6a4c9c88a4deb1b91ea7e5c0cd863b96c798af2b6a52"
+    },
+    {
+      "case": "revised",
+      "baseline": "external-assets\\diagnostics\\c12f\\baseline\\revised.json",
+      "baseline_sha256": "615a83a15e536471178b6f2f54eb723f9f45fbc75eb98d11c20b5f18f6ce898a",
+      "candidate": "external-assets\\diagnostics\\c12f\\final-v1\\revised.json",
+      "candidate_sha256": "f6e0a06ad531472548ed547fea7e11fb7e10c1ef8084762c92d4aac511459213"
+    },
+    {
+      "case": "asr_errors",
+      "baseline": "external-assets\\diagnostics\\c12f\\baseline\\asr_errors.json",
+      "baseline_sha256": "b1551741c95742fb6417d0ae676141cd393370bc5ca9ba26ce12d0779710f5ab",
+      "candidate": "external-assets\\diagnostics\\c12f\\final-v1\\asr_errors.json",
+      "candidate_sha256": "790d9d4f4d25ff850813bed27a42907c34686d96cf2c61429d00902a372cc127"
+    },
+    {
+      "case": "unaligned",
+      "baseline": "external-assets\\diagnostics\\c12f\\baseline\\unaligned.json",
+      "baseline_sha256": "31e34d078a16ad0535d0da4f426aadc7c0040c73dfe01e1f1d65c8c09b957e51",
+      "candidate": "external-assets\\diagnostics\\c12f\\final-v1\\unaligned.json",
+      "candidate_sha256": "f9adcb5c3901e197897b66483fb76bb7877dcece7fc0dc1b23847a67f1739e95"
+    },
+    {
+      "case": "long",
+      "baseline": "external-assets\\diagnostics\\c12f\\baseline\\long.json",
+      "baseline_sha256": "adb74ab6d7c5c1b9023edf15664aaff9e451cec5e5abad16a8e4ff216c0a7404",
+      "candidate": "external-assets\\diagnostics\\c12f\\final-v1\\long.json",
+      "candidate_sha256": "e31b697206fe29c192ea6b285aba1b9720fbf556057b7081540e232505228418"
+    },
+    {
+      "case": "multi_topic",
+      "baseline": "external-assets\\diagnostics\\c12f\\baseline\\multi_topic.json",
+      "baseline_sha256": "36928d1fbfd6f0d165d73d674bbc14337e758665e5a6f5920e0f6f0131f7bc79",
+      "candidate": "external-assets\\diagnostics\\c12f\\final-v1\\multi_topic.json",
+      "candidate_sha256": "9b8562a5a71dc7e8d024d9a51cec68563bbb9603d53e5f877bff4bc2fbc1ee0d"
+    },
+    {
+      "case": "real_asr",
+      "baseline": "external-assets\\diagnostics\\c12f\\baseline\\real_asr.json",
+      "baseline_sha256": "22ca54160223a90ee06f14d34f7c2b606893ab36705213255485514de7d1920b",
+      "candidate": "external-assets\\diagnostics\\c12f\\final-v1\\real_asr.json",
+      "candidate_sha256": "9136165f24d257c71d0b6568b592f8cac43c54810591a83c4818229e62ab08cd"
+    }
+  ],
+  "human_review_status": "pending",
+  "agent_edits_used_as_reference": false
+}

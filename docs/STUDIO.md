@@ -1,4 +1,32 @@
-# PersianASR Studio — 0.8 local preview
+**Phase8 transcript workspace (2026-11-03):** open a completed session from history,
+name it, and click a segment's time to play its original audio. Edit individual
+segments to retain their timing; search and keyboard controls appear above the
+list. Saves use the existing local revision-checked draft. SRT/WebVTT require
+structurally valid segment timing and a successfully saved aligned draft. A
+whole-text edit stays available but cannot be assigned invented subtitle timing.
+Restart Studio after updating, keep its existing output folder, and reload the
+page. See the [Phase8 report](V0.9.0_TRANSCRIPT_WORKSPACE_PHASE8.md).
+GPU/live settings and production defaults remain unchanged; live is experimental.
+
+> **Historical v0.8.5 instructions:** use [V0.8.5_ACCEPTANCE.md](V0.8.5_ACCEPTANCE.md).
+> The launcher selects `.venv-verify`, `.venv312`, then `.venv` and checks CPU-ASR prerequisites.
+> The professional Persian workspace adds review-first recording, WAV drop, dated history on
+> mobile too, and playback of retained audio beside each completed transcript. Genuine browser
+> upload/Whisper/edit/export checks passed. Microphone success is user-reported before this session;
+> independent physical acceptance of the redesigned page remains manual. PCM WAV only.
+> The dated v0.8.1/v0.8.3 sections below are historical evidence, including superseded launch and
+> session-only storage descriptions. See [V0.8.5_ENGINEERING_REPORT.md](V0.8.5_ENGINEERING_REPORT.md).
+>
+> v0.8.3 preview: persistent history/drafts, safe-boundary cancellation, retry and explicit
+> deletion are implemented. See [STUDIO_RELIABILITY.md](STUDIO_RELIABILITY.md) for current behavior,
+> storage limits and validation. Older dated sections below describe historical verification;
+> the real microphone/browser acceptance gap remains open.
+
+# PersianASR Studio — 0.8.1 local preview
+
+The UI/capture feature set remains the v0.8 preview. Current foundation/security/installation
+verification is recorded in `FOUNDATION_STABILIZATION.md`; evidence counts below are historical
+v0.8 observations, not new browser or microphone validation.
 
 The redesigned Persian RTL workspace connects the existing local speech engine to recording, WAV upload, installed
 model selection, short/long mode, per-chunk completion, text review/editing and export downloads.
@@ -125,3 +153,45 @@ permission/denial, short capture and playback, releasing the microphone indicato
 text after local processing, review-before-submit, 30-second cap, file upload, keyboard and narrow
 layout. The earlier browser URL-policy rejection remains respected; no alternate browser, renderer,
 file preview or tunnel was used to bypass it.
+
+
+## 2026-10-23 — silent microphone diagnosis and input selection
+
+Five recent user recordings had valid 48 kHz mono PCM16 WAV headers and positive duration,
+but every PCM sample was exactly zero. This confirms digital silence in captured files;
+it does not establish which device, driver, hardware mute or OS permission caused the silence.
+Both prepared Python environments resolve this same D-drive source checkout.
+
+Studio now provides a microphone selector, an input-list refresh button and the active track label.
+The selected input is passed as an exact browser device ID; an unavailable device produces a
+visible error rather than silently choosing another. Browser permission is still requested only
+when the user starts recording. Names may become available only after permission is granted.
+
+The level meter now reads actual captured PCM instead of a separate analyser branch. After
+three seconds of zero PCM, the page warns about the silent input. No incoming PCM frames produces
+a visible capture error and releases the microphone. On stop, an all-zero recording remains
+available for playback/download but is not submitted automatically or manually for transcription.
+Any nonzero PCM, including extremely quiet audio, passes this exact-silence check: this is not VAD,
+speech detection or a claim that the correct microphone is working. Switching to a valid recording
+or uploaded file restores transcription controls.
+
+To retest: restart Studio, reload with Ctrl+F5, select the physical microphone and record a short
+sentence. Confirm the meter moves, stop and listen to the WAV. If it remains silent, check the
+physical mute switch and Windows Settings > System > Sound > Input for the same microphone,
+including its input level and desktop/browser microphone permission. Select Whisper large-v3
+for real transcription; the mock does not recognize speech. Existing silent files cannot recover
+speech that was never captured.
+
+Validation: 18 deterministic Node checks passed, including exact device constraints, native WAV
+sample preservation, PCM meter level, silent versus quiet input, signal recovery, missing-frame
+cleanup and blocking silent submission. Tests use simulated devices; actual microphone acceptance
+still requires the user's physical-device retest. No browser-policy workaround or automatic
+microphone activation was used. The v0.8.2 source release and measured benchmark artifacts remain
+unchanged; these are subsequent uncommitted Studio fixes in the working tree.
+
+
+## v0.9.0 optional live extension
+
+See [streaming architecture](STREAMING_ARCHITECTURE.md), [protocol 1.0](WEBSOCKET_PROTOCOL.md),
+[Windows setup](GPU_SETUP.md), and [measured acceptance](V0.9.0_BENCHMARK.md).
+Existing HTTP routes, default CPU upload/recording and storage contracts remain. Live is disabled by default.

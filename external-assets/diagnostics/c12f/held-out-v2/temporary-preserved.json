@@ -1,0 +1,282 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "سفارش موقتاً متوقف شد.",
+    "main_topics": [
+      {
+        "text": "وقفیت سفارش",
+        "evidence": [
+          {
+            "region_id": "p0",
+            "quote": "تصویب شد سفارش موقتاً متوقف شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "تصویب شد سفارش موقتاً متوقف شود.",
+        "evidence": [
+          {
+            "region_id": "p0",
+            "quote": "تصویب شد سفارش موقتاً متوقف شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "action_items": [],
+    "warnings": [
+      "needs_review — طبقه‌بندی محلی و قواعد، تأیید معنایی یا انسانی نیستند.",
+      "خلاصه از نقل‌قول‌های منبع ساخته شده است؛ خطاهای ASR اصلاح یا تأیید نشده‌اند.",
+      "نثر پیشنهادی با کنترل خودکار ساخته شد؛ تأیید مستقل انسانی نیست.",
+      "رم آزاد کمتر از ۲ گیبی‌بایت بود؛ پذیرش منابع رد است و تولید عادی باید غیرفعال بماند.",
+      "حافظهٔ آزاد کمتر از ۲ گیبی‌بایت بود؛ معیار منابع نمایش صنعتی پاس نشده است."
+    ],
+    "findings": [
+      {
+        "text": "تصویب شد سفارش موقتاً متوقف شود.",
+        "evidence": [
+          {
+            "region_id": "p0",
+            "quote": "تصویب شد سفارش موقتاً متوقف شود."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-169b5b823c62b64ca7e5",
+        "kind": "decision",
+        "verification": "supported",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+        "model_kind": "decision",
+        "superseded_by": []
+      }
+    ],
+    "summary_evidence": [
+      {
+        "text": "سفارش موقتاً متوقف شد.",
+        "evidence": [
+          {
+            "region_id": "p0",
+            "quote": "تصویب شد سفارش موقتاً متوقف شود."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "synthesis_status": "draft"
+  },
+  "case": "temporary-preserved",
+  "source": {
+    "job_id": "a3a6844a-1197-52da-9dde-403a51bf562a",
+    "transcript_id": "778fff20-5266-544f-ba53-5587d7b6882b",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "p0",
+        "text": "تصویب شد سفارش موقتاً متوقف شود.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "7082bff1c71b0c7b5854eb1d8caa337626b865c9d8c00bd7f796c7a73171ca65",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 5.797000000020489,
+    "preparation_seconds": 0.0,
+    "native_seconds": 3.3580000002402812,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "p0"
+        ],
+        "source_slot_map": {
+          "s0": "p0"
+        },
+        "input_tokens": 301,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.6089999999385327,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 301,
+            "prompt_ms": 211.942,
+            "prompt_per_token_ms": 0.7041262458471761,
+            "prompt_per_second": 1420.1998660010756,
+            "predicted_n": 17,
+            "predicted_ms": 364.383,
+            "predicted_per_token_ms": 22.7739375,
+            "predicted_per_second": 43.90984211667394
+          },
+          "tokens_evaluated": 301,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "decision"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 3086061568,
+        "peak_private_bytes": 3865284608,
+        "minimum_system_available_bytes": 1836781568,
+        "ram_sample_count": 28,
+        "gpu_sample_count": 28,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 3086061568,
+    "peak_private_bytes": 3865284608,
+    "minimum_system_available_bytes": 1836781568,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 562,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "وقفیت سفارش",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "سفارش موقتاً متوقف شد.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 1.8280000002123415,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 562,
+              "prompt_ms": 376.331,
+              "prompt_per_token_ms": 0.6696281138790036,
+              "prompt_per_second": 1493.3662121908637,
+              "predicted_n": 71,
+              "predicted_ms": 1407.4,
+              "predicted_per_token_ms": 20.10571428571429,
+              "predicted_per_second": 49.7371038794941
+            },
+            "tokens_evaluated": 562,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 328,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "s0": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 0.921000000089407,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 328,
+              "prompt_ms": 249.492,
+              "prompt_per_token_ms": 0.7606463414634146,
+              "prompt_per_second": 1314.6714123098136,
+              "predicted_n": 26,
+              "predicted_ms": 593.412,
+              "predicted_per_token_ms": 23.73648,
+              "predicted_per_second": 42.12924578539025
+            },
+            "tokens_evaluated": 328,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [],
+      "seconds": 2.8120000001508743,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "p0"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        2010738688,
+        1934430208
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 0.8377650000000001,
+    "token_generation_seconds": 2.365195,
+    "generated_tokens": 114,
+    "total_seconds": 10.422000000020489,
+    "synthesis_seconds": 2.8120000001508743
+  },
+  "elapsed_seconds": 10.827999999979511,
+  "replayed_classifications": false,
+  "memory_before": {
+    "physical_total": 16952647680,
+    "available": 4957839360,
+    "physical_load_percent": 70,
+    "commit_limit": 23981465600,
+    "commit_available": 5100806144,
+    "commit_used": 18880659456
+  },
+  "memory_after": {
+    "physical_total": 16952647680,
+    "available": 4944760832,
+    "physical_load_percent": 70,
+    "commit_limit": 23981465600,
+    "commit_available": 5083734016,
+    "commit_used": 18897731584
+  },
+  "system_memory": {
+    "samples": 97,
+    "available_min": 1835618304,
+    "available_max": 4959866880,
+    "working_set_peak": null,
+    "private_peak": null,
+    "parent_working_set_peak": 40345600,
+    "physical_load_peak_percent": 89
+  },
+  "independent_human_review": "pending"
+}

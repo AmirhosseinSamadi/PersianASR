@@ -1,0 +1,74 @@
+{
+  "status": "plan only; acquisition and inference not authorized by this document",
+  "date": "2026-11-10",
+  "model": {
+    "repository": "Qwen/Qwen3-4B-GGUF",
+    "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "file": "Qwen3-4B-Q4_K_M.gguf",
+    "bytes": 2497280256,
+    "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf",
+    "license": "Apache-2.0"
+  },
+  "runtime": {
+    "repository": "ggml-org/llama.cpp",
+    "tag": "b12244",
+    "commit": "d5bbcd1f31dba754f716a26c3a4784502a6b9ede",
+    "license": "MIT",
+    "prerelease": true,
+    "assets": [
+      {
+        "role": "cpu",
+        "file": "llama-b12244-bin-win-cpu-x64.zip",
+        "bytes": 24930349,
+        "sha256": "318f11fadcbc3a86541ec55d9930cc76646c6b8d2ff18798c8477e9ff0dc452a",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12244/llama-b12244-bin-win-cpu-x64.zip"
+      },
+      {
+        "role": "cuda",
+        "file": "llama-b12244-bin-win-cuda-12.4-x64.zip",
+        "bytes": 288964428,
+        "sha256": "16eef900b8e952a11c6c654ce9a48e7be124067bdc480acca01cfd581aa122ab",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12244/llama-b12244-bin-win-cuda-12.4-x64.zip"
+      },
+      {
+        "role": "cuda_dlls",
+        "file": "cudart-llama-bin-win-cuda-12.4-x64.zip",
+        "bytes": 391443627,
+        "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12244/cudart-llama-bin-win-cuda-12.4-x64.zip"
+      }
+    ],
+    "extracted_executable_sha256": null,
+    "native_compatibility": "not tested"
+  },
+  "download_bytes_cpu_only": 2522210605,
+  "download_bytes_all": 3202618660,
+  "reserve_disk_gib": 10,
+  "observed_driver": "566.26",
+  "gpu_acceptance": "not tested",
+  "initial_settings": {
+    "context_tokens": 2048,
+    "output_tokens": 768,
+    "safety_tokens": 128,
+    "gpu_layers": 0,
+    "temperature": 0.0,
+    "seed": 42,
+    "timeout_seconds": 600.0,
+    "max_batches": 32
+  },
+  "adapter_prerequisites": [
+    "reject stop_type=limit",
+    "retain native placement diagnostics",
+    "pin device/fit/template policy",
+    "verify exact token accounting",
+    "native GPU verification before lifting GPU guard"
+  ],
+  "scope": {
+    "weights_downloaded": false,
+    "runtime_downloaded": false,
+    "dependencies_installed": false,
+    "inference_executed": false,
+    "production_configuration_changed": false
+  }
+}

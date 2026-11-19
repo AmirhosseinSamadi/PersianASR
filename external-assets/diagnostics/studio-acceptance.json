@@ -1,0 +1,170 @@
+{
+  "status": "passed",
+  "audio_kind": "authorized Persian software-test recording; not a multi-speaker meeting",
+  "job_id": "1e717152-4824-4705-92c2-afcf88c687b4",
+  "store": "D:\\PersianASR\\.test-temp\\c12b-real-studio",
+  "source_audio": "D:\\PersianASR\\outputs\\studio-data\\437ba8f3-6be2-44fb-bd0c-c9dd4245856a\\input.wav",
+  "source_audio_sha256": "9053cbba7047109a09e06cab800833ef6c0406969e1d81f5490d58de803f7107",
+  "asr_execution": {
+    "schema_version": "studio-file-execution-1.0",
+    "requested": {
+      "id": "turbo-gpu-strict",
+      "label": "Whisper Large-v3-Turbo · GPU (strict)",
+      "model_id": "faster-whisper/large-v3-turbo",
+      "backend": "faster-whisper/ctranslate2",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "allow_cpu_fallback": false,
+      "beam_size": 5,
+      "file_transcription": true
+    },
+    "requested_backend": "faster-whisper/large-v3-turbo",
+    "requested_device": "cuda",
+    "fingerprint": "b2c45d05321b1d17fbb01a80ef5d62b04464a928ee340e00d821cea9558fd23d",
+    "actual_model_id": "faster-whisper/large-v3-turbo",
+    "actual_backend": "faster-whisper/ctranslate2",
+    "actual_device": "cuda",
+    "actual_compute_type": "int8_float16",
+    "fallback_occurred": false,
+    "chunks": [
+      {
+        "index": 0,
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "warnings": []
+      },
+      {
+        "index": 1,
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "warnings": []
+      },
+      {
+        "index": 2,
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "warnings": []
+      },
+      {
+        "index": 3,
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "warnings": []
+      },
+      {
+        "index": 4,
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "warnings": []
+      },
+      {
+        "index": 5,
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "warnings": []
+      },
+      {
+        "index": 6,
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "warnings": []
+      }
+    ],
+    "failure_stage": null,
+    "failure_code": null
+  },
+  "asr_seconds": 7.508826999925077,
+  "asr_reused_from_native_attempt": true,
+  "analysis": {
+    "status": "completed",
+    "model": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "source_fingerprint": "c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb",
+    "stage": "saved",
+    "batch": 3,
+    "total_batches": 3,
+    "metrics": {
+      "prompt_sha256": "2520bb9e1337be952e08f4a908edca578bcb256724f1467e5cfe47ad1e7a6c00",
+      "batch_schema_sha256": [
+        "57ad4179037bf1cf54277adf5c2f64751b8f3ed41817c21198e9081855148469",
+        "ffc853e079848cb6ba54c98a812d9b4eea93dc0e68baeb1df234f45e09f5a4d7",
+        "b5b54089d25ecbd2a428e0dba247cbfa641070986899d2fdd69785e9a7cd1518"
+      ],
+      "postprocess_revision": "c12b-literal-1",
+      "load_seconds": 17.82799999997951,
+      "analysis_seconds": 38.98399999993853,
+      "batch_input_tokens": [
+        1859,
+        1713,
+        1794
+      ],
+      "batches": 3,
+      "peak_gpu_mib": 3063.0,
+      "peak_ram_bytes": 2950434816,
+      "memory_note": "Sequential children, 200 ms target; sampled peaks.",
+      "peak_private_bytes": 3737972736,
+      "minimum_system_available_bytes": 2513530880,
+      "runtime_process_count": 3,
+      "resource_cycles": [
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2950434816,
+          "peak_private_bytes": 3727667200,
+          "minimum_system_available_bytes": 2513530880,
+          "ram_sample_count": 87,
+          "gpu_sample_count": 87,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2947497984,
+          "peak_private_bytes": 3737972736,
+          "minimum_system_available_bytes": 2529648640,
+          "ram_sample_count": 50,
+          "gpu_sample_count": 50,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 3063.0,
+          "peak_ram_bytes": 2936647680,
+          "peak_private_bytes": 3728969728,
+          "minimum_system_available_bytes": 2534719488,
+          "ram_sample_count": 80,
+          "gpu_sample_count": 80,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        }
+      ],
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "last_completion": {
+        "stop_type": "eos",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1794,
+          "prompt_ms": 1209.073,
+          "prompt_per_token_ms": 0.6739537346711261,
+          "prompt_per_second": 1483.7813763106114,
+          "predicted_n": 637,
+          "predicted_ms": 12804.27,
+          "predicted_per_token_ms": 20.1325,
+          "predicted_per_second": 49.6709300881659
+        },
+        "tokens_evaluated": 1794,
+        "truncated": false
+      }
+    }
+  },
+  "report_id": "80318ec3-3104-4d9d-9e58-463552d44d58",
+  "report_revision": 2,
+  "source_fingerprint": "c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb",
+  "source_files_unchanged": true,
+  "automated_edit_save_reload": true,
+  "human_quality_review": "pending",
+  "default_cpu_restart_readback": true,
+  "asr_prior_attempt_processing_seconds": 7.508826999925077,
+  "asr_reused_request_seconds": 0.06300000008195639,
+  "asr_timing_scope": "stored core processing duration from the prior real ASR attempt; final safety-refined generation reused that completed job"
+}

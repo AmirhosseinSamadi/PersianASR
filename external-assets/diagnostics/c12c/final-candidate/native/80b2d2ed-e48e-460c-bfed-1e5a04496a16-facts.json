@@ -1,0 +1,144 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "3161469293d9fbcc7693298dc776110922fefd66f262d281163303a82e798300",
+    "source_region_count": 3,
+    "covered_source_region_count": 3,
+    "load_seconds": 6.047000000020489,
+    "preparation_seconds": 0.0,
+    "native_seconds": 1.1559999999590218,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "r1",
+          "r2",
+          "r3"
+        ],
+        "input_tokens": 393,
+        "native_seconds": 1.1559999999590218,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 393,
+            "prompt_ms": 273.244,
+            "prompt_per_token_ms": 0.6952773536895676,
+            "prompt_per_second": 1438.2749483977689,
+            "predicted_n": 45,
+            "predicted_ms": 855.081,
+            "predicted_per_token_ms": 19.433659090909092,
+            "predicted_per_second": 51.45711341966433
+          },
+          "tokens_evaluated": 393,
+          "truncated": false
+        },
+        "schema_sha256": "cd72cd68b57fc66e49eff6b6f610031e8a47bb527611abf9d40660ba3e679dec",
+        "raw": {
+          "labels": {
+            "r1": "discussion",
+            "r2": "decision",
+            "r3": "task"
+          },
+          "topic_ids": [
+            "r2",
+            "r3",
+            "r1",
+            "r2"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 1,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2935152640,
+        "peak_private_bytes": 3724206080,
+        "minimum_system_available_bytes": 2372739072,
+        "ram_sample_count": 16,
+        "gpu_sample_count": 16,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2935152640,
+    "peak_private_bytes": 3724206080,
+    "minimum_system_available_bytes": 2372739072,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "reconciliation_seconds": 0.0,
+    "summary_and_report_render_seconds": 0.0,
+    "evidence_validation_seconds": 0.0,
+    "prompt_evaluation_seconds": 0.27324400000000004,
+    "token_generation_seconds": 0.855081,
+    "generated_tokens": 45,
+    "total_seconds": 7.672000000020489
+  },
+  "findings": [
+    {
+      "text": "بودجهٔ آزمایش ده میلیون تومان است.",
+      "evidence": [
+        {
+          "region_id": "r1",
+          "quote": "بودجهٔ آزمایش ده میلیون تومان است."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-82f3e9c695dc6b8d1b11",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    },
+    {
+      "text": "تصویب شد خرید تجهیزات فعلاً متوقف شود.",
+      "evidence": [
+        {
+          "region_id": "r2",
+          "quote": "تصویب شد خرید تجهیزات فعلاً متوقف شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db77fd01af957221a498",
+      "kind": "decision",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "decision",
+      "superseded_by": []
+    },
+    {
+      "text": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است.",
+      "evidence": [
+        {
+          "region_id": "r3",
+          "quote": "سارا گفت من برنامهٔ آموزش را می‌نویسم؛ موعد مشخص نشده است."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": "سارا",
+      "due_date": null,
+      "finding_id": "f-e49d63b2a8a78f048baf",
+      "kind": "task",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "task",
+      "superseded_by": []
+    }
+  ]
+}

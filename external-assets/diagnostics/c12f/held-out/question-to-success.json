@@ -1,0 +1,276 @@
+{
+  "status": "completed",
+  "content": {
+    "executive_summary": "باید ببینیم مشکل حل شده یا نه.",
+    "main_topics": [
+      {
+        "text": "باید ببینیم مشکل حل شده یا نه.",
+        "evidence": [
+          {
+            "region_id": "p0",
+            "quote": "باید ببینیم مشکل حل شده یا نه."
+          }
+        ],
+        "support": "referenced"
+      }
+    ],
+    "decisions": [],
+    "action_items": [],
+    "warnings": [
+      "needs_review — طبقه‌بندی محلی و قواعد، تأیید معنایی یا انسانی نیستند.",
+      "خلاصه از نقل‌قول‌های منبع ساخته شده است؛ خطاهای ASR اصلاح یا تأیید نشده‌اند.",
+      "خلاصهٔ محافظه‌کارانه حفظ شد؛ ترکیب پیشنهادی تأیید نشده است: explicit uncertainty/condition lost",
+      "رم آزاد کمتر از ۲ گیبی‌بایت بود؛ پذیرش منابع رد است و تولید عادی باید غیرفعال بماند.",
+      "حافظهٔ آزاد کمتر از ۲ گیبی‌بایت بود؛ معیار منابع نمایش صنعتی پاس نشده است."
+    ],
+    "findings": [
+      {
+        "text": "باید ببینیم مشکل حل شده یا نه.",
+        "evidence": [
+          {
+            "region_id": "p0",
+            "quote": "باید ببینیم مشکل حل شده یا نه."
+          }
+        ],
+        "support": "referenced",
+        "responsible_person": null,
+        "due_date": null,
+        "finding_id": "f-169b5b823c62b64ca7e5",
+        "kind": "uncertain",
+        "verification": "requires_human_review",
+        "verification_method": "extractive rules + local classification; not semantic proof",
+        "reason": "Source cue=uncertain; model=no_decision. Disagreement retained, not discarded.",
+        "model_kind": "no_decision",
+        "superseded_by": []
+      }
+    ],
+    "summary_evidence": [],
+    "synthesis_status": "fallback_needs_review"
+  },
+  "case": "question-to-success",
+  "source": {
+    "job_id": "eb3b8c10-58da-5875-a10e-2be64b328249",
+    "transcript_id": "54bcbf48-d913-54c7-aca0-c4016433b34d",
+    "draft_revision": 0,
+    "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "regions": [
+      {
+        "id": "p0",
+        "text": "باید ببینیم مشکل حل شده یا نه.",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "c3d977515cf242961a91cf1264115cee4aa536f3c038de12bcf1d425761163ac",
+    "source_region_count": 1,
+    "covered_source_region_count": 1,
+    "load_seconds": 5.937000000150874,
+    "preparation_seconds": 0.0,
+    "native_seconds": 4.812000000150874,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "p0"
+        ],
+        "source_slot_map": {
+          "s0": "p0"
+        },
+        "input_tokens": 304,
+        "output_token_estimate_with_margin": 57,
+        "native_seconds": 0.6090000001713634,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 304,
+            "prompt_ms": 208.663,
+            "prompt_per_token_ms": 0.6863914473684211,
+            "prompt_per_second": 1456.8946099691846,
+            "predicted_n": 18,
+            "predicted_ms": 366.683,
+            "predicted_per_token_ms": 21.569588235294116,
+            "predicted_per_second": 46.36157116637532
+          },
+          "tokens_evaluated": 304,
+          "truncated": false
+        },
+        "schema_sha256": "f220435e288c187c5263441ccf4ad4d326b69396cd280011245fd9d9059b9ada",
+        "raw": {
+          "labels": {
+            "s0": "no_decision"
+          },
+          "topic_ids": []
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 2988695552,
+        "peak_private_bytes": 3776552960,
+        "minimum_system_available_bytes": 1792376832,
+        "ram_sample_count": 35,
+        "gpu_sample_count": 35,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 2988695552,
+    "peak_private_bytes": 3776552960,
+    "minimum_system_available_bytes": 1792376832,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 563,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تایید وضعیت مشکل",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "وضعیت حل شدن مشکل هنوز مورد تایید قرار نیست.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.077999999979511,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 563,
+              "prompt_ms": 369.154,
+              "prompt_per_token_ms": 0.6556909413854352,
+              "prompt_per_second": 1525.1087621968068,
+              "predicted_n": 85,
+              "predicted_ms": 1653.124,
+              "predicted_per_token_ms": 19.68004761904762,
+              "predicted_per_second": 50.81288517981712
+            },
+            "tokens_evaluated": 563,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 605,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تایید وضعیت حل مشکل",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "وضعیت حل مشکل هنوز مورد تایید قرار نیست.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 2.125,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 605,
+              "prompt_ms": 405.826,
+              "prompt_per_token_ms": 0.6707867768595042,
+              "prompt_per_second": 1490.786691833446,
+              "predicted_n": 85,
+              "predicted_ms": 1693.893,
+              "predicted_per_token_ms": 20.16539285714286,
+              "predicted_per_second": 49.58990916191282
+            },
+            "tokens_evaluated": 605,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "explicit uncertainty/condition lost"
+      ],
+      "rejected_attempts": [
+        "explicit uncertainty/condition lost",
+        "explicit uncertainty/condition lost"
+      ],
+      "seconds": 4.234999999869615,
+      "input_unit_count": 1,
+      "unit_sources": {
+        "g0": [
+          "p0"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        1839964160,
+        1798221824
+      ],
+      "resource_gate_passed": false
+    },
+    "prompt_evaluation_seconds": 0.983643,
+    "token_generation_seconds": 3.7137000000000002,
+    "generated_tokens": 188,
+    "total_seconds": 12.047000000020489,
+    "synthesis_seconds": 4.234999999869615
+  },
+  "elapsed_seconds": 12.452999999979511,
+  "replayed_classifications": false,
+  "memory_before": {
+    "physical_total": 16952647680,
+    "available": 4763738112,
+    "physical_load_percent": 71,
+    "commit_limit": 23981465600,
+    "commit_available": 5004705792,
+    "commit_used": 18976759808
+  },
+  "memory_after": {
+    "physical_total": 16952647680,
+    "available": 4807237632,
+    "physical_load_percent": 71,
+    "commit_limit": 23981465600,
+    "commit_available": 5034909696,
+    "commit_used": 18946555904
+  },
+  "system_memory": {
+    "samples": 112,
+    "available_min": 1795784704,
+    "available_max": 4804448256,
+    "working_set_peak": null,
+    "private_peak": null,
+    "parent_working_set_peak": 40452096,
+    "physical_load_peak_percent": 89
+  },
+  "independent_human_review": "pending"
+}

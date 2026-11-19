@@ -1,0 +1,258 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "03c11ee668d2e8cd5351f4dbd5eb7778063f2684a2bc2bed005bd98f448686f1",
+    "source_region_count": 2,
+    "covered_source_region_count": 2,
+    "load_seconds": 5.6560000000026776,
+    "preparation_seconds": 0.0,
+    "native_seconds": 7.73399999999674,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "h0",
+          "h1"
+        ],
+        "source_slot_map": {
+          "s0": "h0",
+          "s1": "h1"
+        },
+        "input_tokens": 353,
+        "output_token_estimate_with_margin": 75,
+        "native_seconds": 0.8899999999994179,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 353,
+            "prompt_ms": 248.875,
+            "prompt_per_token_ms": 0.705028328611898,
+            "prompt_per_second": 1418.3827222501257,
+            "predicted_n": 31,
+            "predicted_ms": 611.83,
+            "predicted_per_token_ms": 20.394333333333336,
+            "predicted_per_second": 49.03322818429956
+          },
+          "tokens_evaluated": 353,
+          "truncated": false
+        },
+        "schema_sha256": "2886c883312225a22026d428770247b44c44644ee34936a2eae4bda7e6d43ed4",
+        "raw": {
+          "labels": {
+            "s0": "task",
+            "s1": "uncertain"
+          },
+          "topic_ids": [
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 3,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 766570496,
+        "peak_private_bytes": 4040708096,
+        "minimum_system_available_bytes": 3935694848,
+        "ram_sample_count": 49,
+        "gpu_sample_count": 49,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 766570496,
+    "peak_private_bytes": 4040708096,
+    "minimum_system_available_bytes": 3935694848,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "fallback_needs_review",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 638,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصیص مسئولیت",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "نیاز به بررسی نسخهٔ راهنما",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "نیاز به بررسی نسخهٔ راهنما وجود دارد.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "مسئولیت این کار هنوز مشخص نیست.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.437999999994645,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 638,
+              "prompt_ms": 417.624,
+              "prompt_per_token_ms": 0.6545830721003135,
+              "prompt_per_second": 1527.6899795030936,
+              "predicted_n": 154,
+              "predicted_ms": 2993.504,
+              "predicted_per_token_ms": 19.56538562091503,
+              "predicted_per_second": 51.1106716409933
+            },
+            "tokens_evaluated": 638,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 679,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تخصیص مسئولیت",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "تخصیص مسئولیت",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "نیاز به بررسی نسخهٔ راهنما وجود دارد.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "میزان مسئولیت این کار هنوز مشخص نیست.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 3.4060000000026776,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 679,
+              "prompt_ms": 451.662,
+              "prompt_per_token_ms": 0.6651870397643593,
+              "prompt_per_second": 1503.3365658390567,
+              "predicted_n": 149,
+              "predicted_ms": 2929.249,
+              "predicted_per_token_ms": 19.792222972972972,
+              "predicted_per_second": 50.524895630245155
+            },
+            "tokens_evaluated": 679,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [
+        "unsupported person/assignment; duplicate topics"
+      ],
+      "rejected_attempts": [
+        "unsupported person/assignment",
+        "unsupported person/assignment; duplicate topics"
+      ],
+      "seconds": 6.9060000000026776,
+      "input_unit_count": 2,
+      "unit_sources": {
+        "g0": [
+          "h0"
+        ],
+        "g1": [
+          "h1"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        3935694848,
+        3971600384
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 1.118161,
+    "token_generation_seconds": 6.534583,
+    "generated_tokens": 334,
+    "total_seconds": 14.218000000008033,
+    "synthesis_seconds": 6.9060000000026776
+  },
+  "findings": [
+    {
+      "text": "لازم است نسخهٔ راهنما بازبینی شود.",
+      "evidence": [
+        {
+          "region_id": "h0",
+          "quote": "لازم است نسخهٔ راهنما بازبینی شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db87cee52504ca5732ba",
+      "kind": "task",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "task",
+      "superseded_by": []
+    },
+    {
+      "text": "هنوز نمی‌دانیم چه کسی این کار را بر عهده می‌گیرد.",
+      "evidence": [
+        {
+          "region_id": "h1",
+          "quote": "هنوز نمی‌دانیم چه کسی این کار را بر عهده می‌گیرد."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-33112ee14ee469c3eb52",
+      "kind": "uncertain",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source explicitly expresses uncertainty/condition/proposal; not an active assignment.",
+      "model_kind": "uncertain",
+      "superseded_by": []
+    }
+  ]
+}

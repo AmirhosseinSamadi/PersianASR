@@ -1,0 +1,510 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "abc607a7eeb7f40b3309533207853d8c90419e9f91554529eae6d0ddbaa90904",
+    "source_region_count": 3,
+    "covered_source_region_count": 3,
+    "load_seconds": 5.921999999991385,
+    "preparation_seconds": 0.0,
+    "native_seconds": 16.531999999991967,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "h0",
+          "h1",
+          "h2"
+        ],
+        "source_slot_map": {
+          "s0": "h0",
+          "s1": "h1",
+          "s2": "h2"
+        },
+        "input_tokens": 392,
+        "output_token_estimate_with_margin": 93,
+        "native_seconds": 1.2189999999973224,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 392,
+            "prompt_ms": 301.783,
+            "prompt_per_token_ms": 0.7698545918367348,
+            "prompt_per_second": 1298.9465940758755,
+            "predicted_n": 46,
+            "predicted_ms": 895.74,
+            "predicted_per_token_ms": 19.905333333333335,
+            "predicted_per_second": 50.23779221649139
+          },
+          "tokens_evaluated": 392,
+          "truncated": false
+        },
+        "schema_sha256": "58d9216c5c53d5d6b946db8c6226489c6e0b76fa00430de50db7065f77e027b7",
+        "raw": {
+          "labels": {
+            "s0": "no_decision",
+            "s1": "discussion",
+            "s2": "proposal"
+          },
+          "topic_ids": [
+            "s1",
+            "s2",
+            "s0",
+            "s2"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 5,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 778399744,
+        "peak_private_bytes": 4043116544,
+        "minimum_system_available_bytes": 4077740032,
+        "ram_sample_count": 93,
+        "gpu_sample_count": 93,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 778399744,
+    "peak_private_bytes": 4043116544,
+    "minimum_system_available_bytes": 4077740032,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 1054,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "تاخیر در انجام آزمایش",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "نتیجه آزمایش قبلی",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "بررسی رابط جدید",
+                "ids": [
+                  "g2"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "می خواهیم ببینیم آیا تأخیر برطرف شده یا نه.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "در آزمایش قبلی مشکل حل نشد.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "اگر نتیجه مناسب باشد، بعداً رابط تازه بررسی می‌شود.",
+                "ids": [
+                  "g2"
+                ]
+              }
+            ]
+          },
+          "seconds": 5.2189999999973224,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1054,
+              "prompt_ms": 708.234,
+              "prompt_per_token_ms": 0.6719487666034156,
+              "prompt_per_second": 1488.2086993846667,
+              "predicted_n": 227,
+              "predicted_ms": 4480.587,
+              "predicted_per_token_ms": 19.825606194690266,
+              "predicted_per_second": 50.43981960399385
+            },
+            "tokens_evaluated": 1054,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 818,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "t2": "insufficient",
+              "s0": "supported",
+              "s1": "supported",
+              "s2": "insufficient"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 1.937999999994645,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 818,
+              "prompt_ms": 547.214,
+              "prompt_per_token_ms": 0.6689657701711492,
+              "prompt_per_second": 1494.8447956375385,
+              "predicted_n": 69,
+              "predicted_ms": 1373.972,
+              "predicted_per_token_ms": 20.205470588235293,
+              "predicted_per_second": 49.491547134876114
+            },
+            "tokens_evaluated": 818,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 1141,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "اگر نتیجه مناسب باشد، بعداً رابط تازه بررسی می‌شود.",
+                "ids": [
+                  "g2"
+                ]
+              },
+              {
+                "text": "می‌خواهیم ببینیم آیا تأخیر برطرف شده یا نه.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "در آزمایش قبلی مشکل حل نشد.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "اگر نتیجه مناسب باشد، بعداً رابط تازه بررسی می‌شود.",
+                "ids": [
+                  "g2"
+                ]
+              },
+              {
+                "text": "می‌خواهیم ببینیم آیا تأخیر برطرف شده یا نه.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "در آزمایش قبلی مشکل حل نشد.",
+                "ids": [
+                  "g1"
+                ]
+              }
+            ]
+          },
+          "seconds": 6.187000000005355,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1141,
+              "prompt_ms": 767.221,
+              "prompt_per_token_ms": 0.6724110429447853,
+              "prompt_per_second": 1487.1855697380547,
+              "predicted_n": 270,
+              "predicted_ms": 5391.269,
+              "predicted_per_token_ms": 20.041892193308552,
+              "predicted_per_second": 49.89548842767816
+            },
+            "tokens_evaluated": 1141,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 860,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "t2": "supported",
+              "s0": "supported",
+              "s1": "supported",
+              "s2": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 1.9689999999973224,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 860,
+              "prompt_ms": 582.109,
+              "prompt_per_token_ms": 0.6768709302325582,
+              "prompt_per_second": 1477.3865375728599,
+              "predicted_n": 67,
+              "predicted_ms": 1360.282,
+              "predicted_per_token_ms": 20.610333333333333,
+              "predicted_per_second": 48.51935113454416
+            },
+            "tokens_evaluated": 860,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [
+        "local conservative audit rejected candidate: t2@g2=insufficient; s2@g2=insufficient critical_coverage=True"
+      ],
+      "validation_records": [
+        {
+          "attempt": 1,
+          "claims": [
+            {
+              "id": "t0",
+              "text": "تاخیر در انجام آزمایش",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t1",
+              "text": "نتیجه آزمایش قبلی",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t2",
+              "text": "بررسی رابط جدید",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s0",
+              "text": "می خواهیم ببینیم آیا تأخیر برطرف شده یا نه.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s1",
+              "text": "در آزمایش قبلی مشکل حل نشد.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s2",
+              "text": "اگر نتیجه مناسب باشد، بعداً رابط تازه بررسی می‌شود.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            }
+          ],
+          "identical_topic_titles_merged": 0,
+          "errors": [],
+          "audit": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "t2": "insufficient",
+              "s0": "supported",
+              "s1": "supported",
+              "s2": "insufficient"
+            },
+            "critical_coverage": true
+          }
+        },
+        {
+          "attempt": 2,
+          "claims": [
+            {
+              "id": "t0",
+              "text": "اگر نتیجه مناسب باشد، بعداً رابط تازه بررسی می‌شود.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t1",
+              "text": "می‌خواهیم ببینیم آیا تأخیر برطرف شده یا نه.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t2",
+              "text": "در آزمایش قبلی مشکل حل نشد.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s0",
+              "text": "اگر نتیجه مناسب باشد، بعداً رابط تازه بررسی می‌شود.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s1",
+              "text": "می‌خواهیم ببینیم آیا تأخیر برطرف شده یا نه.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s2",
+              "text": "در آزمایش قبلی مشکل حل نشد.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            }
+          ],
+          "identical_topic_titles_merged": 0,
+          "errors": [],
+          "audit": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "t2": "supported",
+              "s0": "supported",
+              "s1": "supported",
+              "s2": "supported"
+            },
+            "critical_coverage": true
+          }
+        }
+      ],
+      "seconds": 15.422000000005937,
+      "input_unit_count": 3,
+      "unit_sources": {
+        "g0": [
+          "h0"
+        ],
+        "g1": [
+          "h1"
+        ],
+        "g2": [
+          "h2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        4136116224,
+        4136480768,
+        4133179392,
+        4152016896
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 2.906561,
+    "token_generation_seconds": 13.501850000000001,
+    "generated_tokens": 679,
+    "total_seconds": 23.360000000000582,
+    "synthesis_seconds": 15.422000000005937
+  },
+  "findings": [
+    {
+      "text": "می‌خواهیم ببینیم آیا تأخیر برطرف شده یا نه.",
+      "evidence": [
+        {
+          "region_id": "h0",
+          "quote": "می‌خواهیم ببینیم آیا تأخیر برطرف شده یا نه."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db87cee52504ca5732ba",
+      "kind": "uncertain",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source cue=uncertain; model=no_decision. Disagreement retained, not discarded.",
+      "model_kind": "no_decision",
+      "superseded_by": []
+    },
+    {
+      "text": "در آزمایش قبلی مشکل حل نشد.",
+      "evidence": [
+        {
+          "region_id": "h1",
+          "quote": "در آزمایش قبلی مشکل حل نشد."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-33112ee14ee469c3eb52",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    },
+    {
+      "text": "اگر نتیجه مناسب باشد، بعداً رابط تازه بررسی می‌شود.",
+      "evidence": [
+        {
+          "region_id": "h2",
+          "quote": "اگر نتیجه مناسب باشد، بعداً رابط تازه بررسی می‌شود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-f998fe06afa0cfbe73e0",
+      "kind": "tentative",
+      "verification": "requires_human_review",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Source cue=tentative; model=proposal. Disagreement retained, not discarded.",
+      "model_kind": "proposal",
+      "superseded_by": []
+    }
+  ]
+}

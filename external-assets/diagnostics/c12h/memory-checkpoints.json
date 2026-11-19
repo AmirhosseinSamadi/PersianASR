@@ -1,0 +1,935 @@
+{
+  "method": "100 ms timeline and 200 ms runtime sampler; prompt/generation windows estimated from native timings; sampled peaks are not allocator peaks. Exact ready/pre-call/pre-cleanup checkpoints retained.",
+  "phases": [
+    {
+      "run": "baseline-g-runtime",
+      "case": "short",
+      "before_load_bytes": 4247433216,
+      "initialization_sampled_min_bytes": 3489005568,
+      "ready_checkpoints_available_bytes": [
+        3553714176
+      ],
+      "before_call_available_bytes": [
+        3552657408,
+        3600277504,
+        3601010688
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3587678208
+      ],
+      "after_cleanup_bytes": 4380135424,
+      "whole_pipeline_min_bytes": 3489005568,
+      "peak_child_working_set_bytes": 776392704,
+      "peak_child_private_bytes": 4055822336,
+      "estimated_prompt_window_sampled_min_bytes": 3529322496,
+      "estimated_generation_window_sampled_min_bytes": 3505188864
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "no_decisions",
+      "before_load_bytes": 4380323840,
+      "initialization_sampled_min_bytes": 3547623424,
+      "ready_checkpoints_available_bytes": [
+        3587145728
+      ],
+      "before_call_available_bytes": [
+        3585347584,
+        3611750400,
+        3611521024
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3614633984
+      ],
+      "after_cleanup_bytes": 4393263104,
+      "whole_pipeline_min_bytes": 3541438464,
+      "peak_child_working_set_bytes": 771526656,
+      "peak_child_private_bytes": 4049518592,
+      "estimated_prompt_window_sampled_min_bytes": 3552686080,
+      "estimated_generation_window_sampled_min_bytes": 3541438464
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "ambiguous",
+      "before_load_bytes": 4394004480,
+      "initialization_sampled_min_bytes": 3545014272,
+      "ready_checkpoints_available_bytes": [
+        3589050368
+      ],
+      "before_call_available_bytes": [
+        3588972544,
+        3614838784,
+        3618279424
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3619643392
+      ],
+      "after_cleanup_bytes": 4395675648,
+      "whole_pipeline_min_bytes": 3536945152,
+      "peak_child_working_set_bytes": 772878336,
+      "peak_child_private_bytes": 4050608128,
+      "estimated_prompt_window_sampled_min_bytes": 3563048960,
+      "estimated_generation_window_sampled_min_bytes": 3536945152
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "revised",
+      "before_load_bytes": 4400873472,
+      "initialization_sampled_min_bytes": 3577757696,
+      "ready_checkpoints_available_bytes": [
+        3605446656
+      ],
+      "before_call_available_bytes": [
+        3605454848,
+        3635630080,
+        3635970048
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3629285376
+      ],
+      "after_cleanup_bytes": 4409360384,
+      "whole_pipeline_min_bytes": 3557908480,
+      "peak_child_working_set_bytes": 779898880,
+      "peak_child_private_bytes": 4048793600,
+      "estimated_prompt_window_sampled_min_bytes": 3566911488,
+      "estimated_generation_window_sampled_min_bytes": 3557908480
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "asr_errors",
+      "before_load_bytes": 4409880576,
+      "initialization_sampled_min_bytes": 3586195456,
+      "ready_checkpoints_available_bytes": [
+        3616415744
+      ],
+      "before_call_available_bytes": [
+        3614961664,
+        3636109312,
+        3676819456
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3694764032
+      ],
+      "after_cleanup_bytes": 4480606208,
+      "whole_pipeline_min_bytes": 3573063680,
+      "peak_child_working_set_bytes": 774717440,
+      "peak_child_private_bytes": 4048801792,
+      "estimated_prompt_window_sampled_min_bytes": 3588345856,
+      "estimated_generation_window_sampled_min_bytes": 3573063680
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "unaligned",
+      "before_load_bytes": 4484407296,
+      "initialization_sampled_min_bytes": 3728711680,
+      "ready_checkpoints_available_bytes": [
+        3728711680
+      ],
+      "before_call_available_bytes": [
+        3781971968,
+        3735982080,
+        3736944640
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3729108992
+      ],
+      "after_cleanup_bytes": 4505251840,
+      "whole_pipeline_min_bytes": 3726401536,
+      "peak_child_working_set_bytes": 779595776,
+      "peak_child_private_bytes": 4053409792,
+      "estimated_prompt_window_sampled_min_bytes": 3731079168,
+      "estimated_generation_window_sampled_min_bytes": 3731181568
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "long",
+      "before_load_bytes": 4507070464,
+      "initialization_sampled_min_bytes": 3716530176,
+      "ready_checkpoints_available_bytes": [
+        3731357696,
+        3720970240,
+        3723960320,
+        3731087360,
+        3716542464,
+        3730444288,
+        3733487616,
+        3789590528
+      ],
+      "before_call_available_bytes": [
+        3782070272,
+        3720937472,
+        3706335232,
+        3733475328,
+        3718963200,
+        3781558272,
+        3733454848,
+        3786096640,
+        3764387840,
+        3757047808
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3718963200,
+        3720204288,
+        3721232384,
+        3699351552,
+        3734294528,
+        3760979968,
+        3742605312,
+        3737690112
+      ],
+      "after_cleanup_bytes": 4509732864,
+      "whole_pipeline_min_bytes": 3654995968,
+      "peak_child_working_set_bytes": 777375744,
+      "peak_child_private_bytes": 4054556672,
+      "estimated_prompt_window_sampled_min_bytes": 3654995968,
+      "estimated_generation_window_sampled_min_bytes": 3697565696
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "multi_topic",
+      "before_load_bytes": 4512628736,
+      "initialization_sampled_min_bytes": 3734941696,
+      "ready_checkpoints_available_bytes": [
+        3732869120
+      ],
+      "before_call_available_bytes": [
+        3724685312,
+        3734384640,
+        3724271616
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3736367104
+      ],
+      "after_cleanup_bytes": 4530122752,
+      "whole_pipeline_min_bytes": 3690520576,
+      "peak_child_working_set_bytes": 781332480,
+      "peak_child_private_bytes": 4051943424,
+      "estimated_prompt_window_sampled_min_bytes": 3690520576,
+      "estimated_generation_window_sampled_min_bytes": 3715129344
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "real_asr",
+      "before_load_bytes": 4667645952,
+      "initialization_sampled_min_bytes": 4003287040,
+      "ready_checkpoints_available_bytes": [
+        4003328000
+      ],
+      "before_call_available_bytes": [
+        4003246080,
+        3960918016,
+        3960864768
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3954302976
+      ],
+      "after_cleanup_bytes": 4749897728,
+      "whole_pipeline_min_bytes": 3942813696,
+      "peak_child_working_set_bytes": 776372224,
+      "peak_child_private_bytes": 4038217728,
+      "estimated_prompt_window_sampled_min_bytes": 3947663360,
+      "estimated_generation_window_sampled_min_bytes": 3942813696
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "owner_notes",
+      "before_load_bytes": 4753141760,
+      "initialization_sampled_min_bytes": 3973398528,
+      "ready_checkpoints_available_bytes": [
+        3971133440
+      ],
+      "before_call_available_bytes": [
+        3970011136,
+        3925835776,
+        3965431808
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3967033344
+      ],
+      "after_cleanup_bytes": 4750045184,
+      "whole_pipeline_min_bytes": 3921674240,
+      "peak_child_working_set_bytes": 774217728,
+      "peak_child_private_bytes": 4053995520,
+      "estimated_prompt_window_sampled_min_bytes": 3927465984,
+      "estimated_generation_window_sampled_min_bytes": 3927904256
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "open_assignment",
+      "before_load_bytes": 4753948672,
+      "initialization_sampled_min_bytes": 3989012480,
+      "ready_checkpoints_available_bytes": [
+        3973087232
+      ],
+      "before_call_available_bytes": [
+        3971047424,
+        3981758464,
+        3973210112
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3969482752
+      ],
+      "after_cleanup_bytes": 4755243008,
+      "whole_pipeline_min_bytes": 3931340800,
+      "peak_child_working_set_bytes": 775811072,
+      "peak_child_private_bytes": 4048809984,
+      "estimated_prompt_window_sampled_min_bytes": 3947524096,
+      "estimated_generation_window_sampled_min_bytes": 3931340800
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "amount_alternatives",
+      "before_load_bytes": 4755030016,
+      "initialization_sampled_min_bytes": 4028674048,
+      "ready_checkpoints_available_bytes": [
+        4027981824
+      ],
+      "before_call_available_bytes": [
+        4018282496,
+        3950350336,
+        3929042944,
+        3939196928
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3939311616
+      ],
+      "after_cleanup_bytes": 4704743424,
+      "whole_pipeline_min_bytes": 3922780160,
+      "peak_child_working_set_bytes": 774746112,
+      "peak_child_private_bytes": 4040474624,
+      "estimated_prompt_window_sampled_min_bytes": 3930804224,
+      "estimated_generation_window_sampled_min_bytes": 3922780160
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "temporary_plan",
+      "before_load_bytes": 4707414016,
+      "initialization_sampled_min_bytes": 3949113344,
+      "ready_checkpoints_available_bytes": [
+        3949891584
+      ],
+      "before_call_available_bytes": [
+        3950342144,
+        3978944512,
+        3959734272
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3962929152
+      ],
+      "after_cleanup_bytes": 4751228928,
+      "whole_pipeline_min_bytes": 3924336640,
+      "peak_child_working_set_bytes": 781717504,
+      "peak_child_private_bytes": 4054310912,
+      "estimated_prompt_window_sampled_min_bytes": 3934343168,
+      "estimated_generation_window_sampled_min_bytes": 3924336640
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "history_shift",
+      "before_load_bytes": 4754903040,
+      "initialization_sampled_min_bytes": 3958951936,
+      "ready_checkpoints_available_bytes": [
+        3958685696
+      ],
+      "before_call_available_bytes": [
+        3958640640,
+        3974684672,
+        3975639040
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3931508736
+      ],
+      "after_cleanup_bytes": 4757188608,
+      "whole_pipeline_min_bytes": 3896836096,
+      "peak_child_working_set_bytes": 775983104,
+      "peak_child_private_bytes": 4044513280,
+      "estimated_prompt_window_sampled_min_bytes": 3945484288,
+      "estimated_generation_window_sampled_min_bytes": 3906883584
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "question_not_pass",
+      "before_load_bytes": 4738994176,
+      "initialization_sampled_min_bytes": 3566317568,
+      "ready_checkpoints_available_bytes": [
+        3776897024
+      ],
+      "before_call_available_bytes": [
+        3755737088,
+        3595890688,
+        3511758848,
+        3519746048
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3485122560
+      ],
+      "after_cleanup_bytes": 4266299392,
+      "whole_pipeline_min_bytes": 3478081536,
+      "peak_child_working_set_bytes": 780103680,
+      "peak_child_private_bytes": 4052471808,
+      "estimated_prompt_window_sampled_min_bytes": 3500195840,
+      "estimated_generation_window_sampled_min_bytes": 3478937600
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "mixed_topics",
+      "before_load_bytes": 4282351616,
+      "initialization_sampled_min_bytes": 3397115904,
+      "ready_checkpoints_available_bytes": [
+        3482734592
+      ],
+      "before_call_available_bytes": [
+        3482607616,
+        3515944960,
+        3518156800
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3536244736
+      ],
+      "after_cleanup_bytes": 4328042496,
+      "whole_pipeline_min_bytes": 3397115904,
+      "peak_child_working_set_bytes": 780599296,
+      "peak_child_private_bytes": 4049178624,
+      "estimated_prompt_window_sampled_min_bytes": 3462066176,
+      "estimated_generation_window_sampled_min_bytes": 3494084608
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "source_instruction",
+      "before_load_bytes": 4325609472,
+      "initialization_sampled_min_bytes": 3507511296,
+      "ready_checkpoints_available_bytes": [
+        3687948288
+      ],
+      "before_call_available_bytes": [
+        3693985792,
+        3657973760,
+        3765239808
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3780632576
+      ],
+      "after_cleanup_bytes": 4596199424,
+      "whole_pipeline_min_bytes": 3507511296,
+      "peak_child_working_set_bytes": 780132352,
+      "peak_child_private_bytes": 4055539712,
+      "estimated_prompt_window_sampled_min_bytes": 3652636672,
+      "estimated_generation_window_sampled_min_bytes": 3651518464
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "duration_conflict",
+      "before_load_bytes": 4588040192,
+      "initialization_sampled_min_bytes": 3861331968,
+      "ready_checkpoints_available_bytes": [
+        3861422080
+      ],
+      "before_call_available_bytes": [
+        3861422080,
+        3814522880,
+        3825442816,
+        3751632896
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3635130368
+      ],
+      "after_cleanup_bytes": 4403511296,
+      "whole_pipeline_min_bytes": 3629252608,
+      "peak_child_working_set_bytes": 776704000,
+      "peak_child_private_bytes": 4048154624,
+      "estimated_prompt_window_sampled_min_bytes": 3740327936,
+      "estimated_generation_window_sampled_min_bytes": 3629252608
+    },
+    {
+      "run": "baseline-g-runtime",
+      "case": "reported_performance",
+      "before_load_bytes": 4407971840,
+      "initialization_sampled_min_bytes": 3463655424,
+      "ready_checkpoints_available_bytes": [
+        3519524864
+      ],
+      "before_call_available_bytes": [
+        3520225280,
+        3577487360,
+        3564204032,
+        3566645248
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3540606976
+      ],
+      "after_cleanup_bytes": 4348661760,
+      "whole_pipeline_min_bytes": 3360333824,
+      "peak_child_working_set_bytes": 783966208,
+      "peak_child_private_bytes": 4043165696,
+      "estimated_prompt_window_sampled_min_bytes": 3504427008,
+      "estimated_generation_window_sampled_min_bytes": 3360333824
+    },
+    {
+      "run": "candidate-final",
+      "case": "short",
+      "before_load_bytes": 4599992320,
+      "initialization_sampled_min_bytes": 3813634048,
+      "ready_checkpoints_available_bytes": [
+        3813597184
+      ],
+      "before_call_available_bytes": [
+        3813466112,
+        3810881536,
+        3806904320
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3807412224
+      ],
+      "after_cleanup_bytes": 4593283072,
+      "whole_pipeline_min_bytes": 3765596160,
+      "peak_child_working_set_bytes": 771338240,
+      "peak_child_private_bytes": 4050526208,
+      "estimated_prompt_window_sampled_min_bytes": 3785244672,
+      "estimated_generation_window_sampled_min_bytes": 3765596160
+    },
+    {
+      "run": "candidate-final",
+      "case": "no_decisions",
+      "before_load_bytes": 4597846016,
+      "initialization_sampled_min_bytes": 4033744896,
+      "ready_checkpoints_available_bytes": [
+        4033695744
+      ],
+      "before_call_available_bytes": [
+        4080279552,
+        4028760064,
+        4030021632
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4034347008
+      ],
+      "after_cleanup_bytes": 4806873088,
+      "whole_pipeline_min_bytes": 4017147904,
+      "peak_child_working_set_bytes": 777560064,
+      "peak_child_private_bytes": 4044705792,
+      "estimated_prompt_window_sampled_min_bytes": 4017766400,
+      "estimated_generation_window_sampled_min_bytes": 4017147904
+    },
+    {
+      "run": "candidate-final",
+      "case": "ambiguous",
+      "before_load_bytes": 4823740416,
+      "initialization_sampled_min_bytes": 4055891968,
+      "ready_checkpoints_available_bytes": [
+        4054675456
+      ],
+      "before_call_available_bytes": [
+        4054405120,
+        4056150016,
+        4047532032
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4044582912
+      ],
+      "after_cleanup_bytes": 4827242496,
+      "whole_pipeline_min_bytes": 4013776896,
+      "peak_child_working_set_bytes": 773935104,
+      "peak_child_private_bytes": 4050853888,
+      "estimated_prompt_window_sampled_min_bytes": 4027580416,
+      "estimated_generation_window_sampled_min_bytes": 4023595008
+    },
+    {
+      "run": "candidate-final",
+      "case": "revised",
+      "before_load_bytes": 4828860416,
+      "initialization_sampled_min_bytes": 4053061632,
+      "ready_checkpoints_available_bytes": [
+        4052238336
+      ],
+      "before_call_available_bytes": [
+        4050743296,
+        4054638592,
+        4048777216,
+        4042862592
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4037767168
+      ],
+      "after_cleanup_bytes": 4816297984,
+      "whole_pipeline_min_bytes": 4035571712,
+      "peak_child_working_set_bytes": 778166272,
+      "peak_child_private_bytes": 4055232512,
+      "estimated_prompt_window_sampled_min_bytes": 4044562432,
+      "estimated_generation_window_sampled_min_bytes": 4035571712
+    },
+    {
+      "run": "candidate-final",
+      "case": "asr_errors",
+      "before_load_bytes": 4818173952,
+      "initialization_sampled_min_bytes": 4029526016,
+      "ready_checkpoints_available_bytes": [
+        4029206528
+      ],
+      "before_call_available_bytes": [
+        4028989440,
+        4051705856,
+        4142333952,
+        4138659840
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4128452608
+      ],
+      "after_cleanup_bytes": 4899278848,
+      "whole_pipeline_min_bytes": 4005883904,
+      "peak_child_working_set_bytes": 780709888,
+      "peak_child_private_bytes": 4048637952,
+      "estimated_prompt_window_sampled_min_bytes": 4005883904,
+      "estimated_generation_window_sampled_min_bytes": 4036788224
+    },
+    {
+      "run": "candidate-final",
+      "case": "unaligned",
+      "before_load_bytes": 4900765696,
+      "initialization_sampled_min_bytes": 4082139136,
+      "ready_checkpoints_available_bytes": [
+        4080050176
+      ],
+      "before_call_available_bytes": [
+        4077838336,
+        4093968384,
+        4100132864
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4071424000
+      ],
+      "after_cleanup_bytes": 4858134528,
+      "whole_pipeline_min_bytes": 4023300096,
+      "peak_child_working_set_bytes": 779653120,
+      "peak_child_private_bytes": 4054974464,
+      "estimated_prompt_window_sampled_min_bytes": 4056449024,
+      "estimated_generation_window_sampled_min_bytes": 4025184256
+    },
+    {
+      "run": "candidate-final",
+      "case": "long",
+      "before_load_bytes": 4863393792,
+      "initialization_sampled_min_bytes": 3966169088,
+      "ready_checkpoints_available_bytes": [
+        4089688064,
+        4086878208,
+        4085309440,
+        4120621056,
+        4086181888,
+        4073914368,
+        4040495104,
+        3962482688
+      ],
+      "before_call_available_bytes": [
+        4094033920,
+        4132835328,
+        4131958784,
+        4120436736,
+        4085346304,
+        4073742336,
+        4042670080,
+        3974332416,
+        3873951744,
+        3921965056
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4092841984,
+        4099735552,
+        4078444544,
+        4083609600,
+        4103503872,
+        4053872640,
+        4059631616,
+        3966668800
+      ],
+      "after_cleanup_bytes": 4768989184,
+      "whole_pipeline_min_bytes": 3854741504,
+      "peak_child_working_set_bytes": 776249344,
+      "peak_child_private_bytes": 4043325440,
+      "estimated_prompt_window_sampled_min_bytes": 3857309696,
+      "estimated_generation_window_sampled_min_bytes": 3854741504
+    },
+    {
+      "run": "candidate-final",
+      "case": "multi_topic",
+      "before_load_bytes": 4769337344,
+      "initialization_sampled_min_bytes": 4005036032,
+      "ready_checkpoints_available_bytes": [
+        4003688448
+      ],
+      "before_call_available_bytes": [
+        4051337216,
+        4009279488,
+        3999846400
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3996991488
+      ],
+      "after_cleanup_bytes": 4798562304,
+      "whole_pipeline_min_bytes": 3985956864,
+      "peak_child_working_set_bytes": 778702848,
+      "peak_child_private_bytes": 4047413248,
+      "estimated_prompt_window_sampled_min_bytes": 4000219136,
+      "estimated_generation_window_sampled_min_bytes": 3985956864
+    },
+    {
+      "run": "candidate-final",
+      "case": "real_asr",
+      "before_load_bytes": 4798689280,
+      "initialization_sampled_min_bytes": 3993837568,
+      "ready_checkpoints_available_bytes": [
+        3992039424
+      ],
+      "before_call_available_bytes": [
+        3991789568,
+        3993923584,
+        3982131200
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3902369792
+      ],
+      "after_cleanup_bytes": 4707012608,
+      "whole_pipeline_min_bytes": 3850059776,
+      "peak_child_working_set_bytes": 777056256,
+      "peak_child_private_bytes": 4039675904,
+      "estimated_prompt_window_sampled_min_bytes": 3957211136,
+      "estimated_generation_window_sampled_min_bytes": 3850059776
+    },
+    {
+      "run": "candidate-final",
+      "case": "owner_notes",
+      "before_load_bytes": 4711378944,
+      "initialization_sampled_min_bytes": 3931758592,
+      "ready_checkpoints_available_bytes": [
+        3932561408
+      ],
+      "before_call_available_bytes": [
+        3937284096,
+        3941752832,
+        3933405184,
+        3929735168
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        3931324416
+      ],
+      "after_cleanup_bytes": 4720906240,
+      "whole_pipeline_min_bytes": 3897102336,
+      "peak_child_working_set_bytes": 778842112,
+      "peak_child_private_bytes": 4039110656,
+      "estimated_prompt_window_sampled_min_bytes": 3908661248,
+      "estimated_generation_window_sampled_min_bytes": 3897102336
+    },
+    {
+      "run": "candidate-final",
+      "case": "open_assignment",
+      "before_load_bytes": 4724711424,
+      "initialization_sampled_min_bytes": 3917377536,
+      "ready_checkpoints_available_bytes": [
+        3917975552
+      ],
+      "before_call_available_bytes": [
+        3919523840,
+        3932626944,
+        4040249344
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4028137472
+      ],
+      "after_cleanup_bytes": 4818759680,
+      "whole_pipeline_min_bytes": 3884015616,
+      "peak_child_working_set_bytes": 776024064,
+      "peak_child_private_bytes": 4040953856,
+      "estimated_prompt_window_sampled_min_bytes": 3898822656,
+      "estimated_generation_window_sampled_min_bytes": 3884015616
+    },
+    {
+      "run": "candidate-final",
+      "case": "amount_alternatives",
+      "before_load_bytes": 4821540864,
+      "initialization_sampled_min_bytes": 4235612160,
+      "ready_checkpoints_available_bytes": [
+        4234788864
+      ],
+      "before_call_available_bytes": [
+        4236353536,
+        4241666048,
+        4229660672,
+        4226977792
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4220809216
+      ],
+      "after_cleanup_bytes": 5005094912,
+      "whole_pipeline_min_bytes": 4195344384,
+      "peak_child_working_set_bytes": 779001856,
+      "peak_child_private_bytes": 4039589888,
+      "estimated_prompt_window_sampled_min_bytes": 4207689728,
+      "estimated_generation_window_sampled_min_bytes": 4195344384
+    },
+    {
+      "run": "candidate-final",
+      "case": "temporary_plan",
+      "before_load_bytes": 5009100800,
+      "initialization_sampled_min_bytes": 4207194112,
+      "ready_checkpoints_available_bytes": [
+        4206878720
+      ],
+      "before_call_available_bytes": [
+        4207206400,
+        4216418304,
+        4213329920
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4210573312
+      ],
+      "after_cleanup_bytes": 5009891328,
+      "whole_pipeline_min_bytes": 4177088512,
+      "peak_child_working_set_bytes": 771493888,
+      "peak_child_private_bytes": 4039344128,
+      "estimated_prompt_window_sampled_min_bytes": 4177088512,
+      "estimated_generation_window_sampled_min_bytes": 4205404160
+    },
+    {
+      "run": "candidate-final",
+      "case": "history_shift",
+      "before_load_bytes": 5010272256,
+      "initialization_sampled_min_bytes": 4219908096,
+      "ready_checkpoints_available_bytes": [
+        4218245120
+      ],
+      "before_call_available_bytes": [
+        4218028032,
+        4223991808,
+        4219658240,
+        4213170176,
+        4212137984
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4208836608
+      ],
+      "after_cleanup_bytes": 4998119424,
+      "whole_pipeline_min_bytes": 4176982016,
+      "peak_child_working_set_bytes": 783380480,
+      "peak_child_private_bytes": 4048195584,
+      "estimated_prompt_window_sampled_min_bytes": 4193148928,
+      "estimated_generation_window_sampled_min_bytes": 4176982016
+    },
+    {
+      "run": "candidate-final",
+      "case": "question_not_pass",
+      "before_load_bytes": 5001994240,
+      "initialization_sampled_min_bytes": 4141973504,
+      "ready_checkpoints_available_bytes": [
+        4141203456
+      ],
+      "before_call_available_bytes": [
+        4141064192,
+        4136910848,
+        4137168896,
+        4139425792,
+        4151365632
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4155187200
+      ],
+      "after_cleanup_bytes": 4956401664,
+      "whole_pipeline_min_bytes": 4077727744,
+      "peak_child_working_set_bytes": 781344768,
+      "peak_child_private_bytes": 4053041152,
+      "estimated_prompt_window_sampled_min_bytes": 4106788864,
+      "estimated_generation_window_sampled_min_bytes": 4077727744
+    },
+    {
+      "run": "candidate-final",
+      "case": "mixed_topics",
+      "before_load_bytes": 4958760960,
+      "initialization_sampled_min_bytes": 4146778112,
+      "ready_checkpoints_available_bytes": [
+        4143542272
+      ],
+      "before_call_available_bytes": [
+        4141940736,
+        4146659328,
+        4099768320,
+        4104933376
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4102729728
+      ],
+      "after_cleanup_bytes": 4897923072,
+      "whole_pipeline_min_bytes": 4091125760,
+      "peak_child_working_set_bytes": 777912320,
+      "peak_child_private_bytes": 4048617472,
+      "estimated_prompt_window_sampled_min_bytes": 4098494464,
+      "estimated_generation_window_sampled_min_bytes": 4093550592
+    },
+    {
+      "run": "candidate-final",
+      "case": "source_instruction",
+      "before_load_bytes": 4902412288,
+      "initialization_sampled_min_bytes": 4106371072,
+      "ready_checkpoints_available_bytes": [
+        4105891840
+      ],
+      "before_call_available_bytes": [
+        4152078336,
+        4130390016,
+        4130177024
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4205645824
+      ],
+      "after_cleanup_bytes": 4969615360,
+      "whole_pipeline_min_bytes": 4105940992,
+      "peak_child_working_set_bytes": 771891200,
+      "peak_child_private_bytes": 4051111936,
+      "estimated_prompt_window_sampled_min_bytes": 4130111488,
+      "estimated_generation_window_sampled_min_bytes": 4125151232
+    },
+    {
+      "run": "candidate-final",
+      "case": "duration_conflict",
+      "before_load_bytes": 4972122112,
+      "initialization_sampled_min_bytes": 4164194304,
+      "ready_checkpoints_available_bytes": [
+        4159516672
+      ],
+      "before_call_available_bytes": [
+        4207075328,
+        4167094272,
+        4168589312,
+        4158763008
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4161142784
+      ],
+      "after_cleanup_bytes": 4945031168,
+      "whole_pipeline_min_bytes": 4103778304,
+      "peak_child_working_set_bytes": 778027008,
+      "peak_child_private_bytes": 4049747968,
+      "estimated_prompt_window_sampled_min_bytes": 4160581632,
+      "estimated_generation_window_sampled_min_bytes": 4103778304
+    },
+    {
+      "run": "candidate-final",
+      "case": "reported_performance",
+      "before_load_bytes": 4948164608,
+      "initialization_sampled_min_bytes": 4161540096,
+      "ready_checkpoints_available_bytes": [
+        4159479808
+      ],
+      "before_call_available_bytes": [
+        4158984192,
+        4159168512,
+        4164866048
+      ],
+      "acceptance_before_cleanup_available_bytes": [
+        4164497408
+      ],
+      "after_cleanup_bytes": 4953333760,
+      "whole_pipeline_min_bytes": 4136542208,
+      "peak_child_working_set_bytes": 776237056,
+      "peak_child_private_bytes": 4050780160,
+      "estimated_prompt_window_sampled_min_bytes": 4136542208,
+      "estimated_generation_window_sampled_min_bytes": 4153221120
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "metrics": {
+    "pipeline": "evidence_first_v1",
+    "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+    "source_fingerprint": "7ab31afdd0d1d0e7d36f38eb6c1018a98c2d6106fa355ad6d484f78cebc240e3",
+    "source_region_count": 3,
+    "covered_source_region_count": 3,
+    "load_seconds": 5.860000000000582,
+    "preparation_seconds": 0.0,
+    "native_seconds": 18.62400000001071,
+    "consolidation_validation_seconds": 0.0,
+    "calls": [
+      {
+        "source_ids": [
+          "h0",
+          "h1",
+          "h2"
+        ],
+        "source_slot_map": {
+          "s0": "h0",
+          "s1": "h1",
+          "s2": "h2"
+        },
+        "input_tokens": 394,
+        "output_token_estimate_with_margin": 93,
+        "native_seconds": 1.187000000005355,
+        "completion": {
+          "stop_type": "eos",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 394,
+            "prompt_ms": 282.886,
+            "prompt_per_token_ms": 0.7179847715736041,
+            "prompt_per_second": 1392.7872004977269,
+            "predicted_n": 45,
+            "predicted_ms": 882.54,
+            "predicted_per_token_ms": 20.057727272727274,
+            "predicted_per_second": 49.856097174065766
+          },
+          "tokens_evaluated": 394,
+          "truncated": false
+        },
+        "schema_sha256": "58d9216c5c53d5d6b946db8c6226489c6e0b76fa00430de50db7065f77e027b7",
+        "raw": {
+          "labels": {
+            "s0": "discussion",
+            "s1": "decision",
+            "s2": "task"
+          },
+          "topic_ids": [
+            "s1",
+            "s2",
+            "s0",
+            "s1"
+          ]
+        }
+      }
+    ],
+    "inference_call_count": 4,
+    "runtime_process_count": 1,
+    "resource_cycles": [
+      {
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 777089024,
+        "peak_private_bytes": 4040196096,
+        "minimum_system_available_bytes": 4094382080,
+        "ram_sample_count": 104,
+        "gpu_sample_count": 103,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "peak_gpu_mib": 3063.0,
+    "peak_ram_bytes": 777089024,
+    "peak_private_bytes": 4040196096,
+    "minimum_system_available_bytes": 4094382080,
+    "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+    "synthesis": {
+      "status": "draft",
+      "calls": [
+        {
+          "stage": "synthesis",
+          "input_tokens": 1149,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "نرگس اعلام کرد که کارگاه را آماده می‌کند.",
+                "ids": [
+                  "g2"
+                ]
+              },
+              {
+                "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "نرگس اعلام کرد که کارگاه را آماده می‌کند.",
+                "ids": [
+                  "g2"
+                ]
+              },
+              {
+                "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+                "ids": [
+                  "g0"
+                ]
+              },
+              {
+                "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "نرگس اعلام کرد که کارگاه را آماده می‌کند.",
+                "ids": [
+                  "g2"
+                ]
+              },
+              {
+                "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 8.828000000008615,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1149,
+              "prompt_ms": 766.39,
+              "prompt_per_token_ms": 0.667006092254134,
+              "prompt_per_second": 1499.2366810631663,
+              "predicted_n": 400,
+              "predicted_ms": 8033.354,
+              "predicted_per_token_ms": 20.133719298245616,
+              "predicted_per_second": 49.667922016134234
+            },
+            "tokens_evaluated": 1149,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "synthesis",
+          "input_tokens": 1215,
+          "output_budget": 1024,
+          "status": "completed",
+          "raw": {
+            "topics": [
+              {
+                "text": "نرگس اعلام کرد که برنامهٔ کارگاه را آماده می‌کند.",
+                "ids": [
+                  "g2"
+                ]
+              },
+              {
+                "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ],
+            "sentences": [
+              {
+                "text": "نرگس اعلام کرد که برنامهٔ کارگاه را آماده می‌کند.",
+                "ids": [
+                  "g2"
+                ]
+              },
+              {
+                "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+                "ids": [
+                  "g1"
+                ]
+              },
+              {
+                "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+                "ids": [
+                  "g0"
+                ]
+              }
+            ]
+          },
+          "seconds": 6.5,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1215,
+              "prompt_ms": 815.3,
+              "prompt_per_token_ms": 0.6710288065843621,
+              "prompt_per_second": 1490.248988102539,
+              "predicted_n": 282,
+              "predicted_ms": 5655.855,
+              "predicted_per_token_ms": 20.12759786476868,
+              "predicted_per_second": 49.683027588224945
+            },
+            "tokens_evaluated": 1215,
+            "truncated": false
+          }
+        },
+        {
+          "stage": "audit",
+          "input_tokens": 1041,
+          "output_budget": 512,
+          "status": "completed",
+          "raw": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "t2": "supported",
+              "s0": "supported",
+              "s1": "supported",
+              "s2": "supported"
+            },
+            "critical_coverage": true
+          },
+          "seconds": 2.1089999999967404,
+          "completion": {
+            "stop_type": "eos",
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 1041,
+              "prompt_ms": 706.516,
+              "prompt_per_token_ms": 0.6786897214217099,
+              "prompt_per_second": 1473.4273533791168,
+              "predicted_n": 67,
+              "predicted_ms": 1377.173,
+              "predicted_per_token_ms": 20.866257575757576,
+              "predicted_per_second": 47.92426223865847
+            },
+            "tokens_evaluated": 1041,
+            "truncated": false
+          }
+        }
+      ],
+      "errors": [],
+      "rejected_attempts": [
+        "duplicate sentences"
+      ],
+      "validation_records": [
+        {
+          "attempt": 1,
+          "claims": [
+            {
+              "id": "t0",
+              "text": "نرگس اعلام کرد که کارگاه را آماده می‌کند.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t1",
+              "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t2",
+              "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s0",
+              "text": "نرگس اعلام کرد که کارگاه را آماده می‌کند.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s1",
+              "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s2",
+              "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s3",
+              "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s4",
+              "text": "نرگس اعلام کرد که کارگاه را آماده می‌کند.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s5",
+              "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            }
+          ],
+          "identical_topic_titles_merged": 0,
+          "errors": [
+            "duplicate sentences"
+          ]
+        },
+        {
+          "attempt": 2,
+          "claims": [
+            {
+              "id": "t0",
+              "text": "نرگس اعلام کرد که برنامهٔ کارگاه را آماده می‌کند.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t1",
+              "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "t2",
+              "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s0",
+              "text": "نرگس اعلام کرد که برنامهٔ کارگاه را آماده می‌کند.",
+              "ids": [
+                "g2"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s1",
+              "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+              "ids": [
+                "g1"
+              ],
+              "errors": []
+            },
+            {
+              "id": "s2",
+              "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+              "ids": [
+                "g0"
+              ],
+              "errors": []
+            }
+          ],
+          "identical_topic_titles_merged": 0,
+          "errors": [],
+          "audit": {
+            "claims": {
+              "t0": "supported",
+              "t1": "supported",
+              "t2": "supported",
+              "s0": "supported",
+              "s1": "supported",
+              "s2": "supported"
+            },
+            "critical_coverage": true
+          }
+        }
+      ],
+      "seconds": 17.546999999991385,
+      "input_unit_count": 3,
+      "unit_sources": {
+        "g0": [
+          "h0"
+        ],
+        "g1": [
+          "h1"
+        ],
+        "g2": [
+          "h2"
+        ]
+      },
+      "independent_human_review": "pending",
+      "pre_call_available_ram": [
+        4151701504,
+        4098674688,
+        4104286208
+      ],
+      "resource_gate_passed": true
+    },
+    "prompt_evaluation_seconds": 2.571092,
+    "token_generation_seconds": 15.948922,
+    "generated_tokens": 794,
+    "total_seconds": 25.375,
+    "synthesis_seconds": 17.546999999991385
+  },
+  "findings": [
+    {
+      "text": "بودجهٔ تعمیرات دوازده میلیون تومان است.",
+      "evidence": [
+        {
+          "region_id": "h0",
+          "quote": "بودجهٔ تعمیرات دوازده میلیون تومان است."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-db87cee52504ca5732ba",
+      "kind": "discussion",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "discussion",
+      "superseded_by": []
+    },
+    {
+      "text": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود.",
+      "evidence": [
+        {
+          "region_id": "h1",
+          "quote": "تصویب شد جابه‌جایی دفتر فعلاً انجام نشود."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": null,
+      "due_date": null,
+      "finding_id": "f-33112ee14ee469c3eb52",
+      "kind": "decision",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "decision",
+      "superseded_by": []
+    },
+    {
+      "text": "نرگس گفت من برنامهٔ کارگاه را آماده می‌کنم.",
+      "evidence": [
+        {
+          "region_id": "h2",
+          "quote": "نرگس گفت من برنامهٔ کارگاه را آماده می‌کنم."
+        }
+      ],
+      "support": "referenced",
+      "responsible_person": "نرگس",
+      "due_date": null,
+      "finding_id": "f-f998fe06afa0cfbe73e0",
+      "kind": "task",
+      "verification": "supported",
+      "verification_method": "extractive rules + local classification; not semantic proof",
+      "reason": "Extractive wording; explicit cue and local classification agree. Not human reviewed.",
+      "model_kind": "task",
+      "superseded_by": []
+    }
+  ]
+}
