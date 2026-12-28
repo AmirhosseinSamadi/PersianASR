@@ -1,4 +1,14 @@
-# PersianASR — v0.9.0 GPU & Live Transcription Preview
+# PersianASR Studio · 0.9.0
+
+نسخهٔ آفلاین ویندوز برای رونویسی، تفکیک گوینده و بازبینی گزارش جلسه. این نسخه فعلاً برای آزمایش خصوصی است. تصمیم‌ها و تعهدات نیاز به ثبت و تأیید انسانی دارند.
+
+- [راهنمای فارسی نصب و استفاده](scripts/windows_kit/README.fa.txt)
+- [نتایج سنجش و وضعیت آمادگی انتشار](docs/product/PUBLIC_RELEASE_READINESS.fa.md)
+- [آخرین آزمون یک‌ساعته در Canvas](docs/product/W6_1_1_ALIGNMENT_AND_RESOURCES.md)
+
+Use the private Windows CPU kit for an isolated per-user trial. The source checkout and previous preview archives contain development materials and must stay private. The release checklist below the linked evaluation remains open. The default developer launch and strict GPU options remain available independently.
+
+## Historical preview notes
 
 **Core Recovery A1:** opt-in GPU file profiles are available with
 `start-studio.cmd --profile small-gpu-strict` or `--profile turbo-gpu-strict`.
