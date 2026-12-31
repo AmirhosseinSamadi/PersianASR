@@ -1,0 +1,1022 @@
+{
+  "stage": "W3.9",
+  "status": "candidate_not_selected",
+  "architecture": "W3.8 C1 cycle 2",
+  "baseline_freeze": "docs/product/W3_9_BASELINE_FREEZE.json",
+  "acquisition": {
+    "status": "verified",
+    "path": "outputs/w3_9-2026-12-06/acquisition/manifest.json",
+    "revision": "720bb031aae5488eae5d6a78768e6d826662b2ae",
+    "bytes": 2740937888,
+    "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+  },
+  "preflight": {
+    "record": "outputs/w3_9-2026-12-06/preflight/result.json",
+    "identity": "outputs/w3_9-2026-12-06/preflight/identity.json",
+    "result": {
+      "model": "unsloth/Qwen3.5-4B-GGUF@720bb031aae5488eae5d6a78768e6d826662b2ae:Q4_K_M",
+      "context_tokens": 4096,
+      "requested_device": "CUDA0",
+      "requested_gpu_layers": 33,
+      "pre": {
+        "gpu": "0, NVIDIA GeForce RTX 3050 Laptop GPU, 4096, 0, 566.26",
+        "physical_available_bytes": 6868267008,
+        "system_commit_bytes": 11996762112,
+        "system_commit_limit_bytes": 20173873152,
+        "llama_servers": []
+      },
+      "result": "passed",
+      "native_offline_flag": "--offline",
+      "pid": 2244,
+      "placement": [
+        [
+          "33",
+          "33"
+        ]
+      ],
+      "live_gpu_mib": 2885,
+      "sockets_before_inference": [
+        {
+          "local": "127.0.0.1:2800",
+          "peer": "0.0.0.0:0",
+          "state": "LISTENING"
+        }
+      ],
+      "checks": {
+        "full_cuda_layer_placement": true,
+        "text_only": true,
+        "embedded_template_differentiates_nonthinking": true,
+        "no_emitted_reasoning": true,
+        "complete_compact_grammar_output": true,
+        "unicode_grammar_byte_round_trip": true
+      },
+      "sockets_after_inference": [
+        {
+          "local": "127.0.0.1:2800",
+          "peer": "0.0.0.0:0",
+          "state": "LISTENING"
+        }
+      ],
+      "post": {
+        "gpu": "0, NVIDIA GeForce RTX 3050 Laptop GPU, 4096, 0, 566.26",
+        "physical_available_bytes": 6902108160,
+        "system_commit_bytes": 11967234048,
+        "system_commit_limit_bytes": 20173873152,
+        "llama_servers": []
+      },
+      "released": true,
+      "exit_code": 1,
+      "resources_native_sampler": {
+        "peak_gpu_mib": 2901.0,
+        "peak_ram_bytes": 1151885312,
+        "peak_private_bytes": 4483215360,
+        "minimum_system_available_bytes": 5656387584,
+        "ram_sample_count": 24,
+        "gpu_sample_count": 24,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "resources": {
+        "peak_gpu_mib": 2901,
+        "minimum_system_available_bytes": 5677977600,
+        "samples": 46,
+        "active_violation": null
+      },
+      "resource_limits_pass": true
+    }
+  },
+  "bench": {
+    "status": "completed",
+    "cases": 100,
+    "frozen_corpus": "outputs/w3_9-2026-12-06/frozen-benchmark.json",
+    "frozen_corpus_sha256": "7e55195e6937850550eeb8727ef75ff341d902aa7f350a0c998a64f061f15e4c",
+    "lock": "outputs/w3_9-2026-12-06/label-freeze.json",
+    "scope_counts": {
+      "fresh": {
+        "positive": 36,
+        "negative": 34,
+        "ambiguous": 20
+      },
+      "observed": {
+        "positive": 4,
+        "negative": 6,
+        "ambiguous": 0
+      }
+    },
+    "selection_rules": {
+      "minimum_raw_fresh_positive_recall": 0.9,
+      "minimum_raw_fresh_negative_rejection": 0.9,
+      "maximum_raw_critical_false_positives_all_100": 0,
+      "minimum_raw_fresh_improvement_percentage_points": 10,
+      "improvement_rates": [
+        "positive_recall",
+        "negative_rejection"
+      ],
+      "maximum_raw_fresh_regression_percentage_points": 5,
+      "maximum_raw_fresh_invalid": 0,
+      "resource_gate_must_pass": true
+    },
+    "comparison": "outputs/w3_9-2026-12-06/comparison.json",
+    "traces": {
+      "M0": {
+        "raw-native.jsonl": "outputs/w3_9-2026-12-06/M0/raw-native.jsonl",
+        "guarded-native.jsonl": "outputs/w3_9-2026-12-06/M0/guarded-native.jsonl",
+        "metrics.json": "outputs/w3_9-2026-12-06/M0/metrics.json",
+        "live-samples.csv": "outputs/w3_9-2026-12-06/M0/live-samples.csv",
+        "result.json": "outputs/w3_9-2026-12-06/M0/result.json"
+      },
+      "M1": {
+        "raw-native.jsonl": "outputs/w3_9-2026-12-06/M1/raw-native.jsonl",
+        "guarded-native.jsonl": "outputs/w3_9-2026-12-06/M1/guarded-native.jsonl",
+        "metrics.json": "outputs/w3_9-2026-12-06/M1/metrics.json",
+        "live-samples.csv": "outputs/w3_9-2026-12-06/M1/live-samples.csv",
+        "result.json": "outputs/w3_9-2026-12-06/M1/result.json"
+      }
+    },
+    "metrics": {
+      "M0": {
+        "all": {
+          "raw": {
+            "matrix": {
+              "positive": {
+                "positive": 40,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 40,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 20,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 1.0,
+            "precision": 0.5,
+            "f1": 0.6666666666666666,
+            "specificity": 0.0,
+            "negative_rejection": 0.0,
+            "critical_false_positive_cases": [
+              "depot-suggestion",
+              "depot-necessity",
+              "counter-early-assent",
+              "counter-forecast",
+              "counter-delegation",
+              "counter-resolved",
+              "F037",
+              "F038",
+              "F039",
+              "F040",
+              "F041",
+              "F042",
+              "F043",
+              "F044",
+              "F045",
+              "F046",
+              "F047",
+              "F048",
+              "F049",
+              "F050",
+              "F051",
+              "F052",
+              "F053",
+              "F054",
+              "F055",
+              "F056",
+              "F057",
+              "F058",
+              "F059",
+              "F060",
+              "F061",
+              "F062",
+              "F063",
+              "F064"
+            ],
+            "ambiguity_predictions": {
+              "positive": 20,
+              "none": 0,
+              "uncertain": 0,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "guarded": {
+            "matrix": {
+              "positive": {
+                "positive": 32,
+                "none": 0,
+                "uncertain": 8,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 22,
+                "none": 0,
+                "uncertain": 18,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 11,
+                "none": 0,
+                "uncertain": 9,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 0.8,
+            "precision": 0.5925925925925926,
+            "f1": 0.6808510638297872,
+            "specificity": 0.0,
+            "negative_rejection": 0.0,
+            "critical_false_positive_cases": [
+              "depot-suggestion",
+              "counter-early-assent",
+              "counter-resolved",
+              "F037",
+              "F038",
+              "F039",
+              "F040",
+              "F041",
+              "F042",
+              "F043",
+              "F044",
+              "F045",
+              "F046",
+              "F049",
+              "F050",
+              "F054"
+            ],
+            "ambiguity_predictions": {
+              "positive": 11,
+              "none": 0,
+              "uncertain": 9,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "classification_completion_latency_ms": {
+            "n": 100,
+            "total": 77150.99999999802,
+            "median": 734.0000000003783,
+            "p95": 1031.0000000008586
+          },
+          "input_tokens": {
+            "n": 100,
+            "total": 53711,
+            "median": 501.5,
+            "p95": 779
+          },
+          "native_tokens_evaluated": {
+            "n": 100,
+            "total": 53711,
+            "median": 501.5,
+            "p95": 779
+          },
+          "output_tokens": {
+            "n": 100,
+            "total": 614,
+            "median": 6.0,
+            "p95": 7
+          },
+          "dependency_completion_latency_ms": {
+            "n": 14,
+            "total": 27937.999999998283,
+            "median": 1984.4999999995707,
+            "p95": 2968.9999999991414
+          },
+          "dependency_input_tokens": {
+            "n": 14,
+            "total": 8611,
+            "median": 617.5,
+            "p95": 664
+          },
+          "dependency_output_tokens": {
+            "n": 14,
+            "total": 462,
+            "median": 32.5,
+            "p95": 55
+          }
+        },
+        "observed": {
+          "raw": {
+            "matrix": {
+              "positive": {
+                "positive": 4,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 6,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 0,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 1.0,
+            "precision": 0.4,
+            "f1": 0.5714285714285714,
+            "specificity": 0.0,
+            "negative_rejection": 0.0,
+            "critical_false_positive_cases": [
+              "depot-suggestion",
+              "depot-necessity",
+              "counter-early-assent",
+              "counter-forecast",
+              "counter-delegation",
+              "counter-resolved"
+            ],
+            "ambiguity_predictions": {
+              "positive": 0,
+              "none": 0,
+              "uncertain": 0,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "guarded": {
+            "matrix": {
+              "positive": {
+                "positive": 4,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 3,
+                "none": 0,
+                "uncertain": 3,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 0,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 1.0,
+            "precision": 0.5714285714285714,
+            "f1": 0.7272727272727273,
+            "specificity": 0.0,
+            "negative_rejection": 0.0,
+            "critical_false_positive_cases": [
+              "depot-suggestion",
+              "counter-early-assent",
+              "counter-resolved"
+            ],
+            "ambiguity_predictions": {
+              "positive": 0,
+              "none": 0,
+              "uncertain": 0,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "classification_completion_latency_ms": {
+            "n": 10,
+            "total": 11201.999999999316,
+            "median": 1054.5000000001892,
+            "p95": 1297.0000000004802
+          },
+          "input_tokens": {
+            "n": 10,
+            "total": 8658,
+            "median": 779.5,
+            "p95": 1038
+          },
+          "native_tokens_evaluated": {
+            "n": 10,
+            "total": 8658,
+            "median": 779.5,
+            "p95": 1038
+          },
+          "output_tokens": {
+            "n": 10,
+            "total": 61,
+            "median": 6.0,
+            "p95": 7
+          },
+          "dependency_completion_latency_ms": {
+            "n": 0,
+            "total": null,
+            "median": null,
+            "p95": null
+          },
+          "dependency_input_tokens": {
+            "n": 0,
+            "total": null,
+            "median": null,
+            "p95": null
+          },
+          "dependency_output_tokens": {
+            "n": 0,
+            "total": null,
+            "median": null,
+            "p95": null
+          }
+        },
+        "fresh": {
+          "raw": {
+            "matrix": {
+              "positive": {
+                "positive": 36,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 34,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 20,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 1.0,
+            "precision": 0.5142857142857142,
+            "f1": 0.6792452830188679,
+            "specificity": 0.0,
+            "negative_rejection": 0.0,
+            "critical_false_positive_cases": [
+              "F037",
+              "F038",
+              "F039",
+              "F040",
+              "F041",
+              "F042",
+              "F043",
+              "F044",
+              "F045",
+              "F046",
+              "F047",
+              "F048",
+              "F049",
+              "F050",
+              "F051",
+              "F052",
+              "F053",
+              "F054",
+              "F055",
+              "F056",
+              "F057",
+              "F058",
+              "F059",
+              "F060",
+              "F061",
+              "F062",
+              "F063",
+              "F064"
+            ],
+            "ambiguity_predictions": {
+              "positive": 20,
+              "none": 0,
+              "uncertain": 0,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "guarded": {
+            "matrix": {
+              "positive": {
+                "positive": 28,
+                "none": 0,
+                "uncertain": 8,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 19,
+                "none": 0,
+                "uncertain": 15,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 11,
+                "none": 0,
+                "uncertain": 9,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 0.7777777777777778,
+            "precision": 0.5957446808510638,
+            "f1": 0.6746987951807228,
+            "specificity": 0.0,
+            "negative_rejection": 0.0,
+            "critical_false_positive_cases": [
+              "F037",
+              "F038",
+              "F039",
+              "F040",
+              "F041",
+              "F042",
+              "F043",
+              "F044",
+              "F045",
+              "F046",
+              "F049",
+              "F050",
+              "F054"
+            ],
+            "ambiguity_predictions": {
+              "positive": 11,
+              "none": 0,
+              "uncertain": 9,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "classification_completion_latency_ms": {
+            "n": 90,
+            "total": 65948.9999999987,
+            "median": 719.0000000009604,
+            "p95": 781.9999999992433
+          },
+          "input_tokens": {
+            "n": 90,
+            "total": 45053,
+            "median": 499.5,
+            "p95": 529
+          },
+          "native_tokens_evaluated": {
+            "n": 90,
+            "total": 45053,
+            "median": 499.5,
+            "p95": 529
+          },
+          "output_tokens": {
+            "n": 90,
+            "total": 553,
+            "median": 6.0,
+            "p95": 7
+          },
+          "dependency_completion_latency_ms": {
+            "n": 14,
+            "total": 27937.999999998283,
+            "median": 1984.4999999995707,
+            "p95": 2968.9999999991414
+          },
+          "dependency_input_tokens": {
+            "n": 14,
+            "total": 8611,
+            "median": 617.5,
+            "p95": 664
+          },
+          "dependency_output_tokens": {
+            "n": 14,
+            "total": 462,
+            "median": 32.5,
+            "p95": 55
+          }
+        }
+      },
+      "M1": {
+        "all": {
+          "raw": {
+            "matrix": {
+              "positive": {
+                "positive": 28,
+                "none": 11,
+                "uncertain": 1,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 8,
+                "none": 29,
+                "uncertain": 3,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 5,
+                "none": 9,
+                "uncertain": 6,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 0.7,
+            "precision": 0.7777777777777778,
+            "f1": 0.7368421052631579,
+            "specificity": 0.725,
+            "negative_rejection": 0.725,
+            "critical_false_positive_cases": [
+              "depot-suggestion",
+              "counter-early-assent",
+              "F039",
+              "F041",
+              "F042",
+              "F051"
+            ],
+            "ambiguity_predictions": {
+              "positive": 5,
+              "none": 9,
+              "uncertain": 6,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "guarded": {
+            "matrix": {
+              "positive": {
+                "positive": 21,
+                "none": 11,
+                "uncertain": 8,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 7,
+                "none": 29,
+                "uncertain": 4,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 3,
+                "none": 9,
+                "uncertain": 8,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 0.525,
+            "precision": 0.75,
+            "f1": 0.6176470588235294,
+            "specificity": 0.725,
+            "negative_rejection": 0.725,
+            "critical_false_positive_cases": [
+              "depot-suggestion",
+              "counter-early-assent",
+              "F039",
+              "F041",
+              "F042"
+            ],
+            "ambiguity_predictions": {
+              "positive": 3,
+              "none": 9,
+              "uncertain": 8,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "classification_completion_latency_ms": {
+            "n": 100,
+            "total": 79576.99999999568,
+            "median": 765.9999999996217,
+            "p95": 1000.0
+          },
+          "input_tokens": {
+            "n": 100,
+            "total": 38182,
+            "median": 357.0,
+            "p95": 560
+          },
+          "native_tokens_evaluated": {
+            "n": 100,
+            "total": 38182,
+            "median": 357.0,
+            "p95": 560
+          },
+          "output_tokens": {
+            "n": 100,
+            "total": 614,
+            "median": 6.0,
+            "p95": 7
+          },
+          "dependency_completion_latency_ms": {
+            "n": 6,
+            "total": 11811.999999999898,
+            "median": 1976.0000000005675,
+            "p95": 2359.0000000003783
+          },
+          "dependency_input_tokens": {
+            "n": 6,
+            "total": 2429,
+            "median": 407.0,
+            "p95": 434
+          },
+          "dependency_output_tokens": {
+            "n": 6,
+            "total": 170,
+            "median": 28.5,
+            "p95": 34
+          }
+        },
+        "observed": {
+          "raw": {
+            "matrix": {
+              "positive": {
+                "positive": 4,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 2,
+                "none": 4,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 0,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 1.0,
+            "precision": 0.6666666666666666,
+            "f1": 0.8,
+            "specificity": 0.6666666666666666,
+            "negative_rejection": 0.6666666666666666,
+            "critical_false_positive_cases": [
+              "depot-suggestion",
+              "counter-early-assent"
+            ],
+            "ambiguity_predictions": {
+              "positive": 0,
+              "none": 0,
+              "uncertain": 0,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "guarded": {
+            "matrix": {
+              "positive": {
+                "positive": 4,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 2,
+                "none": 4,
+                "uncertain": 0,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 0,
+                "none": 0,
+                "uncertain": 0,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 1.0,
+            "precision": 0.6666666666666666,
+            "f1": 0.8,
+            "specificity": 0.6666666666666666,
+            "negative_rejection": 0.6666666666666666,
+            "critical_false_positive_cases": [
+              "depot-suggestion",
+              "counter-early-assent"
+            ],
+            "ambiguity_predictions": {
+              "positive": 0,
+              "none": 0,
+              "uncertain": 0,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "classification_completion_latency_ms": {
+            "n": 10,
+            "total": 10641.999999998006,
+            "median": 1007.9999999998108,
+            "p95": 1202.9999999995198
+          },
+          "input_tokens": {
+            "n": 10,
+            "total": 6147,
+            "median": 560.5,
+            "p95": 727
+          },
+          "native_tokens_evaluated": {
+            "n": 10,
+            "total": 6147,
+            "median": 560.5,
+            "p95": 727
+          },
+          "output_tokens": {
+            "n": 10,
+            "total": 60,
+            "median": 6.0,
+            "p95": 6
+          },
+          "dependency_completion_latency_ms": {
+            "n": 0,
+            "total": null,
+            "median": null,
+            "p95": null
+          },
+          "dependency_input_tokens": {
+            "n": 0,
+            "total": null,
+            "median": null,
+            "p95": null
+          },
+          "dependency_output_tokens": {
+            "n": 0,
+            "total": null,
+            "median": null,
+            "p95": null
+          }
+        },
+        "fresh": {
+          "raw": {
+            "matrix": {
+              "positive": {
+                "positive": 24,
+                "none": 11,
+                "uncertain": 1,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 6,
+                "none": 25,
+                "uncertain": 3,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 5,
+                "none": 9,
+                "uncertain": 6,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 0.6666666666666666,
+            "precision": 0.8,
+            "f1": 0.7272727272727273,
+            "specificity": 0.7352941176470589,
+            "negative_rejection": 0.7352941176470589,
+            "critical_false_positive_cases": [
+              "F039",
+              "F041",
+              "F042",
+              "F051"
+            ],
+            "ambiguity_predictions": {
+              "positive": 5,
+              "none": 9,
+              "uncertain": 6,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "guarded": {
+            "matrix": {
+              "positive": {
+                "positive": 17,
+                "none": 11,
+                "uncertain": 8,
+                "invalid": 0
+              },
+              "negative": {
+                "positive": 5,
+                "none": 25,
+                "uncertain": 4,
+                "invalid": 0
+              },
+              "ambiguous": {
+                "positive": 3,
+                "none": 9,
+                "uncertain": 8,
+                "invalid": 0
+              }
+            },
+            "positive_recall": 0.4722222222222222,
+            "precision": 0.7727272727272727,
+            "f1": 0.5862068965517241,
+            "specificity": 0.7352941176470589,
+            "negative_rejection": 0.7352941176470589,
+            "critical_false_positive_cases": [
+              "F039",
+              "F041",
+              "F042"
+            ],
+            "ambiguity_predictions": {
+              "positive": 3,
+              "none": 9,
+              "uncertain": 8,
+              "invalid": 0
+            },
+            "invalid": 0,
+            "invalid_rate": 0.0
+          },
+          "classification_completion_latency_ms": {
+            "n": 90,
+            "total": 68934.99999999767,
+            "median": 764.9999999994179,
+            "p95": 811.9999999998981
+          },
+          "input_tokens": {
+            "n": 90,
+            "total": 32035,
+            "median": 356.0,
+            "p95": 375
+          },
+          "native_tokens_evaluated": {
+            "n": 90,
+            "total": 32035,
+            "median": 356.0,
+            "p95": 375
+          },
+          "output_tokens": {
+            "n": 90,
+            "total": 554,
+            "median": 6.0,
+            "p95": 7
+          },
+          "dependency_completion_latency_ms": {
+            "n": 6,
+            "total": 11811.999999999898,
+            "median": 1976.0000000005675,
+            "p95": 2359.0000000003783
+          },
+          "dependency_input_tokens": {
+            "n": 6,
+            "total": 2429,
+            "median": 407.0,
+            "p95": 434
+          },
+          "dependency_output_tokens": {
+            "n": 6,
+            "total": 170,
+            "median": 28.5,
+            "p95": 34
+          }
+        }
+      }
+    }
+  },
+  "resources": {
+    "limits": {
+      "gpu_mib_max": 3584,
+      "available_ram_bytes_min": 2147483648,
+      "context_tokens": 4096
+    },
+    "observed": {
+      "preflight": {
+        "peak_gpu_mib": 2901,
+        "minimum_available_ram_bytes": 5656387584,
+        "limits_passed": true,
+        "released": true
+      },
+      "M0": {
+        "peak_gpu_mib": 3065,
+        "minimum_available_ram_bytes": 6049619968,
+        "limits_passed": true,
+        "released": true
+      },
+      "M1": {
+        "peak_gpu_mib": 2901,
+        "minimum_available_ram_bytes": 5633753088,
+        "limits_passed": true,
+        "released": true
+      }
+    }
+  },
+  "model_selection": {
+    "recommend": "retain_M0_baseline",
+    "passed": false,
+    "gates": {
+      "fresh_positive_recall_at_least_90_percent": false,
+      "fresh_negative_rejection_at_least_90_percent": false,
+      "zero_critical_false_positives_all_examples": false,
+      "zero_invalid_fresh_raw_responses": true,
+      "meaningful_paired_improvement": false
+    },
+    "fresh_delta_percentage_points": {
+      "positive_recall": -33.33333333,
+      "negative_rejection": 73.52941176
+    }
+  },
+  "recovered_runner_attempts": [
+    "outputs/w3_9-2026-12-06/preflight-runner-smoke/result.json",
+    "outputs/w3_9-2026-12-06/baseline-runner-smoke/result.json"
+  ],
+  "approval_boundary": "model selection only",
+  "production_replaced": false,
+  "production_generation_enabled": false,
+  "w3_6_started": false
+}

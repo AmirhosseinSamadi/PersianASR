@@ -1,0 +1,1704 @@
+{
+  "revision": "434379cbe6c44e5cd5e66bd8a8704b0c580d41ba",
+  "expected": 40,
+  "observations": [
+    {
+      "index": 0,
+      "seconds": 6.48399999999674,
+      "duration": 24.0735,
+      "sha256": "4a4f99d1d7bdfb532d3d07380e5523fd79f4d274e5c11aa2942eede6ec6d0a76",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 38,
+          "deletions": 2,
+          "insertions": 3,
+          "reference_units": 63,
+          "errors": 43,
+          "rate": 0.6825396825396826
+        },
+        "raw_cer": {
+          "substitutions": 36,
+          "deletions": 22,
+          "insertions": 20,
+          "reference_units": 298,
+          "errors": 78,
+          "rate": 0.26174496644295303
+        },
+        "normalized_wer": {
+          "substitutions": 38,
+          "deletions": 2,
+          "insertions": 3,
+          "reference_units": 63,
+          "errors": 43,
+          "rate": 0.6825396825396826
+        },
+        "normalized_cer": {
+          "substitutions": 34,
+          "deletions": 16,
+          "insertions": 12,
+          "reference_units": 236,
+          "errors": 62,
+          "rate": 0.2627118644067797
+        }
+      }
+    },
+    {
+      "index": 1,
+      "seconds": 21.75,
+      "duration": 118.7535,
+      "sha256": "5d1f4c58ffc46f5a23efa41a12013a2abae79a3276b39bc745e29b6cbf7b9416",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 118,
+          "deletions": 46,
+          "insertions": 6,
+          "reference_units": 293,
+          "errors": 170,
+          "rate": 0.5802047781569966
+        },
+        "raw_cer": {
+          "substitutions": 81,
+          "deletions": 236,
+          "insertions": 46,
+          "reference_units": 1367,
+          "errors": 363,
+          "rate": 0.2655449890270666
+        },
+        "normalized_wer": {
+          "substitutions": 117,
+          "deletions": 46,
+          "insertions": 6,
+          "reference_units": 293,
+          "errors": 169,
+          "rate": 0.5767918088737202
+        },
+        "normalized_cer": {
+          "substitutions": 69,
+          "deletions": 186,
+          "insertions": 27,
+          "reference_units": 1075,
+          "errors": 282,
+          "rate": 0.26232558139534884
+        }
+      }
+    },
+    {
+      "index": 2,
+      "seconds": 5.125,
+      "duration": 20.5335,
+      "sha256": "5536a9bc386726d8459a04d1f1c64298e9c26ccf0ea09641d4fe4fdcf7a86646",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 21,
+          "deletions": 3,
+          "insertions": 2,
+          "reference_units": 37,
+          "errors": 26,
+          "rate": 0.7027027027027027
+        },
+        "raw_cer": {
+          "substitutions": 37,
+          "deletions": 11,
+          "insertions": 8,
+          "reference_units": 183,
+          "errors": 56,
+          "rate": 0.30601092896174864
+        },
+        "normalized_wer": {
+          "substitutions": 21,
+          "deletions": 3,
+          "insertions": 2,
+          "reference_units": 37,
+          "errors": 26,
+          "rate": 0.7027027027027027
+        },
+        "normalized_cer": {
+          "substitutions": 35,
+          "deletions": 8,
+          "insertions": 5,
+          "reference_units": 147,
+          "errors": 48,
+          "rate": 0.32653061224489793
+        }
+      }
+    },
+    {
+      "index": 3,
+      "seconds": 8.76500000001397,
+      "duration": 38.8735,
+      "sha256": "0ba30b834bc87839fcca2b27f0fca50bc1fe90867b738e759169c272705c4d71",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 64,
+          "deletions": 12,
+          "insertions": 1,
+          "reference_units": 95,
+          "errors": 77,
+          "rate": 0.8105263157894737
+        },
+        "raw_cer": {
+          "substitutions": 63,
+          "deletions": 71,
+          "insertions": 28,
+          "reference_units": 431,
+          "errors": 162,
+          "rate": 0.37587006960556846
+        },
+        "normalized_wer": {
+          "substitutions": 63,
+          "deletions": 12,
+          "insertions": 1,
+          "reference_units": 95,
+          "errors": 76,
+          "rate": 0.8
+        },
+        "normalized_cer": {
+          "substitutions": 56,
+          "deletions": 53,
+          "insertions": 12,
+          "reference_units": 337,
+          "errors": 121,
+          "rate": 0.3590504451038576
+        }
+      }
+    },
+    {
+      "index": 4,
+      "seconds": 5.937000000034459,
+      "duration": 26.8935,
+      "sha256": "ea4e09a9d75ba6975d7ec46b779c810065fe42b35f3a04ac68f8c6ccad0953ae",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 33,
+          "deletions": 3,
+          "insertions": 4,
+          "reference_units": 64,
+          "errors": 40,
+          "rate": 0.625
+        },
+        "raw_cer": {
+          "substitutions": 36,
+          "deletions": 16,
+          "insertions": 20,
+          "reference_units": 283,
+          "errors": 72,
+          "rate": 0.254416961130742
+        },
+        "normalized_wer": {
+          "substitutions": 33,
+          "deletions": 3,
+          "insertions": 4,
+          "reference_units": 64,
+          "errors": 40,
+          "rate": 0.625
+        },
+        "normalized_cer": {
+          "substitutions": 31,
+          "deletions": 13,
+          "insertions": 15,
+          "reference_units": 220,
+          "errors": 59,
+          "rate": 0.2681818181818182
+        }
+      }
+    },
+    {
+      "index": 5,
+      "seconds": 6.375,
+      "duration": 18.3335,
+      "sha256": "c425d9e179c13d79171d6d96ff4fe2da9c59945ec7d7af51b61c5b4d5ca156fe",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 34,
+          "deletions": 0,
+          "insertions": 78,
+          "reference_units": 34,
+          "errors": 112,
+          "rate": 3.2941176470588234
+        },
+        "raw_cer": {
+          "substitutions": 106,
+          "deletions": 0,
+          "insertions": 176,
+          "reference_units": 159,
+          "errors": 282,
+          "rate": 1.7735849056603774
+        },
+        "normalized_wer": {
+          "substitutions": 34,
+          "deletions": 0,
+          "insertions": 78,
+          "reference_units": 34,
+          "errors": 112,
+          "rate": 3.2941176470588234
+        },
+        "normalized_cer": {
+          "substitutions": 106,
+          "deletions": 0,
+          "insertions": 97,
+          "reference_units": 126,
+          "errors": 203,
+          "rate": 1.6111111111111112
+        }
+      }
+    },
+    {
+      "index": 6,
+      "seconds": 5.797000000020489,
+      "duration": 20.3135,
+      "sha256": "ce4de644e5af60569489d4d37d776faaaab304e802371639459b6a084bb083a8",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 31,
+          "deletions": 3,
+          "insertions": 2,
+          "reference_units": 49,
+          "errors": 36,
+          "rate": 0.7346938775510204
+        },
+        "raw_cer": {
+          "substitutions": 54,
+          "deletions": 13,
+          "insertions": 15,
+          "reference_units": 232,
+          "errors": 82,
+          "rate": 0.35344827586206895
+        },
+        "normalized_wer": {
+          "substitutions": 30,
+          "deletions": 3,
+          "insertions": 2,
+          "reference_units": 49,
+          "errors": 35,
+          "rate": 0.7142857142857143
+        },
+        "normalized_cer": {
+          "substitutions": 48,
+          "deletions": 10,
+          "insertions": 10,
+          "reference_units": 184,
+          "errors": 68,
+          "rate": 0.3695652173913043
+        }
+      }
+    },
+    {
+      "index": 7,
+      "seconds": 10.704000000027008,
+      "duration": 51.4935,
+      "sha256": "d776e192c45d0013d00892b675489b047c53f651425c96b42a53b76f4d95f4c1",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 56,
+          "deletions": 23,
+          "insertions": 1,
+          "reference_units": 105,
+          "errors": 80,
+          "rate": 0.7619047619047619
+        },
+        "raw_cer": {
+          "substitutions": 66,
+          "deletions": 74,
+          "insertions": 16,
+          "reference_units": 476,
+          "errors": 156,
+          "rate": 0.3277310924369748
+        },
+        "normalized_wer": {
+          "substitutions": 56,
+          "deletions": 23,
+          "insertions": 1,
+          "reference_units": 105,
+          "errors": 80,
+          "rate": 0.7619047619047619
+        },
+        "normalized_cer": {
+          "substitutions": 56,
+          "deletions": 52,
+          "insertions": 13,
+          "reference_units": 372,
+          "errors": 121,
+          "rate": 0.32526881720430106
+        }
+      }
+    },
+    {
+      "index": 8,
+      "seconds": 6.219000000040978,
+      "duration": 21.9335,
+      "sha256": "0b26ba224e7bc47695f7d055f40781b903e201d0c6e5f0367a597fbb2ad53e82",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 27,
+          "deletions": 7,
+          "insertions": 0,
+          "reference_units": 50,
+          "errors": 34,
+          "rate": 0.68
+        },
+        "raw_cer": {
+          "substitutions": 26,
+          "deletions": 31,
+          "insertions": 6,
+          "reference_units": 242,
+          "errors": 63,
+          "rate": 0.2603305785123967
+        },
+        "normalized_wer": {
+          "substitutions": 27,
+          "deletions": 7,
+          "insertions": 0,
+          "reference_units": 50,
+          "errors": 34,
+          "rate": 0.68
+        },
+        "normalized_cer": {
+          "substitutions": 20,
+          "deletions": 22,
+          "insertions": 3,
+          "reference_units": 193,
+          "errors": 45,
+          "rate": 0.23316062176165803
+        }
+      }
+    },
+    {
+      "index": 9,
+      "seconds": 11.436999999976251,
+      "duration": 35.2935,
+      "sha256": "4575063cb0f9c7926b78ce0258c8a59808c85ba99a48ea83f40b83ef3a4d0b99",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 100,
+          "deletions": 8,
+          "insertions": 2,
+          "reference_units": 120,
+          "errors": 110,
+          "rate": 0.9166666666666666
+        },
+        "raw_cer": {
+          "substitutions": 219,
+          "deletions": 37,
+          "insertions": 81,
+          "reference_units": 534,
+          "errors": 337,
+          "rate": 0.6310861423220974
+        },
+        "normalized_wer": {
+          "substitutions": 100,
+          "deletions": 8,
+          "insertions": 2,
+          "reference_units": 120,
+          "errors": 110,
+          "rate": 0.9166666666666666
+        },
+        "normalized_cer": {
+          "substitutions": 203,
+          "deletions": 21,
+          "insertions": 69,
+          "reference_units": 415,
+          "errors": 293,
+          "rate": 0.7060240963855422
+        }
+      }
+    },
+    {
+      "index": 10,
+      "seconds": 16.889999999955762,
+      "duration": 75.4335,
+      "sha256": "d8fbee030c7b4a5f610e486fc25a3d2214366526ad9182edac16e0f6cf61117c",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 111,
+          "deletions": 29,
+          "insertions": 6,
+          "reference_units": 176,
+          "errors": 146,
+          "rate": 0.8295454545454546
+        },
+        "raw_cer": {
+          "substitutions": 103,
+          "deletions": 184,
+          "insertions": 40,
+          "reference_units": 857,
+          "errors": 327,
+          "rate": 0.38156359393232203
+        },
+        "normalized_wer": {
+          "substitutions": 109,
+          "deletions": 29,
+          "insertions": 6,
+          "reference_units": 176,
+          "errors": 144,
+          "rate": 0.8181818181818182
+        },
+        "normalized_cer": {
+          "substitutions": 80,
+          "deletions": 149,
+          "insertions": 13,
+          "reference_units": 682,
+          "errors": 242,
+          "rate": 0.3548387096774194
+        }
+      }
+    },
+    {
+      "index": 11,
+      "seconds": 30.32900000002701,
+      "duration": 106.8935,
+      "sha256": "bd194d615f97f6125a828d5d068f3987c9e4a611a8e9de75fdb888ab79744af3",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 216,
+          "deletions": 51,
+          "insertions": 3,
+          "reference_units": 346,
+          "errors": 270,
+          "rate": 0.7803468208092486
+        },
+        "raw_cer": {
+          "substitutions": 261,
+          "deletions": 268,
+          "insertions": 69,
+          "reference_units": 1651,
+          "errors": 598,
+          "rate": 0.36220472440944884
+        },
+        "normalized_wer": {
+          "substitutions": 215,
+          "deletions": 50,
+          "insertions": 3,
+          "reference_units": 346,
+          "errors": 268,
+          "rate": 0.7745664739884393
+        },
+        "normalized_cer": {
+          "substitutions": 227,
+          "deletions": 207,
+          "insertions": 38,
+          "reference_units": 1306,
+          "errors": 472,
+          "rate": 0.3614088820826952
+        }
+      }
+    },
+    {
+      "index": 12,
+      "seconds": 8.922000000020489,
+      "duration": 36.8935,
+      "sha256": "ce10c3f9ab39e2737ec543b276d58c27a1b2ff08885e327eeec9a1eb8545077f",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 57,
+          "deletions": 9,
+          "insertions": 1,
+          "reference_units": 86,
+          "errors": 67,
+          "rate": 0.7790697674418605
+        },
+        "raw_cer": {
+          "substitutions": 63,
+          "deletions": 50,
+          "insertions": 18,
+          "reference_units": 387,
+          "errors": 131,
+          "rate": 0.3385012919896641
+        },
+        "normalized_wer": {
+          "substitutions": 57,
+          "deletions": 9,
+          "insertions": 1,
+          "reference_units": 86,
+          "errors": 67,
+          "rate": 0.7790697674418605
+        },
+        "normalized_cer": {
+          "substitutions": 49,
+          "deletions": 38,
+          "insertions": 12,
+          "reference_units": 302,
+          "errors": 99,
+          "rate": 0.32781456953642385
+        }
+      }
+    },
+    {
+      "index": 13,
+      "seconds": 7.594000000040978,
+      "duration": 21.88,
+      "sha256": "966ff34a1fad52aec0a38b939e0a5dc7113288f4f2a12610df4515c3ce3a4fe1",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 36,
+          "deletions": 7,
+          "insertions": 0,
+          "reference_units": 63,
+          "errors": 43,
+          "rate": 0.6825396825396826
+        },
+        "raw_cer": {
+          "substitutions": 33,
+          "deletions": 23,
+          "insertions": 14,
+          "reference_units": 290,
+          "errors": 70,
+          "rate": 0.2413793103448276
+        },
+        "normalized_wer": {
+          "substitutions": 35,
+          "deletions": 7,
+          "insertions": 0,
+          "reference_units": 63,
+          "errors": 42,
+          "rate": 0.6666666666666666
+        },
+        "normalized_cer": {
+          "substitutions": 28,
+          "deletions": 14,
+          "insertions": 7,
+          "reference_units": 228,
+          "errors": 49,
+          "rate": 0.2149122807017544
+        }
+      }
+    },
+    {
+      "index": 14,
+      "seconds": 30.57900000002701,
+      "duration": 124.62,
+      "sha256": "c299233a40ed3431e49daf0028f99812bb5d8a6f753c8838fd6429917bc4c60e",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 142,
+          "deletions": 31,
+          "insertions": 21,
+          "reference_units": 250,
+          "errors": 194,
+          "rate": 0.776
+        },
+        "raw_cer": {
+          "substitutions": 183,
+          "deletions": 137,
+          "insertions": 252,
+          "reference_units": 1130,
+          "errors": 572,
+          "rate": 0.5061946902654867
+        },
+        "normalized_wer": {
+          "substitutions": 141,
+          "deletions": 31,
+          "insertions": 21,
+          "reference_units": 250,
+          "errors": 193,
+          "rate": 0.772
+        },
+        "normalized_cer": {
+          "substitutions": 158,
+          "deletions": 104,
+          "insertions": 214,
+          "reference_units": 881,
+          "errors": 476,
+          "rate": 0.5402951191827469
+        }
+      }
+    },
+    {
+      "index": 15,
+      "seconds": 11.938000000023749,
+      "duration": 35.5135,
+      "sha256": "dff60c5e0250f745c3736199d666be6661f9e2ffbfa2e9625492a4026d9f0efa",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 81,
+          "deletions": 1,
+          "insertions": 12,
+          "reference_units": 103,
+          "errors": 94,
+          "rate": 0.912621359223301
+        },
+        "raw_cer": {
+          "substitutions": 160,
+          "deletions": 15,
+          "insertions": 100,
+          "reference_units": 465,
+          "errors": 275,
+          "rate": 0.5913978494623656
+        },
+        "normalized_wer": {
+          "substitutions": 81,
+          "deletions": 1,
+          "insertions": 12,
+          "reference_units": 103,
+          "errors": 94,
+          "rate": 0.912621359223301
+        },
+        "normalized_cer": {
+          "substitutions": 143,
+          "deletions": 10,
+          "insertions": 82,
+          "reference_units": 363,
+          "errors": 235,
+          "rate": 0.6473829201101928
+        }
+      }
+    },
+    {
+      "index": 16,
+      "seconds": 40.81199999997625,
+      "duration": 168.0535,
+      "sha256": "d0245024f7a07255259f075ede1ab57fb194966d10950ad32f6afb02a0f45cb9",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 237,
+          "deletions": 30,
+          "insertions": 44,
+          "reference_units": 396,
+          "errors": 311,
+          "rate": 0.7853535353535354
+        },
+        "raw_cer": {
+          "substitutions": 272,
+          "deletions": 199,
+          "insertions": 317,
+          "reference_units": 1925,
+          "errors": 788,
+          "rate": 0.40935064935064935
+        },
+        "normalized_wer": {
+          "substitutions": 233,
+          "deletions": 30,
+          "insertions": 44,
+          "reference_units": 396,
+          "errors": 307,
+          "rate": 0.7752525252525253
+        },
+        "normalized_cer": {
+          "substitutions": 227,
+          "deletions": 168,
+          "insertions": 243,
+          "reference_units": 1530,
+          "errors": 638,
+          "rate": 0.4169934640522876
+        }
+      }
+    },
+    {
+      "index": 17,
+      "seconds": 15.327999999979511,
+      "duration": 64.2935,
+      "sha256": "8ec64633d042c44e740db64d043b09a7a8200ec719f3cf301befe6143b7ce050",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 87,
+          "deletions": 22,
+          "insertions": 1,
+          "reference_units": 166,
+          "errors": 110,
+          "rate": 0.6626506024096386
+        },
+        "raw_cer": {
+          "substitutions": 76,
+          "deletions": 82,
+          "insertions": 23,
+          "reference_units": 761,
+          "errors": 181,
+          "rate": 0.2378449408672799
+        },
+        "normalized_wer": {
+          "substitutions": 86,
+          "deletions": 22,
+          "insertions": 1,
+          "reference_units": 166,
+          "errors": 109,
+          "rate": 0.6566265060240963
+        },
+        "normalized_cer": {
+          "substitutions": 58,
+          "deletions": 60,
+          "insertions": 16,
+          "reference_units": 596,
+          "errors": 134,
+          "rate": 0.22483221476510068
+        }
+      }
+    },
+    {
+      "index": 18,
+      "seconds": 10.60899999999674,
+      "duration": 41.0935,
+      "sha256": "a15cb36ba13b1ddc3e4cc4958ab0491398824c9a651d38df5a8802060d09ca4f",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 54,
+          "deletions": 50,
+          "insertions": 0,
+          "reference_units": 114,
+          "errors": 104,
+          "rate": 0.9122807017543859
+        },
+        "raw_cer": {
+          "substitutions": 39,
+          "deletions": 242,
+          "insertions": 16,
+          "reference_units": 508,
+          "errors": 297,
+          "rate": 0.5846456692913385
+        },
+        "normalized_wer": {
+          "substitutions": 54,
+          "deletions": 50,
+          "insertions": 0,
+          "reference_units": 114,
+          "errors": 104,
+          "rate": 0.9122807017543859
+        },
+        "normalized_cer": {
+          "substitutions": 30,
+          "deletions": 191,
+          "insertions": 8,
+          "reference_units": 395,
+          "errors": 229,
+          "rate": 0.579746835443038
+        }
+      }
+    },
+    {
+      "index": 19,
+      "seconds": 11.10899999999674,
+      "duration": 36.6135,
+      "sha256": "f2f56916a4e4cce0b189334bd85ef63183eafda1e03be8a4ea8d44352780f618",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 72,
+          "deletions": 12,
+          "insertions": 1,
+          "reference_units": 99,
+          "errors": 85,
+          "rate": 0.8585858585858586
+        },
+        "raw_cer": {
+          "substitutions": 148,
+          "deletions": 24,
+          "insertions": 67,
+          "reference_units": 436,
+          "errors": 239,
+          "rate": 0.5481651376146789
+        },
+        "normalized_wer": {
+          "substitutions": 72,
+          "deletions": 12,
+          "insertions": 1,
+          "reference_units": 99,
+          "errors": 85,
+          "rate": 0.8585858585858586
+        },
+        "normalized_cer": {
+          "substitutions": 128,
+          "deletions": 15,
+          "insertions": 67,
+          "reference_units": 338,
+          "errors": 210,
+          "rate": 0.621301775147929
+        }
+      }
+    },
+    {
+      "index": 20,
+      "seconds": 20.84399999998277,
+      "duration": 92.6935,
+      "sha256": "449f2fb608f02a92fd6d25ac054f5dbcde55a4cd0ea7eb9b47c28d13a9bbd4a5",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 185,
+          "deletions": 8,
+          "insertions": 35,
+          "reference_units": 238,
+          "errors": 228,
+          "rate": 0.957983193277311
+        },
+        "raw_cer": {
+          "substitutions": 272,
+          "deletions": 109,
+          "insertions": 184,
+          "reference_units": 1089,
+          "errors": 565,
+          "rate": 0.5188246097337006
+        },
+        "normalized_wer": {
+          "substitutions": 185,
+          "deletions": 8,
+          "insertions": 35,
+          "reference_units": 238,
+          "errors": 228,
+          "rate": 0.957983193277311
+        },
+        "normalized_cer": {
+          "substitutions": 261,
+          "deletions": 82,
+          "insertions": 125,
+          "reference_units": 852,
+          "errors": 468,
+          "rate": 0.5492957746478874
+        }
+      }
+    },
+    {
+      "index": 21,
+      "seconds": 15.78100000001723,
+      "duration": 63.1535,
+      "sha256": "0693acb8d1a72652d75ab8aad65a68665fd52836da278da77c47e4361671716b",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 158,
+          "deletions": 11,
+          "insertions": 0,
+          "reference_units": 185,
+          "errors": 169,
+          "rate": 0.9135135135135135
+        },
+        "raw_cer": {
+          "substitutions": 251,
+          "deletions": 159,
+          "insertions": 33,
+          "reference_units": 771,
+          "errors": 443,
+          "rate": 0.5745784695201037
+        },
+        "normalized_wer": {
+          "substitutions": 154,
+          "deletions": 11,
+          "insertions": 0,
+          "reference_units": 185,
+          "errors": 165,
+          "rate": 0.8918918918918919
+        },
+        "normalized_cer": {
+          "substitutions": 194,
+          "deletions": 149,
+          "insertions": 20,
+          "reference_units": 587,
+          "errors": 363,
+          "rate": 0.6183986371379898
+        }
+      }
+    },
+    {
+      "index": 22,
+      "seconds": 15.125,
+      "duration": 60.1735,
+      "sha256": "492e77a60027e85f3a24713b142cbd84b04e45f1434a4debf7cf66d681dd9656",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 62,
+          "deletions": 20,
+          "insertions": 1,
+          "reference_units": 131,
+          "errors": 83,
+          "rate": 0.6335877862595419
+        },
+        "raw_cer": {
+          "substitutions": 52,
+          "deletions": 84,
+          "insertions": 29,
+          "reference_units": 607,
+          "errors": 165,
+          "rate": 0.27182866556836904
+        },
+        "normalized_wer": {
+          "substitutions": 62,
+          "deletions": 20,
+          "insertions": 1,
+          "reference_units": 131,
+          "errors": 83,
+          "rate": 0.6335877862595419
+        },
+        "normalized_cer": {
+          "substitutions": 49,
+          "deletions": 58,
+          "insertions": 18,
+          "reference_units": 477,
+          "errors": 125,
+          "rate": 0.2620545073375262
+        }
+      }
+    },
+    {
+      "index": 23,
+      "seconds": 15.40700000000652,
+      "duration": 59.6135,
+      "sha256": "72e19a2d80454290af96eabd6a952a0e6022c78bd3cf82c7d285410fcc7fd994",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 103,
+          "deletions": 7,
+          "insertions": 54,
+          "reference_units": 160,
+          "errors": 164,
+          "rate": 1.025
+        },
+        "raw_cer": {
+          "substitutions": 202,
+          "deletions": 28,
+          "insertions": 117,
+          "reference_units": 745,
+          "errors": 347,
+          "rate": 0.4657718120805369
+        },
+        "normalized_wer": {
+          "substitutions": 99,
+          "deletions": 7,
+          "insertions": 54,
+          "reference_units": 160,
+          "errors": 160,
+          "rate": 1.0
+        },
+        "normalized_cer": {
+          "substitutions": 197,
+          "deletions": 21,
+          "insertions": 56,
+          "reference_units": 586,
+          "errors": 274,
+          "rate": 0.46757679180887374
+        }
+      }
+    },
+    {
+      "index": 24,
+      "seconds": 13.26600000000326,
+      "duration": 55.2135,
+      "sha256": "34889d91fce3f2ecd6f8f359722cb0dc260e86e7281a982434c8ee202c6ad882",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 73,
+          "deletions": 17,
+          "insertions": 3,
+          "reference_units": 125,
+          "errors": 93,
+          "rate": 0.744
+        },
+        "raw_cer": {
+          "substitutions": 114,
+          "deletions": 80,
+          "insertions": 25,
+          "reference_units": 577,
+          "errors": 219,
+          "rate": 0.37954939341421146
+        },
+        "normalized_wer": {
+          "substitutions": 73,
+          "deletions": 17,
+          "insertions": 3,
+          "reference_units": 125,
+          "errors": 93,
+          "rate": 0.744
+        },
+        "normalized_cer": {
+          "substitutions": 101,
+          "deletions": 60,
+          "insertions": 16,
+          "reference_units": 452,
+          "errors": 177,
+          "rate": 0.3915929203539823
+        }
+      }
+    },
+    {
+      "index": 25,
+      "seconds": 6.3439999999827705,
+      "duration": 22.3535,
+      "sha256": "ed3779c817610c5b3aa09b59f487fc64aa7c82676ce4fa9f35e5d2eb79dffdb9",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 29,
+          "deletions": 9,
+          "insertions": 0,
+          "reference_units": 50,
+          "errors": 38,
+          "rate": 0.76
+        },
+        "raw_cer": {
+          "substitutions": 31,
+          "deletions": 33,
+          "insertions": 6,
+          "reference_units": 212,
+          "errors": 70,
+          "rate": 0.330188679245283
+        },
+        "normalized_wer": {
+          "substitutions": 29,
+          "deletions": 9,
+          "insertions": 0,
+          "reference_units": 50,
+          "errors": 38,
+          "rate": 0.76
+        },
+        "normalized_cer": {
+          "substitutions": 27,
+          "deletions": 23,
+          "insertions": 4,
+          "reference_units": 163,
+          "errors": 54,
+          "rate": 0.3312883435582822
+        }
+      }
+    },
+    {
+      "index": 26,
+      "seconds": 7.0,
+      "duration": 26.4935,
+      "sha256": "592add69c586c682bdfbec4b2b6362aac1986f408bbb21456fe517157ea4a550",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 40,
+          "deletions": 6,
+          "insertions": 4,
+          "reference_units": 65,
+          "errors": 50,
+          "rate": 0.7692307692307693
+        },
+        "raw_cer": {
+          "substitutions": 44,
+          "deletions": 31,
+          "insertions": 21,
+          "reference_units": 298,
+          "errors": 96,
+          "rate": 0.3221476510067114
+        },
+        "normalized_wer": {
+          "substitutions": 39,
+          "deletions": 6,
+          "insertions": 4,
+          "reference_units": 65,
+          "errors": 49,
+          "rate": 0.7538461538461538
+        },
+        "normalized_cer": {
+          "substitutions": 34,
+          "deletions": 27,
+          "insertions": 10,
+          "reference_units": 234,
+          "errors": 71,
+          "rate": 0.3034188034188034
+        }
+      }
+    },
+    {
+      "index": 27,
+      "seconds": 9.40700000000652,
+      "duration": 35.6,
+      "sha256": "3112ff78e0986e036d250af69080a0ce6404542ea542d3429a9eb8882dfda07e",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 17,
+          "deletions": 1,
+          "insertions": 6,
+          "reference_units": 44,
+          "errors": 24,
+          "rate": 0.5454545454545454
+        },
+        "raw_cer": {
+          "substitutions": 15,
+          "deletions": 7,
+          "insertions": 19,
+          "reference_units": 210,
+          "errors": 41,
+          "rate": 0.19523809523809524
+        },
+        "normalized_wer": {
+          "substitutions": 17,
+          "deletions": 1,
+          "insertions": 6,
+          "reference_units": 44,
+          "errors": 24,
+          "rate": 0.5454545454545454
+        },
+        "normalized_cer": {
+          "substitutions": 16,
+          "deletions": 5,
+          "insertions": 9,
+          "reference_units": 167,
+          "errors": 30,
+          "rate": 0.17964071856287425
+        }
+      }
+    },
+    {
+      "index": 28,
+      "seconds": 9.547000000020489,
+      "duration": 37.12,
+      "sha256": "b3c2191dd2bdc70f7a624ce97fe85f0f5b9687dcdd6b8ab01282efcbf8a85ccf",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 30,
+          "deletions": 28,
+          "insertions": 1,
+          "reference_units": 87,
+          "errors": 59,
+          "rate": 0.6781609195402298
+        },
+        "raw_cer": {
+          "substitutions": 25,
+          "deletions": 122,
+          "insertions": 12,
+          "reference_units": 376,
+          "errors": 159,
+          "rate": 0.4228723404255319
+        },
+        "normalized_wer": {
+          "substitutions": 30,
+          "deletions": 28,
+          "insertions": 1,
+          "reference_units": 87,
+          "errors": 59,
+          "rate": 0.6781609195402298
+        },
+        "normalized_cer": {
+          "substitutions": 21,
+          "deletions": 92,
+          "insertions": 7,
+          "reference_units": 290,
+          "errors": 120,
+          "rate": 0.41379310344827586
+        }
+      }
+    },
+    {
+      "index": 29,
+      "seconds": 24.76500000001397,
+      "duration": 106.64,
+      "sha256": "3f3c2324c355d819620edf7ba39df4a5507a525d186a27d96b2f792fca889981",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 163,
+          "deletions": 42,
+          "insertions": 59,
+          "reference_units": 291,
+          "errors": 264,
+          "rate": 0.9072164948453608
+        },
+        "raw_cer": {
+          "substitutions": 293,
+          "deletions": 150,
+          "insertions": 119,
+          "reference_units": 1300,
+          "errors": 562,
+          "rate": 0.4323076923076923
+        },
+        "normalized_wer": {
+          "substitutions": 158,
+          "deletions": 42,
+          "insertions": 59,
+          "reference_units": 291,
+          "errors": 259,
+          "rate": 0.8900343642611683
+        },
+        "normalized_cer": {
+          "substitutions": 286,
+          "deletions": 105,
+          "insertions": 39,
+          "reference_units": 1009,
+          "errors": 430,
+          "rate": 0.4261645193260654
+        }
+      }
+    },
+    {
+      "index": 30,
+      "seconds": 20.75,
+      "duration": 92.1535,
+      "sha256": "a22e9eded55df96fed0b4f267b26ddf0adb3a0fe4c5a43a699550303ab32e034",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 107,
+          "deletions": 28,
+          "insertions": 6,
+          "reference_units": 219,
+          "errors": 141,
+          "rate": 0.6438356164383562
+        },
+        "raw_cer": {
+          "substitutions": 113,
+          "deletions": 130,
+          "insertions": 40,
+          "reference_units": 1042,
+          "errors": 283,
+          "rate": 0.2715930902111324
+        },
+        "normalized_wer": {
+          "substitutions": 108,
+          "deletions": 26,
+          "insertions": 6,
+          "reference_units": 219,
+          "errors": 140,
+          "rate": 0.639269406392694
+        },
+        "normalized_cer": {
+          "substitutions": 92,
+          "deletions": 103,
+          "insertions": 27,
+          "reference_units": 824,
+          "errors": 222,
+          "rate": 0.26941747572815533
+        }
+      }
+    },
+    {
+      "index": 31,
+      "seconds": 28.40700000000652,
+      "duration": 148.8535,
+      "sha256": "b0ae47621953adbe680980b76c479b480feaf834058a1c41b3ecb8e1e8f193f1",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 147,
+          "deletions": 56,
+          "insertions": 5,
+          "reference_units": 311,
+          "errors": 208,
+          "rate": 0.6688102893890675
+        },
+        "raw_cer": {
+          "substitutions": 122,
+          "deletions": 225,
+          "insertions": 60,
+          "reference_units": 1389,
+          "errors": 407,
+          "rate": 0.29301655867530596
+        },
+        "normalized_wer": {
+          "substitutions": 142,
+          "deletions": 56,
+          "insertions": 5,
+          "reference_units": 311,
+          "errors": 203,
+          "rate": 0.6527331189710611
+        },
+        "normalized_cer": {
+          "substitutions": 111,
+          "deletions": 164,
+          "insertions": 32,
+          "reference_units": 1078,
+          "errors": 307,
+          "rate": 0.2847866419294991
+        }
+      }
+    },
+    {
+      "index": 32,
+      "seconds": 16.20299999997951,
+      "duration": 43.58,
+      "sha256": "e8da5147709684051e541a4e3c808aff84e278b0136c985d4181b7d814dfffce",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 67,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_units": 81,
+          "errors": 69,
+          "rate": 0.8518518518518519
+        },
+        "raw_cer": {
+          "substitutions": 117,
+          "deletions": 23,
+          "insertions": 33,
+          "reference_units": 384,
+          "errors": 173,
+          "rate": 0.4505208333333333
+        },
+        "normalized_wer": {
+          "substitutions": 67,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_units": 81,
+          "errors": 69,
+          "rate": 0.8518518518518519
+        },
+        "normalized_cer": {
+          "substitutions": 103,
+          "deletions": 14,
+          "insertions": 23,
+          "reference_units": 304,
+          "errors": 140,
+          "rate": 0.4605263157894737
+        }
+      }
+    },
+    {
+      "index": 33,
+      "seconds": 17.06199999997625,
+      "duration": 66.6735,
+      "sha256": "4fd281b339b00fa93c88316c45af480c6663d161cc488be39113777af621e65a",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 93,
+          "deletions": 4,
+          "insertions": 73,
+          "reference_units": 124,
+          "errors": 170,
+          "rate": 1.3709677419354838
+        },
+        "raw_cer": {
+          "substitutions": 186,
+          "deletions": 28,
+          "insertions": 159,
+          "reference_units": 607,
+          "errors": 373,
+          "rate": 0.6144975288303131
+        },
+        "normalized_wer": {
+          "substitutions": 93,
+          "deletions": 4,
+          "insertions": 73,
+          "reference_units": 124,
+          "errors": 170,
+          "rate": 1.3709677419354838
+        },
+        "normalized_cer": {
+          "substitutions": 182,
+          "deletions": 21,
+          "insertions": 79,
+          "reference_units": 484,
+          "errors": 282,
+          "rate": 0.5826446280991735
+        }
+      }
+    },
+    {
+      "index": 34,
+      "seconds": 15.063000000023749,
+      "duration": 56.9735,
+      "sha256": "6fb9ffc317d40eb6746ec5a109f16a895f6736ec1404f3c8948f1472c9a1dac7",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 75,
+          "deletions": 43,
+          "insertions": 1,
+          "reference_units": 181,
+          "errors": 119,
+          "rate": 0.6574585635359116
+        },
+        "raw_cer": {
+          "substitutions": 59,
+          "deletions": 167,
+          "insertions": 22,
+          "reference_units": 810,
+          "errors": 248,
+          "rate": 0.30617283950617286
+        },
+        "normalized_wer": {
+          "substitutions": 73,
+          "deletions": 43,
+          "insertions": 1,
+          "reference_units": 181,
+          "errors": 117,
+          "rate": 0.6464088397790055
+        },
+        "normalized_cer": {
+          "substitutions": 52,
+          "deletions": 125,
+          "insertions": 12,
+          "reference_units": 630,
+          "errors": 189,
+          "rate": 0.3
+        }
+      }
+    },
+    {
+      "index": 35,
+      "seconds": 24.79700000002049,
+      "duration": 92.42,
+      "sha256": "31bd6273ac60a9cd0450a6fba30863531100c963ffbc8d1104162caa45ffe6a4",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 188,
+          "deletions": 38,
+          "insertions": 6,
+          "reference_units": 294,
+          "errors": 232,
+          "rate": 0.7891156462585034
+        },
+        "raw_cer": {
+          "substitutions": 334,
+          "deletions": 132,
+          "insertions": 65,
+          "reference_units": 1354,
+          "errors": 531,
+          "rate": 0.39217134416543575
+        },
+        "normalized_wer": {
+          "substitutions": 188,
+          "deletions": 38,
+          "insertions": 6,
+          "reference_units": 294,
+          "errors": 232,
+          "rate": 0.7891156462585034
+        },
+        "normalized_cer": {
+          "substitutions": 298,
+          "deletions": 92,
+          "insertions": 52,
+          "reference_units": 1061,
+          "errors": 442,
+          "rate": 0.41658812441093307
+        }
+      }
+    },
+    {
+      "index": 36,
+      "seconds": 14.09399999998277,
+      "duration": 70.2735,
+      "sha256": "b38836dc400a51f6069e39e81408037ab41a23fada068be0a99569f7950b21aa",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 49,
+          "deletions": 5,
+          "insertions": 5,
+          "reference_units": 85,
+          "errors": 59,
+          "rate": 0.6941176470588235
+        },
+        "raw_cer": {
+          "substitutions": 49,
+          "deletions": 28,
+          "insertions": 33,
+          "reference_units": 415,
+          "errors": 110,
+          "rate": 0.26506024096385544
+        },
+        "normalized_wer": {
+          "substitutions": 48,
+          "deletions": 5,
+          "insertions": 5,
+          "reference_units": 85,
+          "errors": 58,
+          "rate": 0.6823529411764706
+        },
+        "normalized_cer": {
+          "substitutions": 36,
+          "deletions": 24,
+          "insertions": 18,
+          "reference_units": 331,
+          "errors": 78,
+          "rate": 0.23564954682779457
+        }
+      }
+    },
+    {
+      "index": 37,
+      "seconds": 26.15600000001723,
+      "duration": 104.36,
+      "sha256": "4bfd3d5b4d11ccfc45d7f6cd04b52eb2e35486d8c796632afa48ccc149940e5c",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 189,
+          "deletions": 61,
+          "insertions": 4,
+          "reference_units": 317,
+          "errors": 254,
+          "rate": 0.8012618296529969
+        },
+        "raw_cer": {
+          "substitutions": 256,
+          "deletions": 303,
+          "insertions": 65,
+          "reference_units": 1542,
+          "errors": 624,
+          "rate": 0.4046692607003891
+        },
+        "normalized_wer": {
+          "substitutions": 194,
+          "deletions": 54,
+          "insertions": 4,
+          "reference_units": 317,
+          "errors": 252,
+          "rate": 0.7949526813880127
+        },
+        "normalized_cer": {
+          "substitutions": 221,
+          "deletions": 238,
+          "insertions": 38,
+          "reference_units": 1226,
+          "errors": 497,
+          "rate": 0.40538336052202284
+        }
+      }
+    },
+    {
+      "index": 38,
+      "seconds": 56.79599999997299,
+      "duration": 231.9735,
+      "sha256": "da537ddbfee702c0c7b627ef2d4db8738961772fea54644eb14868e177297e49",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 525,
+          "deletions": 37,
+          "insertions": 40,
+          "reference_units": 693,
+          "errors": 602,
+          "rate": 0.8686868686868687
+        },
+        "raw_cer": {
+          "substitutions": 727,
+          "deletions": 459,
+          "insertions": 367,
+          "reference_units": 3234,
+          "errors": 1553,
+          "rate": 0.4802102659245516
+        },
+        "normalized_wer": {
+          "substitutions": 523,
+          "deletions": 37,
+          "insertions": 40,
+          "reference_units": 693,
+          "errors": 600,
+          "rate": 0.8658008658008658
+        },
+        "normalized_cer": {
+          "substitutions": 634,
+          "deletions": 366,
+          "insertions": 253,
+          "reference_units": 2542,
+          "errors": 1253,
+          "rate": 0.492918961447679
+        }
+      }
+    },
+    {
+      "index": 39,
+      "seconds": 50.26600000000326,
+      "duration": 228.56,
+      "sha256": "ac140d4758fa136d8eee9dfd3ac56a43f4889cdf35995fc64c13609f979b2943",
+      "device": "cpu",
+      "precision": "int8_float32",
+      "metrics": {
+        "raw_wer": {
+          "substitutions": 263,
+          "deletions": 33,
+          "insertions": 65,
+          "reference_units": 459,
+          "errors": 361,
+          "rate": 0.7864923747276689
+        },
+        "raw_cer": {
+          "substitutions": 410,
+          "deletions": 184,
+          "insertions": 361,
+          "reference_units": 2261,
+          "errors": 955,
+          "rate": 0.4223794781070323
+        },
+        "normalized_wer": {
+          "substitutions": 271,
+          "deletions": 48,
+          "insertions": 47,
+          "reference_units": 493,
+          "errors": 366,
+          "rate": 0.742393509127789
+        },
+        "normalized_cer": {
+          "substitutions": 357,
+          "deletions": 129,
+          "insertions": 284,
+          "reference_units": 1769,
+          "errors": 770,
+          "rate": 0.43527416619559073
+        }
+      }
+    }
+  ],
+  "failures": [],
+  "resources": [
+    {
+      "peak_gpu_mib": 9.0,
+      "peak_ram_bytes": 1081434112,
+      "peak_private_bytes": 2141741056,
+      "minimum_system_available_bytes": 2962296832,
+      "ram_sample_count": 3464,
+      "gpu_sample_count": 3487,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    }
+  ],
+  "micro": {
+    "raw_wer": 0.8087312016352752,
+    "raw_cer": 0.40998178277529995,
+    "normalized_wer": 0.7995060293476681,
+    "normalized_cer": 0.415252880921895
+  }
+}

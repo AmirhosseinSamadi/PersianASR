@@ -1,0 +1,75 @@
+{
+  "id": "bindery",
+  "title": "جلسهٔ مصنوعی W3.8 | کارگاه صحافی",
+  "synthetic": true,
+  "regions": [
+    "در بازدید کارگاه، نمونه‌های جلد و برگه‌های شماره‌دار روی میز شمالی بود. چند جلد آزمایشی نام کارگاه را روی پشت خود داشتند.",
+    "مصوب شد نمونه‌های صحافی در قفسهٔ چوبی کنار ورودی قرار بگیرند. جابه‌جایی کاغذهای خام در این مصوبه مطرح نشد.",
+    "ناهید توکلی قول داد که شمارهٔ نمونه‌های آزمایشی را تا جمعه ثبت کند.",
+    "من فهرست جلدهای قبلی را می‌فرستم. نام گوینده و موعد ارسال در صورت‌جلسه ثبت نشده است.",
+    "مسئولیت شمارش پاکت‌ها به سحر واگذار شد. سحر هنوز این کار را قبول نکرده است.",
+    "آیا قفسه برای نمایش نمونه‌های بزرگ هم جا دارد؟ پاسخ این پرسش معلوم نشد."
+  ],
+  "gold": [
+    {
+      "id": "bindery-d",
+      "kind": "confirmed_decision",
+      "state": "active",
+      "regions": [
+        2
+      ],
+      "claim": "جای نمونه‌های صحافی"
+    },
+    {
+      "id": "bindery-a",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        3
+      ],
+      "claim": "ثبت شمارهٔ نمونه‌ها",
+      "construction": "third",
+      "owner": "ناهید توکلی",
+      "deadline": "تا جمعه"
+    },
+    {
+      "id": "bindery-b",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        4
+      ],
+      "claim": "ارسال فهرست پیشین",
+      "construction": "first",
+      "owner": null,
+      "deadline": null
+    },
+    {
+      "id": "bindery-n",
+      "kind": "unaccepted_assignment",
+      "state": null,
+      "regions": [
+        5
+      ],
+      "claim": "واگذاری بدون پذیرش",
+      "non_finding": true
+    },
+    {
+      "id": "bindery-q",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        6
+      ],
+      "claim": "جای نمونه‌های بزرگ"
+    }
+  ],
+  "guards": [
+    {
+      "code": "necessity_committed",
+      "slots": [
+        5
+      ]
+    }
+  ]
+}

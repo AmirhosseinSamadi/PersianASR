@@ -3,6 +3,7 @@
 import json
 import logging
 import secrets
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -44,6 +45,7 @@ class StudioState:
         registry: ModelRegistry | None = None,
         *,
         limits: StudioLimits | None = None,
+        analysis_replay: bool = False,
     ):
         self.config = config
         # File selection must not disable or mutate the independently configured live service.
@@ -53,10 +55,10 @@ class StudioState:
         self.registry = registry or default_registry(1, config.whisper, config.faster_whisper)
         self.file_profiles = []
         if config.file_profiles_enabled:
-            from persianasr.profiles import PROFILES, profile, readiness
+            from persianasr.profiles import profile, studio_readiness
 
             profile(config.default_file_profile)
-            self.file_profiles = [readiness(self.file_config, key) for key in PROFILES]
+            self.file_profiles = studio_readiness(self.file_config, isolate_cuda=registry is None)
             if registry is None:
                 from persianasr.backends.accelerated import FasterWhisperBackend
                 from persianasr.profiles import profile_config
@@ -94,10 +96,16 @@ class StudioState:
         self.closed = False
         self.streaming_service = None
         self.analysis_busy = False
+        from persianasr.studio_analysis_worker import ControlledAnalysisWorker
+        from persianasr.studio_assistant import MeetingAssistant
         from persianasr.studio_meeting_service import configured_service
+        from persianasr.studio_speakers import SpeakerService
 
+        self.controlled_analysis = ControlledAnalysisWorker(self, allow_replay=analysis_replay)
+        self.speakers = SpeakerService(self)
         self.meeting_service = None
         try:
+            self.assistant = MeetingAssistant(self)
             self.meeting_service = configured_service(self)
         except BaseException:
             self.close()
@@ -169,6 +177,13 @@ class StudioState:
         checkpoint_view = summary(self, identifier)
         if checkpoint_view is not None:
             job["checkpoints"] = checkpoint_view
+        from persianasr.studio_documents import metadata
+
+        try:
+            if name := metadata(self, identifier).name:
+                job["library_name"] = name
+        except (OSError, ValueError, StudioRequestError):
+            job["library_warning"] = "Library metadata unavailable"
         return job
 
     def info(self) -> dict:
@@ -178,14 +193,12 @@ class StudioState:
                 draft = {}
                 if j["status"] == "done":
                     try:
-                        from persianasr.studio_transcript import read_transcript, region_draft
+                        if self.store.path(j["id"], "draft.json").exists():
+                            draft = self.store.draft(j["id"])
+                        elif self.store.path(j["id"], "region-draft.v1.json").exists():
+                            from persianasr.studio_transcript import region_draft
 
-                        draft = (
-                            self.store.draft(j["id"])
-                            if self.store.path(j["id"], "draft.json").exists()
-                            or not read_transcript(self, j["id"])
-                            else region_draft(self, j["id"])
-                        )
+                            draft = region_draft(self, j["id"])
                     except StudioRequestError:
                         pass  # Opening the job reports the preserved unreadable draft.
                 result = j.get("result") or {}
@@ -339,7 +352,10 @@ class StudioState:
                 retry_of=retry_of,
             ).model_dump(mode="json")
         try:
+            import hashlib
+
             self.update(identifier)
+            speaker_digest = hashlib.sha256()
             with self.store.path(identifier, "input.wav").open("xb") as output:
                 remaining = length
                 while remaining:
@@ -347,7 +363,17 @@ class StudioState:
                     if not block:
                         raise StudioRequestError(400, "Upload ended before Content-Length")
                     output.write(block)
+                    speaker_digest.update(block)
                     remaining -= len(block)
+            if backend != "mock":
+                self.store.write(
+                    self.store.path(identifier, "speaker-audio-receipt.v1.json"),
+                    {
+                        "schema_version": "studio-speaker-audio-receipt-1.0",
+                        "job_id": identifier,
+                        "audio_sha256": speaker_digest.hexdigest(),
+                    },
+                )
             if execution:
                 self.store.write(
                     self.store.path(identifier, "execution.json"), execution.model_dump(mode="json")
@@ -600,6 +626,8 @@ class StudioState:
             self.store.delete(identifier)
             del self.jobs[identifier]
             self.cancellations.pop(identifier, None)
+            self.controlled_analysis.forget(identifier)
+            self.assistant.tasks.pop(identifier, None)
 
     def export(self, identifier: str, kind: str) -> bytes:
         with self.lock:
@@ -622,6 +650,16 @@ class StudioState:
         job = self.get(identifier)
         execution = None
         journal = None
+        guarded_cpu = False
+
+        def boundary():
+            self.check_cancelled(identifier)
+            if guarded_cpu:
+                from persianasr.meeting_resources import MIN_AVAILABLE_RAM, available_ram
+
+                if (available_ram() or 0) < MIN_AVAILABLE_RAM:
+                    raise ValueError("Insufficient available RAM at ASR checkpoint")
+
         stage = "processing"
         try:
             execution = self.file_execution(identifier)
@@ -684,6 +722,12 @@ class StudioState:
                 )
                 self.registry.configure(job["backend"], factory, execution.fingerprint)
                 if journal is None or len(journal.entries) < len(journal.header.identity.plan):
+                    guarded_cpu = selected.id == "small-cpu" and sys.platform == "win32"
+                    if guarded_cpu:
+                        from persianasr.meeting_resources import require_small_cpu_memory
+
+                        size = self.store.path(identifier, "input.wav").stat().st_size
+                        require_small_cpu_memory(size)
                     loaded = self.registry.load(job["backend"])
                     native = getattr(getattr(loaded, "_model", None), "model", None)
                     execution = execution.model_copy(
@@ -697,6 +741,8 @@ class StudioState:
                             "fallback_occurred": False,
                         }
                     )
+                    del native, loaded
+                    boundary()
             stage = "inference"
             long_result = None
             transcripts = []
@@ -711,7 +757,7 @@ class StudioState:
                     progress=lambda done, total: self.update(
                         identifier, completed_chunks=done, total_chunks=total
                     ),
-                    check_cancelled=lambda: self.check_cancelled(identifier),
+                    check_cancelled=boundary,
                 )
                 result = long_result.result
             else:
@@ -732,6 +778,7 @@ class StudioState:
                 )
                 self.check_cancelled(identifier)
                 self.update(identifier, completed_chunks=1, total_chunks=1)
+            boundary()
             stage = "processing"
             if execution:
                 from persianasr.profiles import ChunkExecution
@@ -872,7 +919,7 @@ class StudioState:
                 pass  # update retained an explicit non-durable failure in memory.
         finally:
             try:
-                if self.get(identifier)["status"] == "cancelled":
+                if guarded_cpu or self.get(identifier)["status"] == "cancelled":
                     self.registry.unload(job["backend"])
             except Exception:
                 self.update(
@@ -889,6 +936,10 @@ class StudioState:
             if self.closed:
                 return
             self.closed = True
+            self.controlled_analysis.cancel_active()
+            if hasattr(self, "assistant"):
+                self.assistant.cancel()
+            self.speakers.cancellation.set()
             if self.meeting_service:
                 self.meeting_service.cancel.set()
             if self.active and self.jobs[self.active]["status"] not in TERMINAL:
@@ -958,8 +1009,12 @@ class StudioHandler(BaseHTTPRequestHandler):
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("X-Frame-Options", "DENY")
-        self.end_headers()
-        self.wfile.write(data)
+        try:
+            self.end_headers()
+            self.wfile.write(data)
+        except (BrokenPipeError, ConnectionAbortedError, ConnectionResetError):
+            # Navigation closed the client. A second response cannot be delivered.
+            self.close_connection = True
 
     def json(self, status: int, data: dict) -> None:
         self.respond(status, json.dumps(data, ensure_ascii=False).encode(), "application/json")
@@ -969,11 +1024,52 @@ class StudioHandler(BaseHTTPRequestHandler):
             path = urlsplit(self.path).path
             self.guard(api=path.startswith("/api/"))
             state = self.server.state
-            if path == "/":
-                page = Path(__file__).with_name("studio.html").read_text(encoding="utf-8")
+            if path in ("/", "/classic"):
+                base = Path(__file__).parent
+                page = (base / ("canvas/index.html" if path == "/" else "studio.html")).read_text(
+                    encoding="utf-8"
+                )
                 self.respond(
                     200, page.replace("__TOKEN__", state.token).encode(), "text/html; charset=utf-8"
                 )
+            elif path.startswith("/canvas/"):
+                name = path.removeprefix("/canvas/")
+                styles = {"tokens.css", "workspace.css", "app.css", "assistant.css"}
+                scripts = {
+                    "app.js",
+                    "appearance.js",
+                    "report.js",
+                    "controls.js",
+                    "speakers.js",
+                    "assistant.js",
+                    "documents.js",
+                }
+                images = {
+                    "assets/" + key + ".jpg"
+                    for key in (
+                        "saffron-dream",
+                        "iris-garden",
+                        "sorbet",
+                        "moonlight",
+                        "nocturne",
+                        "cover-crocus",
+                        "cover-geometry",
+                        "cover-water",
+                    )
+                }
+                base = Path(__file__).with_name("canvas")
+                if name in styles:
+                    mime = "text/css; charset=utf-8"
+                elif name in scripts:
+                    mime = "text/javascript; charset=utf-8"
+                elif name in images:
+                    mime = "image/jpeg"
+                elif name in {"assets/Vazirmatn-Regular.woff2", "assets/Vazirmatn-Bold.woff2"}:
+                    base = base.parent
+                    mime = "font/woff2"
+                else:
+                    raise StudioRequestError(404, "Canvas asset unavailable")
+                self.respond(200, (base / name).read_bytes(), mime)
             elif path in (
                 "/recorder.js",
                 "/capture-worklet.js",
@@ -981,6 +1077,8 @@ class StudioHandler(BaseHTTPRequestHandler):
                 "/studio.js",
                 "/workspace.js",
                 "/meeting.js",
+                "/intelligence.js",
+                "/intelligence.css",
                 "/studio.css",
                 "/live.js",
                 "/live-worklet.js",
@@ -989,13 +1087,43 @@ class StudioHandler(BaseHTTPRequestHandler):
                 asset = Path(__file__).with_name(path[1:])
                 mime = "text/css" if path.endswith(".css") else "text/javascript"
                 self.respond(200, asset.read_bytes(), mime + "; charset=utf-8")
+            elif path in ("/assets/Vazirmatn-Regular.woff2", "/assets/Vazirmatn-Bold.woff2"):
+                font = Path(__file__).with_name("assets") / path.rsplit("/", 1)[1]
+                self.respond(200, font.read_bytes(), "font/woff2")
+            elif path == "/assets/Vazirmatn-OFL.txt":
+                license_path = Path(__file__).with_name("assets") / "Vazirmatn-OFL.txt"
+                self.respond(200, license_path.read_bytes(), "text/plain; charset=utf-8")
             elif path == "/api/info":
                 self.json(200, state.info())
+            elif path == "/api/library":
+                from persianasr.studio_documents import catalog
+
+                query = parse_qs(urlsplit(self.path).query, keep_blank_values=True)
+                if set(query) - {"q"} or len(query.get("q", [""])) != 1:
+                    raise StudioRequestError(400, "Invalid library query")
+                self.json(200, catalog(state, query.get("q", [""])[0]))
             elif path.startswith("/api/jobs/"):
                 parts = path.split("/")
                 job = state.get(parts[3])
                 if len(parts) == 4:
                     self.json(200, state.public_job(job["id"]))
+                elif len(parts) == 5 and parts[4] == "speakers":
+                    self.json(200, state.speakers.read(job["id"], urlsplit(self.path).query))
+                elif len(parts) == 5 and parts[4] == "speaker-analysis":
+                    self.json(200, state.speakers.status(job["id"]))
+                elif len(parts) == 5 and parts[4] == "meeting-assistant":
+                    if urlsplit(self.path).query:
+                        raise StudioRequestError(400, "Conversation accepts no query")
+                    self.json(200, state.assistant.read(job["id"]))
+                elif len(parts) == 5 and parts[4] == "meeting-assistant-citation":
+                    cited = state.assistant.citation(job["id"], urlsplit(self.path).query)
+                    if isinstance(cited, bytes):
+                        self.respond(200, cited, "audio/wav")
+                    else:
+                        self.json(200, cited)
+                elif len(parts) == 5 and parts[4] == "speaker-audio":
+                    wave = state.speakers.audio(job["id"], urlsplit(self.path).query)
+                    self.respond(200, wave, "audio/wav")
                 elif len(parts) == 5 and parts[4] == "transcript":
                     from persianasr.studio_transcript import require_transcript
 
@@ -1008,6 +1136,34 @@ class StudioHandler(BaseHTTPRequestHandler):
                     from persianasr.studio_meeting import read_report
 
                     self.json(200, read_report(state, job["id"]))
+                elif len(parts) == 5 and parts[4] == "meeting-intelligence":
+                    from persianasr.studio_intelligence import read
+
+                    self.json(
+                        200,
+                        read(
+                            state,
+                            job["id"],
+                            urlsplit(self.path).query,
+                            finding_review=self.headers.get("X-PersianASR-Finding-Review") == "1",
+                        ),
+                    )
+                elif len(parts) == 5 and parts[4] == "meeting-intelligence-history":
+                    from persianasr.studio_intelligence import workspace_history
+
+                    self.json(200, workspace_history(state, job["id"]))
+                elif len(parts) == 5 and parts[4] == "meeting-intelligence-region":
+                    from persianasr.studio_intelligence import workspace_region
+
+                    self.json(200, workspace_region(state, job["id"], urlsplit(self.path).query))
+                elif len(parts) == 5 and parts[4] in (
+                    "meeting-reviewed-summary",
+                    "meeting-reviewed-summary-export",
+                ):
+                    from persianasr.studio_reviewed_summary import export, read
+
+                    operation = export if parts[4].endswith("-export") else read
+                    self.json(200, operation(state, job["id"], urlsplit(self.path).query))
                 elif len(parts) == 5 and parts[4] == "region-draft":
                     from persianasr.studio_transcript import region_draft
 
@@ -1047,12 +1203,65 @@ class StudioHandler(BaseHTTPRequestHandler):
         except (OSError, ValueError, IndexError):
             self.json(400, {"error": "Unable to read local request/export"})
 
+    def finish_rejected_upload(self, length: int) -> None:
+        """Give a loopback client time to receive the conflict before closing on unread PCM."""
+        import socket
+        from time import monotonic
+
+        try:
+            self.connection.shutdown(socket.SHUT_WR)
+            deadline = monotonic() + 0.25
+            while length:
+                remaining = deadline - monotonic()
+                if remaining <= 0:
+                    break
+                self.connection.settimeout(remaining)
+                block = self.rfile.read1(min(65536, length))
+                if not block:
+                    break
+                length -= len(block)
+        except OSError:
+            pass  # The response is already sent. The client may have abandoned the upload.
+
     def do_POST(self):
+        upload_length = 0
         try:
             self.guard(api=True)
             route = urlsplit(self.path)
             parts = route.path.split("/")
             if len(parts) == 5 and parts[1:3] == ["api", "jobs"]:
+                if parts[4] == "meeting-assistant":
+                    from persianasr.studio_assistant import Ask
+
+                    if (
+                        route.query
+                        or self.headers.get("Transfer-Encoding")
+                        or len(self.headers.get_all("Content-Length", [])) != 1
+                    ):
+                        raise StudioRequestError(400, "Specify one bounded question body")
+                    length = int(self.headers["Content-Length"])
+                    if not 0 < length <= 4096:
+                        raise StudioRequestError(413, "Question exceeds byte limit")
+                    if self.headers.get_content_type() != "application/json":
+                        raise StudioRequestError(415, "Question requires JSON")
+                    from persianasr.evaluation.inputs import strict_json
+
+                    value = Ask.model_validate(strict_json(self.rfile.read(length).decode("utf-8")))
+                    self.json(202, self.server.state.assistant.ask(parts[3], value))
+                    return
+                if parts[4] == "speaker-analysis":
+                    import re
+
+                    count = re.fullmatch(r"count=([1-9]|1[0-6])", route.query)
+                    if (
+                        (route.query and not count)
+                        or self.headers.get("Transfer-Encoding")
+                        or (self.headers.get("Content-Length", "0") != "0")
+                    ):
+                        raise StudioRequestError(400, "Invalid speaker analysis request")
+                    requested = int(count[1]) if count else None
+                    self.json(202, self.server.state.speakers.start(parts[3], requested))
+                    return
                 if (
                     route.query
                     or self.headers.get("Transfer-Encoding")
@@ -1072,6 +1281,10 @@ class StudioHandler(BaseHTTPRequestHandler):
                     self.json(202, self.server.state.meeting_service.cancel_task(parts[3]))
                 elif parts[4] == "cancel":
                     self.json(202, self.server.state.cancel(parts[3]))
+                elif parts[4] == "speaker-cancel":
+                    self.json(202, self.server.state.speakers.cancel(parts[3]))
+                elif parts[4] == "meeting-assistant-cancel":
+                    self.json(202, self.server.state.assistant.cancel(parts[3]))
                 elif parts[4] == "retry":
                     self.json(202, {"id": self.server.state.retry(parts[3])})
                 else:
@@ -1109,6 +1322,7 @@ class StudioHandler(BaseHTTPRequestHandler):
                 if selected is None:
                     raise StudioRequestError(400, "Unknown file execution profile")
                 backend = backend or selected.model_id
+            upload_length = length
             identifier = self.server.state.submit(
                 self.rfile, length, backend, query.get("mode", ["auto"])[0], profile_id=profile_id
             )
@@ -1116,6 +1330,8 @@ class StudioHandler(BaseHTTPRequestHandler):
         except StudioRequestError as exc:
             self.close_connection = True
             self.json(exc.status, {"error": exc.message})
+            if upload_length and exc.status == 409:
+                self.finish_rejected_upload(upload_length)
         except (OSError, ValueError):
             self.close_connection = True
             self.json(400, {"error": "Unable to accept WAV upload"})
@@ -1129,7 +1345,19 @@ class StudioHandler(BaseHTTPRequestHandler):
                 route.query
                 or len(parts) != 5
                 or parts[1:3] != ["api", "jobs"]
-                or parts[4] not in ("draft", "region-draft", "meeting-report")
+                or parts[4]
+                not in (
+                    "draft",
+                    "region-draft",
+                    "meeting-report",
+                    "meeting-intelligence",
+                    "meeting-intelligence-review",
+                    "meeting-intelligence-finding-review",
+                    "meeting-reviewed-summary",
+                    "speakers",
+                    "library-entry",
+                    "publication",
+                )
             ):
                 raise StudioRequestError(404, "Route not found")
             if (
@@ -1148,7 +1376,43 @@ class StudioHandler(BaseHTTPRequestHandler):
             from persianasr.evaluation.inputs import strict_json
 
             body = json.dumps(strict_json(data.decode("utf-8")))
-            if parts[4] == "meeting-report":
+            if parts[4] in ("library-entry", "publication"):
+                from persianasr.studio_documents import Entry, Publication, publish, update_entry
+
+                if parts[4] == "library-entry":
+                    entry = Entry.model_validate_json(body)
+                    self.json(200, update_entry(self.server.state, parts[3], entry))
+                else:
+                    options = Publication.model_validate_json(body)
+                    data = publish(self.server.state, parts[3], options)
+                    self.respond(200, data, "application/octet-stream")
+                return
+            if parts[4] == "meeting-intelligence":
+                from persianasr.meeting_intelligence import IntelligenceWrite
+                from persianasr.studio_intelligence import save
+
+                value = IntelligenceWrite.model_validate_json(body)
+                self.json(200, save(self.server.state, parts[3], value))
+            elif parts[4] == "meeting-intelligence-review":
+                from persianasr.meeting_intelligence import ReviewWrite
+                from persianasr.studio_intelligence import review
+
+                value = ReviewWrite.model_validate_json(body)
+                self.json(200, review(self.server.state, parts[3], value))
+            elif parts[4] == "meeting-intelligence-finding-review":
+                from persianasr.meeting_finding_review import FindingWrite
+                from persianasr.studio_intelligence import change_findings
+
+                value = FindingWrite.model_validate_json(body)
+                self.json(200, change_findings(self.server.state, parts[3], value))
+            elif parts[4] == "meeting-reviewed-summary":
+                from persianasr.studio_reviewed_summary import SummaryWrite, save
+
+                value = SummaryWrite.model_validate_json(body)
+                self.json(200, save(self.server.state, parts[3], value))
+            elif parts[4] == "speakers":
+                self.json(200, self.server.state.speakers.edit(parts[3], body))
+            elif parts[4] == "meeting-report":
                 from persianasr.meeting import ReportWrite
                 from persianasr.studio_meeting import update_report
 
@@ -1175,15 +1439,23 @@ class StudioHandler(BaseHTTPRequestHandler):
             self.guard(api=True)
             route = urlsplit(self.path)
             parts = route.path.split("/")
-            if route.query or len(parts) != 4 or parts[1:3] != ["api", "jobs"]:
+            if (
+                route.query
+                or parts[1:3] != ["api", "jobs"]
+                or not (len(parts) == 4 or len(parts) == 5 and parts[4] == "meeting-assistant")
+            ):
                 raise StudioRequestError(404, "Route not found")
             if (
                 self.headers.get("Transfer-Encoding")
                 or self.headers.get("Content-Length", "0") != "0"
             ):
                 raise StudioRequestError(400, "Delete accepts no request body")
-            self.server.state.delete(parts[3])
-            self.json(200, {"deleted": True})
+            state = self.server.state
+            if len(parts) == 5:
+                self.json(200, state.assistant.clear(parts[3]))
+            else:
+                state.delete(parts[3])
+                self.json(200, {"deleted": True})
         except StudioRequestError as exc:
             self.close_connection = True
             self.json(exc.status, {"error": exc.message})

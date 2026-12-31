@@ -1,0 +1,391 @@
+{
+  "steps": [
+    "Native ASR completed through Canvas and issued a valid intake receipt.",
+    "Canvas renamed, filtered, played verified WAV, corrected a region, merged and split speaker turns.",
+    "Restart recovered revision 5, and historical revision 1 retained the exact native turns."
+  ],
+  "captures": [
+    "exact-evidence-1440x900.png",
+    "participant-inspector-1440x900.png",
+    "speaker-reader-1440x900.png",
+    "speaker-reader-mobile-390x844.png",
+    "speaker-history-after-restart-1440x900.png"
+  ],
+  "resources": [
+    {
+      "peak_gpu_mib": 0,
+      "peak_ram_bytes": 1035194368,
+      "peak_private_bytes": 1557524480,
+      "minimum_system_available_bytes": 3740565504,
+      "ram_sample_count": 137,
+      "gpu_sample_count": 133,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    },
+    {
+      "peak_gpu_mib": 0,
+      "peak_ram_bytes": 441524224,
+      "peak_private_bytes": 627826688,
+      "minimum_system_available_bytes": 4165656576,
+      "ram_sample_count": 8,
+      "gpu_sample_count": 4,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    }
+  ],
+  "passed": true,
+  "fixture_sha256": "5d897c5975852b63d3b3d2f685a5140e69bd3a158eef358b327117fb32b7d57c",
+  "asr": {
+    "job": "29eae405-51ce-4ea1-b4f5-7d7af92b6b78",
+    "model": "faster-whisper/small",
+    "regions": 5,
+    "routing": {
+      "schema_version": "studio-file-routing-1.0",
+      "requested_mode": "auto",
+      "resolved_mode": "long",
+      "duration_seconds": 38.52,
+      "frames": 616320,
+      "sample_rate": 16000,
+      "total_chunks": 2
+    },
+    "execution": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "small-cpu",
+        "label": "Whisper Small · CPU",
+        "model_id": "faster-whisper/small",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cpu",
+        "compute_type": "int8",
+        "allow_cpu_fallback": false,
+        "beam_size": 1,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/small",
+      "requested_device": "cpu",
+      "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+      "actual_model_id": "faster-whisper/small",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cpu",
+      "actual_compute_type": "int8_float32",
+      "fallback_occurred": false,
+      "chunks": [
+        {
+          "index": 0,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 1,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        }
+      ],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "processing": {
+      "duration_seconds": 8.895558000018355,
+      "inference_seconds": 8.054352100007236,
+      "device": "cpu",
+      "precision": "int8_float32",
+      "normalization_policy": "display-v1",
+      "execution": null
+    },
+    "checkpoints": {
+      "schema_version": "studio-checkpoint-view-1.0",
+      "available": true,
+      "identity_sha256": "4b7ea61e85c4af8f2d7c4bfe422e7b2f19c8a2f6c79a29adc084010df495f776",
+      "total_chunks": 2,
+      "durable_chunks": 2,
+      "reused_chunks": 0,
+      "completed": [
+        {
+          "index": 0,
+          "start_frame": 0,
+          "end_frame": 320000
+        },
+        {
+          "index": 1,
+          "start_frame": 320000,
+          "end_frame": 616320
+        }
+      ],
+      "missing": [],
+      "invalid": [],
+      "temporary_files": [],
+      "blocker": null,
+      "compatibility": "requires_full_validation_before_retry",
+      "activity": null
+    },
+    "frames": 616320,
+    "handles": [
+      {
+        "index": 0,
+        "start_frame": 0,
+        "end_frame": 320000,
+        "result_id": "73d6c11c-68bd-4297-97f3-3c8628bb3beb",
+        "model": {
+          "id": "faster-whisper/small",
+          "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+          "runtime": "faster-whisper/ctranslate2",
+          "runtime_version": "1.2.1",
+          "simulated": false
+        },
+        "processing": {
+          "duration_seconds": 3.954744499991648,
+          "inference_seconds": 3.1652754000097048,
+          "device": "cpu",
+          "precision": "int8_float32",
+          "normalization_policy": "display-v1",
+          "execution": null
+        }
+      },
+      {
+        "index": 1,
+        "start_frame": 320000,
+        "end_frame": 616320,
+        "result_id": "4a75f640-6d15-4a61-9e2e-c197d6455eb6",
+        "model": {
+          "id": "faster-whisper/small",
+          "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+          "runtime": "faster-whisper/ctranslate2",
+          "runtime_version": "1.2.1",
+          "simulated": false
+        },
+        "processing": {
+          "duration_seconds": 4.893554500013124,
+          "inference_seconds": 4.889076699997531,
+          "device": "cpu",
+          "precision": "int8_float32",
+          "normalization_policy": "display-v1",
+          "execution": null
+        }
+      }
+    ],
+    "region_geometry": [
+      {
+        "id": "r-6ecbef9140515f419aa5244f614e6623",
+        "start": 0,
+        "end": 5.5,
+        "source_chunk": 0,
+        "alignment": "aligned"
+      },
+      {
+        "id": "r-97c0b9cb47b058acbc31cd4d1c8979d4",
+        "start": 5.5,
+        "end": 10,
+        "source_chunk": 0,
+        "alignment": "aligned"
+      },
+      {
+        "id": "r-bc19eea89f545d3f82f799d0cec1e7fe",
+        "start": 10,
+        "end": 15.5,
+        "source_chunk": 0,
+        "alignment": "aligned"
+      },
+      {
+        "id": "r-b012a4589c13502ab7e437172c3caa47",
+        "start": 15.5,
+        "end": 20,
+        "source_chunk": 0,
+        "alignment": "aligned"
+      },
+      {
+        "id": "r-1842d2211a2d5710849373d8431a5485",
+        "start": 20,
+        "end": 38.52,
+        "source_chunk": 1,
+        "alignment": "aligned"
+      }
+    ],
+    "upload_to_document_seconds": 14.006054499999998
+  },
+  "timestamp_max_error_seconds": 7.105427357601002e-15,
+  "evidence_playback": {
+    "target_seconds": 0,
+    "first_observed_media_seconds": 0.084708
+  },
+  "native": {
+    "tracks": [
+      {
+        "id": "f73b13a1-cc30-47a9-a8a1-42fb441c0cf5",
+        "ordinal": 1,
+        "label": null,
+        "merged_into": null,
+        "seconds": 14.1075
+      },
+      {
+        "id": "7090bcc0-a1cc-4113-b173-26eafe973fe0",
+        "ordinal": 2,
+        "label": null,
+        "merged_into": null,
+        "seconds": 14.0399375
+      }
+    ],
+    "overlap_seconds": 0.050625,
+    "turns": [
+      {
+        "id": "86aa7a17-b9de-484f-bc47-0f61894b4009",
+        "speaker_id": "f73b13a1-cc30-47a9-a8a1-42fb441c0cf5",
+        "start_frame": 9675,
+        "end_frame": 36945,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "e051c7e9-c619-43c4-a22b-ecf7b78854af",
+        "speaker_id": "f73b13a1-cc30-47a9-a8a1-42fb441c0cf5",
+        "start_frame": 49366,
+        "end_frame": 81766,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "9b0b9a06-f980-41c5-ba7a-b6a06d0023fc",
+        "speaker_id": "f73b13a1-cc30-47a9-a8a1-42fb441c0cf5",
+        "start_frame": 93646,
+        "end_frame": 147646,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "31249ad8-1c2e-4f41-b0a5-b7f6802d8efa",
+        "speaker_id": "7090bcc0-a1cc-4113-b173-26eafe973fe0",
+        "start_frame": 168706,
+        "end_frame": 195166,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "cdeed14d-7794-40fd-b5fc-735d0cfb8671",
+        "speaker_id": "7090bcc0-a1cc-4113-b173-26eafe973fe0",
+        "start_frame": 207316,
+        "end_frame": 239986,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "71633776-77b5-45b6-a4d3-986087cda46e",
+        "speaker_id": "7090bcc0-a1cc-4113-b173-26eafe973fe0",
+        "start_frame": 251866,
+        "end_frame": 304786,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "5e80e856-0338-4ca5-8d31-f3e83ac49c5c",
+        "speaker_id": "f73b13a1-cc30-47a9-a8a1-42fb441c0cf5",
+        "start_frame": 325576,
+        "end_frame": 352846,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "1f8b0d3c-b5da-4e77-9822-b3a637d14c51",
+        "speaker_id": "f73b13a1-cc30-47a9-a8a1-42fb441c0cf5",
+        "start_frame": 364996,
+        "end_frame": 397396,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "7603bc4d-6d4e-4351-bd55-50faed15f077",
+        "speaker_id": "f73b13a1-cc30-47a9-a8a1-42fb441c0cf5",
+        "start_frame": 409546,
+        "end_frame": 461926,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "e1219fe4-7dbc-472d-a6a3-2e35cb7250d8",
+        "speaker_id": "7090bcc0-a1cc-4113-b173-26eafe973fe0",
+        "start_frame": 461116,
+        "end_frame": 487036,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "606ac6e2-9009-42b7-913b-0c07752bd49b",
+        "speaker_id": "7090bcc0-a1cc-4113-b173-26eafe973fe0",
+        "start_frame": 499186,
+        "end_frame": 532396,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      },
+      {
+        "id": "26c3669c-35b9-40d6-92fb-26b82598b23d",
+        "speaker_id": "7090bcc0-a1cc-4113-b173-26eafe973fe0",
+        "start_frame": 543736,
+        "end_frame": 597195,
+        "origin": "model",
+        "event_id": "232e0bab-d31e-4036-ab2f-5e5aef90968b"
+      }
+    ],
+    "attribution": {
+      "r-6ecbef9140515f419aa5244f614e6623": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.6780681818181818
+      },
+      "r-97c0b9cb47b058acbc31cd4d1c8979d4": {
+        "state": "single",
+        "speakers": [
+          "f73b13a1-cc30-47a9-a8a1-42fb441c0cf5"
+        ],
+        "origin": "model",
+        "coverage": 0.75
+      },
+      "r-bc19eea89f545d3f82f799d0cec1e7fe": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.6719318181818181
+      },
+      "r-b012a4589c13502ab7e437172c3caa47": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.735
+      },
+      "r-1842d2211a2d5710849373d8431a5485": {
+        "state": "ambiguous",
+        "speakers": [
+          "7090bcc0-a1cc-4113-b173-26eafe973fe0",
+          "f73b13a1-cc30-47a9-a8a1-42fb441c0cf5"
+        ],
+        "origin": "model",
+        "coverage": 0.7553624460043197
+      }
+    },
+    "task": {
+      "status": "completed",
+      "phase": "diarizing",
+      "attempt": "804a7b60-62e7-42d2-bcdf-4dc9325f1073",
+      "metrics": {
+        "peak_gpu_mib": 0,
+        "peak_ram_bytes": 143724544,
+        "peak_private_bytes": 148508672,
+        "minimum_system_available_bytes": 3884814336,
+        "ram_sample_count": 34,
+        "gpu_sample_count": 30,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "error": null
+    },
+    "browser_seconds": 8.870984999999997,
+    "asr_loaded_after": []
+  },
+  "speaker_seek": {
+    "target_seconds": 0.6046875,
+    "media_seconds": 0.604687,
+    "error_seconds": 5.00000000069889e-7
+  },
+  "reportIntegrity": {
+    "report_revision": 4,
+    "summary_revision": 2,
+    "export_bytes_match": true
+  }
+}

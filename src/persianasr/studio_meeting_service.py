@@ -6,6 +6,21 @@ from persianasr.meeting_local import LlamaMeetingProvider, LocalLLMConfig
 from persianasr.studio_storage import StudioRequestError
 
 
+def require_analysis_slot(state):
+    """Check exclusive worker admission under the caller's Studio lock."""
+    if state.closed or state.active is not None or state.analysis_busy:
+        raise StudioRequestError(409, "Another ASR or meeting analysis is active")
+    if state.streaming_service is not None:
+        raise StudioRequestError(409, "Meeting analysis requires the file-only service")
+
+
+def release_asr(state):
+    """Unload ASR on the existing inference worker that owns the models."""
+    for model in state.registry.list():
+        if model["loaded"]:
+            state.registry.unload(model["id"])
+
+
 class MeetingService:
     def __init__(self, state, config):
         self.state = state
@@ -19,17 +34,16 @@ class MeetingService:
             return dict(self.tasks.get(identifier, {"status": "idle"}))
 
     def start(self, identifier):
+        from persianasr.studio_intelligence import protect_reviewed
         from persianasr.studio_meeting import prepare
 
         with self.state.lock:
-            if self.state.closed or self.state.active is not None or self.state.analysis_busy:
-                raise StudioRequestError(409, "Another ASR or meeting analysis is active")
-            if self.state.streaming_service is not None:
-                raise StudioRequestError(409, "Meeting analysis requires the file-only service")
+            require_analysis_slot(self.state)
             source = prepare(self.state, identifier)
             from persianasr.studio_meeting import history
 
             saved = history(self.state, identifier)
+            protect_reviewed(self.state, identifier)
             if saved.versions and saved.versions[-1].report.review_status == "reviewed":
                 raise StudioRequestError(409, "Reviewed report is protected from regeneration")
             self.state.analysis_busy = True
@@ -53,10 +67,7 @@ class MeetingService:
         provider.progress = lambda **fields: self.progress(identifier, "running", **fields)
         try:
             self.progress(identifier, "running", stage="releasing_asr")
-            # This callback executes on the existing ASR owning worker, after prior jobs.
-            for model in self.state.registry.list():
-                if model["loaded"]:
-                    self.state.registry.unload(model["id"])
+            release_asr(self.state)
             if self.cancel.is_set():
                 raise StudioRequestError(409, "Meeting analysis cancelled")
             if prepare(self.state, identifier).fingerprint != fingerprint:

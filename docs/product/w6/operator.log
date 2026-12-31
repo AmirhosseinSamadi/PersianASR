@@ -1,0 +1,58 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Capturing first-launch
+Capturing intake
+Capturing transcription
+RAM minimum breached.
+{
+  screen: 'progress',
+  notice: '',
+  body: 'Persian\n' +
+    'ASR\n' +
+    'دفتر جلسه‌ها\n' +
+    'باز کردن این بخش ممکن نشد\n' +
+    '\n' +
+    'Failed to fetch\n' +
+    '\n' +
+    'تلاش دوباره\n' +
+    'دفتر جلسه‌ها\n' +
+    'ظاهر دفتر\n' +
+    'زمینهٔ بوم\n' +
+    'رؤیای زعفران\n' +
+    'باغ زنبق\n' +
+    'سوربه\n' +
+    'مهتاب\n' +
+    'شبانه\n' +
+    'تصویر روی جلد\n' +
+    'گل زعفران\n' +
+    'تغییر تصویر…\n' +
+    'نمایش روی جلد\n' +
+    'فشرده\n' +
+    'معمولی\n' +
+    'تمام‌نما\n' +
+    'خواندن سند\n' +
+    'عرض صفحه\n' +
+    'باریک\n' +
+    'معمولی\n' +
+    'عریض\n' +
+    'اندازهٔ نوشته\n' +
+    'فشرده\n' +
+    'معمولی\n' +
+    'درشت\n' +
+    'عنوان جلسه\n' +
+    'اطلاعات جلسه\n' +
+    'نمای تیره\n' +
+    'رنگ ابزارها'
+}
+AssertionError [ERR_ASSERTION]: Studio resource guard: {"peak_gpu_mib":0,"peak_ram_bytes":1048633344,"peak_private_bytes":1280622592,"minimum_system_available_bytes":1985781760,"ram_sample_count":35,"gpu_sample_count":31,"memory_note":"200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."}
+
+1 !== 0
+
+    at Object.stop (D:\PersianASR\scripts\accept_p2_canvas.cjs:105:49)
+    at async run (D:\PersianASR\scripts\accept_p2_canvas.cjs:223:41) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

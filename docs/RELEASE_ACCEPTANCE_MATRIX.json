@@ -1,0 +1,103 @@
+{
+  "qualification_date": "2026-11-20",
+  "recommendation": "CONTROLLED DEMO READY",
+  "production_generation_enabled": false,
+  "baseline": {
+    "archive": "releases/PersianASR-controlled-demo.zip",
+    "sha256": "b23923c2270818decfbba83d8597016336e1cb304552882d6f248e5c6ea0a8de",
+    "inventory": "external-assets/diagnostics/release-qualification/freeze.json"
+  },
+  "candidate": {
+    "archive": "releases/PersianASR-qualified-demo.zip",
+    "sha256": "5f18ad5fcccf2cc30188fbd960010a77a547e2ad3a53c6cf7cfec2800d2e275b"
+  },
+  "criteria": [
+    {
+      "criterion": "Frozen scope and original archive",
+      "status": "PASS",
+      "evidence": "270 baseline members hashed before edits. All 66 baseline app files are present in the wheel. Changes concern packaging, memory enforcement and native Windows lifecycle."
+    },
+    {
+      "criterion": "Application code, configuration and offline dependency documentation",
+      "status": "PASS",
+      "evidence": "Nested wheel and ZIP inventory, 37 pinned external distributions, copied versioned model and runtime prerequisites, explicit ordinary and development settings."
+    },
+    {
+      "criterion": "Fresh offline installation and launch outside the checkout",
+      "status": "PASS",
+      "evidence": "New virtual environment, index disabled, wheel installed, pip check passed, isolated import, packaged launcher served empty library and recognized strict Turbo GPU profile."
+    },
+    {
+      "criterion": "Independent second Windows machine",
+      "status": "NOT TESTED",
+      "evidence": "One provisioned host available. Reproducible protocol in docs/SECOND_MACHINE_TEST_GUIDE.fa.md."
+    },
+    {
+      "criterion": "2 GiB available physical RAM enforced without a successful report on resource failure",
+      "status": "PASS",
+      "evidence": "Boundary tests at exactly 2 GiB, one byte below and unavailable RAM. A real run measured 2088153088 bytes, stopped and produced no report. See initial-resources.json and initial-trials.json."
+    },
+    {
+      "criterion": "Uninterrupted generation across the observed host-memory conditions",
+      "status": "FAIL",
+      "evidence": "A guarded attempt stopped at 1.945 GiB. Successful cases support conditional operation."
+    },
+    {
+      "criterion": "Repeated sequential installed ASR and LLM trials",
+      "status": "PASS",
+      "evidence": "Final install completed three sequential CUDA ASR and LLM trials with four source regions and valid evidence IDs each. Minimum RAM 2195443712 bytes, maximum VRAM 3164 MiB. Significant artificial pressure did not run because the host was near the RAM floor.",
+      "file": "external-assets/diagnostics/release-qualification/final-trials.json"
+    },
+    {
+      "criterion": "Persistence, provenance and native interruption recovery",
+      "status": "PASS",
+      "evidence": "Real parent terminated during synthesis. Both owned children stopped. Restart recovered revision 2, note, edited state, origin and exact report, source and audio hashes. Ordinary generation returned HTTP 503.",
+      "file": "external-assets/diagnostics/release-qualification/final-crash.json"
+    },
+    {
+      "criterion": "Privacy and release package contents",
+      "status": "PASS",
+      "evidence": "Allowlist and scan of ZIP plus wheel. Zero suspect credential signatures, absolute development paths, meeting/evaluation files, development tooling and unsafe archive paths in the replacement."
+    },
+    {
+      "criterion": "Keyboard, focus, measured contrast, RTL and responsive browser layout",
+      "status": "PASS",
+      "evidence": "Keyboard skip link, visible focus, library traversal, report navigation, expandable failure detail and no horizontal overflow at 1440, 1024 and 390 CSS px. Nine measured contrast pairs 5.39:1 to 14.04:1."
+    },
+    {
+      "criterion": "Physical assistive technology and mobile devices",
+      "status": "NOT TESTED",
+      "evidence": "Responsive Chromium viewport qualification only."
+    },
+    {
+      "criterion": "Native 30-case regression and factual safeguards",
+      "status": "PASS",
+      "evidence": "30/30 complete. 17 accepted drafts, 13 evidence-composed reports, 390 referenced regions, no accepted draft regression. Factual checking and the conservative composer retained."
+    },
+    {
+      "criterion": "Automated Python and JavaScript suites",
+      "status": "PASS",
+      "evidence": "721 Python tests passed, including CUDA ASR. 134 JavaScript tests passed. Ruff and pip check passed."
+    },
+    {
+      "criterion": "Optional FFmpeg and legacy real-audio CPU checks",
+      "status": "NOT TESTED",
+      "evidence": "Two tests require FFmpeg/ffprobe, and one CPU test requires an approved fixture."
+    },
+    {
+      "criterion": "Exact evidence validation and jump after recovery",
+      "status": "PASS",
+      "evidence": "All four persisted revisions passed the evidence verifier. Keyboard activation in the recovered report focused the correct visible transcript field."
+    },
+    {
+      "criterion": "Historical asset and review preservation",
+      "status": "PASS",
+      "evidence": "All 9207 manifest hashes matched."
+    },
+    {
+      "criterion": "Factual quality independently validated in Persian",
+      "status": "NOT TESTED",
+      "evidence": "Engineering and model regression only. Reviewer decisions remain pending."
+    }
+  ]
+}

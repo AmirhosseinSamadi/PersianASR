@@ -1,0 +1,92 @@
+{
+  "source": "authored garden WAV, synthetic reconstructed speech",
+  "steps": [
+    "Microphone worklet captured WAV through a Chromium virtual input.",
+    "Visible alias on untitled job, library row, reopen and direct reload with same fingerprint.",
+    "Native result opened, retained audio played and exact report-bound evidence was fetched.",
+    "Automated operator added and replaced a finding, assessed coverage, finalized the report, composed it, acknowledged the separate composition review and downloaded Markdown.",
+    "Historical read-only revision and byte-identical reviewed export recovered after Studio restart.",
+    "Original Studio served on /classic."
+  ],
+  "captures": [
+    "first-launch-1440x900.png",
+    "intake-1440x900.png",
+    "transcription-1440x900.png",
+    "alias-1440x900.png",
+    "alias-library-1440x900.png",
+    "alias-reopened-1440x900.png",
+    "transcript-1440x900.png",
+    "evidence-1440x900.png",
+    "inline-review-1440x900.png",
+    "title-review-1440x900.png",
+    "document-1366x768.png",
+    "document-1440x900.png",
+    "document-1920x1080.png",
+    "document-390x844.png",
+    "reader-mobile-390x844.png",
+    "dark-1440x900.png",
+    "library-1440x900.png",
+    "history-1440x900.png",
+    "recovered-report-1440x900.png"
+  ],
+  "resources": [
+    {
+      "peak_gpu_mib": 9,
+      "peak_ram_bytes": 657416192,
+      "peak_private_bytes": 1213521920,
+      "minimum_system_available_bytes": 3217014784,
+      "ram_sample_count": 133,
+      "gpu_sample_count": 133,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    },
+    {
+      "peak_gpu_mib": 9,
+      "peak_ram_bytes": 93216768,
+      "peak_private_bytes": 310681600,
+      "minimum_system_available_bytes": 3626225664,
+      "ram_sample_count": 10,
+      "gpu_sample_count": 9,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    }
+  ],
+  "job": "4e9adb35-0024-42e7-95e9-71cf11fc9276",
+  "native": {
+    "model": {
+      "id": "faster-whisper/small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+      "runtime": "faster-whisper/ctranslate2",
+      "runtime_version": "1.2.1",
+      "simulated": false
+    },
+    "execution": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "small-cpu",
+        "label": "Whisper Small · CPU",
+        "model_id": "faster-whisper/small",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cpu",
+        "compute_type": "int8",
+        "allow_cpu_fallback": false,
+        "beam_size": 1,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/small",
+      "requested_device": "cpu",
+      "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+      "actual_model_id": "faster-whisper/small",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cpu",
+      "actual_compute_type": "int8_float32",
+      "fallback_occurred": false,
+      "chunks": [],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "regions": 5,
+    "duration": 11.032290249433107
+  },
+  "reportRevision": 5,
+  "summaryRevision": 2,
+  "exportSha256": "0e22b70833f5d48b66168bbb34ac41c2b7fddcf1d9027033797bf1dbec488ce8"
+}

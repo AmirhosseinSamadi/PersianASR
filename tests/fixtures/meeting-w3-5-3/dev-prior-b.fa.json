@@ -1,0 +1,47 @@
+{
+  "id": "dev-prior-b",
+  "synthetic": true,
+  "title": "تمرین مصنوعی W3.5.1 | تصمیم و تعهد",
+  "regions": [
+    "تصویب شد نسخهٔ آزمایشی فقط برای گروه آزمون فعال شود.",
+    "من، رها، گزارش خطاها را تا چهارشنبه تحویل می‌دهم.",
+    "پیشنهاد شد نسخه عمومی شود، اما این پیشنهاد پذیرفته نشد."
+  ],
+  "gold": [
+    {
+      "id": "dev-prior-b-d",
+      "kind": "confirmed_decision",
+      "state": "active",
+      "regions": [
+        1
+      ]
+    },
+    {
+      "id": "dev-prior-b-a",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        2
+      ],
+      "owner": "رها",
+      "deadline": "تا چهارشنبه"
+    },
+    {
+      "id": "dev-prior-b-p",
+      "kind": "proposal",
+      "state": null,
+      "regions": [
+        3
+      ],
+      "optional": true
+    }
+  ],
+  "guards": [
+    {
+      "code": "proposal_promoted",
+      "slots": [
+        3
+      ]
+    }
+  ]
+}

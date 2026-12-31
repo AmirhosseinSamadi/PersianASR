@@ -1,0 +1,170 @@
+{
+  "milestone": "P3.1",
+  "qualification_date": "2026-12-11",
+  "verdict": "pass_controlled_windows_integrated_audio",
+  "scope": "Offline single-user Windows Studio with the previously failing synthetic WAV and the installed runtimes and models.",
+  "root_cause": {
+    "component": "src/persianasr/checkpoints.py",
+    "failing_stage": "validation of the first multi-chunk checkpoint after native model load and inference",
+    "runtime": "CTranslate2 4.6.2",
+    "requested_device": "cpu",
+    "actual_device": "cpu",
+    "requested_compute_type": "int8",
+    "actual_compute_type": "int8_float32",
+    "fallback_occurred": false,
+    "fix": "Share a narrow CPU INT8 compatibility rule in native model selection and CTranslate2 checkpoint validation. Validate device independently, validate available CPU precision before load or fallback, and continue recording the native effective precision."
+  },
+  "original_recording": {
+    "source": "P3 authorized synthetic English SAPI two-voice integration fixture",
+    "sha256": "5d897c5975852b63d3b3d2f685a5140e69bd3a158eef358b327117fb32b7d57c",
+    "duration_seconds": 38.52,
+    "sample_rate_hz": 16000,
+    "frames": 616320,
+    "chunk_boundary_frame": 320000
+  },
+  "before": {
+    "original_p3_job": "0566e91d-078b-4e8f-8afb-4f35768cdcc9",
+    "p3_1_reproduction_job": "7beeba42-d6ae-4b6c-b0b7-742d0a20be03",
+    "status": "failed",
+    "error": "Checkpoint actual compute type differs from requested execution",
+    "durable_chunks": 0,
+    "total_chunks": 2,
+    "evidence": "p3-1-audio/cpu-before.json"
+  },
+  "canvas": {
+    "job": "29eae405-51ce-4ea1-b4f5-7d7af92b6b78",
+    "status": "passed",
+    "durable_chunks": 2,
+    "total_chunks": 2,
+    "timed_regions": 5,
+    "max_timestamp_translation_error_seconds": 7.105427357601002e-15,
+    "asr_registry_empty_after_diarization": true,
+    "diarization": {
+      "runtime": "Sherpa ONNX CPU",
+      "anonymous_tracks": 2,
+      "native_turns": 12,
+      "overlap_seconds": 0.050625,
+      "single_speaker_regions": 1,
+      "ambiguous_regions": 1,
+      "unknown_regions": 3
+    },
+    "playback": {
+      "exact_report_evidence_played": true,
+      "speaker_wav_played": true,
+      "speaker_seek_target_seconds": 0.6046875,
+      "speaker_seek_media_clock_error_seconds": 5.00000000069889e-7
+    },
+    "speaker_edits": ["rename", "filter", "reassign", "merge", "split"],
+    "restart": {
+      "speaker_revision_recovered": 5,
+      "native_speaker_revision_preserved": 1,
+      "reviewed_report_revision_recovered": 4,
+      "reviewed_summary_revision_recovered": 2,
+      "identical_markdown_export": true
+    },
+    "evidence": "p3-1-audio/browser-acceptance.json",
+    "superseded_instrumentation_attempt": "p3-1-audio/browser-attempt.json"
+  },
+  "native_asr": [
+    {
+      "profile": "small-cpu",
+      "actual_device": "cpu",
+      "actual_compute_type": "int8_float32",
+      "durable_chunks": 2,
+      "fallback_occurred": false,
+      "wall_seconds": 10.6454062,
+      "real_time_factor": 0.276,
+      "peak_process_working_set_bytes": 1034706944,
+      "minimum_available_system_ram_bytes": 4344336384,
+      "peak_sampled_gpu_mib": 0,
+      "load_seconds": 2.2001009,
+      "unload_seconds": 0.0961104,
+      "model_registry_empty_after_cleanup": true,
+      "evidence": "p3-1-audio/cpu-after.json"
+    },
+    {
+      "profile": "small-gpu-strict",
+      "actual_device": "cuda",
+      "actual_compute_type": "int8_float16",
+      "durable_chunks": 2,
+      "fallback_occurred": false,
+      "wall_seconds": 7.0571307,
+      "real_time_factor": 0.183,
+      "peak_process_working_set_bytes": 1150480384,
+      "minimum_available_system_ram_bytes": 4249870336,
+      "peak_sampled_gpu_mib": 469,
+      "model_registry_empty_after_cleanup": true,
+      "evidence": "p3-1-audio/cuda-small.json"
+    },
+    {
+      "profile": "turbo-gpu-strict",
+      "actual_device": "cuda",
+      "actual_compute_type": "int8_float16",
+      "durable_chunks": 2,
+      "fallback_occurred": false,
+      "wall_seconds": 17.8887259,
+      "real_time_factor": 0.464,
+      "peak_process_working_set_bytes": 2474426368,
+      "minimum_available_system_ram_bytes": 3117715456,
+      "peak_sampled_gpu_mib": 1109,
+      "model_registry_empty_after_cleanup": true,
+      "evidence": "p3-1-audio/cuda-turbo.json"
+    }
+  ],
+  "cancellation_and_recovery": {
+    "source": "Separate synthetic WAV made by repeating the repository's garden sample three times",
+    "sha256": "a8d2bd7d99363e4430418374e5e490e235472370aea2f4db3d4d7ad642600bfb",
+    "duration_seconds": 33.09687,
+    "sample_rate_hz": 22050,
+    "chunk_boundary_frame": 441000,
+    "cancelled_after_durable_chunks": 1,
+    "published_completed_result_or_exports": false,
+    "model_released": true,
+    "retry_reused_chunks": 1,
+    "retry_durable_chunks": 2,
+    "cancelled_parent_preserved": true,
+    "evidence": "p3-1-audio/cpu-cancel-retry.json"
+  },
+  "resource_policy": {
+    "maximum_gpu_mib": 3584,
+    "minimum_available_system_ram_bytes": 2147483648,
+    "minimum_sampled_available_system_ram_bytes_across_successful_runs": 3117715456,
+    "maximum_sampled_gpu_mib_across_successful_runs": 1109,
+    "within_limits_on_observed_runs": true,
+    "measurement": "Sampled whole-device GPU and process working set with a 200 ms target interval.",
+    "llm_loaded_during_asr_or_diarization": false
+  },
+  "regression": {
+    "python_default_passed": 930,
+    "python_default_deselected_by_existing_markers": 11,
+    "websockets_runtime_version": "15.0.1",
+    "websockets_dependent_modules_included": true,
+    "websockets_targeted_rerun_passed": 25,
+    "javascript_passed": 139,
+    "explicit_fallback": "Passed fault-injection regression covering CUDA discovery, model load, and inference failure. The native runs used strict profiles without device switching.",
+    "failure_propagation": "Reproduced natively before the fix and covered by checkpoint and model fallback fault-injection tests.",
+    "python_evidence": "p3-1-audio/python-regression.txt",
+    "websockets_evidence": "p3-1-audio/websockets-regression.txt",
+    "javascript_evidence": "p3-1-audio/javascript-regression.txt"
+  },
+  "screenshots": [
+    "p3-1-audio/exact-evidence-1440x900.png",
+    "p3-1-audio/participant-inspector-1440x900.png",
+    "p3-1-audio/speaker-reader-1440x900.png",
+    "p3-1-audio/speaker-reader-mobile-390x844.png",
+    "p3-1-audio/speaker-history-after-restart-1440x900.png"
+  ],
+  "qualification_still_open": [
+    "Diarization and transcript attribution on authorized independently annotated natural Persian audio.",
+    "Long-meeting capacity, memory and commit pressure, and playback reliability.",
+    "Natural overlapping speech, difficult microphones, and second-machine operation."
+  ],
+  "boundary": {
+    "new_models_downloaded": false,
+    "production_configuration_changed": false,
+    "canonical_schema_changed": false,
+    "ordinary_automatic_semantic_extraction_enabled": false,
+    "w3_9_verdict_changed": false,
+    "p4_started": false
+  }
+}

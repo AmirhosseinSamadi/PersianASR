@@ -70,6 +70,12 @@ def read_report(state, identifier):
         saved = history(state, identifier)
         source = prepare(state, identifier)
         report = saved.versions[-1].report if saved.versions else None
+        # Editing preserves report_id. Derive generation provenance from immutable
+        # history, not from editable synthesis_status or the first unrelated report.
+        generated = next(
+            (v.report for v in saved.versions if report and v.report.report_id == report.report_id),
+            None,
+        )
         return {
             "generation_available": state.meeting_service is not None,
             "blocker": "No validated local Persian meeting-analysis provider configured"
@@ -79,6 +85,8 @@ def read_report(state, identifier):
             "source_fingerprint": source.fingerprint,
             "source_regions": [r.model_dump(mode="json") for r in source.regions],
             "report": report.model_dump(mode="json") if report else None,
+            "generation_synthesis_status": generated.synthesis_status if generated else None,
+            "generation_revision": generated.revision if generated else None,
             "source_changed": bool(report and report.source_fingerprint != source.fingerprint),
             "version_count": len(saved.versions),
             "analysis": state.meeting_service.status(identifier) if state.meeting_service else None,
@@ -109,6 +117,8 @@ def generate(state, identifier, *, provider=None, _admitted=False):
 
 
 def _generate(state, identifier, *, provider=None):
+    from persianasr.studio_intelligence import protect_reviewed
+
     # HTTP callers cannot select/inject a test provider. Production is fail-closed.
     if provider is None:
         state.get(identifier)
@@ -121,6 +131,7 @@ def _generate(state, identifier, *, provider=None):
         ):
             raise StudioRequestError(409, "Local analysis requires idle, unloaded ASR resources")
         source, saved = prepare(state, identifier), history(state, identifier)
+        intelligence = protect_reviewed(state, identifier)
         if saved.versions and saved.versions[-1].report.review_status == "reviewed":
             raise StudioRequestError(
                 409, "Reviewed report is protected; create a separate analysis job"
@@ -138,7 +149,8 @@ def _generate(state, identifier, *, provider=None):
         raise StudioRequestError(502, message) from exc
     with state.lock:
         if (
-            prepare(state, identifier).fingerprint != source.fingerprint
+            protect_reviewed(state, identifier) != intelligence
+            or prepare(state, identifier).fingerprint != source.fingerprint
             or history(state, identifier) != saved
         ):
             raise StudioRequestError(409, "Source or report changed during generation; reload")
@@ -177,11 +189,13 @@ def update_report(state, identifier, value):
         verify(value, source)
         data = old.model_dump(mode="json")
         data.update(value.model_dump(mode="json"))
-        if (
-            value.executive_summary != old.executive_summary
-            and old.synthesis_status != "extractive"
-        ):
+        if value.executive_summary != old.executive_summary:
             data.update(synthesis_status="edited_needs_review", summary_evidence=[])
+        elif any(
+            getattr(value, field) != getattr(old, field)
+            for field in ("main_topics", "decisions", "action_items")
+        ):
+            data.update(synthesis_status="edited_needs_review")
         data.update(revision=old.revision + 1, updated_at=utc_now())
         report = MeetingReport.model_validate_json(json.dumps(data))
         return commit(state, identifier, saved, source, report)

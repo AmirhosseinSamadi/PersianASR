@@ -1,0 +1,105 @@
+{
+  "schema_version": "persianasr-w3-3-acceptance-1.0",
+  "date": "2026-11-29",
+  "milestone": "W3.3 Controlled Inference Pipeline and Provider Replay Acceptance",
+  "disposition": "PASS",
+  "scope": "Deterministic replay at the existing local provider boundary, canonical assembly, and isolated W1 persistence/W2 HTTP read",
+  "baseline": {
+    "commit": "37e356e65f39590549fb28d7b8e41a55ebadb284",
+    "modified_tracked": 25,
+    "untracked_status_entries_normal": 113
+  },
+  "gates": {
+    "provider_methods_replayed": "PASS",
+    "positive_persian_fixtures": "PASS",
+    "source_identity_scope_coverage": "PASS",
+    "retry_and_failure_behavior": "PASS",
+    "canonical_validation": "PASS",
+    "temporary_atomic_append_and_restart": "PASS",
+    "source_change_review_race_and_failed_append_preservation": "PASS",
+    "synthetic_trust_boundary": "PASS",
+    "ordinary_generation_disabled": "PASS"
+  },
+  "qualification": {
+    "contract": "PASS",
+    "deterministic_replay": "PASS",
+    "actual_llama_cpp_run": false,
+    "actual_local_llm_executed": false,
+    "independent_persian_semantic_review": "pending",
+    "native_tokenization_and_resource_qualification": "pending",
+    "browser_rerun": false
+  },
+  "tests": {
+    "focused_python": {
+      "passed": 32,
+      "failed": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "seconds": 2.91,
+      "positive_typed_replays": 3,
+      "integration_cases": 5,
+      "explicit_failure_vectors": 16,
+      "legacy_characterization_cases": 3
+    },
+    "full_python": {
+      "passed": 850,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 2,
+      "seconds": 91.14,
+      "selection": "not gpu and not real_model",
+      "skipped_tests": [
+        {
+          "name": "test_actual_flac_roundtrip",
+          "reason": "FFmpeg and ffprobe unavailable"
+        },
+        {
+          "name": "test_actual_corrupt_compressed_file_fails",
+          "reason": "FFmpeg and ffprobe unavailable"
+        }
+      ],
+      "deselected_tests": [
+        "test_real_cuda_load_infer_reuse_and_unload",
+        "test_real_persian_recording"
+      ]
+    },
+    "studio_javascript": {
+      "suites": 7,
+      "passed": 138,
+      "failed": 0,
+      "skipped": 0,
+      "cancelled": 0
+    },
+    "static": {
+      "ruff_lint": "PASS",
+      "ruff_format": "PASS",
+      "ruff_files_checked": 151,
+      "pip_check": "PASS",
+      "git_diff_check": "PASS"
+    }
+  },
+  "legacy_characterization": {
+    "general_necessity": "known_semantic_weakness",
+    "proposal_labeled_decision": "rejected_safely",
+    "unlinked_conflicting_decisions": "known_semantic_weakness",
+    "typed_explicit_replacement": "correctly_preserved",
+    "typed_linked_conflict_between_active_decisions": "rejected_safely"
+  },
+  "production_ai_generation_enabled": false,
+  "w1_schema_changed": false,
+  "native_configuration_changed": false,
+  "generated_production_write_path_added": false,
+  "files": [
+    "src/persianasr/meeting_facts.py",
+    "src/persianasr/meeting_local.py",
+    "src/persianasr/meeting_inference.py",
+    "tests/conftest.py",
+    "tests/meeting_replay_fixture.py",
+    "tests/fixtures/meeting-provider-replay.fa.json",
+    "tests/unit/test_meeting_inference.py",
+    "tests/integration/test_studio_meeting_inference.py",
+    "docs/product/W3_3_CONTROLLED_INFERENCE.md",
+    "docs/product/W3_3_ACCEPTANCE.json"
+  ],
+  "smallest_next_milestone": "W3.4 guarded internal generated-report worker and compare-and-commit integration, verified first with replay"
+}

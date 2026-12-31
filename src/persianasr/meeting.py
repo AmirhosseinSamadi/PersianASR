@@ -125,7 +125,7 @@ class AnalysisContent(Contract):
     findings: tuple[FactFinding, ...] = ()
     summary_evidence: tuple[Claim, ...] = ()
     synthesis_status: Literal[
-        "extractive", "draft", "fallback_needs_review", "edited_needs_review"
+        "extractive", "draft", "fallback_needs_review", "evidence_composed", "edited_needs_review"
     ] = "extractive"
 
 
@@ -206,6 +206,11 @@ class ReportHistory(Contract):
         return self
 
 
+def verify_quote(ref: Evidence, regions: dict[str, str]) -> None:
+    if ref.region_id not in regions or ref.quote not in regions[ref.region_id]:
+        raise ValueError("Evidence does not match source region")
+
+
 def verify(content, source):
     if isinstance(content, MeetingReport) and (
         content.source_job_id != source.job_id
@@ -230,8 +235,7 @@ def verify(content, source):
         *content.summary_evidence,
     ):
         for ref in claim.evidence:
-            if ref.region_id not in regions or ref.quote not in regions[ref.region_id]:
-                raise ValueError("Evidence does not match source region")
+            verify_quote(ref, regions)
         if isinstance(claim, Action):
             for value in (claim.responsible_person, claim.due_date):
                 if value is not None and not any(value in e.quote for e in claim.evidence):

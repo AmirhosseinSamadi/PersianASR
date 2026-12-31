@@ -1,0 +1,188 @@
+{
+  "fixture_sha256": "5d897c5975852b63d3b3d2f685a5140e69bd3a158eef358b327117fb32b7d57c",
+  "fixture": "P3 38.52-second local SAPI two-voice fixture",
+  "profile": "small-cpu",
+  "model_lifecycle": [
+    {
+      "action": "load",
+      "wall_seconds": 2.2001009000232443
+    },
+    {
+      "action": "load",
+      "wall_seconds": 4.5000051613897085e-06
+    },
+    {
+      "action": "load",
+      "wall_seconds": 5.2000104915350676e-06
+    },
+    {
+      "action": "unload",
+      "wall_seconds": 0.09611040001618676
+    }
+  ],
+  "readiness": {
+    "id": "small-cpu",
+    "label": "Whisper Small \u00b7 CPU",
+    "model_id": "faster-whisper/small",
+    "backend": "faster-whisper/ctranslate2",
+    "device": "cpu",
+    "compute_type": "int8",
+    "allow_cpu_fallback": false,
+    "beam_size": 1,
+    "file_transcription": true,
+    "assets_present": true,
+    "runtime_ready": true,
+    "available": true,
+    "reason": null,
+    "asset_verification": "on_load"
+  },
+  "gpu_before_mib": 0,
+  "elapsed_seconds": 10.645406199997524,
+  "job": {
+    "id": "a320f129-5850-4762-90e0-a00d25ebc79d",
+    "status": "done",
+    "error": null,
+    "routing": {
+      "schema_version": "studio-file-routing-1.0",
+      "requested_mode": "auto",
+      "resolved_mode": "long",
+      "duration_seconds": 38.52,
+      "frames": 616320,
+      "sample_rate": 16000,
+      "total_chunks": 2
+    },
+    "execution": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "small-cpu",
+        "label": "Whisper Small \u00b7 CPU",
+        "model_id": "faster-whisper/small",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cpu",
+        "compute_type": "int8",
+        "allow_cpu_fallback": false,
+        "beam_size": 1,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/small",
+      "requested_device": "cpu",
+      "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+      "actual_model_id": "faster-whisper/small",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cpu",
+      "actual_compute_type": "int8_float32",
+      "fallback_occurred": false,
+      "chunks": [
+        {
+          "index": 0,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 1,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        }
+      ],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "completed_chunks": 2,
+    "total_chunks": 2,
+    "checkpoints": {
+      "schema_version": "studio-checkpoint-view-1.0",
+      "available": true,
+      "identity_sha256": "370295bac2de672c1f6bdd2236677dfb4f48b5493b4f69e0d5c6b3d1e3b47ad7",
+      "total_chunks": 2,
+      "durable_chunks": 2,
+      "reused_chunks": 0,
+      "completed": [
+        {
+          "index": 0,
+          "start_frame": 0,
+          "end_frame": 320000
+        },
+        {
+          "index": 1,
+          "start_frame": 320000,
+          "end_frame": 616320
+        }
+      ],
+      "missing": [],
+      "invalid": [],
+      "temporary_files": [],
+      "blocker": null,
+      "compatibility": "requires_full_validation_before_retry",
+      "activity": null
+    }
+  },
+  "processing": {
+    "duration_seconds": 7.690885099989828,
+    "inference_seconds": 6.967101299989736,
+    "device": "cpu",
+    "precision": "int8_float32",
+    "normalization_policy": "display-v1",
+    "execution": null
+  },
+  "source_chunks": [
+    {
+      "index": 0,
+      "start_frame": 0,
+      "end_frame": 320000,
+      "result_id": "6415712a-a9c4-41ca-a33d-c3b5cf9fe2e8",
+      "model": {
+        "id": "faster-whisper/small",
+        "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+        "runtime": "faster-whisper/ctranslate2",
+        "runtime_version": "1.2.1",
+        "simulated": false
+      },
+      "processing": {
+        "duration_seconds": 3.0525592000049073,
+        "inference_seconds": 2.3778445000061765,
+        "device": "cpu",
+        "precision": "int8_float32",
+        "normalization_policy": "display-v1",
+        "execution": null
+      }
+    },
+    {
+      "index": 1,
+      "start_frame": 320000,
+      "end_frame": 616320,
+      "result_id": "7e256300-dd77-428f-bf6b-99a059725029",
+      "model": {
+        "id": "faster-whisper/small",
+        "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+        "runtime": "faster-whisper/ctranslate2",
+        "runtime_version": "1.2.1",
+        "simulated": false
+      },
+      "processing": {
+        "duration_seconds": 4.593549500015797,
+        "inference_seconds": 4.589256799983559,
+        "device": "cpu",
+        "precision": "int8_float32",
+        "normalization_policy": "display-v1",
+        "execution": null
+      }
+    }
+  ],
+  "loaded_after_job": [
+    "faster-whisper/small"
+  ],
+  "loaded_after_cleanup": [],
+  "gpu_after_cleanup_mib": 0,
+  "resources": {
+    "peak_gpu_mib": 0.0,
+    "peak_ram_bytes": 1034706944,
+    "peak_private_bytes": 1558704128,
+    "minimum_system_available_bytes": 4344336384,
+    "ram_sample_count": 61,
+    "gpu_sample_count": 59,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+  },
+  "resource_gate_passed": true
+}

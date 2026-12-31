@@ -1,0 +1,1460 @@
+{
+  "sample_rate": 16000,
+  "words": 0,
+  "turn_frames": {
+    "min": 26460,
+    "max": 55620,
+    "mean": 37995.055555555555
+  },
+  "region_frames": {
+    "min": 56960,
+    "max": 160000,
+    "mean": 116800.0
+  },
+  "uncovered_frames": 1252445,
+  "overlap_frames": 0,
+  "coverage": {
+    "min": 0.7003125,
+    "max": 0.9679424157303371,
+    "mean": 0.7520493264084364
+  },
+  "reasons": {
+    "below_75_1_tracks": 26,
+    "single": 9,
+    "below_75_2_tracks": 5
+  },
+  "after": {
+    "single": 35,
+    "ambiguous": 5
+  },
+  "rows": [
+    {
+      "index": 0,
+      "start": 0,
+      "end": 160000,
+      "width": 160000,
+      "voiced": 115561,
+      "uncovered": 44439,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 115561
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.72225625
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.72225625
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 16426,
+      "last_offset": 4524,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 115267
+    },
+    {
+      "index": 1,
+      "start": 160000,
+      "end": 320000,
+      "width": 160000,
+      "voiced": 112050,
+      "uncovered": 47950,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112050
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7003125
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7003125
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17076,
+      "last_offset": 6844,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111486
+    },
+    {
+      "index": 2,
+      "start": 320000,
+      "end": 480000,
+      "width": 160000,
+      "voiced": 114210,
+      "uncovered": 45790,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 114210
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7138125
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7138125
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17186,
+      "last_offset": 4574,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 114210
+    },
+    {
+      "index": 3,
+      "start": 480000,
+      "end": 640000,
+      "width": 160000,
+      "voiced": 112320,
+      "uncovered": 47680,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112320
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.702
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.702
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17026,
+      "last_offset": 6894,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111756
+    },
+    {
+      "index": 4,
+      "start": 640000,
+      "end": 723200,
+      "width": 83200,
+      "voiced": 60751,
+      "uncovered": 22449,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 60751
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7301802884615385
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7301802884615385
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 1476,
+      "last_offset": 9364,
+      "zero_edges": [
+        0,
+        10001
+      ],
+      "inner_voiced": 60114
+    },
+    {
+      "index": 5,
+      "start": 723200,
+      "end": 780160,
+      "width": 56960,
+      "voiced": 54984,
+      "uncovered": 1976,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 54984
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9653089887640449
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9653089887640449
+      },
+      "reason": "single",
+      "first_offset": 1976,
+      "last_offset": -636,
+      "zero_edges": [
+        1840,
+        0
+      ],
+      "inner_voiced": 54984
+    },
+    {
+      "index": 6,
+      "start": 780160,
+      "end": 863360,
+      "width": 83200,
+      "voiced": 61116,
+      "uncovered": 22084,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 636,
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 60480
+      },
+      "tracks": 2,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7345673076923077
+      },
+      "derived": {
+        "state": "ambiguous",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0",
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7345673076923077
+      },
+      "reason": "below_75_2_tracks",
+      "first_offset": -54984,
+      "last_offset": 10204,
+      "zero_edges": [
+        0,
+        10965
+      ],
+      "inner_voiced": 60355
+    },
+    {
+      "index": 7,
+      "start": 863360,
+      "end": 934400,
+      "width": 71040,
+      "voiced": 53460,
+      "uncovered": 17580,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 53460
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7525337837837838
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7525337837837838
+      },
+      "reason": "single",
+      "first_offset": 1406,
+      "last_offset": 16174,
+      "zero_edges": [
+        1923,
+        16721
+      ],
+      "inner_voiced": 52396
+    },
+    {
+      "index": 8,
+      "start": 960000,
+      "end": 1120000,
+      "width": 160000,
+      "voiced": 114480,
+      "uncovered": 45520,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 114480
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17356,
+      "last_offset": 4404,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 114480
+    },
+    {
+      "index": 9,
+      "start": 1120000,
+      "end": 1280000,
+      "width": 160000,
+      "voiced": 112590,
+      "uncovered": 47410,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112590
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7036875
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7036875
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 16926,
+      "last_offset": 6724,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111756
+    },
+    {
+      "index": 10,
+      "start": 1280000,
+      "end": 1440000,
+      "width": 160000,
+      "voiced": 114481,
+      "uncovered": 45519,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 114481
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.71550625
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.71550625
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17306,
+      "last_offset": 4454,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 114481
+    },
+    {
+      "index": 11,
+      "start": 1440000,
+      "end": 1600000,
+      "width": 160000,
+      "voiced": 112322,
+      "uncovered": 47678,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112322
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7020125
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7020125
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 16875,
+      "last_offset": 6774,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111487
+    },
+    {
+      "index": 12,
+      "start": 1600000,
+      "end": 1683200,
+      "width": 83200,
+      "voiced": 60750,
+      "uncovered": 22450,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 60750
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7301682692307693
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7301682692307693
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 1326,
+      "last_offset": 9514,
+      "zero_edges": [
+        0,
+        10001
+      ],
+      "inner_voiced": 60263
+    },
+    {
+      "index": 13,
+      "start": 1683200,
+      "end": 1740160,
+      "width": 56960,
+      "voiced": 55134,
+      "uncovered": 1826,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 55134
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9679424157303371
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9679424157303371
+      },
+      "reason": "single",
+      "first_offset": 1826,
+      "last_offset": -486,
+      "zero_edges": [
+        1840,
+        0
+      ],
+      "inner_voiced": 55120
+    },
+    {
+      "index": 14,
+      "start": 1740160,
+      "end": 1823360,
+      "width": 83200,
+      "voiced": 60696,
+      "uncovered": 22504,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 486,
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 60210
+      },
+      "tracks": 2,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7295192307692308
+      },
+      "derived": {
+        "state": "ambiguous",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0",
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7295192307692308
+      },
+      "reason": "below_75_2_tracks",
+      "first_offset": -55134,
+      "last_offset": 10354,
+      "zero_edges": [
+        0,
+        10965
+      ],
+      "inner_voiced": 60085
+    },
+    {
+      "index": 15,
+      "start": 1823360,
+      "end": 1894400,
+      "width": 71040,
+      "voiced": 53460,
+      "uncovered": 17580,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 53460
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7525337837837838
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7525337837837838
+      },
+      "reason": "single",
+      "first_offset": 1256,
+      "last_offset": 16324,
+      "zero_edges": [
+        1923,
+        16721
+      ],
+      "inner_voiced": 52396
+    },
+    {
+      "index": 16,
+      "start": 1920000,
+      "end": 2080000,
+      "width": 160000,
+      "voiced": 114480,
+      "uncovered": 45520,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 114480
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17476,
+      "last_offset": 4554,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 114480
+    },
+    {
+      "index": 17,
+      "start": 2080000,
+      "end": 2240000,
+      "width": 160000,
+      "voiced": 112050,
+      "uncovered": 47950,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112050
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7003125
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7003125
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17046,
+      "last_offset": 6874,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111486
+    },
+    {
+      "index": 18,
+      "start": 2240000,
+      "end": 2400000,
+      "width": 160000,
+      "voiced": 114480,
+      "uncovered": 45520,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 114480
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17426,
+      "last_offset": 4334,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 114480
+    },
+    {
+      "index": 19,
+      "start": 2400000,
+      "end": 2560000,
+      "width": 160000,
+      "voiced": 112320,
+      "uncovered": 47680,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112320
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.702
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.702
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 16996,
+      "last_offset": 6924,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111756
+    },
+    {
+      "index": 20,
+      "start": 2560000,
+      "end": 2643200,
+      "width": 83200,
+      "voiced": 60750,
+      "uncovered": 22450,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 60750
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7301682692307693
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7301682692307693
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 1446,
+      "last_offset": 9394,
+      "zero_edges": [
+        0,
+        10001
+      ],
+      "inner_voiced": 60143
+    },
+    {
+      "index": 21,
+      "start": 2643200,
+      "end": 2700160,
+      "width": 56960,
+      "voiced": 55014,
+      "uncovered": 1946,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 55014
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9658356741573034
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9658356741573034
+      },
+      "reason": "single",
+      "first_offset": 1946,
+      "last_offset": -606,
+      "zero_edges": [
+        1840,
+        0
+      ],
+      "inner_voiced": 55014
+    },
+    {
+      "index": 22,
+      "start": 2700160,
+      "end": 2783360,
+      "width": 83200,
+      "voiced": 60816,
+      "uncovered": 22384,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 606,
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 60210
+      },
+      "tracks": 2,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7309615384615384
+      },
+      "derived": {
+        "state": "ambiguous",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0",
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7309615384615384
+      },
+      "reason": "below_75_2_tracks",
+      "first_offset": -55014,
+      "last_offset": 10234,
+      "zero_edges": [
+        0,
+        10965
+      ],
+      "inner_voiced": 60085
+    },
+    {
+      "index": 23,
+      "start": 2783360,
+      "end": 2854400,
+      "width": 71040,
+      "voiced": 53460,
+      "uncovered": 17580,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 53460
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7525337837837838
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7525337837837838
+      },
+      "reason": "single",
+      "first_offset": 1376,
+      "last_offset": 16204,
+      "zero_edges": [
+        1923,
+        16721
+      ],
+      "inner_voiced": 52396
+    },
+    {
+      "index": 24,
+      "start": 2880000,
+      "end": 3040000,
+      "width": 160000,
+      "voiced": 114480,
+      "uncovered": 45520,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 114480
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17326,
+      "last_offset": 4434,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 114480
+    },
+    {
+      "index": 25,
+      "start": 3040000,
+      "end": 3200000,
+      "width": 160000,
+      "voiced": 112590,
+      "uncovered": 47410,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112590
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7036875
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7036875
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 16896,
+      "last_offset": 6754,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111756
+    },
+    {
+      "index": 26,
+      "start": 3200000,
+      "end": 3360000,
+      "width": 160000,
+      "voiced": 114480,
+      "uncovered": 45520,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 114480
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17276,
+      "last_offset": 4484,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 114480
+    },
+    {
+      "index": 27,
+      "start": 3360000,
+      "end": 3520000,
+      "width": 160000,
+      "voiced": 112320,
+      "uncovered": 47680,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112320
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.702
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.702
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 16846,
+      "last_offset": 6804,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111486
+    },
+    {
+      "index": 28,
+      "start": 3520000,
+      "end": 3603200,
+      "width": 83200,
+      "voiced": 61020,
+      "uncovered": 22180,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 61020
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7334134615384615
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7334134615384615
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 1296,
+      "last_offset": 9274,
+      "zero_edges": [
+        0,
+        10001
+      ],
+      "inner_voiced": 60293
+    },
+    {
+      "index": 29,
+      "start": 3603200,
+      "end": 3660160,
+      "width": 56960,
+      "voiced": 54894,
+      "uncovered": 2066,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 54894
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9637289325842696
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9637289325842696
+      },
+      "reason": "single",
+      "first_offset": 2066,
+      "last_offset": -726,
+      "zero_edges": [
+        1840,
+        0
+      ],
+      "inner_voiced": 54894
+    },
+    {
+      "index": 30,
+      "start": 3660160,
+      "end": 3743360,
+      "width": 83200,
+      "voiced": 60936,
+      "uncovered": 22264,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 726,
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 60210
+      },
+      "tracks": 2,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7324038461538461
+      },
+      "derived": {
+        "state": "ambiguous",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0",
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7324038461538461
+      },
+      "reason": "below_75_2_tracks",
+      "first_offset": -54894,
+      "last_offset": 10114,
+      "zero_edges": [
+        0,
+        10965
+      ],
+      "inner_voiced": 60085
+    },
+    {
+      "index": 31,
+      "start": 3743360,
+      "end": 3814400,
+      "width": 71040,
+      "voiced": 53190,
+      "uncovered": 17850,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 53190
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7487331081081081
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7487331081081081
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 1496,
+      "last_offset": 16354,
+      "zero_edges": [
+        1923,
+        16721
+      ],
+      "inner_voiced": 52396
+    },
+    {
+      "index": 32,
+      "start": 3840000,
+      "end": 4000000,
+      "width": 160000,
+      "voiced": 115020,
+      "uncovered": 44980,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 115020
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.718875
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.718875
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17446,
+      "last_offset": 4314,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 115020
+    },
+    {
+      "index": 33,
+      "start": 4000000,
+      "end": 4160000,
+      "width": 160000,
+      "voiced": 112320,
+      "uncovered": 47680,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112320
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.702
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.702
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17016,
+      "last_offset": 6904,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111756
+    },
+    {
+      "index": 34,
+      "start": 4160000,
+      "end": 4320000,
+      "width": 160000,
+      "voiced": 114480,
+      "uncovered": 45520,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 114480
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7155
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 17396,
+      "last_offset": 4364,
+      "zero_edges": [
+        16720,
+        3440
+      ],
+      "inner_voiced": 114480
+    },
+    {
+      "index": 35,
+      "start": 4320000,
+      "end": 4480000,
+      "width": 160000,
+      "voiced": 112050,
+      "uncovered": 47950,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 112050
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7003125
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7003125
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 16966,
+      "last_offset": 6954,
+      "zero_edges": [
+        17363,
+        7121
+      ],
+      "inner_voiced": 111486
+    },
+    {
+      "index": 36,
+      "start": 4480000,
+      "end": 4563200,
+      "width": 83200,
+      "voiced": 60750,
+      "uncovered": 22450,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 60750
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7301682692307693
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7301682692307693
+      },
+      "reason": "below_75_1_tracks",
+      "first_offset": 1416,
+      "last_offset": 9424,
+      "zero_edges": [
+        0,
+        10001
+      ],
+      "inner_voiced": 60173
+    },
+    {
+      "index": 37,
+      "start": 4563200,
+      "end": 4620160,
+      "width": 56960,
+      "voiced": 55044,
+      "uncovered": 1916,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 55044
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9663623595505618
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.9663623595505618
+      },
+      "reason": "single",
+      "first_offset": 1916,
+      "last_offset": -576,
+      "zero_edges": [
+        1840,
+        0
+      ],
+      "inner_voiced": 55044
+    },
+    {
+      "index": 38,
+      "start": 4620160,
+      "end": 4703360,
+      "width": 83200,
+      "voiced": 60786,
+      "uncovered": 22414,
+      "overlap": 0,
+      "support": {
+        "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60": 576,
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 60210
+      },
+      "tracks": 2,
+      "raw": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7306009615384615
+      },
+      "derived": {
+        "state": "ambiguous",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0",
+          "428d29b9-b3fa-4d6a-a2f8-2ab6bb52ac60"
+        ],
+        "origin": "model",
+        "coverage": 0.7306009615384615
+      },
+      "reason": "below_75_2_tracks",
+      "first_offset": -55044,
+      "last_offset": 10264,
+      "zero_edges": [
+        0,
+        10965
+      ],
+      "inner_voiced": 60085
+    },
+    {
+      "index": 39,
+      "start": 4703360,
+      "end": 4774400,
+      "width": 71040,
+      "voiced": 53460,
+      "uncovered": 17580,
+      "overlap": 0,
+      "support": {
+        "ea14eef6-8e6e-4de5-b964-eff920bf9fb0": 53460
+      },
+      "tracks": 1,
+      "raw": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7525337837837838
+      },
+      "derived": {
+        "state": "single",
+        "speakers": [
+          "ea14eef6-8e6e-4de5-b964-eff920bf9fb0"
+        ],
+        "origin": "model",
+        "coverage": 0.7525337837837838
+      },
+      "reason": "single",
+      "first_offset": 1346,
+      "last_offset": 16234,
+      "zero_edges": [
+        1923,
+        16721
+      ],
+      "inner_voiced": 52396
+    }
+  ]
+}

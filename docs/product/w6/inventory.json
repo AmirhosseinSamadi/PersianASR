@@ -1,0 +1,1261 @@
+{
+  "wheel": {
+    "name": "persianasr-0.9.0-py3-none-any.whl",
+    "bytes": 4507798,
+    "sha256": "98cc2946f801775b7ea47c7bfb1092ed3619604b43c673fabd5e6405e6e2b596",
+    "identical_builds": 2
+  },
+  "totals": {
+    "excluded-experimental": 2740937888,
+    "large-v3-turbo": 1621666699,
+    "qwen3": 2497280256,
+    "runtime": 1316881360,
+    "small": 486212961,
+    "speaker": 32523502,
+    "speaker-wheels": 21185189
+  },
+  "files": [
+    {
+      "group": "small",
+      "path": "models/faster-whisper-small/persianasr-bundle.json",
+      "bytes": 589,
+      "sha256": "64afb9fc015e73f8902c2fcbbc55dc07aa28d6dfa0c489134760b15829598e7c",
+      "reference_checked": false
+    },
+    {
+      "group": "small",
+      "path": "models/faster-whisper-small/model.bin",
+      "bytes": 483546902,
+      "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "reference_checked": true
+    },
+    {
+      "group": "small",
+      "path": "models/faster-whisper-small/config.json",
+      "bytes": 2370,
+      "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+      "reference_checked": true
+    },
+    {
+      "group": "small",
+      "path": "models/faster-whisper-small/tokenizer.json",
+      "bytes": 2203239,
+      "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "reference_checked": true
+    },
+    {
+      "group": "small",
+      "path": "models/faster-whisper-small/vocabulary.txt",
+      "bytes": 459861,
+      "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+      "reference_checked": true
+    },
+    {
+      "group": "large-v3-turbo",
+      "path": "models/faster-whisper-large-v3-turbo/persianasr-bundle.json",
+      "bytes": 716,
+      "sha256": "e7e52ef6bc291342b8a1bf91724c897b75df197e456a6f4762aefe25ab5b52f8",
+      "reference_checked": false
+    },
+    {
+      "group": "large-v3-turbo",
+      "path": "models/faster-whisper-large-v3-turbo/model.bin",
+      "bytes": 1617884929,
+      "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+      "reference_checked": true
+    },
+    {
+      "group": "large-v3-turbo",
+      "path": "models/faster-whisper-large-v3-turbo/config.json",
+      "bytes": 2263,
+      "sha256": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e",
+      "reference_checked": true
+    },
+    {
+      "group": "large-v3-turbo",
+      "path": "models/faster-whisper-large-v3-turbo/tokenizer.json",
+      "bytes": 2710337,
+      "sha256": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd",
+      "reference_checked": true
+    },
+    {
+      "group": "large-v3-turbo",
+      "path": "models/faster-whisper-large-v3-turbo/vocabulary.json",
+      "bytes": 1068114,
+      "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1",
+      "reference_checked": true
+    },
+    {
+      "group": "large-v3-turbo",
+      "path": "models/faster-whisper-large-v3-turbo/preprocessor_config.json",
+      "bytes": 340,
+      "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+      "reference_checked": true
+    },
+    {
+      "group": "qwen3",
+      "path": "external-assets/models/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf",
+      "bytes": 2497280256,
+      "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/diagnostics/installation.json",
+      "bytes": 20374,
+      "sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-base.dll",
+      "bytes": 834560,
+      "sha256": "09bffd9f9ec7227be780ae18640a98874d1f42b370ba5af64bd991379fd0d04e",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-alderlake.dll",
+      "bytes": 1460736,
+      "sha256": "7a6989c7863e3b96f0ed32401f5fe52ad691d37931080b7e817c769fecf62540",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-cannonlake.dll",
+      "bytes": 1694208,
+      "sha256": "ae315bb25e27cf1be7d7f998c16bff9ac9f3e54e6dfc4ba29575936fae95fd27",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-cascadelake.dll",
+      "bytes": 1667072,
+      "sha256": "d62374a25a76831309dae368cc8d472cc42c0ee7613c28e179498ad72f35e74a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-cooperlake.dll",
+      "bytes": 1676800,
+      "sha256": "e1d9acba2dd97500ca3eca4758145c2cf4aaef2d9115b94020c5af7970c08e78",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-haswell.dll",
+      "bytes": 1465856,
+      "sha256": "ad40a25cfdf87301f1dcea7f60300fffeaab4b0099181772e55abe0653e3633c",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-icelake.dll",
+      "bytes": 1673728,
+      "sha256": "959ba2f762a31c321e47ad623f255e3529ea334808b21f7ef1c2856e7d174c03",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-ivybridge.dll",
+      "bytes": 1347072,
+      "sha256": "d11c79a62dc20be51650f63d0a2cfb3b317229cde30fe4ad740b70748c559da2",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-piledriver.dll",
+      "bytes": 1340416,
+      "sha256": "f9c903311a69e965dba6889da177684151b5cf69ecc25e96895840da5303e75e",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-sandybridge.dll",
+      "bytes": 1317376,
+      "sha256": "4369042e358e2477698bfaf5674a90ddcb2395bf415754ac34a88c70e591ed5e",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-sapphirerapids.dll",
+      "bytes": 1953280,
+      "sha256": "03a7490bf5085e9c54c565179e3d76604478c9aff309e8ce44e3f782548992c0",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-skylakex.dll",
+      "bytes": 1687552,
+      "sha256": "b58c7362f87aaca02e0fd2e3e557ff5d4f35a6cb1f961bb881ef030b5d9234ca",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-sse42.dll",
+      "bytes": 941568,
+      "sha256": "009978ee53e2f243df2ad124c877b8cf7918371410bd20f0a9945f626ab50733",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-x64.dll",
+      "bytes": 932352,
+      "sha256": "60f8c41485f550f2a51620a9021b14f03484fb8f8d6643c1297d2c1274237ed7",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-cpu-zen4.dll",
+      "bytes": 1683456,
+      "sha256": "748abb3a5cefec1c3f846b005af637df0fd98aa17ab2b049df6550c5f674bb44",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-rpc-server.exe",
+      "bytes": 117248,
+      "sha256": "ceeda6e0273fd94905cae1ffc367f0df24757bc11ea71397b1cd8e2a9279569e",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml-rpc.dll",
+      "bytes": 234496,
+      "sha256": "23d314c6d3be93eb1ee59bda07d0c6cbc9aee10acc4316597fc879d8a4a48bc3",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/ggml.dll",
+      "bytes": 78848,
+      "sha256": "f4b0b39bc9cbc0456b52d85ee51964f8d6d3f01a48f00d62b6629d014444045d",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/libomp.dll",
+      "bytes": 768000,
+      "sha256": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/LICENSE-LLVM-OpenMP",
+      "bytes": 19741,
+      "sha256": "fdad1758a9e1f9d5a81e18879b3406772115edc92c24bfa36b70c654f325e8e4",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-batched-bench-impl.dll",
+      "bytes": 62464,
+      "sha256": "6c408f32445b59925f48240d75e9a267ad4a1987a29e907aef69af9fb5fa16e7",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-batched-bench.exe",
+      "bytes": 9728,
+      "sha256": "be7cc240c7b7048233c27ec4cd20db12a9cd96407cd296c1dd6924a59144a9d9",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-bench-impl.dll",
+      "bytes": 406016,
+      "sha256": "c731729138265d1f79320c112c36e0fa91212be11a747685a6ceb17870fa4279",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-bench.exe",
+      "bytes": 9728,
+      "sha256": "80655a712eb3f133dacb749fe2c08400690b9e8da5917995cbd78c45990326a3",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-cli-impl.dll",
+      "bytes": 3397632,
+      "sha256": "90a0258e4f57bfe44d19a5a3af05916d199fbe037b439e0fe838d5190e909243",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-cli.exe",
+      "bytes": 9728,
+      "sha256": "aad0392eaa886e3b57a15e6402c589d58a72c04f6aa2e7a7b9bd4f1bca5994c7",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-common.dll",
+      "bytes": 8393728,
+      "sha256": "eb6263336dbda2749eaf3166fb7befe643fb14990394d6ba6d04367bfbc287df",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-completion-impl.dll",
+      "bytes": 139264,
+      "sha256": "d3bbfb5e0a12e8dd2c4f08ec424658d653a22b706f86e08aa9108e6299a2f704",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-completion.exe",
+      "bytes": 9728,
+      "sha256": "5ffa123e0325b25ed17c0b91cc07c6c769bb5a855b1be56a1a834aab057b17bb",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-connect.exe",
+      "bytes": 11473920,
+      "sha256": "9f2bdd778f96971995a80add8d6b2478c156f799933337a19dbf80cdaad21b1d",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-fit-params-impl.dll",
+      "bytes": 48128,
+      "sha256": "f5ae9a86bcc47115ab498de1b99ec13aec388482885729610aee38a22d7e06aa",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-fit-params.exe",
+      "bytes": 9728,
+      "sha256": "4219160e27d8dfa19db4478b5fe89b6988cd16c328618d8d9f5d43b28bedc4a3",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-gemma3-cli.exe",
+      "bytes": 27648,
+      "sha256": "29a156e30c803f840bdcb82d82ab7aa2a1bfb826ca01ac0c51608315dfb7cf9a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-gguf-split.exe",
+      "bytes": 61952,
+      "sha256": "d270315eef80e8fa2a0ebad3ccd26eebb90df386e9282e6377379faa4d100c22",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-imatrix.exe",
+      "bytes": 254976,
+      "sha256": "71828bd60d9e536435fb81e367df2eca5c6d8b7e288b0ede2cbd9583e043dda8",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-llava-cli.exe",
+      "bytes": 27648,
+      "sha256": "29a156e30c803f840bdcb82d82ab7aa2a1bfb826ca01ac0c51608315dfb7cf9a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-minicpmv-cli.exe",
+      "bytes": 27648,
+      "sha256": "29a156e30c803f840bdcb82d82ab7aa2a1bfb826ca01ac0c51608315dfb7cf9a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-mtmd-cli.exe",
+      "bytes": 97792,
+      "sha256": "d2d733f10470103fe73a61f8e158fa50a95813a9c46be20788d79aa17024e1cf",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-mtmd-debug.exe",
+      "bytes": 56832,
+      "sha256": "8d7d9c6a7e9a8356d918d31cb8d70fd4c199fd56b6c00788d0a2abc81b25d81c",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-perplexity-impl.dll",
+      "bytes": 198144,
+      "sha256": "08bb8ed71afd8317efb4e40292de0bea26a34fadab290e2d54fd0f543c7027a2",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-perplexity.exe",
+      "bytes": 9728,
+      "sha256": "8eeebe2bdef04055d52b116f678916a713b03b30cf8d9ad960eedbe3ecdab256",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-quantize-impl.dll",
+      "bytes": 137216,
+      "sha256": "2bc5584637785f5859a03b12c882dccd7caba13de8f8c516335024f372eeb504",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-quantize.exe",
+      "bytes": 9728,
+      "sha256": "90c6536240ae9b46053f1069479c3762ef809598362b00b61d6ffc78aeeed600",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-qwen2vl-cli.exe",
+      "bytes": 27648,
+      "sha256": "29a156e30c803f840bdcb82d82ab7aa2a1bfb826ca01ac0c51608315dfb7cf9a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-results.exe",
+      "bytes": 47616,
+      "sha256": "14e03c109959adb30c74e29ba3060e4159a9d0ebd13d32f30678f73480f82044",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-server-impl.dll",
+      "bytes": 10158592,
+      "sha256": "a47d2dbffb123e8abceb5bb4d921a5356bd5df3148e4e29b9b557c246057eb69",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-server.exe",
+      "bytes": 9728,
+      "sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-tokenize.exe",
+      "bytes": 59904,
+      "sha256": "0c60264e0a0b9e6e1ad6eaa7e9b38aae611cc0646223e02b44c86dd7d489501b",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama-tts.exe",
+      "bytes": 47104,
+      "sha256": "22b22a5afc987cb64bd2228ca027d5dc14806d5dd1d84ef7fc21bbf6ab8292eb",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama.dll",
+      "bytes": 3881472,
+      "sha256": "32eda7a18affa7c35252b9efb8d1c9018725213c36af017db14270e6e3e60b91",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/llama.exe",
+      "bytes": 105984,
+      "sha256": "6324284ccc4302ad3e6be024f25d28a92860b777b1357e7a0b48e81a90189fb0",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cpu/mtmd.dll",
+      "bytes": 2241024,
+      "sha256": "f42446c5393fcd121fe820766c8363117247350d0b0e5e21f799c8a902e1acbf",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-base.dll",
+      "bytes": 834560,
+      "sha256": "09bffd9f9ec7227be780ae18640a98874d1f42b370ba5af64bd991379fd0d04e",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-alderlake.dll",
+      "bytes": 1460736,
+      "sha256": "7a6989c7863e3b96f0ed32401f5fe52ad691d37931080b7e817c769fecf62540",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-cannonlake.dll",
+      "bytes": 1694208,
+      "sha256": "ae315bb25e27cf1be7d7f998c16bff9ac9f3e54e6dfc4ba29575936fae95fd27",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-cascadelake.dll",
+      "bytes": 1667072,
+      "sha256": "d62374a25a76831309dae368cc8d472cc42c0ee7613c28e179498ad72f35e74a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-cooperlake.dll",
+      "bytes": 1676800,
+      "sha256": "e1d9acba2dd97500ca3eca4758145c2cf4aaef2d9115b94020c5af7970c08e78",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-haswell.dll",
+      "bytes": 1465856,
+      "sha256": "ad40a25cfdf87301f1dcea7f60300fffeaab4b0099181772e55abe0653e3633c",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-icelake.dll",
+      "bytes": 1673728,
+      "sha256": "959ba2f762a31c321e47ad623f255e3529ea334808b21f7ef1c2856e7d174c03",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-ivybridge.dll",
+      "bytes": 1347072,
+      "sha256": "d11c79a62dc20be51650f63d0a2cfb3b317229cde30fe4ad740b70748c559da2",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-piledriver.dll",
+      "bytes": 1340416,
+      "sha256": "f9c903311a69e965dba6889da177684151b5cf69ecc25e96895840da5303e75e",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-sandybridge.dll",
+      "bytes": 1317376,
+      "sha256": "4369042e358e2477698bfaf5674a90ddcb2395bf415754ac34a88c70e591ed5e",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-sapphirerapids.dll",
+      "bytes": 1953280,
+      "sha256": "03a7490bf5085e9c54c565179e3d76604478c9aff309e8ce44e3f782548992c0",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-skylakex.dll",
+      "bytes": 1687552,
+      "sha256": "b58c7362f87aaca02e0fd2e3e557ff5d4f35a6cb1f961bb881ef030b5d9234ca",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-sse42.dll",
+      "bytes": 941568,
+      "sha256": "009978ee53e2f243df2ad124c877b8cf7918371410bd20f0a9945f626ab50733",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-x64.dll",
+      "bytes": 932352,
+      "sha256": "60f8c41485f550f2a51620a9021b14f03484fb8f8d6643c1297d2c1274237ed7",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cpu-zen4.dll",
+      "bytes": 1683456,
+      "sha256": "748abb3a5cefec1c3f846b005af637df0fd98aa17ab2b049df6550c5f674bb44",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-cuda.dll",
+      "bytes": 614017024,
+      "sha256": "92707667d318939ac24a39a5a67f497bb9b94dd1cc108db1b9e99e437d2dab24",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-rpc-server.exe",
+      "bytes": 117248,
+      "sha256": "ceeda6e0273fd94905cae1ffc367f0df24757bc11ea71397b1cd8e2a9279569e",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml-rpc.dll",
+      "bytes": 234496,
+      "sha256": "23d314c6d3be93eb1ee59bda07d0c6cbc9aee10acc4316597fc879d8a4a48bc3",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/ggml.dll",
+      "bytes": 78848,
+      "sha256": "f4b0b39bc9cbc0456b52d85ee51964f8d6d3f01a48f00d62b6629d014444045d",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/libomp.dll",
+      "bytes": 768000,
+      "sha256": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/LICENSE-LLVM-OpenMP",
+      "bytes": 19741,
+      "sha256": "fdad1758a9e1f9d5a81e18879b3406772115edc92c24bfa36b70c654f325e8e4",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-batched-bench-impl.dll",
+      "bytes": 62464,
+      "sha256": "6c408f32445b59925f48240d75e9a267ad4a1987a29e907aef69af9fb5fa16e7",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-batched-bench.exe",
+      "bytes": 9728,
+      "sha256": "be7cc240c7b7048233c27ec4cd20db12a9cd96407cd296c1dd6924a59144a9d9",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-bench-impl.dll",
+      "bytes": 406016,
+      "sha256": "c731729138265d1f79320c112c36e0fa91212be11a747685a6ceb17870fa4279",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-bench.exe",
+      "bytes": 9728,
+      "sha256": "80655a712eb3f133dacb749fe2c08400690b9e8da5917995cbd78c45990326a3",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-cli-impl.dll",
+      "bytes": 3397632,
+      "sha256": "90a0258e4f57bfe44d19a5a3af05916d199fbe037b439e0fe838d5190e909243",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-cli.exe",
+      "bytes": 9728,
+      "sha256": "aad0392eaa886e3b57a15e6402c589d58a72c04f6aa2e7a7b9bd4f1bca5994c7",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-common.dll",
+      "bytes": 8393728,
+      "sha256": "eb6263336dbda2749eaf3166fb7befe643fb14990394d6ba6d04367bfbc287df",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-completion-impl.dll",
+      "bytes": 139264,
+      "sha256": "d3bbfb5e0a12e8dd2c4f08ec424658d653a22b706f86e08aa9108e6299a2f704",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-completion.exe",
+      "bytes": 9728,
+      "sha256": "5ffa123e0325b25ed17c0b91cc07c6c769bb5a855b1be56a1a834aab057b17bb",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-connect.exe",
+      "bytes": 11473920,
+      "sha256": "9f2bdd778f96971995a80add8d6b2478c156f799933337a19dbf80cdaad21b1d",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-fit-params-impl.dll",
+      "bytes": 48128,
+      "sha256": "f5ae9a86bcc47115ab498de1b99ec13aec388482885729610aee38a22d7e06aa",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-fit-params.exe",
+      "bytes": 9728,
+      "sha256": "4219160e27d8dfa19db4478b5fe89b6988cd16c328618d8d9f5d43b28bedc4a3",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-gemma3-cli.exe",
+      "bytes": 27648,
+      "sha256": "29a156e30c803f840bdcb82d82ab7aa2a1bfb826ca01ac0c51608315dfb7cf9a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-gguf-split.exe",
+      "bytes": 61952,
+      "sha256": "d270315eef80e8fa2a0ebad3ccd26eebb90df386e9282e6377379faa4d100c22",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-imatrix.exe",
+      "bytes": 254976,
+      "sha256": "71828bd60d9e536435fb81e367df2eca5c6d8b7e288b0ede2cbd9583e043dda8",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-llava-cli.exe",
+      "bytes": 27648,
+      "sha256": "29a156e30c803f840bdcb82d82ab7aa2a1bfb826ca01ac0c51608315dfb7cf9a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-minicpmv-cli.exe",
+      "bytes": 27648,
+      "sha256": "29a156e30c803f840bdcb82d82ab7aa2a1bfb826ca01ac0c51608315dfb7cf9a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-mtmd-cli.exe",
+      "bytes": 97792,
+      "sha256": "d2d733f10470103fe73a61f8e158fa50a95813a9c46be20788d79aa17024e1cf",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-mtmd-debug.exe",
+      "bytes": 56832,
+      "sha256": "8d7d9c6a7e9a8356d918d31cb8d70fd4c199fd56b6c00788d0a2abc81b25d81c",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-perplexity-impl.dll",
+      "bytes": 198144,
+      "sha256": "08bb8ed71afd8317efb4e40292de0bea26a34fadab290e2d54fd0f543c7027a2",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-perplexity.exe",
+      "bytes": 9728,
+      "sha256": "8eeebe2bdef04055d52b116f678916a713b03b30cf8d9ad960eedbe3ecdab256",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-quantize-impl.dll",
+      "bytes": 137216,
+      "sha256": "2bc5584637785f5859a03b12c882dccd7caba13de8f8c516335024f372eeb504",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-quantize.exe",
+      "bytes": 9728,
+      "sha256": "90c6536240ae9b46053f1069479c3762ef809598362b00b61d6ffc78aeeed600",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-qwen2vl-cli.exe",
+      "bytes": 27648,
+      "sha256": "29a156e30c803f840bdcb82d82ab7aa2a1bfb826ca01ac0c51608315dfb7cf9a",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-results.exe",
+      "bytes": 47616,
+      "sha256": "14e03c109959adb30c74e29ba3060e4159a9d0ebd13d32f30678f73480f82044",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-server-impl.dll",
+      "bytes": 10158592,
+      "sha256": "a47d2dbffb123e8abceb5bb4d921a5356bd5df3148e4e29b9b557c246057eb69",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-server.exe",
+      "bytes": 9728,
+      "sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-tokenize.exe",
+      "bytes": 59904,
+      "sha256": "0c60264e0a0b9e6e1ad6eaa7e9b38aae611cc0646223e02b44c86dd7d489501b",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama-tts.exe",
+      "bytes": 47104,
+      "sha256": "22b22a5afc987cb64bd2228ca027d5dc14806d5dd1d84ef7fc21bbf6ab8292eb",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama.dll",
+      "bytes": 3881472,
+      "sha256": "32eda7a18affa7c35252b9efb8d1c9018725213c36af017db14270e6e3e60b91",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/llama.exe",
+      "bytes": 105984,
+      "sha256": "6324284ccc4302ad3e6be024f25d28a92860b777b1357e7a0b48e81a90189fb0",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda/mtmd.dll",
+      "bytes": 2241024,
+      "sha256": "f42446c5393fcd121fe820766c8363117247350d0b0e5e21f799c8a902e1acbf",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda_dlls/cublas64_12.dll",
+      "bytes": 100033536,
+      "sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda_dlls/cublasLt64_12.dll",
+      "bytes": 473551360,
+      "sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "reference_checked": true
+    },
+    {
+      "group": "runtime",
+      "path": "external-assets/runtime/cuda_dlls/cudart64_12.dll",
+      "bytes": 553984,
+      "sha256": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+      "reference_checked": true
+    },
+    {
+      "group": "speaker",
+      "path": "outputs/p3-speakers-approved/segmentation-fp32.onnx",
+      "bytes": 5992913,
+      "sha256": "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079",
+      "reference_checked": true
+    },
+    {
+      "group": "speaker",
+      "path": "outputs/p3-speakers-approved/wespeaker_en_voxceleb_resnet34_LM.onnx",
+      "bytes": 26530589,
+      "sha256": "ce2c5db3fb2c438f1d58de35577c951bc27ea0d41ef74968de4a480a1a59e39b",
+      "reference_checked": true
+    },
+    {
+      "group": "speaker-wheels",
+      "path": "outputs/p3-speakers-approved/sherpa_onnx-2.0.4-cp312-cp312-win_amd64.whl",
+      "bytes": 2838263,
+      "sha256": "ede4c032ce527c953138c226e91228ed987c790987b7ac8c11b37da37ef66779",
+      "reference_checked": true
+    },
+    {
+      "group": "speaker-wheels",
+      "path": "outputs/p3-speakers-approved/sherpa_onnx_core-2.0.4-py3-none-win_amd64.whl",
+      "bytes": 18346926,
+      "sha256": "c4ae7a06bedc35b52f1278c2dbddd5d33758ae0573a11357bcf87577c8502574",
+      "reference_checked": true
+    },
+    {
+      "group": "excluded-experimental",
+      "path": "outputs/w3_9-2026-12-06/acquisition/Qwen3.5-4B-Q4_K_M.gguf",
+      "bytes": 2740937888,
+      "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+      "reference_checked": true
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "annotated-types",
+      "pinned": "0.8.0",
+      "installed": "0.8.0",
+      "declared": "MIT",
+      "notices": [
+        "annotated_types-0.8.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "av",
+      "pinned": "19.0.2",
+      "installed": "19.0.2",
+      "declared": "BSD-3-Clause",
+      "notices": [
+        "av-19.0.2.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "certifi",
+      "pinned": "2026.10.19",
+      "installed": "2026.10.19",
+      "declared": "MPL-2.0",
+      "notices": [
+        "certifi-2026.10.19.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "charset-normalizer",
+      "pinned": "3.5.2",
+      "installed": "3.5.2",
+      "declared": "MIT",
+      "notices": [
+        "charset_normalizer-3.5.2.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "colorama",
+      "pinned": "0.4.6",
+      "installed": "0.4.6",
+      "declared": "License :: OSI Approved :: BSD License",
+      "notices": [
+        "colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "coloredlogs",
+      "pinned": "15.0.1",
+      "installed": "15.0.1",
+      "declared": "MIT",
+      "notices": [
+        "coloredlogs-15.0.1.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "ctranslate2",
+      "pinned": "4.6.2",
+      "installed": "4.6.2",
+      "declared": "License :: OSI Approved :: MIT License",
+      "notices": []
+    },
+    {
+      "name": "faster-whisper",
+      "pinned": "1.2.1",
+      "installed": "1.2.1",
+      "declared": "MIT",
+      "notices": [
+        "faster_whisper-1.2.1.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "filelock",
+      "pinned": "3.32.3",
+      "installed": "3.32.3",
+      "declared": "MIT",
+      "notices": [
+        "filelock-3.32.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "flatbuffers",
+      "pinned": "25.12.19",
+      "installed": "25.12.19",
+      "declared": "Apache 2.0",
+      "notices": []
+    },
+    {
+      "name": "fsspec",
+      "pinned": "2026.7.0",
+      "installed": "2026.7.0",
+      "declared": "BSD-3-Clause",
+      "notices": [
+        "fsspec-2026.7.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "huggingface-hub",
+      "pinned": "0.36.2",
+      "installed": "0.36.2",
+      "declared": "Apache",
+      "notices": [
+        "huggingface_hub-0.36.2.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "humanfriendly",
+      "pinned": "10.0",
+      "installed": "10.0",
+      "declared": "MIT",
+      "notices": [
+        "humanfriendly-10.0.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "idna",
+      "pinned": "3.20",
+      "installed": "3.20",
+      "declared": "BSD-3-Clause",
+      "notices": [
+        "idna-3.20.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "mpmath",
+      "pinned": "1.3.0",
+      "installed": "1.3.0",
+      "declared": "BSD",
+      "notices": [
+        "mpmath-1.3.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "numpy",
+      "pinned": "1.26.4",
+      "installed": "1.26.4",
+      "declared": "Copyright (c) 2005-2023, NumPy Developers.",
+      "notices": [
+        "numpy-1.26.4.dist-info/LICENSE.txt",
+        "numpy/core/include/numpy/random/LICENSE.txt",
+        "numpy/ma/LICENSE",
+        "numpy/random/LICENSE.md"
+      ]
+    },
+    {
+      "name": "nvidia-cublas-cu12",
+      "pinned": "12.4.5.8",
+      "installed": "12.4.5.8",
+      "declared": "NVIDIA Proprietary Software",
+      "notices": [
+        "nvidia_cublas_cu12-12.4.5.8.dist-info/License.txt"
+      ]
+    },
+    {
+      "name": "nvidia-cuda-nvrtc-cu12",
+      "pinned": "12.4.127",
+      "installed": "12.4.127",
+      "declared": "NVIDIA Proprietary Software",
+      "notices": [
+        "nvidia_cuda_nvrtc_cu12-12.4.127.dist-info/License.txt"
+      ]
+    },
+    {
+      "name": "nvidia-cuda-runtime-cu12",
+      "pinned": "12.4.127",
+      "installed": "12.4.127",
+      "declared": "NVIDIA Proprietary Software",
+      "notices": [
+        "nvidia_cuda_runtime_cu12-12.4.127.dist-info/License.txt"
+      ]
+    },
+    {
+      "name": "nvidia-cudnn-cu12",
+      "pinned": "9.1.0.70",
+      "installed": "9.1.0.70",
+      "declared": "NVIDIA Proprietary Software",
+      "notices": [
+        "nvidia_cudnn_cu12-9.1.0.70.dist-info/License.txt"
+      ]
+    },
+    {
+      "name": "onnxruntime",
+      "pinned": "1.23.2",
+      "installed": "1.23.2",
+      "declared": "MIT License",
+      "notices": [
+        "onnxruntime/LICENSE",
+        "onnxruntime/ThirdPartyNotices.txt"
+      ]
+    },
+    {
+      "name": "packaging",
+      "pinned": "26.3",
+      "installed": "26.3",
+      "declared": "Apache-2.0 OR BSD-2-Clause",
+      "notices": [
+        "packaging-26.3.dist-info/licenses/LICENSE",
+        "packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+        "packaging-26.3.dist-info/licenses/LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "protobuf",
+      "pinned": "7.36.2",
+      "installed": "7.36.2",
+      "declared": "3-Clause BSD License",
+      "notices": [
+        "protobuf-7.36.2.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic",
+      "pinned": "2.12.3",
+      "installed": "2.12.3",
+      "declared": "MIT",
+      "notices": [
+        "pydantic-2.12.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic-core",
+      "pinned": "2.41.4",
+      "installed": "2.41.4",
+      "declared": "MIT",
+      "notices": [
+        "pydantic_core-2.41.4.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pyreadline3",
+      "pinned": "3.5.6",
+      "installed": "3.5.6",
+      "declared": "BSD",
+      "notices": [
+        "pyreadline3-3.5.6.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "pyyaml",
+      "pinned": "6.0.3",
+      "installed": "6.0.3",
+      "declared": "MIT",
+      "notices": [
+        "pyyaml-6.0.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "requests",
+      "pinned": "2.34.2",
+      "installed": "2.34.2",
+      "declared": "Apache-2.0",
+      "notices": [
+        "requests-2.34.2.dist-info/licenses/LICENSE",
+        "requests-2.34.2.dist-info/licenses/NOTICE"
+      ]
+    },
+    {
+      "name": "scipy",
+      "pinned": "1.13.1",
+      "installed": "1.13.1",
+      "declared": "Copyright (c) 2001-2002 Enthought, Inc. 2003-2024, SciPy Developers.",
+      "notices": [
+        "scipy-1.13.1.dist-info/LICENSE.txt",
+        "scipy/_lib/_uarray/LICENSE",
+        "scipy/fft/_pocketfft/LICENSE.md"
+      ]
+    },
+    {
+      "name": "setuptools",
+      "pinned": "80.9.0",
+      "installed": "80.9.0",
+      "declared": "MIT",
+      "notices": [
+        "setuptools-80.9.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+        "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+        "setuptools/_vendor/importlib_metadata-8.0.0.dist-info/LICENSE",
+        "setuptools/_vendor/inflect-7.3.1.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco.collections-5.1.0.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco.context-5.3.0.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco.functools-4.0.1.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco.text-3.12.1.dist-info/LICENSE",
+        "setuptools/_vendor/more_itertools-10.3.0.dist-info/LICENSE",
+        "setuptools/_vendor/packaging-24.2.dist-info/LICENSE",
+        "setuptools/_vendor/packaging-24.2.dist-info/LICENSE.APACHE",
+        "setuptools/_vendor/packaging-24.2.dist-info/LICENSE.BSD",
+        "setuptools/_vendor/platformdirs-4.2.2.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/tomli-2.0.1.dist-info/LICENSE",
+        "setuptools/_vendor/typeguard-4.3.0.dist-info/LICENSE",
+        "setuptools/_vendor/typing_extensions-4.12.2.dist-info/LICENSE",
+        "setuptools/_vendor/wheel-0.45.1.dist-info/LICENSE.txt",
+        "setuptools/_vendor/wheel/vendored/packaging/LICENSE",
+        "setuptools/_vendor/wheel/vendored/packaging/LICENSE.APACHE",
+        "setuptools/_vendor/wheel/vendored/packaging/LICENSE.BSD",
+        "setuptools/_vendor/zipp-3.19.2.dist-info/LICENSE",
+        "setuptools/config/NOTICE",
+        "setuptools/config/_validate_pyproject/NOTICE"
+      ]
+    },
+    {
+      "name": "sympy",
+      "pinned": "1.14.0",
+      "installed": "1.14.0",
+      "declared": "BSD",
+      "notices": [
+        "sympy-1.14.0.dist-info/licenses/LICENSE",
+        "sympy/parsing/latex/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "tokenizers",
+      "pinned": "0.22.2",
+      "installed": "0.22.2",
+      "declared": "License :: OSI Approved :: Apache Software License",
+      "notices": []
+    },
+    {
+      "name": "tqdm",
+      "pinned": "4.70.1",
+      "installed": "4.70.1",
+      "declared": "MPL-2.0 AND MIT",
+      "notices": []
+    },
+    {
+      "name": "typing-extensions",
+      "pinned": "4.16.0",
+      "installed": "4.16.0",
+      "declared": "PSF-2.0",
+      "notices": [
+        "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "pinned": "0.4.4",
+      "installed": "0.4.4",
+      "declared": "MIT",
+      "notices": [
+        "typing_inspection-0.4.4.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "urllib3",
+      "pinned": "2.8.0",
+      "installed": "2.8.0",
+      "declared": "MIT",
+      "notices": [
+        "urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "websockets",
+      "pinned": "15.0.1",
+      "installed": "15.0.1",
+      "declared": "BSD-3-Clause",
+      "notices": [
+        "websockets-15.0.1.dist-info/LICENSE"
+      ]
+    }
+  ]
+}

@@ -255,8 +255,15 @@ def validate_checkpoint(value, header, index, audio=None):
     if required is not None and c.local_result.processing.device != required:
         raise ValueError("Checkpoint actual device differs from required execution device")
     precision = header.identity.required_compute_type
-    if precision is not None and c.local_result.processing.precision != precision:
-        raise ValueError("Checkpoint actual compute type differs from requested execution")
+    actual = c.local_result.processing.precision
+    if precision is not None and actual != precision:
+        from persianasr.backends.accelerated import matches_compute_type
+
+        if (
+            header.identity.model.runtime != "faster-whisper/ctranslate2"
+            or not matches_compute_type(c.local_result.processing.device, precision, actual)
+        ):
+            raise ValueError("Checkpoint actual compute type differs from requested execution")
     if (
         audio is not None
         and pcm_sha256(slice_audio(audio, c.start_frame, c.end_frame)) != c.pcm_sha256

@@ -76,6 +76,60 @@ REGRESSIONS = json.loads(
 )
 
 
+def test_output_limit_retry_discards_partial_output_and_keeps_all_guards():
+    from copy import deepcopy
+
+    source, report = ledger(["شاید هزینه ۲۳ تومان باشد؛ عدد هنوز تأیید نشده است."], ["uncertain"])
+    data = {
+        "topics": [{"text": source.regions[0].text, "ids": ["g0"]}],
+        "sentences": [{"text": source.regions[0].text, "ids": ["g0"]}],
+    }
+
+    class LimitOnce(Server):
+        def __init__(self, value):
+            super().__init__(value)
+            self.payloads = []
+
+        def prompt(self, payload):
+            self.payloads.append(deepcopy(payload))
+            return super().prompt(payload)
+
+        def complete(self, prompt, *, output_tokens):
+            if not self.count:
+                self.count += 1
+                self.last_completion = {"stop_type": "limit"}
+                self.last_content = '{"topics":['
+                raise LocalInferenceError(
+                    "Model output/context limit reached; no partial report committed"
+                )
+            return super().complete(prompt, output_tokens=output_tokens)
+
+    server = LimitOnce(data)
+    result, metrics = synthesize(server, source, report, cfg(), lambda **k: None)
+    assert "completion_retry" not in server.payloads[0]
+    assert "validation_feedback" in server.payloads[1]
+    assert metrics["calls"][0]["raw"] == '{"topics":['
+    assert result.synthesis_status == "draft" and len(metrics["calls"]) == 3
+    assert result.findings == report.findings
+    # Guidance cannot turn a semantically invalid retry into an accepted draft.
+    bad = {"topics": data["topics"], "sentences": [{"text": "هزینه ۲۳ تومان است.", "ids": ["g0"]}]}
+    rejected, _ = synthesize(LimitOnce(bad), source, report, cfg(), lambda **k: None)
+    assert rejected.synthesis_status == "fallback_needs_review"
+
+
+def test_completed_semantic_rejection_does_not_change_the_existing_retry_payload():
+    source, report = ledger(["شاید هزینه ۲۳ تومان باشد."], ["uncertain"])
+    bad = {
+        "topics": [{"text": "شاید هزینه ۲۳ تومان باشد.", "ids": ["g0"]}],
+        "sentences": [{"text": "هزینه ۲۳ تومان است.", "ids": ["g0"]}],
+    }
+    server = Server(bad)
+    result, metrics = synthesize(server, source, report, cfg(), lambda **k: None)
+    assert result.synthesis_status == "fallback_needs_review"
+    assert "completion_retry" not in server.data
+    assert len(metrics["calls"]) == 2
+
+
 @pytest.mark.parametrize("row", REGRESSIONS, ids=lambda r: r["id"])
 def test_separate_paraphrased_adversarial_claims(row):
     _, report = ledger(row["source"], row["kinds"])
@@ -134,14 +188,17 @@ def candidate(text="نگار گزارش را تا شنبه آماده می‌ک�
 
 def test_synthesis_is_additive_draft_and_memory_failure_is_explicit():
     source, report = ledger(["نگار گفت من گزارش را تا شنبه آماده می‌کنم."], ["task"])
+    from persianasr.meeting_local import MemoryFloorError
+
+    with pytest.raises(MemoryFloorError):
+        synthesize(Server(candidate(), ram=2**31 - 1), source, report, cfg(), lambda **k: None)
     result, metrics = synthesize(
-        Server(candidate(), ram=1024**3), source, report, cfg(), lambda **k: None
+        Server(candidate(), ram=2**31), source, report, cfg(), lambda **k: None
     )
     assert result.synthesis_status == "draft" and len(metrics["calls"]) == 2
     assert result.findings == report.findings and result.action_items == report.action_items
-    assert not metrics["resource_gate_passed"]
+    assert metrics["resource_gate_passed"]
     assert metrics["independent_human_review"] == "pending"
-    assert any("پذیرش منابع رد" in w for w in result.warnings)
     verify(result, source)
 
 
@@ -176,6 +233,119 @@ def test_context_limit_does_not_truncate_sources_or_call_model():
     result, metrics = synthesize(server, source, report, cfg(context_tokens=500), lambda **k: None)
     assert server.count == 0 and not metrics["calls"]
     assert len(result.main_topics) == 1 and result.findings == report.findings
+
+
+def test_history_has_linked_cancellation_evidence_and_need_not_repeat_in_executive_summary():
+    source, report = ledger(
+        [
+            "ابتدا تصویب کردیم تحویل چهارشنبه باشد.",
+            "تصمیم قبلی لغو شد؛ اکنون تصویب شد تحویل پنجشنبه باشد.",
+        ],
+        ["decision", "revision"],
+    )
+    data = {
+        "topics": [{"text": source.regions[1].text, "ids": ["g1"]}],
+        "sentences": [{"text": source.regions[1].text, "ids": ["g1"]}],
+    }
+    server = Server(data)
+    result, metrics = synthesize(server, source, report, cfg(), lambda **k: None)
+    assert result.synthesis_status == "draft"
+    assert result.decisions == report.decisions and result.findings == report.findings
+    assert len(result.decisions) == 1 and result.decisions[0].evidence[0].region_id == "r1"
+    assert metrics["decision_ledger"][0]["state"] == "superseded_history"
+    assert metrics["decision_ledger"][0]["linked_later_sources"] == ["g1"]
+    assert {e.region_id for e in result.main_topics[0].evidence} == {"r0", "r1"}
+    assert metrics["calls"][0]["raw"] == data
+    assert set(metrics["provided_source_unit_ids"]) == {"g0", "g1"}
+    assert server.data["claims"][0]["cited_sources"][0]["text"] == source.regions[1].text
+    forbidden = {
+        "topics": [{"text": source.regions[0].text, "ids": ["g0"]}],
+        "sentences": data["sentences"],
+    }
+    rejected, diagnostics = synthesize(Server(forbidden), source, report, cfg(), lambda **k: None)
+    assert rejected.synthesis_status == "fallback_needs_review"
+    assert "history-only synthesis citation" in diagnostics["rejected_attempts"][0]
+
+
+def test_linked_history_never_bypasses_conservative_audit():
+    source, report = ledger(
+        [
+            "ابتدا تصویب کردیم تحویل چهارشنبه باشد.",
+            "تصمیم قبلی لغو شد؛ اکنون تصویب شد تحویل پنجشنبه باشد.",
+        ],
+        ["decision", "revision"],
+    )
+    data = {
+        "topics": [{"text": source.regions[1].text, "ids": ["g1"]}],
+        "sentences": [{"text": source.regions[1].text, "ids": ["g1"]}],
+    }
+    result, metrics = synthesize(Server(data, audit=False), source, report, cfg(), lambda **k: None)
+    assert result.synthesis_status == "fallback_needs_review"
+    assert "local conservative audit rejected" in metrics["rejected_attempts"][-1]
+
+
+def test_history_closure_follows_multiple_replacements_but_not_unrelated_later_proposal():
+    from persianasr.meeting_synthesis import decision_ledger, linked_context
+
+    source, report = ledger(
+        [
+            "تصویب شد تحویل چهارشنبه باشد.",
+            "تصمیم قبلی لغو شد؛ اکنون تصویب شد تحویل پنجشنبه باشد.",
+            "تصمیم قبلی لغو شد؛ اکنون تصویب شد تحویل جمعه باشد.",
+            "پیشنهاد شد تحویل شنبه باشد.",
+        ],
+        ["decision", "revision", "revision", "proposal"],
+    )
+    units = topic_units(report.findings)
+    assert linked_context(["g0"], {u.key: u for u in units}) == ["g0", "g1", "g2"]
+    assert len(report.decisions) == 1 and report.decisions[0].evidence[0].region_id == "r2"
+    assert decision_ledger(units)[-1]["state"] == "current_extracted_decision"
+    assert "historical approval asserted as current" in guard(
+        "ابتدا تصویب شد؛ اکنون تحویل چهارشنبه همچنان جاری است.", [units[0]]
+    )
+    assert guard("تحویل چهارشنبه", [units[0]], sentence=False)
+    verify(report, source)
+
+
+def test_explicit_cancellation_is_critical_and_fallback_retains_it_without_current_decision():
+    source, report = ledger(
+        ["تصویب شد تبلیغات انجام شود.", "تصمیم قبلی لغو شد."]
+        + [f"موضوع مستقل بخش {i} مطرح شد." for i in range(12)],
+        ["decision", "cancellation"] + ["discussion"] * 12,
+    )
+    assert not report.decisions and report.findings[0].superseded_by
+    result = fallback(report, topic_units(report.findings), "rejected")
+    assert result.executive_summary.splitlines()[0] == "تصمیم قبلی لغو شد."
+    assert result.findings == report.findings and not result.decisions
+    verify(result, source)
+
+
+def test_explicit_conflict_cannot_disappear_even_with_all_citation_ids_and_positive_audit():
+    source, report = ledger(
+        ["در نشست نظرهای مختلفی مطرح شد.", "گفته‌های ثبت‌شده تعارض دارند."],
+        ["discussion", "discussion"],
+    )
+    data = {
+        "topics": [{"text": r.text, "ids": [f"g{i}"]} for i, r in enumerate(source.regions)],
+        "sentences": [{"text": source.regions[0].text, "ids": ["g0", "g1"]}],
+    }
+    result, metrics = synthesize(Server(data), source, report, cfg(), lambda **k: None)
+    assert result.synthesis_status == "fallback_needs_review"
+    assert "explicit source conflict omitted" in metrics["rejected_attempts"][0]
+
+
+def test_current_wording_cannot_omit_explicit_cancellation_with_positive_audit():
+    source, report = ledger(
+        ["تصویب شد تحویل چهارشنبه باشد.", "تصمیم قبلی لغو شد؛ اکنون تصویب شد تحویل پنجشنبه باشد."],
+        ["decision", "revision"],
+    )
+    data = {
+        "topics": [{"text": source.regions[1].text, "ids": ["g1"]}],
+        "sentences": [{"text": "تصویب شد تحویل پنجشنبه باشد.", "ids": ["g1"]}],
+    }
+    result, metrics = synthesize(Server(data), source, report, cfg(), lambda **k: None)
+    assert result.synthesis_status == "fallback_needs_review"
+    assert "explicit cancellation omitted" in metrics["rejected_attempts"][0]
 
 
 @pytest.mark.parametrize(

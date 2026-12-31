@@ -1,0 +1,649 @@
+{
+  "$defs": {
+    "CaseReview": {
+      "additionalProperties": false,
+      "properties": {
+        "case_id": {
+          "title": "Case Id",
+          "type": "string"
+        },
+        "case_hash": {
+          "title": "Case Hash",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "in_progress",
+            "submitted"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "source_confirmed": {
+          "title": "Source Confirmed",
+          "type": "boolean"
+        },
+        "reference_saved_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reference Saved At"
+        },
+        "source_revised_after_reveal": {
+          "title": "Source Revised After Reveal",
+          "type": "boolean"
+        },
+        "reference_decisions": {
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "title": "Reference Decisions",
+          "type": "array"
+        },
+        "reference_actions": {
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "title": "Reference Actions",
+          "type": "array"
+        },
+        "reference_topics": {
+          "items": {
+            "$ref": "#/$defs/Topic"
+          },
+          "title": "Reference Topics",
+          "type": "array"
+        },
+        "ratings": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Rating"
+          },
+          "title": "Ratings",
+          "type": "object"
+        },
+        "decisions": {
+          "items": {
+            "$ref": "#/$defs/Match"
+          },
+          "title": "Decisions",
+          "type": "array"
+        },
+        "actions": {
+          "items": {
+            "$ref": "#/$defs/Match"
+          },
+          "title": "Actions",
+          "type": "array"
+        },
+        "claims": {
+          "items": {
+            "$ref": "#/$defs/ClaimJudgment"
+          },
+          "title": "Claims",
+          "type": "array"
+        },
+        "claims_confirmed": {
+          "title": "Claims Confirmed",
+          "type": "boolean"
+        },
+        "no_claims_reason": {
+          "title": "No Claims Reason",
+          "type": "string"
+        },
+        "errors": {
+          "items": {
+            "$ref": "#/$defs/ErrorJudgment"
+          },
+          "title": "Errors",
+          "type": "array"
+        },
+        "errors_confirmed": {
+          "title": "Errors Confirmed",
+          "type": "boolean"
+        },
+        "notes": {
+          "title": "Notes",
+          "type": "string"
+        },
+        "raw_viewed": {
+          "title": "Raw Viewed",
+          "type": "boolean"
+        },
+        "reopened_after_raw": {
+          "title": "Reopened After Raw",
+          "type": "boolean"
+        },
+        "submitted_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Submitted At"
+        },
+        "resolution_notes": {
+          "title": "Resolution Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "case_id",
+        "case_hash",
+        "status",
+        "source_confirmed",
+        "reference_saved_at",
+        "source_revised_after_reveal",
+        "reference_decisions",
+        "reference_actions",
+        "reference_topics",
+        "ratings",
+        "decisions",
+        "actions",
+        "claims",
+        "claims_confirmed",
+        "no_claims_reason",
+        "errors",
+        "errors_confirmed",
+        "notes",
+        "raw_viewed",
+        "reopened_after_raw",
+        "submitted_at",
+        "resolution_notes"
+      ],
+      "title": "CaseReview",
+      "type": "object"
+    },
+    "ClaimJudgment": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "output_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Output Ids",
+          "type": "array"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        },
+        "support": {
+          "anyOf": [
+            {
+              "enum": [
+                "supported",
+                "unsupported",
+                "uncertain"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Support"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "output_ids",
+        "source_ids",
+        "support",
+        "note"
+      ],
+      "title": "ClaimJudgment",
+      "type": "object"
+    },
+    "ErrorJudgment": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "category": {
+          "anyOf": [
+            {
+              "enum": [
+                "fabricated_decision",
+                "incorrect_owner",
+                "unsupported_deadline",
+                "incorrect_deadline",
+                "contradictory_conclusion",
+                "missing_decision",
+                "missing_action",
+                "unsupported_statement",
+                "evidence_mismatch",
+                "topic_omission",
+                "readability",
+                "other"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Category"
+        },
+        "severity": {
+          "anyOf": [
+            {
+              "enum": [
+                "critical",
+                "major",
+                "minor"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Severity"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        },
+        "output_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Output Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "severity",
+        "description",
+        "source_ids",
+        "output_ids"
+      ],
+      "title": "ErrorJudgment",
+      "type": "object"
+    },
+    "Match": {
+      "additionalProperties": false,
+      "properties": {
+        "item_id": {
+          "title": "Item Id",
+          "type": "string"
+        },
+        "verdict": {
+          "anyOf": [
+            {
+              "enum": [
+                "correct",
+                "incorrect",
+                "uncertain"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Verdict"
+        },
+        "reference_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reference Id"
+        },
+        "owner_correct": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Owner Correct"
+        },
+        "deadline_correct": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Deadline Correct"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "item_id",
+        "verdict",
+        "reference_id",
+        "owner_correct",
+        "deadline_correct",
+        "note"
+      ],
+      "title": "Match",
+      "type": "object"
+    },
+    "Rating": {
+      "additionalProperties": false,
+      "properties": {
+        "choice": {
+          "anyOf": [
+            {
+              "enum": [
+                "rated",
+                "cannot_assess"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Choice"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 5,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Score"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "choice",
+        "score",
+        "note"
+      ],
+      "title": "Rating",
+      "type": "object"
+    },
+    "Reference": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        },
+        "owner": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Owner"
+        },
+        "deadline": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Deadline"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "source_ids",
+        "owner",
+        "deadline"
+      ],
+      "title": "Reference",
+      "type": "object"
+    },
+    "Reviewer": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "enum": [
+            "A",
+            "B",
+            "ADJUDICATOR"
+          ],
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name"
+        },
+        "independent_of_development": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Independent Of Development"
+        },
+        "persian_proficient": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Persian Proficient"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "independent_of_development",
+        "persian_proficient"
+      ],
+      "title": "Reviewer",
+      "type": "object"
+    },
+    "Topic": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        },
+        "importance": {
+          "anyOf": [
+            {
+              "enum": [
+                "essential",
+                "secondary"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Importance"
+        },
+        "coverage": {
+          "anyOf": [
+            {
+              "enum": [
+                "yes",
+                "partial",
+                "no",
+                "uncertain"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Coverage"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "source_ids",
+        "importance",
+        "coverage"
+      ],
+      "title": "Topic",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "package_id": {
+      "title": "Package Id",
+      "type": "string"
+    },
+    "dataset_sha256": {
+      "title": "Dataset Sha256",
+      "type": "string"
+    },
+    "record_kind": {
+      "enum": [
+        "independent_review",
+        "adjudication"
+      ],
+      "title": "Record Kind",
+      "type": "string"
+    },
+    "reviewer": {
+      "$ref": "#/$defs/Reviewer"
+    },
+    "test_only": {
+      "title": "Test Only",
+      "type": "boolean"
+    },
+    "exported_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Exported At"
+    },
+    "cases": {
+      "items": {
+        "$ref": "#/$defs/CaseReview"
+      },
+      "title": "Cases",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "package_id",
+    "dataset_sha256",
+    "record_kind",
+    "reviewer",
+    "test_only",
+    "exported_at",
+    "cases"
+  ],
+  "title": "ReviewRecord",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

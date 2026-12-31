@@ -1,0 +1,74 @@
+{
+  "id": "recycling",
+  "title": "جلسهٔ مصنوعی W3.8 | هماهنگی جمع‌آوری کاغذ",
+  "synthetic": true,
+  "regions": [
+    "گروه جمع‌آوری کاغذ دربارهٔ جایگاه بسته‌ها صحبت کرد. سبد سبز، سبد سفید و دو بطری خالی در عکس بازدید دیده می‌شوند.",
+    "تصویب شد سبد سبز کنار در جنوبی برای دریافت کاغذ باشد.",
+    "تصویب شد برگهٔ راهنما روی دیوار نگهبانی بماند. این برگه به محل سبد وابسته نیست.",
+    "تصمیم گرفتیم سبد سفید روبه‌روی پلکان جایگزین مصوبهٔ سبد سبز کنار در جنوبی شود.",
+    "کامران کاظمی پذیرفت که متن پیام مربوط به جمع‌آوری را تا عصر چهارشنبه آماده کند.",
+    "آیا دفتر نگهبانی نسخهٔ کاغذی فرم تحویل را هم دارد؟ تا پایان نشست پاسخ این پرسش نیامد."
+  ],
+  "gold": [
+    {
+      "id": "recycling-old",
+      "kind": "confirmed_decision",
+      "state": "superseded",
+      "regions": [
+        2
+      ],
+      "claim": "مصوبهٔ قبلی سبد سبز",
+      "construction": "replacement"
+    },
+    {
+      "id": "recycling-keep",
+      "kind": "confirmed_decision",
+      "state": "active",
+      "regions": [
+        3
+      ],
+      "claim": "راهنما روی دیوار نگهبانی"
+    },
+    {
+      "id": "recycling-d",
+      "kind": "revised_decision",
+      "state": "active",
+      "regions": [
+        4
+      ],
+      "claim": "جایگزینی سبد سبز",
+      "construction": "replacement",
+      "relation": "recycling-old"
+    },
+    {
+      "id": "recycling-a",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        5
+      ],
+      "claim": "آماده‌سازی متن پیام",
+      "construction": "third",
+      "owner": "کامران کاظمی",
+      "deadline": "تا عصر چهارشنبه"
+    },
+    {
+      "id": "recycling-q",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        6
+      ],
+      "claim": "نسخهٔ کاغذی فرم"
+    }
+  ],
+  "guards": [
+    {
+      "code": "superseded_current",
+      "slots": [
+        2
+      ]
+    }
+  ]
+}

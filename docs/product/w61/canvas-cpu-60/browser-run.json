@@ -1,0 +1,1183 @@
+{
+  "source": "cpu-60 synthetic two voices, fresh W6.1 result copied to isolated UI store",
+  "steps": [
+    "Visible alias on untitled job, library row, reopen and direct reload with same fingerprint.",
+    "Native result opened, retained audio played and exact report-bound evidence was fetched.",
+    "Automated operator added and replaced a finding, assessed coverage, finalized the report, composed it, acknowledged the separate composition review and downloaded Markdown.",
+    "Historical read-only revision and byte-identical reviewed export recovered after Studio restart.",
+    "Original Studio served on /classic."
+  ],
+  "captures": [
+    "first-launch-1440x900.png",
+    "alias-1440x900.png",
+    "alias-library-1440x900.png",
+    "alias-reopened-1440x900.png",
+    "filtered-1440x900.png",
+    "timeline-1440x900.png",
+    "retrieval-1440x900.png",
+    "transcript-1440x900.png",
+    "evidence-1440x900.png",
+    "inline-review-1440x900.png",
+    "title-review-1440x900.png",
+    "document-1366x768.png",
+    "document-1440x900.png",
+    "document-1920x1080.png",
+    "document-390x844.png",
+    "reader-mobile-390x844.png",
+    "dark-1440x900.png",
+    "library-1440x900.png",
+    "history-1440x900.png",
+    "recovered-report-1440x900.png"
+  ],
+  "resources": [
+    {
+      "peak_gpu_mib": 0,
+      "peak_ram_bytes": 552353792,
+      "peak_private_bytes": 740212736,
+      "minimum_system_available_bytes": 2446516224,
+      "ram_sample_count": 93,
+      "gpu_sample_count": 90,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    },
+    {
+      "peak_gpu_mib": 0,
+      "peak_ram_bytes": 537124864,
+      "peak_private_bytes": 723394560,
+      "minimum_system_available_bytes": 2805866496,
+      "ram_sample_count": 13,
+      "gpu_sample_count": 13,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    }
+  ],
+  "job": "2df0cc54-3238-4be4-bf7c-5a3474a68884",
+  "native": {
+    "model": {
+      "id": "faster-whisper/small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+      "runtime": "faster-whisper/ctranslate2",
+      "runtime_version": "1.2.1",
+      "simulated": false
+    },
+    "execution": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "small-cpu",
+        "label": "Whisper Small · CPU",
+        "model_id": "faster-whisper/small",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cpu",
+        "compute_type": "int8",
+        "allow_cpu_fallback": false,
+        "beam_size": 1,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/small",
+      "requested_device": "cpu",
+      "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+      "actual_model_id": "faster-whisper/small",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cpu",
+      "actual_compute_type": "int8_float32",
+      "fallback_occurred": false,
+      "chunks": [
+        {
+          "index": 0,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 1,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 2,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 3,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 4,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 5,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 6,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 7,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 8,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 9,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 10,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 11,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 12,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 13,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 14,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 15,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 16,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 17,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 18,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 19,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 20,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 21,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 22,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 23,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 24,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 25,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 26,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 27,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 28,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 29,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 30,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 31,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 32,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 33,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 34,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 35,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 36,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 37,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 38,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 39,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 40,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 41,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 42,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 43,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 44,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 45,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 46,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 47,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 48,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 49,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 50,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 51,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 52,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 53,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 54,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 55,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 56,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 57,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 58,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 59,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 60,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 61,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 62,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 63,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 64,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 65,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 66,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 67,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 68,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 69,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 70,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 71,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 72,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 73,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 74,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 75,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 76,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 77,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 78,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 79,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 80,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 81,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 82,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 83,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 84,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 85,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 86,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 87,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 88,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 89,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 90,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 91,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 92,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 93,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 94,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 95,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 96,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 97,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 98,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 99,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 100,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 101,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 102,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 103,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 104,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 105,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 106,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 107,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 108,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 109,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 110,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 111,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 112,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 113,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 114,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 115,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 116,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 117,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 118,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 119,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 120,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 121,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 122,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 123,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 124,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 125,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 126,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 127,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 128,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 129,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 130,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 131,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 132,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 133,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 134,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 135,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 136,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 137,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 138,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 139,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 140,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 141,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 142,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 143,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 144,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 145,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 146,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 147,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 148,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 149,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 150,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 151,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 152,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 153,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 154,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 155,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 156,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 157,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 158,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 159,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 160,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 161,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 162,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 163,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 164,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 165,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 166,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 167,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 168,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 169,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 170,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 171,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 172,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 173,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 174,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 175,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 176,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 177,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 178,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 179,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        }
+      ],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "regions": 300,
+    "duration": 3600
+  },
+  "long": {
+    "regions": 300,
+    "render_ms": 122,
+    "filtered": 1,
+    "filter_ms": 12,
+    "target": 3594.05175,
+    "actual": 3594.05175,
+    "citation": "r-ce6c84cdf1735ee99b42ab3e379bc61a",
+    "evidenceStart": 3580
+  },
+  "reportRevision": 5,
+  "summaryRevision": 2,
+  "exportSha256": "74d2c95e4b55ca5e422308d41d8f953b1dcebe92c318f7a932dd3d3b223a8407"
+}

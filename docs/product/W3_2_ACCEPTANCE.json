@@ -1,0 +1,87 @@
+{
+  "schema_version": "persianasr-w3-2-acceptance-1.0",
+  "date": "2026-11-29",
+  "milestone": "W3.2 Deterministic Canonical Intelligence Adapter",
+  "disposition": "PASS",
+  "scope": "Structural assembly of typed fixture outcomes and a conservative subset of legacy AnalysisContent",
+  "baseline": {
+    "commit": "37e356e65f39590549fb28d7b8e41a55ebadb284",
+    "modified_tracked": 25,
+    "untracked_entries_normal_status": 108
+  },
+  "tests": {
+    "focused_python": {
+      "passed": 40,
+      "failed": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "seconds": 0.95,
+      "positive_fixtures": 2,
+      "negative_fixture_variants": 22,
+      "studio_integration_tests": 1
+    },
+    "full_python": {
+      "passed": 818,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 2,
+      "seconds": 110.66,
+      "marker_expression": "not gpu and not real_model",
+      "skip_reason": "FFmpeg and ffprobe unavailable",
+      "skipped_tests": [
+        "test_actual_flac_roundtrip",
+        "test_actual_corrupt_compressed_file_fails"
+      ],
+      "deselected_tests": [
+        "test_real_cuda_load_infer_reuse_and_unload",
+        "test_real_persian_recording"
+      ]
+    },
+    "studio_javascript": {
+      "passed": 138,
+      "failed": 0,
+      "skipped": 0,
+      "cancelled": 0,
+      "suites": 7
+    },
+    "static": {
+      "ruff_lint": "PASS",
+      "ruff_format": "PASS",
+      "ruff_files_checked": 147,
+      "pip_check": "PASS",
+      "git_diff_check": "PASS"
+    }
+  },
+  "gates": {
+    "both_persian_fixtures_convert": "PASS",
+    "deterministic_serialization": "PASS",
+    "snapshot_identity_and_literal_evidence": "PASS",
+    "typed_states_nullable_qualifiers_and_relations": "PASS",
+    "invalid_and_incomplete_inputs_fail_explicitly": "PASS",
+    "existing_w1_w2_http_read_path": "PASS",
+    "historical_evidence_survives_source_edit": "PASS",
+    "ordinary_generation_disabled": "PASS"
+  },
+  "production_generation_enabled": false,
+  "production_generated_write_path_added": false,
+  "w1_schema_changed": false,
+  "native_model_inference_executed": false,
+  "browser_rerun_executed": false,
+  "independent_persian_semantic_acceptance": "pending",
+  "limitations": [
+    "Legacy AnalysisContent bridge explicitly rejects richer claims, free prose, warning strings and persisted report migration",
+    "Typed upstream classifications and unmarked contradictions require further evaluation",
+    "Generated W1 persistence and native resource qualification are later work"
+  ],
+  "files": [
+    "src/persianasr/meeting_adapter.py",
+    "tests/conftest.py",
+    "tests/fixtures/meeting-adapter-positive.fa.json",
+    "tests/fixtures/meeting-adapter-negative.json",
+    "tests/unit/test_meeting_adapter.py",
+    "tests/integration/test_studio_meeting_adapter.py",
+    "docs/product/W3_2_CANONICAL_ADAPTER.md",
+    "docs/product/W3_2_ACCEPTANCE.json"
+  ],
+  "next_milestone": "W3.3 fake-server replay through the existing local provider with explicit owned-anchor coverage and failure propagation"
+}

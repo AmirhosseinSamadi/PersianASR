@@ -1,0 +1,955 @@
+{
+  "$defs": {
+    "Abstention": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "insufficient_evidence",
+            "ambiguous_reference",
+            "conflicting_source",
+            "unreadable_source",
+            "incomplete_coverage"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "region_ids": {
+          "items": {
+            "pattern": "^r-[0-9a-f]{32}$",
+            "type": "string"
+          },
+          "title": "Region Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "code",
+        "region_ids"
+      ],
+      "title": "Abstention",
+      "type": "object"
+    },
+    "Accepted": {
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "const": "human",
+          "title": "Actor",
+          "type": "string"
+        },
+        "at": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?(Z|\\+00:00)$",
+          "title": "At",
+          "type": "string"
+        },
+        "reviewer_label": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reviewer Label"
+        },
+        "op": {
+          "const": "accept",
+          "title": "Op",
+          "type": "string"
+        },
+        "target_fact_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Target Fact Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "actor",
+        "at",
+        "reviewer_label",
+        "op",
+        "target_fact_id"
+      ],
+      "title": "Accepted",
+      "type": "object"
+    },
+    "Added": {
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "const": "human",
+          "title": "Actor",
+          "type": "string"
+        },
+        "at": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?(Z|\\+00:00)$",
+          "title": "At",
+          "type": "string"
+        },
+        "reviewer_label": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reviewer Label"
+        },
+        "op": {
+          "const": "add",
+          "title": "Op",
+          "type": "string"
+        },
+        "fact_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Fact Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "actor",
+        "at",
+        "reviewer_label",
+        "op",
+        "fact_id"
+      ],
+      "title": "Added",
+      "type": "object"
+    },
+    "CalendarDate": {
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "enum": [
+            "persian",
+            "gregorian"
+          ],
+          "title": "Calendar",
+          "type": "string"
+        },
+        "date": {
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "title": "Date",
+          "type": "string"
+        }
+      },
+      "required": [
+        "calendar",
+        "date"
+      ],
+      "title": "CalendarDate",
+      "type": "object"
+    },
+    "Deadline": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "maxItems": 128,
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "normalized": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CalendarDate"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "text",
+        "evidence",
+        "normalized"
+      ],
+      "title": "Deadline",
+      "type": "object"
+    },
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "discussion",
+            "proposal",
+            "agreement",
+            "confirmed_decision",
+            "conditional_decision",
+            "revised_decision",
+            "cancelled_decision",
+            "disputed_decision",
+            "action_commitment",
+            "suggested_action",
+            "open_question",
+            "risk",
+            "blocker"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "state": {
+          "anyOf": [
+            {
+              "enum": [
+                "active",
+                "pending_condition",
+                "superseded",
+                "cancelled",
+                "disputed",
+                "committed",
+                "conditional",
+                "withdrawn",
+                "open",
+                "resolved"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "State"
+        },
+        "text": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "maxItems": 128,
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Qualifier"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "owner": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Qualifier"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "deadline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Deadline"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relations": {
+          "items": {
+            "$ref": "#/$defs/Relation"
+          },
+          "maxItems": 128,
+          "title": "Relations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "state",
+        "text",
+        "evidence",
+        "condition",
+        "owner",
+        "deadline",
+        "relations"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "Generation": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "manual",
+            "free_prose",
+            "evidence_composed"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "provider": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProviderIdentity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "mode",
+        "provider"
+      ],
+      "title": "Generation",
+      "type": "object"
+    },
+    "Overview": {
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Title"
+        },
+        "meeting_date": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CalendarDate"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "context_fact_ids": {
+          "items": {
+            "maxLength": 128,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 4096,
+          "title": "Context Fact Ids",
+          "type": "array"
+        },
+        "duration_seconds": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Duration Seconds"
+        }
+      },
+      "required": [
+        "title",
+        "meeting_date",
+        "context_fact_ids",
+        "duration_seconds"
+      ],
+      "title": "Overview",
+      "type": "object"
+    },
+    "Presentation": {
+      "additionalProperties": false,
+      "properties": {
+        "quick_recap": {
+          "items": {
+            "$ref": "#/$defs/Recap"
+          },
+          "maxItems": 6,
+          "title": "Quick Recap",
+          "type": "array"
+        },
+        "topics": {
+          "items": {
+            "$ref": "#/$defs/Topic"
+          },
+          "maxItems": 512,
+          "title": "Topics",
+          "type": "array"
+        },
+        "template_id": {
+          "const": "fa-professional",
+          "title": "Template Id",
+          "type": "string"
+        },
+        "template_version": {
+          "const": 1,
+          "title": "Template Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "quick_recap",
+        "topics",
+        "template_id",
+        "template_version"
+      ],
+      "title": "Presentation",
+      "type": "object"
+    },
+    "ProviderIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "provider": {
+          "title": "Provider",
+          "type": "string"
+        },
+        "model": {
+          "title": "Model",
+          "type": "string"
+        },
+        "revision": {
+          "title": "Revision",
+          "type": "string"
+        },
+        "simulated": {
+          "title": "Simulated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "provider",
+        "model",
+        "revision",
+        "simulated"
+      ],
+      "title": "ProviderIdentity",
+      "type": "object"
+    },
+    "Qualifier": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "maxItems": 128,
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "evidence"
+      ],
+      "title": "Qualifier",
+      "type": "object"
+    },
+    "Quality": {
+      "additionalProperties": false,
+      "properties": {
+        "source_coverage": {
+          "enum": [
+            "unknown",
+            "partial",
+            "complete"
+          ],
+          "title": "Source Coverage",
+          "type": "string"
+        },
+        "abstentions": {
+          "items": {
+            "$ref": "#/$defs/Abstention"
+          },
+          "maxItems": 4096,
+          "title": "Abstentions",
+          "type": "array"
+        },
+        "review": {
+          "$ref": "#/$defs/Review"
+        }
+      },
+      "required": [
+        "source_coverage",
+        "abstentions",
+        "review"
+      ],
+      "title": "Quality",
+      "type": "object"
+    },
+    "Recap": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "fact_ids": {
+          "items": {
+            "maxLength": 128,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 4096,
+          "minLength": 1,
+          "title": "Fact Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "fact_ids"
+      ],
+      "title": "Recap",
+      "type": "object"
+    },
+    "Reference": {
+      "additionalProperties": false,
+      "properties": {
+        "region_id": {
+          "pattern": "^r-[0-9a-f]{32}$",
+          "title": "Region Id",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "support",
+            "qualifies",
+            "contradicts",
+            "history",
+            "answer"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "region_id",
+        "quote",
+        "role"
+      ],
+      "title": "Reference",
+      "type": "object"
+    },
+    "Rejected": {
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "const": "human",
+          "title": "Actor",
+          "type": "string"
+        },
+        "at": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?(Z|\\+00:00)$",
+          "title": "At",
+          "type": "string"
+        },
+        "reviewer_label": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reviewer Label"
+        },
+        "op": {
+          "const": "reject",
+          "title": "Op",
+          "type": "string"
+        },
+        "target_fact_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Target Fact Id",
+          "type": "string"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "actor",
+        "at",
+        "reviewer_label",
+        "op",
+        "target_fact_id",
+        "reason"
+      ],
+      "title": "Rejected",
+      "type": "object"
+    },
+    "Relation": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "supersedes",
+            "cancels",
+            "conflicts_with",
+            "answers"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "target_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Target Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "target_id"
+      ],
+      "title": "Relation",
+      "type": "object"
+    },
+    "Replaced": {
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "const": "human",
+          "title": "Actor",
+          "type": "string"
+        },
+        "at": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?(Z|\\+00:00)$",
+          "title": "At",
+          "type": "string"
+        },
+        "reviewer_label": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reviewer Label"
+        },
+        "op": {
+          "const": "replace",
+          "title": "Op",
+          "type": "string"
+        },
+        "target_fact_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Target Fact Id",
+          "type": "string"
+        },
+        "fact_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Fact Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "actor",
+        "at",
+        "reviewer_label",
+        "op",
+        "target_fact_id",
+        "fact_id"
+      ],
+      "title": "Replaced",
+      "type": "object"
+    },
+    "Review": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "unreviewed",
+            "needs_review",
+            "reviewed"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reviewed_at": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?(Z|\\+00:00)$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reviewed At"
+        },
+        "reviewer_label": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reviewer Label"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Note"
+        }
+      },
+      "required": [
+        "status",
+        "reviewed_at",
+        "reviewer_label",
+        "note"
+      ],
+      "title": "Review",
+      "type": "object"
+    },
+    "SourceIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "format": "uuid",
+          "title": "Job Id",
+          "type": "string"
+        },
+        "transcript_id": {
+          "format": "uuid",
+          "title": "Transcript Id",
+          "type": "string"
+        },
+        "draft_revision": {
+          "minimum": 0,
+          "title": "Draft Revision",
+          "type": "integer"
+        },
+        "fingerprint": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Fingerprint",
+          "type": "string"
+        }
+      },
+      "required": [
+        "job_id",
+        "transcript_id",
+        "draft_revision",
+        "fingerprint"
+      ],
+      "title": "SourceIdentity",
+      "type": "object"
+    },
+    "Topic": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "fact_ids": {
+          "items": {
+            "maxLength": 128,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 4096,
+          "minLength": 1,
+          "title": "Fact Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "fact_ids"
+      ],
+      "title": "Topic",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "persianasr-meeting-intelligence-1.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "report_id": {
+      "format": "uuid",
+      "title": "Report Id",
+      "type": "string"
+    },
+    "revision": {
+      "minimum": 1,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceIdentity"
+    },
+    "created_at": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?(Z|\\+00:00)$",
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?(Z|\\+00:00)$",
+      "title": "Updated At",
+      "type": "string"
+    },
+    "generation": {
+      "$ref": "#/$defs/Generation"
+    },
+    "overview": {
+      "$ref": "#/$defs/Overview"
+    },
+    "facts": {
+      "items": {
+        "$ref": "#/$defs/Fact"
+      },
+      "maxItems": 4096,
+      "title": "Facts",
+      "type": "array"
+    },
+    "presentation": {
+      "$ref": "#/$defs/Presentation"
+    },
+    "quality": {
+      "$ref": "#/$defs/Quality"
+    },
+    "finding_changes": {
+      "items": {
+        "discriminator": {
+          "mapping": {
+            "accept": "#/$defs/Accepted",
+            "add": "#/$defs/Added",
+            "reject": "#/$defs/Rejected",
+            "replace": "#/$defs/Replaced"
+          },
+          "propertyName": "op"
+        },
+        "oneOf": [
+          {
+            "$ref": "#/$defs/Added"
+          },
+          {
+            "$ref": "#/$defs/Replaced"
+          },
+          {
+            "$ref": "#/$defs/Accepted"
+          },
+          {
+            "$ref": "#/$defs/Rejected"
+          }
+        ]
+      },
+      "maxItems": 4096,
+      "title": "Finding Changes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "report_id",
+    "revision",
+    "source",
+    "created_at",
+    "updated_at",
+    "generation",
+    "overview",
+    "facts",
+    "presentation",
+    "quality",
+    "finding_changes"
+  ],
+  "title": "Report11",
+  "type": "object"
+}

@@ -1,0 +1,124 @@
+@font-face {
+  font-family:Vazirmatn;
+  src:url(assets/Vazirmatn-Regular.woff2) format('woff2');
+  font-weight:400;
+  font-display:swap;
+}
+@font-face {
+  font-family:Vazirmatn;
+  src:url(assets/Vazirmatn-Bold.woff2) format('woff2');
+  font-weight:700;
+  font-display:swap;
+}
+:root {
+  color-scheme:light;
+  --font:Vazirmatn,system-ui,sans-serif;
+  --chrome:#f8f6f1;
+  --panel:#faf9f5;
+  --paper:#fffefa;
+  --ink:#272d2b;
+  --muted:#626862;
+  --line:#deded5;
+  --soft:#efefe8;
+  --accent:#245d54;
+  --accent-soft:#e4efea;
+  --gold:#a15e23;
+  --gold-soft:#f9edda;
+  --danger:#a33640;
+  --focus:#2265a2;
+  --shadow:0 2px 6px #3431290d,0 16px 48px -16px #39312344;
+  --float:0 8px 36px #27292530;
+  --hair:1px;
+  --r-sm:5px;
+  --r-control:7px;
+  --r-panel:11px;
+  --r-paper:13px;
+  --s1:4px;
+  --s2:8px;
+  --s3:12px;
+  --s4:16px;
+  --s5:24px;
+  --s6:32px;
+  --s7:48px;
+  --icon:18px;
+  --tool:32px;
+  --row:40px;
+  --chrome-h:52px;
+  --inspector:286px;
+  --text-ui:14px;
+  --text-small:12px;
+  --text-meta:13px;
+  --text-body:16px;
+  --text-title:34px;
+  --text-section:20px;
+  --leading:1.95;
+  --fast:120ms;
+  --motion:190ms;
+  --canvas-art:url(assets/sunrise.jpg);
+}
+:root[data-dark=true] {
+  color-scheme:dark;
+  --chrome:#222824;
+  --panel:#232b27;
+  --paper:#202724;
+  --ink:#edf0e9;
+  --muted:#b0bab0;
+  --line:#424c45;
+  --soft:#303a33;
+  --accent:#a9d8c6;
+  --accent-soft:#2c4239;
+  --gold:#f3cb8b;
+  --gold-soft:#443927;
+  --danger:#ffa3a7;
+  --focus:#93c7ff;
+  --shadow:0 4px 12px #1113,0 16px 48px #10191455;
+}
+:root[data-theme=aurora] {
+  --canvas-art:url(assets/aurora.jpg);
+}
+:root[data-theme=botanical] {
+  --canvas-art:url(assets/botanical.jpg);
+}
+:root[data-theme=porcelain] {
+  --canvas-art:url(assets/porcelain.jpg);
+}
+:root[data-theme=midnight] {
+  --canvas-art:url(assets/midnight.jpg);
+}
+:root[data-type=reading] {
+  --text-body:18px;
+  --leading:2.1;
+}
+:root[data-type=compact] {
+  --text-body:15px;
+  --leading:1.8;
+}
+@media(prefers-reduced-motion:reduce) {
+  * {
+    scroll-behavior:auto!important;
+    transition:none!important;
+    animation:none!important;
+  }
+}
+
+/* Canvas Edition reading and navigation */
+:root {
+  --cover-compact: 112px;
+  --cover-standard: clamp(185px, 17vw, 244px);
+  --cover-immersive: clamp(265px, 26vw, 400px);
+  --reader-width: 860px;
+  --reading-measure: 690px;
+  --touch: 44px;
+  --selection: #e4eee6;
+  --scroll-thumb: #a7afa3;
+  --reader-shadow: 0 8px 38px #24372d1e;
+}
+:root[data-dark=true] {
+  --chrome: #202722;
+  --panel: #29312d;
+  --paper: #202622;
+  --muted: #bec7bd;
+  --line: #46534b;
+  --selection: #304337;
+  --scroll-thumb: #748176;
+}

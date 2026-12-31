@@ -1,0 +1,252 @@
+{
+  "device": "cpu",
+  "environment": "isolated verified wheels; network-restricted shell",
+  "fp32_graph_sha256": "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079",
+  "runs": [
+    {
+      "speaker_count_request": -1,
+      "passed": true,
+      "expected": "complete",
+      "exit_code": 0,
+      "child_exited": true,
+      "stop_reason": null,
+      "events": [
+        {
+          "phase": "loaded",
+          "load_seconds": 1.1493850000115344
+        },
+        {
+          "phase": "processing",
+          "chunks": 56
+        },
+        {
+          "phase": "complete",
+          "seconds": 4.986243699997431,
+          "source_frames": 616320,
+          "sample_rate": 16000,
+          "network_attempts": [],
+          "turns": [
+            {
+              "speaker": 0,
+              "start": 0.6047187447547913,
+              "end": 2.309093713760376
+            },
+            {
+              "speaker": 0,
+              "start": 3.085343837738037,
+              "end": 5.110343933105469
+            },
+            {
+              "speaker": 0,
+              "start": 5.852843761444092,
+              "end": 9.22784423828125
+            },
+            {
+              "speaker": 1,
+              "start": 10.54409408569336,
+              "end": 12.197844505310059
+            },
+            {
+              "speaker": 1,
+              "start": 12.957219123840332,
+              "end": 14.999094009399414
+            },
+            {
+              "speaker": 1,
+              "start": 15.741594314575195,
+              "end": 19.049095153808594
+            },
+            {
+              "speaker": 0,
+              "start": 20.34847068786621,
+              "end": 22.052845001220703
+            },
+            {
+              "speaker": 0,
+              "start": 22.812219619750977,
+              "end": 24.837221145629883
+            },
+            {
+              "speaker": 0,
+              "start": 25.596595764160156,
+              "end": 28.870346069335938
+            },
+            {
+              "speaker": 1,
+              "start": 28.819721221923828,
+              "end": 30.439720153808594
+            },
+            {
+              "speaker": 1,
+              "start": 31.1990966796875,
+              "end": 33.27471923828125
+            },
+            {
+              "speaker": 1,
+              "start": 33.98347091674805,
+              "end": 37.3247184753418
+            }
+          ]
+        }
+      ],
+      "worker_stdout": [
+        "{\"phase\": \"loaded\", \"load_seconds\": 1.1493850000115344}",
+        "{\"phase\": \"processing\", \"chunks\": 56}",
+        "{\"phase\": \"complete\", \"seconds\": 4.986243699997431, \"source_frames\": 616320, \"sample_rate\": 16000, \"network_attempts\": [], \"turns\": [{\"speaker\": 0, \"start\": 0.6047187447547913, \"end\": 2.309093713760376}, {\"speaker\": 0, \"start\": 3.085343837738037, \"end\": 5.110343933105469}, {\"speaker\": 0, \"start\": 5.852843761444092, \"end\": 9.22784423828125}, {\"speaker\": 1, \"start\": 10.54409408569336, \"end\": 12.197844505310059}, {\"speaker\": 1, \"start\": 12.957219123840332, \"end\": 14.999094009399414}, {\"speaker\": 1, \"start\": 15.741594314575195, \"end\": 19.049095153808594}, {\"speaker\": 0, \"start\": 20.34847068786621, \"end\": 22.052845001220703}, {\"speaker\": 0, \"start\": 22.812219619750977, \"end\": 24.837221145629883}, {\"speaker\": 0, \"start\": 25.596595764160156, \"end\": 28.870346069335938}, {\"speaker\": 1, \"start\": 28.819721221923828, \"end\": 30.439720153808594}, {\"speaker\": 1, \"start\": 31.1990966796875, \"end\": 33.27471923828125}, {\"speaker\": 1, \"start\": 33.98347091674805, \"end\": 37.3247184753418}]}"
+      ],
+      "worker_stderr": "",
+      "resources": {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 143069184,
+        "peak_private_bytes": 148430848,
+        "minimum_system_available_bytes": 3381497856,
+        "ram_sample_count": 31,
+        "gpu_sample_count": 26,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "unique_tracks": 2
+    },
+    {
+      "speaker_count_request": 2,
+      "passed": true,
+      "expected": "complete",
+      "exit_code": 0,
+      "child_exited": true,
+      "stop_reason": null,
+      "events": [
+        {
+          "phase": "loaded",
+          "load_seconds": 0.1652401000028476
+        },
+        {
+          "phase": "processing",
+          "chunks": 56
+        },
+        {
+          "phase": "complete",
+          "seconds": 5.14464090000547,
+          "source_frames": 616320,
+          "sample_rate": 16000,
+          "network_attempts": [],
+          "turns": [
+            {
+              "speaker": 0,
+              "start": 0.6047187447547913,
+              "end": 2.309093713760376
+            },
+            {
+              "speaker": 0,
+              "start": 3.085343837738037,
+              "end": 5.110343933105469
+            },
+            {
+              "speaker": 0,
+              "start": 5.852843761444092,
+              "end": 9.22784423828125
+            },
+            {
+              "speaker": 1,
+              "start": 10.54409408569336,
+              "end": 12.197844505310059
+            },
+            {
+              "speaker": 1,
+              "start": 12.957219123840332,
+              "end": 14.999094009399414
+            },
+            {
+              "speaker": 1,
+              "start": 15.741594314575195,
+              "end": 19.049095153808594
+            },
+            {
+              "speaker": 0,
+              "start": 20.34847068786621,
+              "end": 22.052845001220703
+            },
+            {
+              "speaker": 0,
+              "start": 22.812219619750977,
+              "end": 24.837221145629883
+            },
+            {
+              "speaker": 0,
+              "start": 25.596595764160156,
+              "end": 28.870346069335938
+            },
+            {
+              "speaker": 1,
+              "start": 28.819721221923828,
+              "end": 30.439720153808594
+            },
+            {
+              "speaker": 1,
+              "start": 31.1990966796875,
+              "end": 33.27471923828125
+            },
+            {
+              "speaker": 1,
+              "start": 33.98347091674805,
+              "end": 37.3247184753418
+            }
+          ]
+        }
+      ],
+      "worker_stdout": [
+        "{\"phase\": \"loaded\", \"load_seconds\": 0.1652401000028476}",
+        "{\"phase\": \"processing\", \"chunks\": 56}",
+        "{\"phase\": \"complete\", \"seconds\": 5.14464090000547, \"source_frames\": 616320, \"sample_rate\": 16000, \"network_attempts\": [], \"turns\": [{\"speaker\": 0, \"start\": 0.6047187447547913, \"end\": 2.309093713760376}, {\"speaker\": 0, \"start\": 3.085343837738037, \"end\": 5.110343933105469}, {\"speaker\": 0, \"start\": 5.852843761444092, \"end\": 9.22784423828125}, {\"speaker\": 1, \"start\": 10.54409408569336, \"end\": 12.197844505310059}, {\"speaker\": 1, \"start\": 12.957219123840332, \"end\": 14.999094009399414}, {\"speaker\": 1, \"start\": 15.741594314575195, \"end\": 19.049095153808594}, {\"speaker\": 0, \"start\": 20.34847068786621, \"end\": 22.052845001220703}, {\"speaker\": 0, \"start\": 22.812219619750977, \"end\": 24.837221145629883}, {\"speaker\": 0, \"start\": 25.596595764160156, \"end\": 28.870346069335938}, {\"speaker\": 1, \"start\": 28.819721221923828, \"end\": 30.439720153808594}, {\"speaker\": 1, \"start\": 31.1990966796875, \"end\": 33.27471923828125}, {\"speaker\": 1, \"start\": 33.98347091674805, \"end\": 37.3247184753418}]}"
+      ],
+      "worker_stderr": "",
+      "resources": {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 142905344,
+        "peak_private_bytes": 147845120,
+        "minimum_system_available_bytes": 3383468032,
+        "ram_sample_count": 27,
+        "gpu_sample_count": 27,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "unique_tracks": 2
+    },
+    {
+      "speaker_count_request": 2,
+      "passed": true,
+      "expected": "cancelled",
+      "exit_code": 0,
+      "child_exited": true,
+      "stop_reason": null,
+      "events": [
+        {
+          "phase": "loaded",
+          "load_seconds": 0.1607878999930108
+        },
+        {
+          "phase": "processing",
+          "chunks": 56
+        },
+        {
+          "phase": "cancelled",
+          "network_attempts": []
+        }
+      ],
+      "worker_stdout": [
+        "{\"phase\": \"loaded\", \"load_seconds\": 0.1607878999930108}",
+        "{\"phase\": \"processing\", \"chunks\": 56}",
+        "{\"phase\": \"cancelled\", \"network_attempts\": []}"
+      ],
+      "worker_stderr": "",
+      "resources": {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 143396864,
+        "peak_private_bytes": 148160512,
+        "minimum_system_available_bytes": 3402637312,
+        "ram_sample_count": 26,
+        "gpu_sample_count": 26,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "unique_tracks": 0
+    }
+  ],
+  "passed": true
+}

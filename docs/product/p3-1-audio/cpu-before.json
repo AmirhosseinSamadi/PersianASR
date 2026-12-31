@@ -1,0 +1,102 @@
+{
+  "fixture_sha256": "5d897c5975852b63d3b3d2f685a5140e69bd3a158eef358b327117fb32b7d57c",
+  "profile": "small-cpu",
+  "readiness": {
+    "id": "small-cpu",
+    "label": "Whisper Small \u00b7 CPU",
+    "model_id": "faster-whisper/small",
+    "backend": "faster-whisper/ctranslate2",
+    "device": "cpu",
+    "compute_type": "int8",
+    "allow_cpu_fallback": false,
+    "beam_size": 1,
+    "file_transcription": true,
+    "assets_present": true,
+    "runtime_ready": true,
+    "available": true,
+    "reason": null,
+    "asset_verification": "on_load"
+  },
+  "elapsed_seconds": 11.537154099991312,
+  "job": {
+    "id": "7beeba42-d6ae-4b6c-b0b7-742d0a20be03",
+    "status": "failed",
+    "error": "Checkpoint actual compute type differs from requested execution [chunk 1; 0/2 durable checkpoints retained]",
+    "routing": {
+      "schema_version": "studio-file-routing-1.0",
+      "requested_mode": "auto",
+      "resolved_mode": "long",
+      "duration_seconds": 38.52,
+      "frames": 616320,
+      "sample_rate": 16000,
+      "total_chunks": 2
+    },
+    "execution": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "small-cpu",
+        "label": "Whisper Small \u00b7 CPU",
+        "model_id": "faster-whisper/small",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cpu",
+        "compute_type": "int8",
+        "allow_cpu_fallback": false,
+        "beam_size": 1,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/small",
+      "requested_device": "cpu",
+      "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+      "actual_model_id": "faster-whisper/small",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cpu",
+      "actual_compute_type": "int8_float32",
+      "fallback_occurred": false,
+      "chunks": [],
+      "failure_stage": "inference",
+      "failure_code": "ValueError"
+    },
+    "completed_chunks": 0,
+    "total_chunks": 2,
+    "checkpoints": {
+      "schema_version": "studio-checkpoint-view-1.0",
+      "available": true,
+      "identity_sha256": "07f04f0f403c25fc835e4bff82d977327899c3981007440c974e2d624c555f78",
+      "total_chunks": 2,
+      "durable_chunks": 0,
+      "reused_chunks": 0,
+      "completed": [],
+      "missing": [
+        {
+          "index": 0,
+          "start_frame": 0,
+          "end_frame": 320000
+        },
+        {
+          "index": 1,
+          "start_frame": 320000,
+          "end_frame": 616320
+        }
+      ],
+      "invalid": [],
+      "temporary_files": [],
+      "blocker": null,
+      "compatibility": "requires_full_validation_before_retry",
+      "activity": null
+    }
+  },
+  "loaded_after_job": [
+    "faster-whisper/small"
+  ],
+  "loaded_after_cleanup": [],
+  "resources": {
+    "peak_gpu_mib": 0.0,
+    "peak_ram_bytes": 1028083712,
+    "peak_private_bytes": 1525403648,
+    "minimum_system_available_bytes": 4163497984,
+    "ram_sample_count": 58,
+    "gpu_sample_count": 54,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+  },
+  "resource_gate_passed": true
+}

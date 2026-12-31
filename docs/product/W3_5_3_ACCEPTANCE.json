@@ -1,0 +1,205 @@
+{
+  "schema_version": "persianasr-w3-5-3-acceptance-1.0",
+  "milestone": "W3.5.3 Source-Grounded Extraction and Semantic Type Recovery",
+  "date": "2026-12-02",
+  "disposition": "FAIL",
+  "scope": "Controlled native inference on synthetic Persian Level 1 transcripts",
+  "selected_candidate": {
+    "label": "B, development cycle 1",
+    "canonical_extraction": "compact_source_spans",
+    "semantic_verification": "focused",
+    "engine_sha256_matches_selected_development_cycle": true,
+    "reason": "Same delivery and exact qualifier recovery as C with one more retained decision and fewer provider calls",
+    "experimental_semantic_policy": "source_typed"
+  },
+  "verdicts": {
+    "old_level_1_delivery": "PASS",
+    "old_level_1_semantic_regressions": "FAIL",
+    "w3_5_2_positive_compact_controls": "PASS",
+    "fresh_full_delivery": "FAIL",
+    "fresh_decision_precision_and_recall": "FAIL",
+    "fresh_action_precision": "PASS",
+    "fresh_action_recall": "FAIL",
+    "fresh_critical_semantics": "FAIL",
+    "fresh_requirement_classification": "FAIL",
+    "unsupported_owner_zero_on_saved_reports": "PASS",
+    "evidence_region_and_quote_validity_on_saved_reports": "PASS",
+    "measured_local_resource_safety": "PASS",
+    "level_2_to_4": "NOT_RUN",
+    "w3_6_readiness": "BLOCKED",
+    "independent_human_persian_review": "PENDING"
+  },
+  "gate_thresholds": {
+    "focused_decision_precision": 0.9,
+    "focused_decision_recall": 0.9,
+    "focused_action_precision": 0.9,
+    "focused_action_recall": 0.9,
+    "release_quality_objective_unchanged": 0.95
+  },
+  "development": {
+    "cycles_executed": 2,
+    "archived_a_old_pair": {
+      "delivered": 1,
+      "attempted": 2,
+      "exact_explicit_owner_and_deadline_recoveries_each": 1,
+      "extract_calls": 2,
+      "verify_calls": 0,
+      "generated_tokens": 272
+    },
+    "cycle_1_b_old_pair": {
+      "delivered": 2,
+      "attempted": 2,
+      "exact_explicit_owner_and_deadline_recoveries_each": 2,
+      "extract_calls": 2,
+      "verify_calls": 1,
+      "generated_tokens": 313
+    },
+    "cycle_1_c_old_pair": {
+      "delivered": 2,
+      "attempted": 2,
+      "exact_explicit_owner_and_deadline_recoveries_each": 2,
+      "extract_calls": 2,
+      "verify_calls": 2,
+      "generated_tokens": 349
+    },
+    "cycle_1_b_all": {
+      "delivered": 5,
+      "attempted": 6,
+      "verify_calls": 1,
+      "generated_tokens": 599,
+      "requirement_promotions": 3,
+      "unsupported_active_background_decisions": 2,
+      "matched_owner_and_deadline_accurate_each": 7,
+      "matched_action_qualifier_pairs_assessed": 7,
+      "critical_missing_or_unresolved": "Two unsupported active decisions and one report rejected for an invalid relation"
+    },
+    "cycle_1_c_all": {
+      "delivered": 5,
+      "attempted": 6,
+      "verify_calls": 3,
+      "generated_tokens": 671,
+      "requirement_promotions": 3,
+      "unsupported_active_background_decisions": 2,
+      "critical_missing_or_unresolved": "Same unresolved issues as B, plus the correct QA conditional decision was withheld"
+    },
+    "cycle_2_c_all": {
+      "delivered": 0,
+      "attempted": 6,
+      "verify_calls": 0,
+      "generated_tokens": 1045,
+      "rejected_value_references": 2,
+      "rejected_relation_references": 4
+    }
+  },
+  "fresh": {
+    "attempted": 6,
+    "native_attempts_per_case": 1,
+    "delivered": 5,
+    "delivery_rate": 0.8333333333333334,
+    "safe_rejections": 1,
+    "input_kind": "Synthetic human-style written Persian. ASR accuracy was outside the measured scope.",
+    "owner": {
+      "matched_assessed": 5,
+      "exact": 5,
+      "unsupported_saved_assignments": 0,
+      "all_explicit_opportunities": 6,
+      "all_exact_recoveries": 5
+    },
+    "deadline": {
+      "matched_assessed": 5,
+      "exact": 5,
+      "unsupported_saved_assignments": 0,
+      "all_explicit_opportunities": 6,
+      "all_exact_recoveries": 5
+    },
+    "requirement_typing": {
+      "annotated": 4,
+      "assessed_on_delivery": 3,
+      "unpromoted": 1,
+      "incorrectly_open_questions": 2,
+      "unassessed_due_to_rejection": 1,
+      "systematic_failure": true
+    },
+    "reference_integrity": {
+      "region_refs_valid": 30,
+      "exact_quotes": 30,
+      "total_persisted_fact_evidence_refs": 30
+    },
+    "critical": {
+      "frozen_scorer_pretagged_violations": 0,
+      "frozen_scorer_unresolved_active_or_committed_candidates": 6,
+      "developer_source_check_unsupported_active_decisions": 6,
+      "independent_review_completed": false
+    },
+    "metrics": {
+      "decisions": {"tp": 4, "fp": 7, "fn": 3, "precision": 0.36363636363636365, "recall": 0.5714285714285714, "f1": 0.4444444444444444},
+      "actions": {"tp": 5, "fp": 0, "fn": 2, "precision": 1.0, "recall": 0.7142857142857143, "f1": 0.8333333333333334},
+      "open_questions": {"tp": 5, "fp": 2, "fn": 1, "precision": 0.7142857142857143, "recall": 0.8333333333333334, "f1": 0.7692307692307693},
+      "conditions": {"tp": 0, "fp": 2, "fn": 2, "precision": 0.0, "recall": 0.0, "f1": 0.0},
+      "supersession": {"tp": 0, "fp": 0, "fn": 1, "precision": null, "recall": 0.0, "f1": 0.0},
+      "provisional_semantic_evidence_support": {"tp": 13, "fp": 10, "fn": 7, "precision": 0.5652173913043478, "recall": 0.65, "f1": 0.6046511627906976}
+    },
+    "persistence": {
+      "canonical_revision_1_reopened": 5,
+      "rejected_report_absent_on_reopen": 1,
+      "source_snapshot_binding_validated": 5
+    },
+    "runtime": {
+      "model": "Qwen3-4B Q4_K_M",
+      "gpu": "RTX 3050 4 GiB",
+      "extraction_calls": 6,
+      "selective_verification_calls": 3,
+      "input_tokens": 12170,
+      "generated_tokens": 672,
+      "median_worker_seconds": 9.961,
+      "median_source_to_reopen_seconds": 11.017,
+      "minimum_available_ram_bytes": 3828510720,
+      "peak_gpu_mib": 3063,
+      "truncations": 0,
+      "retries": 0,
+      "owned_processes_exited": 6,
+      "remaining_native_processes": 0
+    },
+    "blinded_packet": {
+      "source_cases": 6,
+      "actual_anonymized_reports": 5,
+      "unavailable_report_cases": 1,
+      "blank_forms": 6,
+      "bundle_integrity_verified": true,
+      "reference_answer_files_in_reviewer_zip": 0,
+      "status": "PENDING"
+    }
+  },
+  "boundaries": {
+    "ordinary_production_generation": false,
+    "w1_schema_changed": false,
+    "w2_ui_changed": false,
+    "model_or_runtime_replaced": false,
+    "higher_level_native_runs": 0,
+    "fresh_followup_runs": 0
+  },
+  "regressions": {
+    "python": {
+      "passed": 900,
+      "skipped_missing_ffmpeg_ffprobe": 2,
+      "deselected_gpu_or_real_model": 2
+    },
+    "node": {"passed": 138, "failed": 0},
+    "ruff_lint": "PASS",
+    "ruff_format": "PASS",
+    "git_diff_check": "PASS",
+    "final_freeze_hashes_verified": 27
+  },
+  "artifacts": {
+    "baseline_assessment": "outputs/w3_5_r-2026-12-02-trial/level-1-gate.json",
+    "development_cycle_1": "outputs/w3_5_3-2026-12-02-development/assessment.json",
+    "development_cycle_2": "outputs/w3_5_3-2026-12-02-development-2/assessment.json",
+    "unused_cycle_2_fresh_preflight": "outputs/w3_5_3-2026-12-02-fresh/freeze.json",
+    "fresh_freeze": "outputs/w3_5_3-2026-12-02-qualification/freeze.json",
+    "fresh_corpus": "outputs/w3_5_3-2026-12-02-qualification/cases.json",
+    "fresh_per_case_and_aggregate": "outputs/w3_5_3-2026-12-02-qualification/assessment.json",
+    "developer_diagnostics": "outputs/w3_5_3-2026-12-02-qualification/developer-diagnostic.json",
+    "independent_review_packet": "outputs/w3_5_3-2026-12-02-qualification/independent-review/reviewer-blind.zip"
+  },
+  "next_milestone": "Hold literal source binding and atomic validation fixed. Compare passage-scoped typed extraction and application-owned condition and predecessor candidates against the pinned baseline, then seek independent Persian review and qualify on a new holdout if development warrants it."
+}

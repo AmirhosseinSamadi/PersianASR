@@ -1,0 +1,154 @@
+{
+  "passed": false,
+  "steps": [
+    "Opened a persisted native-ASR job with reviewed synthetic Persian findings and real native CPU diarization.",
+    "Asked factual, contextual, speaker, follow-up, conditional, unanswerable and rejected questions. Played evidence and cancelled an owned native process."
+  ],
+  "captures": [
+    "assistant-ready-1440x900.png",
+    "assistant-reviewed-answer-1440x900.png",
+    "assistant-contextual-answer-1440x900.png",
+    "assistant-historical-1440x900.png",
+    "assistant-mobile-390x844.png"
+  ],
+  "resources": [
+    {
+      "peak_gpu_mib": 3063,
+      "peak_ram_bytes": 1052762112,
+      "peak_private_bytes": 1557815296,
+      "minimum_system_available_bytes": 3300118528,
+      "ram_sample_count": 199,
+      "gpu_sample_count": 195,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    },
+    {
+      "peak_gpu_mib": 0,
+      "peak_ram_bytes": 1041395712,
+      "peak_private_bytes": 1570201600,
+      "minimum_system_available_bytes": 3989549056,
+      "ram_sample_count": 282,
+      "gpu_sample_count": 278,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    }
+  ],
+  "fixture_note": "Authorized P3 English synthetic WAV and actual ASR timing. The five Persian excerpts are controlled human-authored overlays. Audio verifies playback and provenance only, not Persian speech accuracy.",
+  "job": "762f8a84-e86a-48de-8125-1870fb6e2557",
+  "evidence_playback": {
+    "target": 5.5,
+    "observed": 5.5
+  },
+  "native_answer": {
+    "id": "6c7a2763220a4d4e8c5b0847e14f007c",
+    "question": "چرا کاهش قطعی در بررسی به‌روزرسانی مطرح شد؟",
+    "answer": {
+      "kind": "transcript",
+      "note": "این گزیده‌ها سرنخ گفت‌وگو هستند. پیوند علّی یا نتیجهٔ قطعی از آن‌ها تأیید نشده است.",
+      "groups": [
+        {
+          "label": "گزیدهٔ رونوشت",
+          "text": null,
+          "fields": [],
+          "citations": [
+            {
+              "region_id": "r-6a57840504455cc880f8fff302d054cd",
+              "quote": "در بررسی به‌روزرسانی سامانهٔ نوبت‌دهی، کاهش قطعی و حفظ دسترسی کاربران دلیل بررسی مرحله‌ای بود.",
+              "start": 15.5,
+              "end": 20,
+              "report_revision": null,
+              "role": null,
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "350b018e-e2ba-4e1c-acba-fd0b70a37cee",
+                  "label": null,
+                  "ordinal": 1
+                }
+              ]
+            }
+          ],
+          "fact_id": null,
+          "disposition": null
+        }
+      ],
+      "anchors": []
+    },
+    "binding": {
+      "source": {
+        "job_id": "762f8a84-e86a-48de-8125-1870fb6e2557",
+        "transcript_id": "0990ad91-f3a3-4c0c-abcc-64f2158c8db9",
+        "draft_revision": 1,
+        "fingerprint": "cb025304eff5245b6a137a1b10b75a7f964fb8b52d0c98ef34ed90f51bb19f44"
+      },
+      "report_id": "aa8eed73-7ed7-4e61-9d61-670e9727eef0",
+      "report_revision": 3,
+      "report_on_current_source": true,
+      "speaker_revision": 2,
+      "speaker_digest": "ed011bdaac2e35ddc4e59055a73fcb0c46ad2957f9a4ee2fc0332df600729134"
+    },
+    "created_at": "2026-12-12T10:06:58.896863+00:00",
+    "method": "native_excerpt_selection",
+    "historical": false
+  },
+  "native_task": {
+    "status": "completed",
+    "id": "6c7a2763220a4d4e8c5b0847e14f007c",
+    "diagnostics": {
+      "input_tokens": 491,
+      "raw_selection": "{\"ids\": [0]}",
+      "completion": {
+        "stop_type": "eos",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 491,
+          "prompt_ms": 366.753,
+          "prompt_per_token_ms": 0.7469511201629327,
+          "prompt_per_second": 1338.775688269762,
+          "predicted_n": 7,
+          "predicted_ms": 113.818,
+          "predicted_per_token_ms": 18.969666666666665,
+          "predicted_per_second": 52.715739162522624
+        },
+        "tokens_evaluated": 491,
+        "truncated": false
+      },
+      "wall_seconds": 9.188,
+      "resources": {
+        "peak_gpu_mib": 3063,
+        "peak_ram_bytes": 757080064,
+        "peak_private_bytes": 4028891136,
+        "minimum_system_available_bytes": 3301154816,
+        "ram_sample_count": 19,
+        "gpu_sample_count": 19,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "native_process_started": true,
+      "native_process_exited": true
+    }
+  },
+  "cancellation": {
+    "status": "cancelled",
+    "id": "def74c7a9b9344808c2e17141a14e204",
+    "diagnostics": {
+      "wall_seconds": 6.141,
+      "resources": {
+        "peak_gpu_mib": 67,
+        "peak_ram_bytes": 271470592,
+        "peak_private_bytes": 305168384,
+        "minimum_system_available_bytes": 3939991552,
+        "ram_sample_count": 6,
+        "gpu_sample_count": 5,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "placement": [],
+      "native_process_started": true,
+      "native_process_exited": true
+    }
+  }
+}

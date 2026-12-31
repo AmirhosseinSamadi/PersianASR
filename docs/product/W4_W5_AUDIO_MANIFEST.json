@@ -1,0 +1,71 @@
+{
+  "milestone": "W4 + W5 real-world meeting qualification",
+  "date": "2026-12-07",
+  "intake_status": "blocked_no_documented_authorized_natural_meeting",
+  "eligible_cases": [],
+  "inventory": {
+    "method": "Path, extension and size inventory plus selective PCM WAV headers. No listening, transcription, or private content analysis.",
+    "workspace_media_path_entries": 28380,
+    "workspace_pcm_duration_screen_minimum_bytes": 2400000,
+    "current_attachment_has_audio": false,
+    "common_user_media_locations_metadata_checked": true,
+    "unknown_personal_media_authorized_for_w4_w5": false,
+    "filename_and_personal_path_disclosure": false,
+    "excluded_groups": [
+      {
+        "group": "historical software-test monologue and excerpt",
+        "longest_source_seconds": 122.021,
+        "why": "single speaker and below the first natural meeting tier",
+        "provenance": "docs/MVP_FINAL_QA_REPORT.md"
+      },
+      {
+        "group": "paced and derived 5-minute streaming or accuracy replay copies",
+        "workspace_file_entries": 3,
+        "why": "constructed test stream or repeated read-speech cycle",
+        "provenance": "docs/V0.9.0_PERSIAN_ASR_ACCURACY_PHASE6.md"
+      },
+      {
+        "group": "paced and derived 30-minute streaming replay copies",
+        "workspace_file_entries": 5,
+        "why": "constructed operational test, not a continuous natural meeting",
+        "provenance": "docs/V0.9.0_CONTINUOUS_STREAMING_PHASE7.md"
+      },
+      {
+        "group": "unclassified personal media and ambiguous or invalid test media",
+        "why": "no documented authorization and eligibility for this evaluation"
+      }
+    ]
+  },
+  "pending_case_slots": [
+    {"tier": "short", "target_minutes": [5, 10], "eligible_case_id": null, "status": "missing"},
+    {"tier": "medium", "target_minutes": [15, 30], "eligible_case_id": null, "status": "missing"},
+    {"tier": "multi_topic", "target_minutes": [30, 60], "eligible_case_id": null, "status": "missing"},
+    {
+      "tier": "long_or_challenging",
+      "target_minutes": [60, null],
+      "eligible_case_id": null,
+      "status": "missing",
+      "current_admission": "At most 3,600 seconds and 100 MiB. Progression requires earlier gates. Longer input exceeds the default duration cap."
+    }
+  ],
+  "first_input": {
+    "required": "One real multi-participant conversational Persian meeting of approximately 5 to 10 minutes and its local path",
+    "preferred_format": "16 kHz mono PCM16 WAV",
+    "authorization": "Participant authorization for recording, offline transcription, extraction and evaluation. Record allowed reviewer access and retention before processing.",
+    "publish_or_share_permission": "separate and optional",
+    "preferred_reference": "independent timestamped Persian transcript and decision/action annotations",
+    "reference_when_missing": "recording can enter only the authorized technical and annotation stages. Quantitative accuracy stays unverified."
+  },
+  "register_case_in_private_local_storage": {
+    "case_id": null,
+    "duration_seconds": null,
+    "natural_meeting_and_language_confirmed": null,
+    "participant_count_or_unknown": null,
+    "container_rate_channels_bit_depth": null,
+    "authorized_original_and_derivative_sha256": null,
+    "custodian_authorization_reference": null,
+    "permitted_reviewers_and_use": null,
+    "retention_withdrawal_and_export_scope": null,
+    "reference_transcript_status": null
+  }
+}

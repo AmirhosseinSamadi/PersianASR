@@ -10,6 +10,7 @@ import re
 import secrets
 import socket
 import subprocess
+import sys
 import tempfile
 from contextlib import ExitStack, contextmanager
 from copy import deepcopy
@@ -23,6 +24,7 @@ from pydantic import Field, model_validator
 
 from persianasr.evaluation.inputs import strict_json
 from persianasr.meeting import AnalysisContent, ProviderIdentity, verify
+from persianasr.meeting_resources import MIN_AVAILABLE_RAM, available_ram
 from persianasr.schemas import Contract
 
 PROMPT = """شما تحلیلگر محافظه‌کار جلسهٔ فارسی هستید. فقط JSON مطابق طرح خواسته‌شده بنویسید.
@@ -86,6 +88,17 @@ class LocalLLMConfig(Contract):
     max_regions_per_batch: int = Field(default=8, ge=1, le=64)
     batches_per_process: int = Field(default=1, ge=1, le=8)
     pipeline: Literal["legacy", "evidence_first"] = "legacy"
+    canonical_extraction: Literal[
+        "w3_3",
+        "compact",
+        "compact_typed",
+        "compact_qualifiers",
+        "compact_receipts",
+        "compact_source_spans",
+    ] = "w3_3"
+    semantic_verification: Literal[
+        "off", "rules", "verify", "reconcile", "focused", "source_typed"
+    ] = "off"
     cache_ram_mib: int | None = Field(default=None, ge=0, le=8192)
     host_buffer: bool = True
     synthesis: bool = False
@@ -111,6 +124,15 @@ class LocalInferenceError(RuntimeError):
     pass
 
 
+class RuntimeCleanupError(LocalInferenceError):
+    """The owned inference process has not been observed to exit."""
+
+
+class MemoryFloorError(LocalInferenceError):
+    def __init__(self):
+        super().__init__("حداقل ۲ گیبی‌بایت حافظهٔ آزاد تأیید نشد؛ تحلیل متوقف شد.")
+
+
 class OwnedLlamaServer:
     def __init__(self, config, cancel):
         self.config, self.cancel = config, cancel
@@ -124,9 +146,7 @@ class OwnedLlamaServer:
         if monotonic() >= self.deadline:
             raise LocalInferenceError("Local analysis total deadline exceeded")
         if getattr(getattr(self, "sampler", None), "ram_pressure", False):
-            raise LocalInferenceError(
-                "System RAM crossed the critical safety floor; local analysis stopped"
-            )
+            raise MemoryFloorError()
         if self.process and self.process.poll() is not None:
             raise LocalInferenceError(
                 "Local runtime exited; inspect model compatibility and GPU/RAM"
@@ -213,6 +233,9 @@ class OwnedLlamaServer:
         with socket.socket() as reservation:
             reservation.bind(("127.0.0.1", 0))
             self.port = reservation.getsockname()[1]
+        available = available_ram()
+        if available is None or available < MIN_AVAILABLE_RAM:
+            raise MemoryFloorError()
         self.log = tempfile.TemporaryFile(mode="w+b")
         command = [
             str(config.executable),
@@ -298,7 +321,7 @@ class OwnedLlamaServer:
                     self.check()
                     self.cancel.wait(0.1)
         except BaseException:
-            self.__exit__(None, None, None)
+            self.__exit__(*sys.exc_info())
             raise
 
     def watch(self):
@@ -350,6 +373,10 @@ class OwnedLlamaServer:
                     self.log.read()
                 )
             self.log.close()
+        if not args[0] and getattr(self, "sampler", None):
+            minimum = self.resource_metrics["minimum_system_available_bytes"]
+            if self.sampler.ram_pressure or minimum is None or minimum < MIN_AVAILABLE_RAM:
+                raise MemoryFloorError()
 
     def prompt(self, payload):
         result = self.request(
@@ -376,6 +403,14 @@ class OwnedLlamaServer:
         return len(tokens)
 
     def complete(self, prompt, *, output_tokens=None):
+        grammar = getattr(self, "output_grammar", None)
+        structure = (
+            {"grammar": grammar}
+            if grammar is not None
+            else {
+                "json_schema": getattr(self, "output_schema", AnalysisContent.model_json_schema())
+            }
+        )
         response = self.request(
             "/completion",
             {
@@ -383,7 +418,7 @@ class OwnedLlamaServer:
                 "n_predict": output_tokens or self.config.output_tokens,
                 "temperature": self.config.temperature,
                 "seed": self.config.seed,
-                "json_schema": getattr(self, "output_schema", AnalysisContent.model_json_schema()),
+                **structure,
                 "stream": False,
                 "cache_prompt": False,
             },
@@ -429,8 +464,27 @@ class LlamaMeetingProvider:
         if remaining <= 0:
             raise LocalInferenceError("Local analysis total deadline exceeded")
         config = self.config.model_copy(update={"timeout_seconds": remaining})
-        with OwnedLlamaServer(config, self.cancel) as server:
-            yield server
+        server = OwnedLlamaServer(config, self.cancel)
+        try:
+            with server:
+                yield server
+        finally:
+            if server.process is not None and server.process.poll() is None:
+                raise RuntimeCleanupError("Local runtime exit could not be confirmed")
+
+    def infer_canonical(self, source, *, overview, presentation, report_id, revision, created_at):
+        """Use the owned runtime for typed extraction and assemble an uncommitted W1 record."""
+        from persianasr.meeting_inference import infer_canonical
+
+        return infer_canonical(
+            self,
+            source,
+            overview=overview,
+            presentation=presentation,
+            report_id=report_id,
+            revision=revision,
+            created_at=created_at,
+        )
 
     def infer(self, source, source_chunks):
         if self.config.pipeline == "evidence_first":
@@ -804,14 +858,6 @@ class LlamaMeetingProvider:
         if self.metrics.get("peak_gpu_mib") is not None and self.metrics["peak_gpu_mib"] > 3584:
             raise LocalInferenceError("GPU memory exceeded the accepted 3584 MiB budget")
         minimum = self.metrics.get("minimum_system_available_bytes")
-        if minimum is not None and minimum < 2 * 1024**3:
-            result = result.model_copy(
-                update={
-                    "warnings": (
-                        *result.warnings,
-                        "حافظهٔ آزاد کمتر از ۲ گیبی‌بایت بود؛ پیش از نمایش صنعتی بازبینی شود.",
-                    )
-                }
-            )
-            output = result.model_dump_json()
+        if minimum is not None and minimum < MIN_AVAILABLE_RAM:
+            raise MemoryFloorError()
         return output

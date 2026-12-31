@@ -1,0 +1,72 @@
+'use strict';
+const assert=require('node:assert/strict');
+
+module.exports=async({act,click,wait,shot,ev,fill,evidence})=>{
+  const change=(selector,value)=>ev('(()=>{const e=document.querySelector('+JSON.stringify(selector)+');e.value='+JSON.stringify(value)+';e.dispatchEvent(new Event("change",{bubbles:true}));})()');
+  await wait('speakerView?.status==="ready"');
+  const metrics=evidence.long={};
+  const t=Date.now();
+  await act('reader');
+  await wait('document.querySelector("#speaker-filter")&&!!document.querySelector("[data-region]")');
+  metrics.regions=await ev('document.querySelectorAll("[data-region]").length');
+  metrics.render_ms=Date.now()-t;
+  assert.equal(metrics.regions,await ev('source.regions.length'));
+  const track=await ev('Object.values(speakerView.attribution).find(a=>a.state==="single")?.speakers[0]');
+  assert(track);
+  const started=Date.now();
+  await change('#speaker-filter',track);
+  metrics.filtered=await ev('document.querySelectorAll("[data-region]").length');
+  metrics.filter_ms=Date.now()-started;
+  assert(metrics.filtered>0&&metrics.filtered<metrics.regions);
+  assert(await ev('[...document.querySelectorAll("[data-region]")].every(e=>speakerView.attribution[e.dataset.region].speakers.includes(speakerFilter))'));
+  await shot('filtered');
+  if(process.env.W611_CASE){
+    await change('#speaker-filter','@ambiguous');
+    metrics.ambiguous=await ev('document.querySelectorAll("[data-region]").length');
+    assert(metrics.ambiguous>0);
+    assert(await ev('[...document.querySelectorAll("[data-region]")].every(e=>e.innerText.includes(attributionStates.ambiguous)&&e.querySelectorAll(".speaker-chip").length===2)'));
+    await shot('mixed');
+  }
+  await change('#speaker-filter','');
+  await ev('document.querySelector(".speaker-timeline").open=true');
+  const turn=await ev('speakerView.turns.at(-1)');
+  metrics.target=turn.start_frame/await ev('speakerView.sample_rate');
+  await ev('window.lastSeek=-1;audio.addEventListener("seeked",()=>window.lastSeek=audio.currentTime,{once:true});true');
+  await act('speaker-play',turn.id);
+  await wait('window.lastSeek>=0&&!audio.paused','distant turn seek');
+  metrics.actual=await ev('lastSeek');
+  assert(Math.abs(metrics.actual-metrics.target)<.25);
+  await ev('audio.pause()');
+  await shot('timeline');
+  await ev('document.querySelector(".speaker-timeline").open=false');
+  await act('speaker-region');
+  const other=await ev('currentTracks().find(t=>t.id!==document.querySelector("#speaker-edit [name=target]").value).id');
+  await change('#speaker-edit [name=target]',other);
+  await change('#speaker-edit [name=note]','آزمون انتساب دستی روی فایل ساختگی');
+  await click('#speaker-edit button');
+  await wait('speakerView.revision.revision===2&&Object.values(speakerView.attribution).some(a=>a.origin==="human")');
+  await act('return-doc');
+  const region=await ev('[...source.regions].reverse().find(r=>r.end-r.start>2&&r.start>audio.duration/2)');
+  assert(region);
+  const sec=Math.floor(region.start)+1;
+  await act('mode','assistant');
+  await wait('!!document.querySelector("#assistant-question")&&!!assistantView?.binding');
+  await fill('#assistant-question','رونوشت زمان '+String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')+' را بیار');
+  await click('#assistant-form button[type=submit]');
+  await wait('assistantView?.turns.length===1','assistant time lookup');
+  const refs=await ev('assistantView.turns[0].answer.groups.flatMap(g=>g.citations)');
+  assert(refs.some(c=>c.region_id===region.id&&region.text.includes(c.quote)));
+  metrics.citation=region.id;
+  await shot('retrieval');
+  if(process.env.W611_CASE){
+    const ordinal=await ev('currentTracks()[0].ordinal');
+    await fill('#assistant-question','گویندهٔ '+ordinal+' چه گفت؟');
+    await click('#assistant-form button[type=submit]');
+    await wait('assistantView?.turns.length===2','speaker lookup');
+    const citations=await ev('assistantView.turns.at(-1).answer.groups.flatMap(g=>g.citations)');
+    assert(citations.length>0&&citations.every(c=>c.speaker_state==='single'&&c.speakers.length===1&&c.speakers[0].ordinal===ordinal));
+    metrics.speakerCitations=citations.map(c=>c.region_id);
+    await shot('speaker-query');
+  }
+  await act('mode','appearance');
+};

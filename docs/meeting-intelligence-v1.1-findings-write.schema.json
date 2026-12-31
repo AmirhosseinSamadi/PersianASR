@@ -1,0 +1,453 @@
+{
+  "$defs": {
+    "Accept": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "accept",
+          "title": "Op",
+          "type": "string"
+        },
+        "target_fact_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Target Fact Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "target_fact_id"
+      ],
+      "title": "Accept",
+      "type": "object"
+    },
+    "Add": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "add",
+          "title": "Op",
+          "type": "string"
+        },
+        "fact": {
+          "$ref": "#/$defs/HumanFact"
+        }
+      },
+      "required": [
+        "op",
+        "fact"
+      ],
+      "title": "Add",
+      "type": "object"
+    },
+    "CalendarDate": {
+      "additionalProperties": false,
+      "properties": {
+        "calendar": {
+          "enum": [
+            "persian",
+            "gregorian"
+          ],
+          "title": "Calendar",
+          "type": "string"
+        },
+        "date": {
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "title": "Date",
+          "type": "string"
+        }
+      },
+      "required": [
+        "calendar",
+        "date"
+      ],
+      "title": "CalendarDate",
+      "type": "object"
+    },
+    "Deadline": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "maxItems": 128,
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "normalized": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CalendarDate"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "text",
+        "evidence",
+        "normalized"
+      ],
+      "title": "Deadline",
+      "type": "object"
+    },
+    "HumanFact": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "discussion",
+            "proposal",
+            "agreement",
+            "confirmed_decision",
+            "conditional_decision",
+            "revised_decision",
+            "cancelled_decision",
+            "disputed_decision",
+            "action_commitment",
+            "suggested_action",
+            "open_question",
+            "risk",
+            "blocker"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "state": {
+          "anyOf": [
+            {
+              "enum": [
+                "active",
+                "pending_condition",
+                "superseded",
+                "cancelled",
+                "disputed",
+                "committed",
+                "conditional",
+                "withdrawn",
+                "open",
+                "resolved"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "State"
+        },
+        "text": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "maxItems": 128,
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Qualifier"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "owner": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Qualifier"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "deadline": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Deadline"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "relations": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Relation"
+          },
+          "maxItems": 128,
+          "title": "Relations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "kind",
+        "state",
+        "text",
+        "evidence"
+      ],
+      "title": "HumanFact",
+      "type": "object"
+    },
+    "Qualifier": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "maxItems": 128,
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "evidence"
+      ],
+      "title": "Qualifier",
+      "type": "object"
+    },
+    "Reference": {
+      "additionalProperties": false,
+      "properties": {
+        "region_id": {
+          "pattern": "^r-[0-9a-f]{32}$",
+          "title": "Region Id",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "support",
+            "qualifies",
+            "contradicts",
+            "history",
+            "answer"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "region_id",
+        "quote",
+        "role"
+      ],
+      "title": "Reference",
+      "type": "object"
+    },
+    "Reject": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "reject",
+          "title": "Op",
+          "type": "string"
+        },
+        "target_fact_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Target Fact Id",
+          "type": "string"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "op",
+        "target_fact_id"
+      ],
+      "title": "Reject",
+      "type": "object"
+    },
+    "Relation": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "supersedes",
+            "cancels",
+            "conflicts_with",
+            "answers"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "target_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Target Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "target_id"
+      ],
+      "title": "Relation",
+      "type": "object"
+    },
+    "Replace": {
+      "additionalProperties": false,
+      "properties": {
+        "op": {
+          "const": "replace",
+          "title": "Op",
+          "type": "string"
+        },
+        "target_fact_id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Target Fact Id",
+          "type": "string"
+        },
+        "fact": {
+          "$ref": "#/$defs/HumanFact"
+        }
+      },
+      "required": [
+        "op",
+        "target_fact_id",
+        "fact"
+      ],
+      "title": "Replace",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "expected_revision": {
+      "minimum": 0,
+      "title": "Expected Revision",
+      "type": "integer"
+    },
+    "expected_source_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Expected Source Fingerprint",
+      "type": "string"
+    },
+    "operations": {
+      "items": {
+        "discriminator": {
+          "mapping": {
+            "accept": "#/$defs/Accept",
+            "add": "#/$defs/Add",
+            "reject": "#/$defs/Reject",
+            "replace": "#/$defs/Replace"
+          },
+          "propertyName": "op"
+        },
+        "oneOf": [
+          {
+            "$ref": "#/$defs/Add"
+          },
+          {
+            "$ref": "#/$defs/Replace"
+          },
+          {
+            "$ref": "#/$defs/Accept"
+          },
+          {
+            "$ref": "#/$defs/Reject"
+          }
+        ]
+      },
+      "maxItems": 4096,
+      "minItems": 1,
+      "title": "Operations",
+      "type": "array"
+    },
+    "reviewer_label": {
+      "anyOf": [
+        {
+          "maxLength": 20000,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reviewer Label"
+    },
+    "assessed_region_ids": {
+      "anyOf": [
+        {
+          "items": {
+            "pattern": "^r-[0-9a-f]{32}$",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Assessed Region Ids"
+    },
+    "create_revision_from_reviewed": {
+      "default": false,
+      "title": "Create Revision From Reviewed",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "expected_revision",
+    "expected_source_fingerprint",
+    "operations"
+  ],
+  "title": "FindingWrite",
+  "type": "object"
+}

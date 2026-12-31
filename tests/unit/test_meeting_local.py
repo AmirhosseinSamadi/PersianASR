@@ -244,6 +244,12 @@ def test_owned_runtime_process_cleanup_without_native_inference(tmp_path, monkey
 
     monkeypatch.setattr(local.subprocess, "Popen", spawn)
     monkeypatch.setattr(OwnedLlamaServer, "request", lambda self, *args: {"status": "ok"})
+    for unavailable in (None, 2**31 - 1):
+        monkeypatch.setattr(local, "available_ram", lambda value=unavailable: value)
+        with pytest.raises(local.MemoryFloorError), OwnedLlamaServer(cfg, Event()):
+            pytest.fail("must not launch below the floor")
+    assert not commands
+    monkeypatch.setattr(local, "available_ram", lambda: 2**31)
     with OwnedLlamaServer(cfg, Event()):
         assert not process.stopped
     assert process.stopped

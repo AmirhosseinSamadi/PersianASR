@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-19",
+  "decision": "controlled offline demonstration on the provisioned machine",
+  "production_generation_enabled": false,
+  "public_release_approved": false,
+  "resource_feasibility": "B - conditional on available host memory",
+  "provenance": "engineering tests and browser observations; independent evaluation pending",
+  "native": {
+    "cases": 30,
+    "by_suite": {
+      "original": {
+        "draft": 6,
+        "evidence_composed": 3
+      },
+      "heldout": {
+        "draft": 8,
+        "evidence_composed": 2
+      },
+      "new_decision_heldout": {
+        "draft": 3,
+        "evidence_composed": 4
+      },
+      "fresh_c": {
+        "evidence_composed": 4
+      }
+    },
+    "accepted_model_drafts": 17,
+    "evidence_composed": 13,
+    "plain_fallbacks": 0,
+    "raw_native_records_same_source_and_report_content_vs_preceding_mvp": 22,
+    "final_display_same_source_and_report_content_vs_preceding_mvp": 30,
+    "unchanged_raw_calls_vs_c13c": 30,
+    "unchanged_extraction_vs_c13c": 30,
+    "regressed_previously_accepted": 0,
+    "referenced_source_regions": 390,
+    "topic_linked_regions": 390,
+    "gold_cases_mechanically_matched": 4,
+    "seconds": 830.313,
+    "minimum_available_bytes": 3061776384,
+    "peak_vram_mib": 3063.0,
+    "failed_resource_cases": []
+  },
+  "studio": {
+    "job": "b267ee8f-7710-4558-9779-32b430cfa281",
+    "audio_seconds": 122.02133333333333,
+    "asr_seconds": 12.476459900004556,
+    "asr_device": "cuda",
+    "asr_fallback": false,
+    "source_regions": 24,
+    "generated_origin": "evidence_composed",
+    "extracted_decisions": 0,
+    "extracted_actions": 0,
+    "topics": 13,
+    "generated_source_revision": 1,
+    "saved_report_revision": 2,
+    "last_report_status": "edited",
+    "current_source_revision": 2,
+    "normal_configuration_after_restart": {
+      "generation_status": 503,
+      "report_unchanged": true,
+      "job": "b267ee8f-7710-4558-9779-32b430cfa281"
+    },
+    "asr_artifacts_verified": 18,
+    "changed_asr_artifacts": [],
+    "matched_input_audio": true,
+    "all_source_region_text_and_ids_preserved": true,
+    "llm_seconds": 58.671999999991385,
+    "minimum_available_bytes": 3233742848,
+    "peak_vram_mib": 3148.0,
+    "placement": [
+      [
+        "37",
+        "37"
+      ]
+    ],
+    "rejection_reasons": [
+      "Model output/context limit reached; no partial report committed",
+      "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+    ]
+  },
+  "historical_preservation": {
+    "historical_files": 9207,
+    "changed": []
+  },
+  "tests": {
+    "python_passed": 721,
+    "python_skipped": 3,
+    "javascript_passed": 134,
+    "ruff_check": "pass",
+    "ruff_format": "pass",
+    "pip_check": "pass"
+  },
+  "visual_qa": "docs/FINAL_VISUAL_QA.md",
+  "packaged_startup": {
+    "extracted_source_import": true,
+    "http": 200,
+    "empty_store": true,
+    "strict_asr_profile_available": true,
+    "assets": {
+      "studio.js": "d2a97d9f3fa3645edc50dfd39f86a40a78264c61038c26ce0e99bb6ba0fcb97f",
+      "studio.css": "d6d1fe5e895afc9aa6594d3a1b73f0fa19789c51b32e170e03bd445dbd969636",
+      "meeting.js": "a7e418a1411711ab2f11b20ac26217080adef6ae96a85321443e12ce78e50abb"
+    },
+    "native_inference_in_package_smoke": false
+  },
+  "reviewers": {
+    "A": {
+      "submitted": 0,
+      "total": 30
+    },
+    "B": {
+      "submitted": 0,
+      "total": 30
+    }
+  },
+  "blockers": [
+    "shared-host RAM floor previously violated",
+    "free prose failed in 13/30 cases and integrated demo",
+    "independent Persian review and consented multi-speaker evaluation pending"
+  ]
+}

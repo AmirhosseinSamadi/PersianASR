@@ -1,0 +1,79 @@
+........................................................................ [  7%]
+........................................................................ [ 14%]
+..........................................F............................. [ 22%]
+........................................................................ [ 29%]
+........................................................................ [ 37%]
+........................................................................ [ 44%]
+........................................................................ [ 51%]
+........................................................................ [ 59%]
+........................................................................ [ 66%]
+........................................................................ [ 74%]
+........................................................................ [ 81%]
+........................................................................ [ 88%]
+........................................................................ [ 96%]
+....................................                                     [100%]
+================================== FAILURES ===================================
+_______________ test_busy_job_is_rejected_without_queue_growth ________________
+
+studio = (<persianasr.studio.StudioServer object at 0x000001F7CD0963C0>, <persianasr.studio.StudioState object at 0x000001F7CD095AC0>)
+wav_factory = <function wav_factory.<locals>.create at 0x000001F7CD0E6340>
+
+    def test_busy_job_is_rejected_without_queue_growth(studio, wav_factory):
+        started, release = Event(), Event()
+    
+        class Blocking(MockBackend):
+            def transcribe(self, audio, config):
+                started.set()
+                release.wait(timeout=2)
+                return super().transcribe(audio, config)
+    
+        state = studio[1]
+        state.registry = ModelRegistry()
+        state.registry.register("mock", Blocking)
+        body = wav_factory().read_bytes()
+        try:
+            status, first = request(studio, "POST", "/api/jobs?backend=mock&mode=short", body)
+            assert status == 202 and started.wait(timeout=1)
+>           assert request(studio, "POST", "/api/jobs?backend=mock&mode=short", body)[0] == 409
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\integration\test_studio.py:265: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\integration\test_studio.py:71: in request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+C:\Users\p Lenovo\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\http\client.py:1478: in getresponse
+    response.begin()
+C:\Users\p Lenovo\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\http\client.py:343: in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+C:\Users\p Lenovo\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\http\client.py:304: in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <socket.SocketIO object at 0x000001F7CD04A0B0>
+b = <memory at 0x000001F7CD174AC0>
+
+    def readinto(self, b):
+        """Read up to len(b) bytes into the writable buffer *b* and return
+        the number of bytes read.  If the socket is non-blocking and no bytes
+        are available, None is returned.
+    
+        If *b* is non-empty, a 0 return value indicates that the connection
+        was shutdown at the other end.
+        """
+        self._checkClosed()
+        self._checkReadable()
+        if self._timeout_occurred:
+            raise OSError("cannot read from timed out object")
+        while True:
+            try:
+>               return self._sock.recv_into(b)
+                       ^^^^^^^^^^^^^^^^^^^^^^^
+E               ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+C:\Users\p Lenovo\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\socket.py:720: ConnectionAbortedError
+=========================== short test summary info ===========================
+FAILED tests/integration/test_studio.py::test_busy_job_is_rejected_without_queue_growth
+1 failed, 971 passed, 11 deselected in 113.02s (0:01:53)

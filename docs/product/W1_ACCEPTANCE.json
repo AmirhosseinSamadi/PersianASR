@@ -1,0 +1,121 @@
+{
+  "schema_version": "persianasr-w1-acceptance-1.0",
+  "milestone": "W1 canonical meeting report foundation",
+  "date": "2026-11-26",
+  "application_scope": "controlled single-user offline Windows demo",
+  "baseline": {
+    "commit": "37e356e65f39590549fb28d7b8e41a55ebadb284",
+    "application_version": "0.9.0",
+    "worktree_modified_tracked": 21,
+    "worktree_untracked_entries_normal_status": 89,
+    "python": {
+      "passed": 720,
+      "skipped": 2,
+      "deselected": 2
+    },
+    "studio_javascript": {
+      "passed": 134,
+      "suites": 6
+    }
+  },
+  "runtime": {
+    "platform": "Windows",
+    "python": "3.12.14",
+    "pytest": "8.4.2",
+    "node": "26.13.1",
+    "provider_recaps_executed": false,
+    "native_pretrained_acceptance": false
+  },
+  "results": {
+    "w1_tests": {
+      "passed": 52,
+      "failed": 0,
+      "skipped": 0,
+      "fixture_reports_reopened": 2,
+      "negative_fixture_mutations": 29
+    },
+    "studio_javascript": {
+      "passed": 134,
+      "failed": 0,
+      "skipped": 0,
+      "cancelled": 0,
+      "files": [
+        "studio_drafts.test.cjs",
+        "studio_live_recovery.test.cjs",
+        "studio_live.test.cjs",
+        "studio_meeting.test.cjs",
+        "studio_recorder.test.cjs",
+        "studio_workspace.test.cjs"
+      ]
+    },
+    "static": {
+      "ci_lint_scope": "src tests scripts",
+      "ruff_lint": "pass",
+      "ruff_format": "pass",
+      "ruff_files_checked": 143,
+      "pip_check": "pass",
+      "git_diff_check": "pass",
+      "repository_wide_lint": "existing generated diagnostic files outside CI scope reported findings"
+    },
+    "python": {
+      "passed": 772,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 2,
+      "blocked": 0,
+      "elapsed_seconds": 72.63,
+      "selection": "not gpu and not real_model",
+      "skipped_tests": [
+        {
+          "test": "test_actual_flac_roundtrip",
+          "reason": "FFmpeg/ffprobe missing on PATH"
+        },
+        {
+          "test": "test_actual_corrupt_compressed_file_fails",
+          "reason": "FFmpeg/ffprobe missing on PATH"
+        }
+      ],
+      "deselected_tests": [
+        {
+          "test": "test_real_cuda_load_infer_reuse_and_unload",
+          "marker": "gpu"
+        },
+        {
+          "test": "test_real_persian_recording",
+          "marker": "real_model"
+        }
+      ],
+      "optional_cpu_random_weight_and_silero_smoke_executed": true
+    }
+  },
+  "release_pending": [
+    "C1.2J independent review of Persian semantics on separate human and ASR transcript tracks",
+    "Long-meeting resource and playback qualification",
+    "Second Windows machine",
+    "FFmpeg and ffprobe coverage",
+    "Expanded CI suite selection",
+    "Generated artifact privacy and retention",
+    "Distribution dependency provenance",
+    "Cryptographic retained-audio identity for an out-of-band replacement with matching metadata"
+  ],
+  "evidence_files": [
+    "tests/unit/test_meeting_intelligence.py",
+    "tests/integration/test_studio_intelligence.py",
+    "tests/fixtures/meeting-intelligence-v1.fa.json",
+    "tests/fixtures/meeting-intelligence-v1-invalid.json"
+  ],
+  "next_milestone": "W2 local report workspace and review on synthetic data",
+  "disposition": "PASS",
+  "gates": {
+    "typed_versioned_contract": "PASS",
+    "synthetic_create_serialize_and_reopen": "PASS",
+    "evidence_against_saved_snapshot": "PASS",
+    "stale_and_concurrent_write_rejection": "PASS",
+    "review_and_historical_protection": "PASS",
+    "original_asr_legacy_and_export_preservation": "PASS",
+    "atomic_failure_preservation": "PASS",
+    "deterministic_fixture_tests": "PASS",
+    "existing_regression_behavior": "PASS",
+    "production_ai_generation_disabled": "PASS"
+  }
+}

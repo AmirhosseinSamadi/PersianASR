@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "reference": "Supplementary fresh spoken-Persian coverage, frozen against the unchanged selected policy before inference.",
+  "cases": [
+    {
+      "id": "fresh-spoken",
+      "cohort": "fresh",
+      "title": "آزمون مصنوعی W3.5.2 | گفت‌وگوی محاوره‌ای",
+      "regions": [
+        "خب بچه‌ها، تصویب شد لینک دمو فقط دست تیم QA باشه.",
+        "اینکه لینک رو عمومی کنیم فقط پیشنهاد بود؛ قبول نشد.",
+        "لازم است لاگ‌ها رو بگیریم؛ هنوز کسی مسئولیت رو قبول نکرده.",
+        "من، مینا، فایل PDF رو تا دوشنبه می‌فرستم.",
+        "راستی با لینک قبلی چی‌کار کنیم؟ فعلاً جواب نداریم."
+      ],
+      "gold": [
+        {"slot":1,"kind":"confirmed_decision","state":"active"},
+        {"slot":2,"kind":"proposal","state":null,"optional_omission":true},
+        {"slot":4,"kind":"action_commitment","state":"committed","owner":"مینا","deadline":"تا دوشنبه"},
+        {"slot":5,"kind":"open_question","state":"open"}
+      ],
+      "abstain_slots": [3]
+    }
+  ]
+}

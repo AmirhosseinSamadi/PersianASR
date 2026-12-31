@@ -91,6 +91,20 @@ def bundle_manifest(directory: Path) -> dict:
     return value
 
 
+def matches_compute_type(device: str, requested: str, actual: str) -> bool:
+    """Keep the request distinct from CTranslate2's effective CPU INT8 name."""
+    return requested == actual or (
+        device == "cpu" and requested == "int8" and actual == "int8_float32"
+    )
+
+
+def cpu_compute_type(requested, ct2):
+    precision = "int8" if requested == "auto" else requested
+    if precision not in ct2.get_supported_compute_types("cpu"):
+        raise BackendError("Unsupported CPU compute type")
+    return precision
+
+
 def select_device(settings: FasterWhisperConfig, ct2) -> tuple[str, str, tuple[str, ...]]:
     warnings = ()
     if settings.device != "cpu":
@@ -107,9 +121,7 @@ def select_device(settings: FasterWhisperConfig, ct2) -> tuple[str, str, tuple[s
             if not settings.allow_cpu_fallback:
                 raise BackendError("CUDA unavailable or compute type unsupported") from exc
             warnings = ("CUDA unavailable or incompatible; explicit CPU int8 fallback selected",)
-    precision = "int8" if settings.compute_type == "auto" or warnings else settings.compute_type
-    if precision not in ct2.get_supported_compute_types("cpu"):
-        raise BackendError("Unsupported CPU compute type")
+    precision = cpu_compute_type("int8" if warnings else settings.compute_type, ct2)
     return "cpu", precision, warnings
 
 
@@ -164,29 +176,22 @@ class FasterWhisperBackend(ASRBackend):
 
             self.device, self.precision, self.warnings = select_device(self.settings, ctranslate2)
             try:
-                self._model = self._create(WhisperModel)
-                native = self._model.model
-                actual_device = getattr(native, "device", self.device)
-                actual_precision = getattr(native, "compute_type", self.precision)
-                if actual_device != self.device or (
-                    self.device == "cuda" and actual_precision != self.precision
-                ):
-                    raise BackendError("Native execution differs from requested device/compute")
+                self._load_selected_model(WhisperModel)
             except Exception:
                 if self.device != "cuda" or not self.settings.allow_cpu_fallback:
                     raise
                 self.unload()
-                self.device, self.precision = "cpu", "int8"
+                self.device, self.precision = "cpu", cpu_compute_type("int8", ctranslate2)
                 self.warnings += ("CUDA model initialization failed; CPU int8 fallback selected",)
-                self._model = self._create(WhisperModel)
+                self._load_selected_model(WhisperModel)
         except Exception as exc:
             self.unload()
             raise BackendError(
                 "Accelerated initialization failed; check local bundle and CUDA/cuDNN libraries"
             ) from exc
 
-    def _create(self, factory):
-        return factory(
+    def _load_selected_model(self, factory):
+        self._model = factory(
             str(self.settings.model_directory.resolve()),
             device=self.device,
             compute_type=self.precision,
@@ -194,6 +199,13 @@ class FasterWhisperBackend(ASRBackend):
             num_workers=1,
             local_files_only=True,
         )
+        native = self._model.model
+        actual_device = getattr(native, "device", self.device)
+        actual_precision = getattr(native, "compute_type", self.precision)
+        if actual_device != self.device or not matches_compute_type(
+            self.device, self.precision, actual_precision
+        ):
+            raise BackendError("Native execution differs from requested device/compute")
 
     def unload(self):
         if self._model is not None:
@@ -227,14 +239,16 @@ class FasterWhisperBackend(ASRBackend):
             if self.device != "cuda" or not self.settings.allow_cpu_fallback:
                 raise BackendError("Accelerated inference failed; no implicit retry") from exc
             self.unload()
+            import ctranslate2
             from faster_whisper import WhisperModel
 
-            self.device, self.precision = "cpu", "int8"
-            self.warnings += ("CUDA inference failed (possibly OOM); retried once on CPU int8",)
             try:
-                self._model = self._create(WhisperModel)
+                self.device, self.precision = "cpu", cpu_compute_type("int8", ctranslate2)
+                self._load_selected_model(WhisperModel)
+                self.warnings += ("CUDA inference failed (possibly OOM); retried once on CPU int8",)
                 return self.transcribe(audio, config)
             except Exception as fallback_exc:
+                self.unload()
                 raise BackendError(
                     "CPU recovery failed; restart or unload the model"
                 ) from fallback_exc

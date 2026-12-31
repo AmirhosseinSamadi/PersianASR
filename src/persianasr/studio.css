@@ -442,3 +442,111 @@ pre { font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; background:
 #meeting-content{overflow-wrap:anywhere}
 #meeting-content textarea{width:100%;min-height:14rem;box-sizing:border-box}
 #meeting-content button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+
+/* Meeting library, input and the two reading modes share a single Studio store. */
+:root {
+  --ink:#192f33; --muted:#50656a; --primary:#095e59; --primary-hover:#064641;
+  --primary-soft:#e5f3ee; --line:#cddbd8; --surface-soft:#f4f8f6; --background:#f3f6f4;
+}
+body {font-size:15px}
+.workspace {max-width:1180px;margin:auto;padding:24px clamp(16px,4vw,48px) 48px;min-height:80vh}
+.studio-navigation {padding:12px max(4vw,calc((100vw - 1092px)/2));border-bottom:1px solid var(--line);gap:20px}
+.studio-navigation .brand {font-family:inherit;font-size:18px;font-weight:700;letter-spacing:0;background:transparent;color:var(--ink);padding:0}
+.studio-navigation .brand:hover:enabled {background:transparent;box-shadow:none}
+.logo {background:var(--primary);color:white;border-radius:12px;width:42px;height:42px}
+.studio-navigation nav {margin-inline-start:16px}
+.studio-navigation .pill {margin-inline-start:auto;white-space:nowrap}
+.studio-navigation .navitem {background:transparent;color:var(--muted);border:0;box-shadow:none;min-height:44px;border-radius:8px}
+.studio-navigation .navitem[aria-current] {background:var(--primary-soft);color:var(--primary)}
+#new-session {padding-inline:17px;border-radius:9px}
+#session-nav:disabled {display:none}
+.workspace[data-page="home"] :is(.grid,.workflow-heading,.journey,.diagnostics),
+.workspace:not([data-page="home"]) :is(.intro,.history),
+.workspace:not([data-page="input"]) :is(.workflow-heading,.journey,.input-panel,.diagnostics),
+#workspace[data-page="input"] #review {display:none}
+.workspace[data-page="home"] .intro {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 28px;margin:0 0 16px;background:#123e40;color:#fff;border:0;border-radius:16px}
+.intro .intro-copy {max-width:70%;position:static}
+.intro h1,.intro p {color:inherit}
+.intro h1 {font-size:clamp(24px,3vw,32px);line-height:1.5;margin:0}
+.intro .intro-copy p {color:#d7e9e4;font-size:14px;margin:2px 0 0}
+#home-create {background:#cce6a7;color:#173c31;font-weight:650}
+#home-create:hover {background:#e0f4c2}
+#session-count {font-variant-numeric:tabular-nums}
+#workspace .grid {grid-template-columns:minmax(0,1fr)}
+#workspace[data-page="input"] .input-panel {display:block;max-width:780px;width:100%;margin:auto}
+#workspace[data-page="input"] .journey {display:flex;max-width:780px;margin:0 auto 16px}
+#workspace[data-page="input"] .workflow-heading {display:block;max-width:780px;margin:0 auto 16px}
+.workflow-heading h1 {font-size:27px}
+.panel,.history {border:1px solid var(--line);border-radius:16px}
+.history h2,.result-panel h2 {font-size:22px}
+.history .panel-head {align-items:center}
+.history-filters {grid-template-columns:minmax(180px,3fr) minmax(150px,1fr)}
+#history {grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));max-height:none;gap:12px}
+#history button {position:relative;align-content:start;gap:10px;padding:16px 18px;padding-inline-end:40px;border-radius:12px}
+#history button::after {content:"";position:absolute;inset-inline-end:20px;top:23px;width:7px;height:7px;border-left:2px solid var(--primary);border-bottom:2px solid var(--primary);transform:rotate(45deg)}
+.history-title {font-size:17px;color:var(--ink);overflow-wrap:anywhere}
+.history-meta {display:flex;flex-wrap:wrap;gap:6px;font-size:12px;align-items:center;color:var(--muted)}
+.history-meta span:first-child {background:var(--primary-soft);border-radius:6px;padding:1px 9px;color:var(--primary)}
+#history [data-state=failed] .history-meta span:first-child {background:var(--error-soft);color:var(--error)}
+#history :is([data-state=interrupted],[data-state=cancelling],[data-state=cancelled]) .history-meta span:first-child {background:var(--warning-soft);color:var(--warning)}
+.history .text-button {font-size:14px}
+.history-empty {padding:28px;font-size:15px;background:var(--surface-soft)}
+.upload {background:var(--surface-soft);border:1px dashed #80aaa1}
+#input-status:empty,.form-feedback:empty,#meeting-status:empty {display:none}
+#input-status,.form-feedback {font-weight:600}
+#input-status {color:var(--error)}
+#settings-link {display:inline-flex;align-items:center;min-height:44px}
+.live-panel {margin:12px 0;padding:2px 0}
+.footer {font-size:12px}
+.session-switch {display:flex;gap:4px;border-bottom:1px solid var(--line);margin-block:12px 20px}
+.session-switch button {border:0;border-bottom:3px solid transparent;background:transparent;color:var(--muted);border-radius:0;font-weight:600;padding-inline:24px}
+.session-switch button[aria-pressed=true] {border-bottom-color:var(--primary);color:var(--primary);background:var(--primary-soft)}
+#result[data-pane="legacy"] > :not(.session-title-label):not(.session-switch):not(#meeting-summary),
+#result[data-pane="report"] > :not(.session-switch):not(#intelligence),
+#result[data-pane="transcript"] > :is(#meeting-summary,#intelligence) {display:none}
+.result-panel:has(#result:not(.hidden)) > #checkpoint-panel {display:none}
+.result-panel:has(#result:not(.hidden)) > .panel-head {margin:0}
+#meeting-summary {border:0;border-radius:0;padding:0;margin:0;box-shadow:none}
+#meeting-summary > h3 {font-size:23px;margin:0}
+#meeting-status {padding:8px 12px;background:var(--surface-soft);border-radius:8px;color:var(--muted)}
+#meeting-cancel:disabled {display:none}
+#meeting-content {line-height:1.95}
+#meeting-content p {margin-block:.4em}
+.report-outcome {padding:12px 16px;border-inline-start:3px solid #ac7c31;background:#fbf6ec;border-radius:8px;margin-block:18px;font-size:14px}
+.report-outcome details {border-top:0;padding:0}
+.report-lead {padding:18px clamp(14px,3vw,30px);margin:16px 0;background:var(--surface-soft);border-radius:14px;border:1px solid var(--line)}
+.report-lead h4 {font-size:19px;margin:0 0 12px}
+.summary-text,.report-item p {white-space:pre-line;unicode-bidi:plaintext}
+.report-section > summary,.report-form > summary {font-size:16px;font-weight:650}
+.report-item {padding:10px 14px;border-inline-start:2px solid var(--line);margin:12px 0}
+#meeting-content .source-link {display:block;width:100%;color:var(--primary);background:var(--primary-soft);font-size:14px;text-align:start;margin:5px 0;padding:10px 14px}
+#meeting-content summary {color:var(--primary)}
+.report-form {border:1px solid var(--line);border-radius:12px;padding:8px 16px;margin-block-start:16px}
+.report-form textarea {font-size:16px;line-height:2;min-height:140px}
+.report-form .check {margin:14px 0;font-size:14px}
+#meeting-content .report-form textarea[dir=ltr] {direction:ltr;unicode-bidi:normal;font-family:monospace;font-size:13px}
+#meeting-content details {font-size:14px}
+@media(max-width:760px){
+ .studio-navigation {padding:10px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+ .studio-navigation nav {grid-row:2;grid-column:1/-1;margin:0;gap:6px}
+ .studio-navigation .brand {font-size:16px;justify-self:start}
+ .studio-navigation .pill {grid-column:2;grid-row:1}
+ .studio-navigation nav button {min-height:44px;font-size:13px}
+ .workspace {padding:14px 12px 28px}
+ .workspace[data-page="home"] .intro {margin:0 0 12px;gap:10px;padding:15px 14px;flex-wrap:wrap}
+ .intro .intro-copy {max-width:75%}
+ .intro .intro-copy p {font-size:13px}
+ #home-create {font-size:13px;padding-inline:12px}
+ .history-filters {grid-template-columns:1fr}
+ .footer {flex-direction:column}
+ .report-lead {padding:14px}
+}
+html {scroll-behavior:auto}
+#source-duration {min-height:1.9em}
+#source-preview audio {min-height:44px}
+#settings-link {display:list-item}
+#meeting-summary > button {margin:3px 0 3px 6px}
+.result-panel:has(#result[data-pane="report"]:not(.hidden)) > :is(.panel-head,#status:not(.error)) {display:none}
+.result-panel .muted,.input-panel .muted,.history-filters label {font-size:13px}
+.report-form label {display:block;margin-block:8px;font-size:14px}
+.report-form label input:not([type=checkbox]) {width:100%;border:1px solid var(--line);border-radius:8px;padding:8px}

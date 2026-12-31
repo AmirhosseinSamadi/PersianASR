@@ -1,0 +1,60 @@
+{
+  "cancelled_asr": "cancelled",
+  "retained": 1,
+  "resumed_asr": "done",
+  "reused": 1,
+  "chunk_ranges": [
+    [
+      0,
+      320000
+    ],
+    [
+      320000,
+      640000
+    ],
+    [
+      640000,
+      960000
+    ],
+    [
+      960000,
+      1280000
+    ],
+    [
+      1280000,
+      1600000
+    ],
+    [
+      1600000,
+      1920000
+    ]
+  ],
+  "cancelled_speaker": "cancelled",
+  "completed_speaker": {
+    "status": "completed",
+    "phase": "diarizing",
+    "attempt": "9e3981f3-ce04-406e-880f-490cab5a13cb",
+    "metrics": {
+      "peak_gpu_mib": 0.0,
+      "peak_ram_bytes": 201441280,
+      "peak_private_bytes": 203866112,
+      "minimum_system_available_bytes": 3412914176,
+      "ram_sample_count": 93,
+      "gpu_sample_count": 92,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    },
+    "error": null
+  },
+  "speaker_history_sha256": "e9a4c12247d4480fdc12b26263887f9736eef9407d50be5017bb33c928e9ac0b",
+  "restored": true,
+  "seconds": 61.32799999997951,
+  "resources": {
+    "peak_gpu_mib": 0.0,
+    "peak_ram_bytes": 818163712,
+    "peak_private_bytes": 1160695808,
+    "minimum_system_available_bytes": 3111530496,
+    "ram_sample_count": 298,
+    "gpu_sample_count": 293,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+  }
+}

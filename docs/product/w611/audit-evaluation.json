@@ -1,0 +1,1275 @@
+{
+  "before": {
+    "eligible": 12,
+    "correct": 7,
+    "definite": 10,
+    "precision": 0.7,
+    "eligible_precision": 1.0,
+    "coverage": 0.5833333333333334,
+    "recall": 0.5833333333333334,
+    "incorrect": [
+      "evaluation-13",
+      "evaluation-15",
+      "evaluation-24"
+    ],
+    "mismatches": [
+      "evaluation-2",
+      "evaluation-4",
+      "evaluation-6",
+      "evaluation-8",
+      "evaluation-10",
+      "evaluation-13",
+      "evaluation-15",
+      "evaluation-18",
+      "evaluation-24"
+    ],
+    "strata": {
+      "single / single": 5,
+      "single / unknown": 5,
+      "long / single": 1,
+      "offset / single": 1,
+      "mixed / single": 2,
+      "mixed / ambiguous": 1,
+      "rapid / ambiguous": 1,
+      "overlap / overlap": 1,
+      "mixed-gap / unknown": 1,
+      "silence / unknown": 1,
+      "uncovered / unknown": 1,
+      "uncertain / unknown": 1,
+      "interior-gap / unknown": 1,
+      "spurious / unknown": 1,
+      "conflict / single": 1
+    }
+  },
+  "after": {
+    "eligible": 12,
+    "correct": 12,
+    "definite": 12,
+    "precision": 1.0,
+    "eligible_precision": 1.0,
+    "coverage": 1.0,
+    "recall": 1.0,
+    "incorrect": [],
+    "mismatches": [],
+    "strata": {
+      "single / single": 10,
+      "long / single": 1,
+      "offset / single": 1,
+      "mixed / ambiguous": 3,
+      "rapid / ambiguous": 1,
+      "overlap / overlap": 1,
+      "mixed-gap / ambiguous": 1,
+      "silence / unknown": 1,
+      "uncovered / unknown": 1,
+      "uncertain / unknown": 1,
+      "interior-gap / unknown": 1,
+      "spurious / unknown": 1,
+      "conflict / ambiguous": 1
+    }
+  },
+  "turn_errors": {
+    "reference_ms": 100063,
+    "miss_ms": 5877,
+    "false_ms": 727,
+    "confused_ms": 387
+  },
+  "synthetic_der": 0.06986598442980922,
+  "rows": [
+    {
+      "id": "evaluation-1",
+      "group": "single",
+      "width": 2037,
+      "ref": [
+        [
+          "A",
+          206,
+          1927
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          251,
+          1859
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          206,
+          1927
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.7893961708394698
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.7893961708394698
+      }
+    },
+    {
+      "id": "evaluation-2",
+      "group": "single",
+      "width": 2617,
+      "ref": [
+        [
+          "B",
+          691,
+          2507
+        ]
+      ],
+      "hyp": [
+        [
+          "B",
+          736,
+          2439
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          691,
+          2507
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.6507451280091708
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.6507451280091708
+      }
+    },
+    {
+      "id": "evaluation-3",
+      "group": "single",
+      "width": 3197,
+      "ref": [
+        [
+          "A",
+          303,
+          3087
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          348,
+          3019
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          303,
+          3087
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.8354707538317172
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.8354707538317172
+      }
+    },
+    {
+      "id": "evaluation-4",
+      "group": "single",
+      "width": 3777,
+      "ref": [
+        [
+          "B",
+          981,
+          3667
+        ]
+      ],
+      "hyp": [
+        [
+          "B",
+          1026,
+          3599
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          981,
+          3667
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.6812284882181625
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.6812284882181625
+      }
+    },
+    {
+      "id": "evaluation-5",
+      "group": "single",
+      "width": 4357,
+      "ref": [
+        [
+          "A",
+          400,
+          4247
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          445,
+          4179
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          400,
+          4247
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.8570117053018131
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.8570117053018131
+      }
+    },
+    {
+      "id": "evaluation-6",
+      "group": "single",
+      "width": 4937,
+      "ref": [
+        [
+          "B",
+          1271,
+          4827
+        ]
+      ],
+      "hyp": [
+        [
+          "B",
+          1316,
+          4759
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          1271,
+          4827
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.6973870771723719
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.6973870771723719
+      }
+    },
+    {
+      "id": "evaluation-7",
+      "group": "single",
+      "width": 5517,
+      "ref": [
+        [
+          "A",
+          496,
+          5407
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          541,
+          5339
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          496,
+          5407
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.8696755483052383
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.8696755483052383
+      }
+    },
+    {
+      "id": "evaluation-8",
+      "group": "single",
+      "width": 6097,
+      "ref": [
+        [
+          "B",
+          1561,
+          5987
+        ]
+      ],
+      "hyp": [
+        [
+          "B",
+          1606,
+          5919
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          1561,
+          5987
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7073970805314089
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.7073970805314089
+      }
+    },
+    {
+      "id": "evaluation-9",
+      "group": "single",
+      "width": 6677,
+      "ref": [
+        [
+          "A",
+          593,
+          6567
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          638,
+          6499
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          593,
+          6567
+        ]
+      ],
+      "offset": 3570000,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.8777894263890968
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.8777894263890968
+      }
+    },
+    {
+      "id": "evaluation-10",
+      "group": "single",
+      "width": 7257,
+      "ref": [
+        [
+          "B",
+          1851,
+          7147
+        ]
+      ],
+      "hyp": [
+        [
+          "B",
+          1896,
+          7079
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          1851,
+          7147
+        ]
+      ],
+      "offset": 3570000,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7142069725782003
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.7142069725782003
+      }
+    },
+    {
+      "id": "evaluation-11",
+      "group": "long",
+      "width": 30037,
+      "ref": [
+        [
+          "A",
+          0,
+          30037
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          0,
+          16000
+        ],
+        [
+          "A",
+          16500,
+          30037
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          0,
+          30037
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.9833538635682658
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.9833538635682658
+      }
+    },
+    {
+      "id": "evaluation-12",
+      "group": "offset",
+      "width": 4000,
+      "ref": [
+        [
+          "B",
+          0,
+          4000
+        ]
+      ],
+      "hyp": [
+        [
+          "B",
+          587,
+          3740
+        ]
+      ],
+      "state": "single",
+      "active": [
+        [
+          0,
+          4000
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.78825
+      },
+      "after": {
+        "state": "single",
+        "speakers": [
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.78825
+      }
+    },
+    {
+      "id": "evaluation-13",
+      "group": "mixed",
+      "width": 4000,
+      "ref": [
+        [
+          "A",
+          0,
+          437
+        ],
+        [
+          "B",
+          437,
+          4000
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          0,
+          437
+        ],
+        [
+          "B",
+          437,
+          4000
+        ]
+      ],
+      "state": "ambiguous",
+      "active": [
+        [
+          0,
+          437
+        ],
+        [
+          437,
+          4000
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 1.0
+      },
+      "after": {
+        "state": "ambiguous",
+        "speakers": [
+          "B",
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 1.0
+      }
+    },
+    {
+      "id": "evaluation-14",
+      "group": "mixed",
+      "width": 4000,
+      "ref": [
+        [
+          "A",
+          0,
+          1837
+        ],
+        [
+          "B",
+          1837,
+          4000
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          0,
+          1837
+        ],
+        [
+          "B",
+          1837,
+          4000
+        ]
+      ],
+      "state": "ambiguous",
+      "active": [
+        [
+          0,
+          1837
+        ],
+        [
+          1837,
+          4000
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "ambiguous",
+        "speakers": [
+          "B",
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 1.0
+      },
+      "after": {
+        "state": "ambiguous",
+        "speakers": [
+          "B",
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 1.0
+      }
+    },
+    {
+      "id": "evaluation-15",
+      "group": "mixed",
+      "width": 4000,
+      "ref": [
+        [
+          "A",
+          0,
+          3657
+        ],
+        [
+          "B",
+          3657,
+          4000
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          0,
+          3657
+        ],
+        [
+          "B",
+          3657,
+          4000
+        ]
+      ],
+      "state": "ambiguous",
+      "active": [
+        [
+          0,
+          3657
+        ],
+        [
+          3657,
+          4000
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 1.0
+      },
+      "after": {
+        "state": "ambiguous",
+        "speakers": [
+          "A",
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 1.0
+      }
+    },
+    {
+      "id": "evaluation-16",
+      "group": "rapid",
+      "width": 2120,
+      "ref": [
+        [
+          "A",
+          0,
+          212
+        ],
+        [
+          "B",
+          212,
+          424
+        ],
+        [
+          "A",
+          424,
+          636
+        ],
+        [
+          "B",
+          636,
+          848
+        ],
+        [
+          "A",
+          848,
+          1060
+        ],
+        [
+          "B",
+          1060,
+          1272
+        ],
+        [
+          "A",
+          1272,
+          1484
+        ],
+        [
+          "B",
+          1484,
+          1696
+        ],
+        [
+          "A",
+          1696,
+          1908
+        ],
+        [
+          "B",
+          1908,
+          2120
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          0,
+          212
+        ],
+        [
+          "B",
+          212,
+          424
+        ],
+        [
+          "A",
+          424,
+          636
+        ],
+        [
+          "B",
+          636,
+          848
+        ],
+        [
+          "A",
+          848,
+          1060
+        ],
+        [
+          "B",
+          1060,
+          1272
+        ],
+        [
+          "A",
+          1272,
+          1484
+        ],
+        [
+          "B",
+          1484,
+          1696
+        ],
+        [
+          "A",
+          1696,
+          1908
+        ],
+        [
+          "B",
+          1908,
+          2120
+        ]
+      ],
+      "state": "ambiguous",
+      "active": [
+        [
+          0,
+          212
+        ],
+        [
+          212,
+          424
+        ],
+        [
+          424,
+          636
+        ],
+        [
+          636,
+          848
+        ],
+        [
+          848,
+          1060
+        ],
+        [
+          1060,
+          1272
+        ],
+        [
+          1272,
+          1484
+        ],
+        [
+          1484,
+          1696
+        ],
+        [
+          1696,
+          1908
+        ],
+        [
+          1908,
+          2120
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "ambiguous",
+        "speakers": [
+          "A",
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 1.0
+      },
+      "after": {
+        "state": "ambiguous",
+        "speakers": [
+          "A",
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 1.0
+      }
+    },
+    {
+      "id": "evaluation-17",
+      "group": "overlap",
+      "width": 2400,
+      "ref": [
+        [
+          "A",
+          0,
+          1800
+        ],
+        [
+          "B",
+          1137,
+          2300
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          0,
+          1800
+        ],
+        [
+          "B",
+          1137,
+          2300
+        ]
+      ],
+      "state": "overlap",
+      "active": [
+        [
+          0,
+          1800
+        ],
+        [
+          1137,
+          2300
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "overlap",
+        "speakers": [
+          "A",
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.9583333333333334
+      },
+      "after": {
+        "state": "overlap",
+        "speakers": [
+          "A",
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.9583333333333334
+      }
+    },
+    {
+      "id": "evaluation-18",
+      "group": "mixed-gap",
+      "width": 4000,
+      "ref": [
+        [
+          "B",
+          0,
+          600
+        ],
+        [
+          "A",
+          3137,
+          4000
+        ]
+      ],
+      "hyp": [
+        [
+          "B",
+          0,
+          600
+        ],
+        [
+          "A",
+          3137,
+          4000
+        ]
+      ],
+      "state": "ambiguous",
+      "active": [
+        [
+          0,
+          600
+        ],
+        [
+          3137,
+          4000
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.36575
+      },
+      "after": {
+        "state": "ambiguous",
+        "speakers": [
+          "A",
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.36575
+      }
+    },
+    {
+      "id": "evaluation-19",
+      "group": "silence",
+      "width": 2537,
+      "ref": [],
+      "hyp": [],
+      "state": "unknown",
+      "active": [],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.0
+      },
+      "after": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.0
+      }
+    },
+    {
+      "id": "evaluation-20",
+      "group": "uncovered",
+      "width": 2037,
+      "ref": [
+        [
+          "A",
+          0,
+          1900
+        ]
+      ],
+      "hyp": [],
+      "state": "unknown",
+      "active": [
+        [
+          0,
+          1900
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.0
+      },
+      "after": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.0
+      }
+    },
+    {
+      "id": "evaluation-21",
+      "group": "uncertain",
+      "width": 3000,
+      "ref": [
+        [
+          "B",
+          0,
+          3000
+        ]
+      ],
+      "hyp": [
+        [
+          "B",
+          737,
+          2600
+        ]
+      ],
+      "state": "unknown",
+      "active": [
+        [
+          0,
+          3000
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.621
+      },
+      "after": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.621
+      }
+    },
+    {
+      "id": "evaluation-22",
+      "group": "interior-gap",
+      "width": 4000,
+      "ref": [
+        [
+          "A",
+          0,
+          1000
+        ],
+        [
+          "A",
+          2437,
+          4000
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          0,
+          1000
+        ],
+        [
+          "A",
+          2437,
+          4000
+        ]
+      ],
+      "state": "unknown",
+      "active": [
+        [
+          0,
+          1000
+        ],
+        [
+          2437,
+          4000
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.64075
+      },
+      "after": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.64075
+      }
+    },
+    {
+      "id": "evaluation-23",
+      "group": "spurious",
+      "width": 3000,
+      "ref": [],
+      "hyp": [
+        [
+          "B",
+          550,
+          1277
+        ]
+      ],
+      "state": "unknown",
+      "active": [],
+      "offset": 0,
+      "before": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.24233333333333335
+      },
+      "after": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.24233333333333335
+      }
+    },
+    {
+      "id": "evaluation-24",
+      "group": "conflict",
+      "width": 3000,
+      "ref": [
+        [
+          "A",
+          0,
+          3000
+        ]
+      ],
+      "hyp": [
+        [
+          "A",
+          0,
+          2250
+        ],
+        [
+          "B",
+          2250,
+          2637
+        ]
+      ],
+      "state": "ambiguous",
+      "active": [
+        [
+          0,
+          3000
+        ]
+      ],
+      "offset": 0,
+      "before": {
+        "state": "single",
+        "speakers": [
+          "A"
+        ],
+        "origin": "model",
+        "coverage": 0.879
+      },
+      "after": {
+        "state": "ambiguous",
+        "speakers": [
+          "A",
+          "B"
+        ],
+        "origin": "model",
+        "coverage": 0.879
+      }
+    }
+  ]
+}

@@ -8,10 +8,12 @@ import hashlib
 import json
 import re
 from contextlib import ExitStack
+from itertools import pairwise
 from time import monotonic
 
 from persianasr.evaluation.inputs import strict_json
 from persianasr.meeting import Action, AnalysisContent, Claim, Evidence, FactFinding, verify
+from persianasr.meeting_resources import MIN_AVAILABLE_RAM
 
 KINDS = (
     "discussion",
@@ -73,7 +75,9 @@ def source_kind(text):
         return "uncertain"
     if "پیشنهاد" in text:
         return "proposal"
-    if any(c in text for c in TASK):
+    # Positive باید must be a word: نباید is a prohibition/caution, not
+    # evidence of a positive assignment. Keep unmatched wording for review.
+    if any(c in text for c in TASK if c != "باید") or re.search(r"\bباید\b", text):
         return "task"
     return "discussion"
 
@@ -175,9 +179,12 @@ def reconcile(findings):
             and v.verification == "supported"
             and not v.superseded_by
         ]
-        if len(previous) == 1 and current.verification == "supported":
-            n = previous[0]
-            values[n] = values[n].model_copy(update={"superseded_by": (current.finding_id,)})
+        # Repeated identical approvals are one unambiguous decision, with distinct evidence.
+        # Different wording still requires review; recency alone never selects a target.
+        previous_texts = {normalized(values[n].text) for n in previous}
+        if len(previous_texts) == 1 and current.verification == "supported":
+            for n in previous:
+                values[n] = values[n].model_copy(update={"superseded_by": (current.finding_id,)})
             warnings.append("تصمیم پیشین با عبارت صریح لغو پیوند خورد؛ سابقه و شاهد آن حفظ شد.")
         else:
             for n in previous:
@@ -264,6 +271,107 @@ def build_report(source, findings, topic_ids, timings=None):
     return result
 
 
+def compose_from_evidence(content, source):
+    """Render a reading guide to the verified ledger after a rejected prose attempt."""
+    if content.synthesis_status != "fallback_needs_review":
+        return content
+    verify(content, source)
+    findings = content.findings
+    if not findings or {e.region_id for f in findings for e in f.evidence} != {
+        r.id for r in source.regions
+    }:
+        return content
+
+    digits = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
+    lines = [
+        f"از متن این جلسه {len(content.decisions)} تصمیم جاری و "
+        f"{len(content.action_items)} کار برای پیگیری استخراج شد.".translate(digits)
+    ]
+    excerpts = []
+    seen = set()
+    cancellations = [
+        f
+        for f in findings
+        if f.kind == "cancellation" and f.verification == "supported" and not f.superseded_by
+    ]
+    discussion = [
+        f
+        for f in findings
+        if not f.superseded_by and f.kind not in {"decision", "task", "revision", "cancellation"}
+    ]
+    from persianasr.meeting_synthesis import topic_units, unit_priority
+
+    units = topic_units(discussion)
+    # Keep the opening context, followed by material limits/alternatives or longer
+    # passages. Render original evidence, including continuations and uncertainty.
+    positions = {r.id: i for i, r in enumerate(source.regions)}
+    passages = [
+        Claim(
+            text="\n".join(e.quote for e in u.evidence), evidence=u.evidence, support="referenced"
+        )
+        for u in [*units[:1], *sorted(units[1:], key=unit_priority)]
+        if sum(len(e.quote) + 1 for e in u.evidence) <= 700
+        and all(
+            positions[b.region_id] == positions[a.region_id] + 1 for a, b in pairwise(u.evidence)
+        )
+    ]
+    for label, claims, limit in (
+        ("لغو ثبت‌شده", cancellations, 2),
+        ("تصمیم جاری", content.decisions, 2),
+        ("کار ثبت‌شده", content.action_items, 2),
+        ("از متن گفت‌وگو", passages, 3),
+    ):
+        used = 0
+        for c in claims:
+            if c.text in seen or len(c.text) > 700:
+                continue
+            if (
+                not c.evidence
+                or c.text != "\n".join(e.quote for e in c.evidence)
+                and not any(
+                    c.text == f.text and set(f.evidence) <= set(c.evidence) for f in findings
+                )
+            ):
+                continue
+            line = f"{label} — «{c.text}»"
+            excerpts.append(Claim(text=line, evidence=c.evidence, support="referenced"))
+            lines.append(line)
+            seen.add(c.text)
+            used += 1
+            if used == limit:
+                break
+    if not excerpts:
+        return content
+    result = content.model_copy(
+        update={
+            "synthesis_status": "evidence_composed",
+            "executive_summary": "\n\n".join(lines),
+            "summary_evidence": tuple(excerpts),
+        }
+    )
+    return verify(result, source)
+
+
+def fit_evidence_batch(prepared, start, server, config, candidate):
+    """Halve the next source-ordered batch until template and response reserves fit."""
+    from persianasr.meeting_local import LocalInferenceError
+
+    size = min(config.max_regions_per_batch, len(prepared) - start)
+    while size:
+        batch = prepared[start : start + size]
+        payload, estimate_output = candidate(batch, start, server.token_count)
+        prompt = server.prompt(payload)
+        count = server.token_count(prompt)
+        output_estimate = estimate_output()
+        if (
+            count + config.output_tokens + config.safety_tokens <= config.context_tokens
+            and output_estimate <= config.output_tokens
+        ):
+            return batch, prompt, count, output_estimate
+        size //= 2
+    raise LocalInferenceError("Single source region exceeds actual token budget")
+
+
 def infer_evidence_first(provider, source):
     from persianasr.meeting_local import LocalInferenceError
 
@@ -289,10 +397,10 @@ def infer_evidence_first(provider, source):
                 server = stack.enter_context(provider.runtime())
                 load_seconds += monotonic() - tick
                 server.system_prompt = FACT_PROMPT
-            size = min(cfg.max_regions_per_batch, len(prepared) - at)
-            while size:
-                batch = prepared[at : at + size]
+
+            def candidate(batch, at, count_tokens):
                 slots = slot_map(batch)
+                size = len(batch)
                 data = {
                     "regions": [
                         {
@@ -305,31 +413,31 @@ def infer_evidence_first(provider, source):
                     "before": source.regions[at - 1].text if at else None,
                     "after": source.regions[at + size].text if at + size < len(prepared) else None,
                 }
-                prompt = server.prompt(data)
-                count = server.token_count(prompt)
-                output_estimate = (
-                    max(
-                        server.token_count(
-                            json.dumps(
-                                {
-                                    "labels": {key: kind for key in slots},
-                                    "topic_ids": list(slots)[:4],
-                                }
+
+                def estimate_output():
+                    return (
+                        max(
+                            count_tokens(
+                                json.dumps(
+                                    {
+                                        "labels": {key: kind for key in slots},
+                                        "topic_ids": list(slots)[:4],
+                                    }
+                                )
                             )
+                            for kind in KINDS
                         )
-                        for kind in KINDS
+                        + 6 * size
+                        + 32
                     )
-                    + 6 * size
-                    + 32
-                )
-                if (
-                    count + cfg.output_tokens + cfg.safety_tokens <= cfg.context_tokens
-                    and output_estimate <= cfg.output_tokens
-                ):
-                    break
-                size //= 2
-            if not size:
-                raise LocalInferenceError("Single source region exceeds actual token budget")
+
+                return data, estimate_output
+
+            batch, prompt, count, output_estimate = fit_evidence_batch(
+                prepared, at, server, cfg, candidate
+            )
+            slots = slot_map(batch)
+            size = len(batch)
             if batch_index >= cfg.max_batches:
                 raise LocalInferenceError("Analysis batch limit exceeded")
             schema = {
@@ -402,6 +510,7 @@ def infer_evidence_first(provider, source):
     tick = monotonic()
     stage_timings = {}
     result = synthesized or build_report(source, tuple(findings), topic_ids, stage_timings)
+    result = compose_from_evidence(result, source)
     consolidation_seconds = monotonic() - tick
     metrics = {
         "pipeline": "evidence_first_v1",
@@ -446,15 +555,10 @@ def infer_evidence_first(provider, source):
     provider.metrics = metrics
     if metrics["peak_gpu_mib"] > 3584:
         raise LocalInferenceError("GPU memory exceeded the accepted 3584 MiB budget")
-    if metrics["minimum_system_available_bytes"] < 2 * 1024**3:
-        result = result.model_copy(
-            update={
-                "warnings": (
-                    *result.warnings,
-                    "حافظهٔ آزاد کمتر از ۲ گیبی‌بایت بود؛ معیار منابع نمایش صنعتی پاس نشده است.",
-                )
-            }
-        )
+    if metrics["minimum_system_available_bytes"] < MIN_AVAILABLE_RAM:
+        from persianasr.meeting_local import MemoryFloorError
+
+        raise MemoryFloorError()
     if cfg.diagnostic_directory:
         import uuid
 

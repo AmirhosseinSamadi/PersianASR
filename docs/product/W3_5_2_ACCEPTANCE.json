@@ -1,0 +1,148 @@
+{
+  "schema_version": "persianasr-w3-5-2-acceptance-1.0",
+  "date": "2026-12-02",
+  "milestone": "W3.5.2 Semantic Verification and Decision Reconciliation",
+  "disposition": "PASS",
+  "scope": "Focused native acceptance on two positive regressions, three prior negative-development regressions and six frozen fresh synthetic Persian cases",
+  "selected_approach": "D1 focused compact verification with explicit source guards and application-managed predecessors",
+  "default_semantic_verification": "off",
+  "verdicts": {
+    "positive_regressions": "PASS",
+    "conditional_decision_handling": "PASS",
+    "necessity_versus_commitment": "PASS",
+    "decision_reconciliation": "PASS",
+    "fresh_evaluation": "PASS",
+    "report_delivery": "PASS",
+    "resource_safety_measured": "PASS"
+  },
+  "reference_scope": {
+    "independent_human_persian_review_performed": false,
+    "reference_authorship": "Developer-authored synthetic reference",
+    "production_qualified": false,
+    "prior_negative_cases_development_only": true,
+    "production_automatic_generation": false,
+    "w1_schema_changed": false,
+    "w2_changed": false,
+    "executive_summary_generation": false
+  },
+  "development_comparison": {
+    "case_count_per_approach": 3,
+    "a_archived_compact_baseline": {
+      "saved": 1,
+      "reference_passes": 0,
+      "critical_unconditional_promotions": 1,
+      "calls": 3,
+      "complete_json": 3,
+      "output_tokens": 148,
+      "median_worker_seconds": 7.453
+    },
+    "b_deterministic": {
+      "saved": 2,
+      "reference_passes": 1,
+      "critical_unconditional_promotions": 0,
+      "calls": 3,
+      "complete_json": 3,
+      "output_tokens": 148,
+      "median_worker_seconds": 8.109
+    },
+    "c_same_model_verification": {
+      "saved": 2,
+      "reference_passes": 1,
+      "critical_unconditional_promotions": 0,
+      "calls": 6,
+      "complete_json": 6,
+      "output_tokens": 291,
+      "median_worker_seconds": 9.062
+    },
+    "d_application_predecessor": {
+      "saved": 2,
+      "reference_passes": 1,
+      "critical_unconditional_promotions": 0,
+      "calls": 6,
+      "complete_json": 6,
+      "output_tokens": 305,
+      "median_worker_seconds": 9.157
+    },
+    "d1_selected_focused": {
+      "saved": 3,
+      "reference_passes": 3,
+      "critical_unconditional_promotions": 0,
+      "calls": 5,
+      "complete_json": 5,
+      "output_tokens": 207,
+      "median_worker_seconds": 8.563
+    }
+  },
+  "final_native": {
+    "attempts": 11,
+    "positive_regressions": 2,
+    "prior_negative_development_regressions": 3,
+    "primary_fresh": 5,
+    "supplementary_fresh": 1,
+    "semantically_correct_reports": 11,
+    "persisted_and_reopened_reports": 11,
+    "rejected_reports": 0,
+    "critical_conditional_to_unconditional": 0,
+    "required_conditions_correct": 3,
+    "required_supersession_links_correct": 2,
+    "unresolved_conflicts_retained": 2,
+    "provider_calls": 16,
+    "complete_json_responses": 16,
+    "verification_calls": 5,
+    "generated_tokens": 745,
+    "context_tokens": 4096,
+    "output_cap_tokens": 768,
+    "gpu_layers_confirmed": 37,
+    "ram_floor_bytes": 2147483648,
+    "sampled_ram_available_minimum_bytes": 4569772032,
+    "sampled_gpu_peak_mib": 3063,
+    "sampled_process_working_set_peak_bytes": 772014080,
+    "sampled_process_private_peak_bytes": 4049747968,
+    "all_owned_runtime_processes_exited": true,
+    "asr_overlap": false
+  },
+  "fresh_acceptance_metrics": {
+    "cases_attempted": 6,
+    "reference_correct_reports": 6,
+    "native_reports_delivered": 6,
+    "critical_conditional_to_unconditional": 0,
+    "provider_calls": 9,
+    "generated_tokens": 446,
+    "decision": {"tp": 6, "fp": 0, "fn": 0, "precision": 1, "recall": 1},
+    "action": {"tp": 3, "fp": 0, "fn": 0, "precision": 1, "recall": 1},
+    "condition": {"tp": 2, "fp": 0, "fn": 0, "precision": 1, "recall": 1},
+    "relationship": {"tp": 1, "fp": 0, "fn": 0, "precision": 1, "recall": 1},
+    "reference_supported_findings": {"tp": 13, "fp": 0, "fn": 0, "precision": 1, "recall": 1},
+    "exact_persisted_citations": {"valid": 20, "total": 20}
+  },
+  "regression": {
+    "python_full": {
+      "passed": 893,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 2,
+      "seconds": 121.99,
+      "skips": "FFmpeg and ffprobe unavailable",
+      "deselections": "Opt-in native GPU and pretrained ASR cases"
+    },
+    "studio_javascript": {"passed": 138, "failed": 0, "skipped": 0},
+    "ruff": "PASS",
+    "format": "PASS"
+  },
+  "artifacts": {
+    "report": "docs/product/W3_5_2_SEMANTIC_VERIFICATION.md",
+    "prior_development_fixtures": "tests/fixtures/meeting-w3-5-1.fa.json",
+    "primary_fresh_fixture": "tests/fixtures/meeting-w3-5-2-fresh.fa.json",
+    "supplementary_fresh_fixture": "tests/fixtures/meeting-w3-5-2-fresh-spoken.fa.json",
+    "primary_freeze": "outputs/w3_5_2-2026-12-02-qualification/freeze.json",
+    "supplementary_freeze": "outputs/w3_5_2-2026-12-02-spoken/freeze.json",
+    "primary_per_case_metrics": "outputs/w3_5_2-2026-12-02-qualification/metrics.json",
+    "supplementary_per_case_metrics": "outputs/w3_5_2-2026-12-02-spoken/metrics.json",
+    "reconciled_native_trace": "outputs/w3_5_2-2026-12-02-qualification/d1-fresh-replacement/native-trace.json",
+    "conditional_report": "outputs/w3_5_2-2026-12-02-qualification/d1-fresh-split/w2-revision-1.json",
+    "replacement_report": "outputs/w3_5_2-2026-12-02-qualification/d1-fresh-replacement/w2-revision-1.json",
+    "unresolved_conflict_report": "outputs/w3_5_2-2026-12-02-qualification/d1-fresh-conflict/w2-revision-1.json",
+    "original_failed_artifacts": "outputs/w3_5_1-2026-12-02-a4/negative-diagnostics.json"
+  },
+  "recommended_next_step": "Independent Persian review and staged testing on longer frozen transcripts, emphasizing ambiguous and cross-batch relationships and conditional scope."
+}

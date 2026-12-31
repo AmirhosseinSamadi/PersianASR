@@ -1,0 +1,90 @@
+{
+  "stage": "P5",
+  "date": "2026-12-14",
+  "version": "0.9.0",
+  "scope": "Windows offline single user synthetic pilot",
+  "release_1_0": "hold",
+  "verdicts": {
+    "product_workflow": "pass_controlled_human_assisted",
+    "export_quality": "pass_short_local_samples",
+    "library_usability": "pass_small_store_pending_alias_ui_recheck",
+    "assistant_reliability": "pass_targeted_incomplete_retrieval",
+    "deployment_readiness": "hold",
+    "data_integrity": "pass_exercised_scope"
+  },
+  "policy": {
+    "ordinary_extraction": false,
+    "downloads_bytes": 0,
+    "canonical_migration": false,
+    "second_machine": false,
+    "independent_review": false,
+    "natural_qualification": false
+  },
+  "tests": {
+    "p4_python": 937,
+    "python": 944,
+    "deselected": 11,
+    "added": 7,
+    "p4_js": 139,
+    "js": 139,
+    "post_alias_python_focused": 7,
+    "post_alias_js": 139,
+    "post_alias_browser": "not rerun, automatic approval review failed HTTP 404"
+  },
+  "samples": "Synthetic English audio with Persian overlays and separate authored garden WAV. Virtual microphone only.",
+  "receipts": [
+    "p5-product/browser-acceptance.json",
+    "p5-product/operator/browser-run.json",
+    "p5-product/python-regression.txt",
+    "p5-product/javascript-regression.txt",
+    "p5-product/alias.txt"
+  ],
+  "screenshots": 23,
+  "sampled_server_resources": {
+    "peak_gpu_mib": 3063,
+    "minimum_available_bytes": 3405164544,
+    "peak_working_set_bytes": 1054375936
+  },
+  "assistant": {
+    "development_passed": 4,
+    "fresh_passed": 8,
+    "fresh_total": 8,
+    "corpus": "existing P4",
+    "final_deterministic_replay": {
+      "correct": 48,
+      "complete": 45,
+      "citation_support": 37,
+      "citation_support_cases": 37,
+      "quote_count": 49,
+      "bad_quote_cases": 0,
+      "correct_abstentions": 11,
+      "abstention_cases": 11,
+      "critical": 0,
+      "failed_ids": [],
+      "incomplete_ids": [
+        "17",
+        "19",
+        "47"
+      ]
+    }
+  },
+  "sha256": {
+    "evidence.docx": "8e3f11e345d7d09907967d4fc2e7c744baa32e721a6366c661487702515d1e8f",
+    "evidence.pdf": "a4656a7b919bd648da866719e11477e28bcd991e69de6b19e37541bca22ae7c6",
+    "actions.docx": "acb5f52fcc4b4f9a46baf65d99f9e1a305a49f0c636c610ea8fa8d2073965fd0",
+    "actions.pdf": "9dd47a5a867b721bb17010a15040628079d5a375b4ef00e8eae9fbf643a3aa09",
+    "minutes.md": "62a08ac342720c0b2ec66959d42b4a977b8b51a725e6e457e8b5380347857845",
+    "transcript.txt": "bd0ea8bb1f5fff4cd40fa11454eb7983358e11de874199b7fd77839b229497e7",
+    "transcript.srt": "d941619a7b63d43bbb7b06ba3854690bb38f18766463182ec1ebd4ea19dcb2c1",
+    "transcript.vtt": "f255d414dfbd284cafc58d5fc6083450415991dec464a4d5e46f45c08ba8438c",
+    "fresh.json": "acc0f6f073632edb0cc403ba47b1050133fd959088d95b310225c1f267fdd1ae"
+  },
+  "remaining": [
+    "Independent Persian review",
+    "Consented natural multi-speaker evaluation",
+    "Long sessions and print pagination",
+    "Second PC and package provenance",
+    "Physical microphone",
+    "Final library alias display browser retest"
+  ]
+}

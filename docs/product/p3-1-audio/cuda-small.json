@@ -1,0 +1,170 @@
+{
+  "fixture_sha256": "5d897c5975852b63d3b3d2f685a5140e69bd3a158eef358b327117fb32b7d57c",
+  "fixture": "P3 38.52-second local SAPI two-voice fixture",
+  "profile": "small-gpu-strict",
+  "readiness": {
+    "id": "small-gpu-strict",
+    "label": "Whisper Small \u00b7 GPU (strict)",
+    "model_id": "faster-whisper/small",
+    "backend": "faster-whisper/ctranslate2",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "allow_cpu_fallback": false,
+    "beam_size": 1,
+    "file_transcription": true,
+    "assets_present": true,
+    "runtime_ready": true,
+    "available": true,
+    "reason": null,
+    "asset_verification": "on_load"
+  },
+  "gpu_before_mib": 0,
+  "elapsed_seconds": 7.0571307000063825,
+  "job": {
+    "id": "47b3b09e-df59-451e-8261-f05a08663f3d",
+    "status": "done",
+    "error": null,
+    "routing": {
+      "schema_version": "studio-file-routing-1.0",
+      "requested_mode": "auto",
+      "resolved_mode": "long",
+      "duration_seconds": 38.52,
+      "frames": 616320,
+      "sample_rate": 16000,
+      "total_chunks": 2
+    },
+    "execution": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "small-gpu-strict",
+        "label": "Whisper Small \u00b7 GPU (strict)",
+        "model_id": "faster-whisper/small",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "allow_cpu_fallback": false,
+        "beam_size": 1,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/small",
+      "requested_device": "cuda",
+      "fingerprint": "cdef0f377470f691b2ea5eb264f8e19bfe0c97b429709bedf8b8e039eeadf003",
+      "actual_model_id": "faster-whisper/small",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cuda",
+      "actual_compute_type": "int8_float16",
+      "fallback_occurred": false,
+      "chunks": [
+        {
+          "index": 0,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 1,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        }
+      ],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "completed_chunks": 2,
+    "total_chunks": 2,
+    "checkpoints": {
+      "schema_version": "studio-checkpoint-view-1.0",
+      "available": true,
+      "identity_sha256": "506244efa07f09c21812640529853794c3bf985b87bac7357c5b6d3a364e283c",
+      "total_chunks": 2,
+      "durable_chunks": 2,
+      "reused_chunks": 0,
+      "completed": [
+        {
+          "index": 0,
+          "start_frame": 0,
+          "end_frame": 320000
+        },
+        {
+          "index": 1,
+          "start_frame": 320000,
+          "end_frame": 616320
+        }
+      ],
+      "missing": [],
+      "invalid": [],
+      "temporary_files": [],
+      "blocker": null,
+      "compatibility": "requires_full_validation_before_retry",
+      "activity": null
+    }
+  },
+  "processing": {
+    "duration_seconds": 3.596725699986564,
+    "inference_seconds": 2.7318480999965686,
+    "device": "cuda",
+    "precision": "int8_float16",
+    "normalization_policy": "display-v1",
+    "execution": null
+  },
+  "source_chunks": [
+    {
+      "index": 0,
+      "start_frame": 0,
+      "end_frame": 320000,
+      "result_id": "d49f90c0-d0f7-4998-9b96-865412443a80",
+      "model": {
+        "id": "faster-whisper/small",
+        "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+        "runtime": "faster-whisper/ctranslate2",
+        "runtime_version": "1.2.1",
+        "simulated": false
+      },
+      "processing": {
+        "duration_seconds": 2.063667100010207,
+        "inference_seconds": 1.2523676000128035,
+        "device": "cuda",
+        "precision": "int8_float16",
+        "normalization_policy": "display-v1",
+        "execution": null
+      }
+    },
+    {
+      "index": 1,
+      "start_frame": 320000,
+      "end_frame": 616320,
+      "result_id": "523e9390-935f-4700-b2ab-ae3ec7761755",
+      "model": {
+        "id": "faster-whisper/small",
+        "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+        "runtime": "faster-whisper/ctranslate2",
+        "runtime_version": "1.2.1",
+        "simulated": false
+      },
+      "processing": {
+        "duration_seconds": 1.4838428999937605,
+        "inference_seconds": 1.4794804999837652,
+        "device": "cuda",
+        "precision": "int8_float16",
+        "normalization_policy": "display-v1",
+        "execution": null
+      }
+    }
+  ],
+  "loaded_after_job": [
+    "faster-whisper/small"
+  ],
+  "loaded_after_cleanup": [],
+  "gpu_after_cleanup_mib": 85,
+  "resources": {
+    "peak_gpu_mib": 469.0,
+    "peak_ram_bytes": 1150480384,
+    "peak_private_bytes": 2112389120,
+    "minimum_system_available_bytes": 4249870336,
+    "ram_sample_count": 39,
+    "gpu_sample_count": 36,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+  },
+  "resource_gate_passed": true
+}

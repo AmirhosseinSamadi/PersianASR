@@ -1,0 +1,112 @@
+{
+  "milestone": "P4",
+  "date": "2026-12-12",
+  "verdict": "pass_controlled_offline_hybrid_scope",
+  "scope": "Offline single-user Windows Canvas. Reviewed factual responses, qualified exact extracts, and bounded local contextual excerpt selection.",
+  "dimension_verdicts": {
+    "retrieval": "pass_bounded_lexical_retrieval_with_measured_gaps",
+    "answer_quality": "pass_frozen_zero_critical_error_gate_with_reported_quality_misses",
+    "evidence_grounding": "pass_exact_quotes_and_revision_authorization_relevance_partial",
+    "native_execution": "pass_pinned_qwen3_4b_8_of_8_and_browser_cancellation",
+    "conversation_persistence": "pass_browser_restart_copy_clear_and_meeting_isolation",
+    "revision_integrity": "pass_report_preservation_and_marked_historical_turns",
+    "resource_safety": "pass_sampled_controlled_runs",
+    "canvas_usability": "pass_controlled_desktop_and_emulated_mobile_workflow"
+  },
+  "frozen_qualification": {
+    "questions": 48,
+    "corpus_regions": 985,
+    "retrieval_cutoff": 8,
+    "reference_retrieved": 45,
+    "reference_total": 49,
+    "cases_with_all_references_in_retrieval": 34,
+    "citation_cases": 37,
+    "correct_answers": 44,
+    "complete_answers": 42,
+    "topical_citation_support_cases": 34,
+    "valid_exact_quotes": 56,
+    "invalid_exact_quotes": 0,
+    "correct_abstentions": 10,
+    "abstention_cases": 11,
+    "observed_critical_unsupported_decision_owner_deadline": 0,
+    "failed_question_ids": ["15", "31", "33", "34"],
+    "additional_incomplete_question_ids": ["17", "47"],
+    "independent_human_review": false,
+    "fixture": "p4-assistant/qualification.fa.json",
+    "freeze": "p4-assistant/freeze.json",
+    "results": "p4-assistant/qualification-results.json",
+    "persian_answer_samples": "p4-assistant/sample-answers.fa.md"
+  },
+  "native": {
+    "model": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "runtime": "llama.cpp b12244 CUDA",
+    "mode": "non-thinking, JSON-constrained selection of authorized excerpts",
+    "context_tokens": 4096,
+    "cuda_layers": "37/37",
+    "attempted_frozen": 8,
+    "successful_frozen": 8,
+    "frozen_input_tokens": 4740,
+    "frozen_output_tokens": 83,
+    "frozen_wall_median_seconds": 6.758,
+    "frozen_wall_p95_nearest_rank_seconds": 11.532,
+    "browser_native_cancellation_confirmed_exit": true
+  },
+  "browser": {
+    "fixture": "Authorized synthetic English SAPI input with native ASR and diarization, independently authored synthetic Persian region overlay and real W1.1 review writes.",
+    "desktop_viewport": [1440, 900],
+    "emulated_mobile_viewport": [390, 844],
+    "evidence_playback_started_seconds": 5.5,
+    "recoverable_history": true,
+    "clipboard_copy_includes_quote_and_region_id": true,
+    "cross_meeting_followup": "rejected",
+    "historical_citations": "readable with stale label, disabled seeking against the current source",
+    "canonical_approved_report_identical_after_restart_and_conversation_delete": true,
+    "only_loopback_requests_and_zero_uncaught_browser_exceptions": true,
+    "execution": "p4-assistant/browser-acceptance.json",
+    "screenshots": [
+      "p4-assistant/assistant-ready-1440x900.png",
+      "p4-assistant/assistant-reviewed-answer-1440x900.png",
+      "p4-assistant/assistant-contextual-answer-1440x900.png",
+      "p4-assistant/assistant-historical-1440x900.png",
+      "p4-assistant/assistant-mobile-390x844.png"
+    ]
+  },
+  "resource_safety": {
+    "gpu_limit_mib": 3584,
+    "minimum_system_ram_bytes": 2147483648,
+    "qualification_peak_sampled_gpu_mib": 3063,
+    "qualification_peak_process_working_set_bytes": 757444608,
+    "qualification_min_available_ram_bytes": 3779543040,
+    "browser_peak_sampled_gpu_mib": 3063,
+    "browser_min_available_ram_bytes": 3484180480,
+    "sampling_target_ms": 200,
+    "shared_sequential_inference_worker": true
+  },
+  "regression": {
+    "p3_1_python_baseline_passed": 930,
+    "p4_python_default_passed": 937,
+    "p4_python_default_deselected_by_existing_markers": 11,
+    "p4_python_existing_test_resource_warnings": 1,
+    "new_python_cases": 7,
+    "default_marker_selection_changed": false,
+    "websockets_runtime_version": "15.0.1",
+    "websockets_cases_collected_in_existing_modules": 25,
+    "javascript_passed": 139,
+    "python_evidence": "p4-assistant/python-regression.txt",
+    "javascript_evidence": "p4-assistant/javascript-regression.txt"
+  },
+  "remaining_release_blockers": [
+    "Independent Persian judgment and consented natural-meeting qualification.",
+    "Observed lexical, abstention and contextual completeness gaps in the frozen scope.",
+    "Long real-audio reliability, second-machine offline qualification and distribution."
+  ],
+  "boundaries": {
+    "canonical_contract_migrated": false,
+    "cross_meeting_retrieval_enabled": false,
+    "ordinary_autonomous_extraction_activated": false,
+    "new_models_or_cloud_dependencies": false,
+    "w3_9_verdict_changed": false,
+    "free_form_generation_qualified": false,
+    "natural_persian_audio_quality_qualified": false
+  }
+}

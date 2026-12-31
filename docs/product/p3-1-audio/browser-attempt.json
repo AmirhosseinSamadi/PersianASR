@@ -1,0 +1,372 @@
+{
+  "steps": [
+    "Native ASR completed through Canvas and issued a valid intake receipt."
+  ],
+  "captures": [
+    "exact-evidence-1440x900.png",
+    "participant-inspector-1440x900.png"
+  ],
+  "resources": [
+    {
+      "peak_gpu_mib": 0,
+      "peak_ram_bytes": 1109270528,
+      "peak_private_bytes": 1557110784,
+      "minimum_system_available_bytes": 3250700288,
+      "ram_sample_count": 151,
+      "gpu_sample_count": 148,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    }
+  ],
+  "passed": false,
+  "fixture_sha256": "5d897c5975852b63d3b3d2f685a5140e69bd3a158eef358b327117fb32b7d57c",
+  "asr": {
+    "job": "7d5fe568-3a7b-4fd8-98f7-c919d30afe58",
+    "model": "faster-whisper/small",
+    "regions": 5,
+    "routing": {
+      "schema_version": "studio-file-routing-1.0",
+      "requested_mode": "auto",
+      "resolved_mode": "long",
+      "duration_seconds": 38.52,
+      "frames": 616320,
+      "sample_rate": 16000,
+      "total_chunks": 2
+    },
+    "execution": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "small-cpu",
+        "label": "Whisper Small · CPU",
+        "model_id": "faster-whisper/small",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cpu",
+        "compute_type": "int8",
+        "allow_cpu_fallback": false,
+        "beam_size": 1,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/small",
+      "requested_device": "cpu",
+      "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+      "actual_model_id": "faster-whisper/small",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cpu",
+      "actual_compute_type": "int8_float32",
+      "fallback_occurred": false,
+      "chunks": [
+        {
+          "index": 0,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 1,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        }
+      ],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "processing": {
+      "duration_seconds": 11.435150800010888,
+      "inference_seconds": 7.931073899992043,
+      "device": "cpu",
+      "precision": "int8_float32",
+      "normalization_policy": "display-v1",
+      "execution": null
+    },
+    "checkpoints": {
+      "schema_version": "studio-checkpoint-view-1.0",
+      "available": true,
+      "identity_sha256": "4b7ea61e85c4af8f2d7c4bfe422e7b2f19c8a2f6c79a29adc084010df495f776",
+      "total_chunks": 2,
+      "durable_chunks": 2,
+      "reused_chunks": 0,
+      "completed": [
+        {
+          "index": 0,
+          "start_frame": 0,
+          "end_frame": 320000
+        },
+        {
+          "index": 1,
+          "start_frame": 320000,
+          "end_frame": 616320
+        }
+      ],
+      "missing": [],
+      "invalid": [],
+      "temporary_files": [],
+      "blocker": null,
+      "compatibility": "requires_full_validation_before_retry",
+      "activity": null
+    },
+    "frames": 616320,
+    "handles": [
+      {
+        "index": 0,
+        "start_frame": 0,
+        "end_frame": 320000,
+        "result_id": "3459194b-b8ca-4fd1-8b12-7bfba274c847",
+        "model": {
+          "id": "faster-whisper/small",
+          "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+          "runtime": "faster-whisper/ctranslate2",
+          "runtime_version": "1.2.1",
+          "simulated": false
+        },
+        "processing": {
+          "duration_seconds": 5.879257100023096,
+          "inference_seconds": 2.4150936999940313,
+          "device": "cpu",
+          "precision": "int8_float32",
+          "normalization_policy": "display-v1",
+          "execution": null
+        }
+      },
+      {
+        "index": 1,
+        "start_frame": 320000,
+        "end_frame": 616320,
+        "result_id": "cc627cb3-58c7-4404-b09b-6fd3e04f01ca",
+        "model": {
+          "id": "faster-whisper/small",
+          "revision": "536b0662742c02347bc0e980a01041f333bce120:e860f40e9b05c554c8e561446c4b856e7f016d0bfb301e6768787f0e882db542",
+          "runtime": "faster-whisper/ctranslate2",
+          "runtime_version": "1.2.1",
+          "simulated": false
+        },
+        "processing": {
+          "duration_seconds": 5.518626500008395,
+          "inference_seconds": 5.515980199998012,
+          "device": "cpu",
+          "precision": "int8_float32",
+          "normalization_policy": "display-v1",
+          "execution": null
+        }
+      }
+    ],
+    "region_geometry": [
+      {
+        "id": "r-2926d650d3f9515ea8ba994d3c8c4ec5",
+        "start": 0,
+        "end": 5.5,
+        "source_chunk": 0,
+        "alignment": "aligned"
+      },
+      {
+        "id": "r-204ee6334eac588da9fafdcb3f614f25",
+        "start": 5.5,
+        "end": 10,
+        "source_chunk": 0,
+        "alignment": "aligned"
+      },
+      {
+        "id": "r-f6e3ee29d99c5df59ef73e086eb33e2e",
+        "start": 10,
+        "end": 15.5,
+        "source_chunk": 0,
+        "alignment": "aligned"
+      },
+      {
+        "id": "r-63978fea5b1c51b3a26c4887aa3bb5fc",
+        "start": 15.5,
+        "end": 20,
+        "source_chunk": 0,
+        "alignment": "aligned"
+      },
+      {
+        "id": "r-cd243e5026fd555caabcb30ad8cfb41f",
+        "start": 20,
+        "end": 38.52,
+        "source_chunk": 1,
+        "alignment": "aligned"
+      }
+    ],
+    "upload_to_document_seconds": 16.878166299999997
+  },
+  "timestamp_max_error_seconds": 7.105427357601002e-15,
+  "evidence_playback": {
+    "target_seconds": 0,
+    "first_observed_media_seconds": 0.020238
+  },
+  "native": {
+    "tracks": [
+      {
+        "id": "1fbd5858-0b6f-48e0-880d-9072becba207",
+        "ordinal": 1,
+        "label": null,
+        "merged_into": null,
+        "seconds": 14.1075
+      },
+      {
+        "id": "4d204b98-ca30-4fc6-94ba-101f00ca97d0",
+        "ordinal": 2,
+        "label": null,
+        "merged_into": null,
+        "seconds": 14.0399375
+      }
+    ],
+    "overlap_seconds": 0.050625,
+    "turns": [
+      {
+        "id": "8287fafc-5c2e-4f4f-af03-6a812b107000",
+        "speaker_id": "1fbd5858-0b6f-48e0-880d-9072becba207",
+        "start_frame": 9675,
+        "end_frame": 36945,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "97467cd6-6c13-43bc-a3bf-8f0d00197165",
+        "speaker_id": "1fbd5858-0b6f-48e0-880d-9072becba207",
+        "start_frame": 49366,
+        "end_frame": 81766,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "b080b4ae-b299-4093-9f3b-b6409270841b",
+        "speaker_id": "1fbd5858-0b6f-48e0-880d-9072becba207",
+        "start_frame": 93646,
+        "end_frame": 147646,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "e5dc737b-6c73-4e26-8a60-c8c330d5ecb7",
+        "speaker_id": "4d204b98-ca30-4fc6-94ba-101f00ca97d0",
+        "start_frame": 168706,
+        "end_frame": 195166,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "7bd0619d-fa72-49ba-9893-cd1b2a8e558c",
+        "speaker_id": "4d204b98-ca30-4fc6-94ba-101f00ca97d0",
+        "start_frame": 207316,
+        "end_frame": 239986,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "3f92375c-e1d7-4f3a-b280-56a55bcfef1f",
+        "speaker_id": "4d204b98-ca30-4fc6-94ba-101f00ca97d0",
+        "start_frame": 251866,
+        "end_frame": 304786,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "602a963e-82a5-47a2-a9ea-aa2d5431ff08",
+        "speaker_id": "1fbd5858-0b6f-48e0-880d-9072becba207",
+        "start_frame": 325576,
+        "end_frame": 352846,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "bef13179-39af-4f1e-96dd-3761cfbbb773",
+        "speaker_id": "1fbd5858-0b6f-48e0-880d-9072becba207",
+        "start_frame": 364996,
+        "end_frame": 397396,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "545f36ae-6fb1-4d69-ad33-293b04649d71",
+        "speaker_id": "1fbd5858-0b6f-48e0-880d-9072becba207",
+        "start_frame": 409546,
+        "end_frame": 461926,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "52445e48-3b8e-4685-9ed6-b5b57b3ffd76",
+        "speaker_id": "4d204b98-ca30-4fc6-94ba-101f00ca97d0",
+        "start_frame": 461116,
+        "end_frame": 487036,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "ecbce61a-686c-44a6-b1e8-a855607456e9",
+        "speaker_id": "4d204b98-ca30-4fc6-94ba-101f00ca97d0",
+        "start_frame": 499186,
+        "end_frame": 532396,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      },
+      {
+        "id": "0600bc33-9250-42db-a074-674a4f543ad8",
+        "speaker_id": "4d204b98-ca30-4fc6-94ba-101f00ca97d0",
+        "start_frame": 543736,
+        "end_frame": 597195,
+        "origin": "model",
+        "event_id": "6e8265b0-5147-448e-8fcf-4994072345f3"
+      }
+    ],
+    "attribution": {
+      "r-2926d650d3f9515ea8ba994d3c8c4ec5": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.6780681818181818
+      },
+      "r-204ee6334eac588da9fafdcb3f614f25": {
+        "state": "single",
+        "speakers": [
+          "1fbd5858-0b6f-48e0-880d-9072becba207"
+        ],
+        "origin": "model",
+        "coverage": 0.75
+      },
+      "r-f6e3ee29d99c5df59ef73e086eb33e2e": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.6719318181818181
+      },
+      "r-63978fea5b1c51b3a26c4887aa3bb5fc": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.735
+      },
+      "r-cd243e5026fd555caabcb30ad8cfb41f": {
+        "state": "ambiguous",
+        "speakers": [
+          "4d204b98-ca30-4fc6-94ba-101f00ca97d0",
+          "1fbd5858-0b6f-48e0-880d-9072becba207"
+        ],
+        "origin": "model",
+        "coverage": 0.7553624460043197
+      }
+    },
+    "task": {
+      "status": "completed",
+      "phase": "diarizing",
+      "attempt": "4ec76d96-acac-415b-b7f1-bc7d5da584cf",
+      "metrics": {
+        "peak_gpu_mib": 0,
+        "peak_ram_bytes": 143511552,
+        "peak_private_bytes": 148721664,
+        "minimum_system_available_bytes": 3834998784,
+        "ram_sample_count": 36,
+        "gpu_sample_count": 32,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "error": null
+    },
+    "browser_seconds": 8.904624299999996,
+    "asr_loaded_after": []
+  },
+  "speaker_seek": {
+    "target_seconds": 0.6046875,
+    "media_seconds": true,
+    "error_seconds": 0.39531249999999996
+  }
+}

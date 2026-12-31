@@ -1,0 +1,151 @@
+{
+  "schema_version": "persianasr-w2-final-acceptance-1.0",
+  "milestone": "W2.5 integrated product acceptance",
+  "date": "2026-11-26",
+  "disposition": "PASS",
+  "supported_scope": "single-user offline Windows Studio, canonical report workflow with verified local source",
+  "intake": {
+    "head": "37e356e65f39590549fb28d7b8e41a55ebadb284",
+    "modified_tracked": 25,
+    "untracked_entries": 108,
+    "w24_browser_rerun": "PASS",
+    "focused_backend": {
+      "passed": 58,
+      "failed": 0,
+      "skipped": 0,
+      "deselected": 0
+    },
+    "initial_expanded_browser": {
+      "status": "FAIL",
+      "first_failure": "Delayed report open overrode a newer transcript selection",
+      "later_assertions_executed": false
+    }
+  },
+  "fixes": [
+    "Cancel superseded pane navigation and close the evidence inspector when leaving the workspace",
+    "Require complete matching citation indexes and verify snapshot identity before presenting a resolved quotation or seeking",
+    "Keep local draft export available after a failed report refresh"
+  ],
+  "modified_files": [
+    "src/persianasr/studio.js",
+    "src/persianasr/intelligence.js",
+    "tests/browser/w2_acceptance.py",
+    "tests/browser/w2_browser.cjs"
+  ],
+  "verification": {
+    "python": {
+      "passed": 778,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 2,
+      "seconds": 95.77,
+      "skipped_tests": [
+        "test_actual_flac_roundtrip (FFmpeg/ffprobe unavailable)",
+        "test_actual_corrupt_compressed_file_fails (FFmpeg/ffprobe unavailable)"
+      ],
+      "deselected_tests": [
+        "test_real_cuda_load_infer_reuse_and_unload (gpu)",
+        "test_real_persian_recording (real_model)"
+      ]
+    },
+    "javascript": {
+      "suites": 7,
+      "passed": 138,
+      "failed": 0,
+      "skipped": 0,
+      "cancelled": 0
+    },
+    "browser": {
+      "platform": "Windows",
+      "browser": "Chrome 158.0.8127.37",
+      "data": "Synthetic Persian W1 fixtures, generated PCM WAV and fake microphone",
+      "product_journey": {
+        "passed": 12,
+        "failed": 0,
+        "skipped": 0
+      },
+      "negative_cases": [
+        "missing audio",
+        "missing timestamps",
+        "stale transcript",
+        "historical fingerprint mismatch",
+        "missing evidence index entry",
+        "invalid literal evidence on the server",
+        "revision conflict",
+        "atomic replace failure",
+        "unsaved work across pane navigation",
+        "unload guard",
+        "delayed navigation",
+        "unsupported report envelope",
+        "unavailable report"
+      ],
+      "negative_result": "PASS",
+      "viewports": [
+        "1920x1080",
+        "1440x900",
+        "1366x768",
+        "1024x768",
+        "390x844",
+        "320x720"
+      ],
+      "external_page_http_requests": 0,
+      "network_coverage": "Chrome page request events in both fixture runs",
+      "qualified_seek_seconds": 7.5,
+      "history_revisions_after_restart": 5
+    },
+    "packaging": {
+      "wheel": "persianasr-0.9.0-py3-none-any.whl",
+      "sha256": "b333c2695b27fd656b93ff3cdefd4112140e477c7a03b81a63a3c4cddc5ca170",
+      "build": "offline",
+      "asset_inspection": "PASS",
+      "packaged_cli": "PASS",
+      "wheel_backed_browser_journey": "PASS",
+      "clean_host": "not exercised"
+    },
+    "static": {
+      "ruff_check": "PASS",
+      "ruff_format": "PASS",
+      "ruff_files": 144,
+      "pip_check": "PASS",
+      "git_diff_check": "PASS"
+    }
+  },
+  "canonical_schema_changed": false,
+  "production_generation_enabled": false,
+  "blocking_defects": [],
+  "unexecuted": [
+    "physical devices",
+    "screen readers",
+    "real GPU and pretrained Persian inference",
+    "independent Persian semantic evaluation",
+    "hour-scale resource and second-host qualification",
+    "enterprise and competitive assessment"
+  ],
+  "unsupported": [
+    "per-claim review",
+    "new fact creation in the workspace",
+    "evidence or relation editing",
+    "automatic conflict merge"
+  ],
+  "w3_readiness": "W2 foundation accepted for separately authorized W3 work. Runtime, resource and semantic quality gates remain pending.",
+  "captures": [
+    "w2-final-screenshots/conflict-1920x1080.png",
+    "w2-final-screenshots/drawer-390x844.png",
+    "w2-final-screenshots/empty-1920x1080.png",
+    "w2-final-screenshots/history-1920x1080.png",
+    "w2-final-screenshots/invalid-report-1920x1080.png",
+    "w2-final-screenshots/missing-audio-stale-1920x1080.png",
+    "w2-final-screenshots/recap-1920x1080.png",
+    "w2-final-screenshots/report-1920x1080.png",
+    "w2-final-screenshots/report-320x720.png",
+    "w2-final-screenshots/report-long-scroll-320x720.png",
+    "w2-final-screenshots/stale-1920x1080.png",
+    "w2-final-screenshots/studio-1024x768.png",
+    "w2-final-screenshots/studio-1366x768.png",
+    "w2-final-screenshots/studio-1440x900.png",
+    "w2-final-screenshots/studio-1920x1080.png",
+    "w2-final-screenshots/studio-320x720.png",
+    "w2-final-screenshots/studio-390x844.png",
+    "w2-final-screenshots/timeline-1920x1080.png"
+  ]
+}

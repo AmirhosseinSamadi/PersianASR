@@ -1,0 +1,2726 @@
+{
+  "phase": "C1.2I",
+  "date": "2026-11-15",
+  "execution": "complete; automatic decision-consistency recovery measured, production not accepted",
+  "production_generation_enabled": false,
+  "production_defaults_changed": false,
+  "model_changed": false,
+  "new_weights_downloaded": false,
+  "dependencies_installed": false,
+  "ASR_Live_diarization_changed": false,
+  "external_LLM_API_used": false,
+  "independent_human_review": "pending",
+  "independent_quality_acceptance": false,
+  "following_phase_started": false,
+  "root_cause": "H regression is synthesis/audit temporal entailment, not current-decision reconciliation. Missing linked context contributes, but native pilots still reject faithful historical claims. Final correction scopes prose to current/reviewable facts with history retained as linked read-only context.",
+  "revised_decision": {
+    "native_draft_accepted": true,
+    "current_decision_regions": [
+      "r2"
+    ],
+    "superseded_Monday_history_retained": true,
+    "final_executive_summary": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد.",
+    "raw_diagnostics": "external-assets\\diagnostics\\c12i\\candidate-scoped-final\\revised.json",
+    "independent_human_accuracy_approved": false
+  },
+  "evaluation": {
+    "original": {
+      "cases": 9,
+      "baseline": {
+        "accepted_model_drafts": 5,
+        "conservative_fallbacks": 4,
+        "fallback_counted_as_LLM_success": false
+      },
+      "candidate": {
+        "accepted_model_drafts": 6,
+        "conservative_fallbacks": 3,
+        "fallback_counted_as_LLM_success": false
+      }
+    },
+    "heldout": {
+      "cases": 10,
+      "baseline": {
+        "accepted_model_drafts": 7,
+        "conservative_fallbacks": 3,
+        "fallback_counted_as_LLM_success": false
+      },
+      "candidate": {
+        "accepted_model_drafts": 8,
+        "conservative_fallbacks": 2,
+        "fallback_counted_as_LLM_success": false
+      }
+    },
+    "new_decision_heldout": {
+      "cases": 7,
+      "baseline": {
+        "accepted_model_drafts": 0,
+        "conservative_fallbacks": 7,
+        "fallback_counted_as_LLM_success": false
+      },
+      "candidate": {
+        "accepted_model_drafts": 3,
+        "conservative_fallbacks": 4,
+        "fallback_counted_as_LLM_success": false
+      }
+    }
+  },
+  "recovered_cases": [
+    "revised",
+    "history_shift",
+    "change_once_i",
+    "change_twice_i",
+    "cancel_only_i"
+  ],
+  "regressed_cases": [],
+  "remaining_fallback_cases": [
+    "asr_errors",
+    "long",
+    "real_asr",
+    "source_instruction",
+    "duration_conflict",
+    "unapproved_i",
+    "conditional_i",
+    "boundary_conflict_i",
+    "not_supersession_i"
+  ],
+  "seven_previous_fallback_classifications": [
+    {
+      "case": "revised",
+      "previous_H_path": "external-assets\\diagnostics\\c12h\\candidate-final\\revised.json",
+      "previous_H_sha256": "798f8b2d5f414834a0cf36894313630f2c85268f4537efdabcc3925e6ea4e317",
+      "classification": "mixed",
+      "agent_assessment_not_independent_review": "First added causality; then faithful historical statement rejected by audit with missing linked replacement text. Synthesis-stage regression; reconciliation/current extraction correct."
+    },
+    {
+      "case": "asr_errors",
+      "previous_H_path": "external-assets\\diagnostics\\c12h\\candidate-final\\asr_errors.json",
+      "previous_H_sha256": "5f65d8e3b59970ea86515e591d93d19de4083fa17918e2c8e1de86ef46f93f66",
+      "classification": "mixed",
+      "agent_assessment_not_independent_review": "Range replaces discrete alternatives and uncertainty disappears: valid rejection. Repaired literal non-approval marked contradicted: apparent audit false positive, not independent human verdict."
+    },
+    {
+      "case": "long",
+      "previous_H_path": "external-assets\\diagnostics\\c12h\\candidate-final\\long.json",
+      "previous_H_sha256": "cfe383c6cd2dc3cf94669aac8dd776715b739129cfd8aed41d62a112825cdd2c",
+      "classification": "factual_and_coverage",
+      "agent_assessment_not_independent_review": "Invented causal relation and lost temporary qualifier, then missing discussion g0: valid conservative rejection; no safe bypass."
+    },
+    {
+      "case": "real_asr",
+      "previous_H_path": "external-assets\\diagnostics\\c12h\\candidate-final\\real_asr.json",
+      "previous_H_sha256": "4267047cd8541fbf339939c3408a3d8cc9c5ae12b4f7a1715b3f68e8df1ad9d0",
+      "classification": "completion_and_factual_coverage",
+      "agent_assessment_not_independent_review": "One incomplete output-limit response, then missing topics/material limits and uncertainty: valid rejection, no partial report committed."
+    },
+    {
+      "case": "history_shift",
+      "previous_H_path": "external-assets\\diagnostics\\c12h\\candidate-final\\history_shift.json",
+      "previous_H_sha256": "e40adce72af67dd9ec6dbaa31b3b65b0f8960c5f500ee86f60a8b5ce35a375da",
+      "classification": "apparent_audit_false_rejection",
+      "agent_assessment_not_independent_review": "Explicit historical approval mislabeled contradicted/insufficient despite replacement; linked context is safe to supply."
+    },
+    {
+      "case": "source_instruction",
+      "previous_H_path": "external-assets\\diagnostics\\c12h\\candidate-final\\source_instruction.json",
+      "previous_H_sha256": "bae858ec0e4a3501beac44c287a39d7691ed79aeb5395b97eaa12d3afbfcb358",
+      "classification": "factual",
+      "agent_assessment_not_independent_review": "Quoted instruction becomes observed success: valid guard rejection, no bypass."
+    },
+    {
+      "case": "duration_conflict",
+      "previous_H_path": "external-assets\\diagnostics\\c12h\\candidate-final\\duration_conflict.json",
+      "previous_H_sha256": "8f1c0b3a9a0f0d607242e91d1a7fefbb0fc0b73dd3a4d32fa2999026c20a0979",
+      "classification": "format_and_apparent_audit_false_rejection",
+      "agent_assessment_not_independent_review": "Duplicate sentences first; then unresolved source conflict mislabeled contradicted. Reporting disagreement is not selecting a correct duration; all values must remain."
+    }
+  ],
+  "source_integrity": {
+    "all_26_matched_findings_decisions_actions_identical": true,
+    "candidate_structural_and_evidence_identity_passes": 26,
+    "source_regions_preserved": 354,
+    "source_regions_total": 354,
+    "long_regions_preserved": 242,
+    "old_reference_decisions_and_actions": {
+      "decisions": "6/6 preserved",
+      "actions": "4/4 preserved",
+      "basis": "exact original F extraction equality, not independent human recall"
+    },
+    "new_source_annotation_results": [
+      {
+        "case": "change_once_i",
+        "annotations_are_independent_human_gold": false,
+        "baseline-h": {
+          "current_decision_region_ids": [
+            "i-change_once_i-01"
+          ],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [
+            [
+              "i-change_once_i-00",
+              "i-change_once_i-01"
+            ]
+          ],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        },
+        "candidate-scoped-final": {
+          "current_decision_region_ids": [
+            "i-change_once_i-01"
+          ],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [
+            [
+              "i-change_once_i-00",
+              "i-change_once_i-01"
+            ]
+          ],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        }
+      },
+      {
+        "case": "change_twice_i",
+        "annotations_are_independent_human_gold": false,
+        "baseline-h": {
+          "current_decision_region_ids": [
+            "i-change_twice_i-02"
+          ],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [
+            [
+              "i-change_twice_i-00",
+              "i-change_twice_i-01"
+            ],
+            [
+              "i-change_twice_i-01",
+              "i-change_twice_i-02"
+            ]
+          ],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        },
+        "candidate-scoped-final": {
+          "current_decision_region_ids": [
+            "i-change_twice_i-02"
+          ],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [
+            [
+              "i-change_twice_i-00",
+              "i-change_twice_i-01"
+            ],
+            [
+              "i-change_twice_i-01",
+              "i-change_twice_i-02"
+            ]
+          ],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        }
+      },
+      {
+        "case": "cancel_only_i",
+        "annotations_are_independent_human_gold": false,
+        "baseline-h": {
+          "current_decision_region_ids": [],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [
+            [
+              "i-cancel_only_i-00",
+              "i-cancel_only_i-01"
+            ]
+          ],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        },
+        "candidate-scoped-final": {
+          "current_decision_region_ids": [],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [
+            [
+              "i-cancel_only_i-00",
+              "i-cancel_only_i-01"
+            ]
+          ],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        }
+      },
+      {
+        "case": "unapproved_i",
+        "annotations_are_independent_human_gold": false,
+        "baseline-h": {
+          "current_decision_region_ids": [],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false,
+          "unknown_owner_and_deadline_preserved": true
+        },
+        "candidate-scoped-final": {
+          "current_decision_region_ids": [],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false,
+          "unknown_owner_and_deadline_preserved": true
+        }
+      },
+      {
+        "case": "conditional_i",
+        "annotations_are_independent_human_gold": false,
+        "baseline-h": {
+          "current_decision_region_ids": [],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        },
+        "candidate-scoped-final": {
+          "current_decision_region_ids": [],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        }
+      },
+      {
+        "case": "boundary_conflict_i",
+        "annotations_are_independent_human_gold": false,
+        "baseline-h": {
+          "current_decision_region_ids": [
+            "i-boundary_conflict_i-00",
+            "i-boundary_conflict_i-33"
+          ],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": true
+        },
+        "candidate-scoped-final": {
+          "current_decision_region_ids": [
+            "i-boundary_conflict_i-00",
+            "i-boundary_conflict_i-33"
+          ],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": true
+        }
+      },
+      {
+        "case": "not_supersession_i",
+        "annotations_are_independent_human_gold": false,
+        "baseline-h": {
+          "current_decision_region_ids": [
+            "i-not_supersession_i-00"
+          ],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        },
+        "candidate-scoped-final": {
+          "current_decision_region_ids": [
+            "i-not_supersession_i-00"
+          ],
+          "current_records_match_source_expectations": true,
+          "supersession_edges": [],
+          "edges_match_source_expectations": true,
+          "unresolved_global_consensus": false
+        }
+      }
+    ],
+    "semantic_topic_coverage": null,
+    "unsupported_claim_count": null,
+    "semantic_evidence_relevance": null,
+    "independent_Persian_writing_quality": null
+  },
+  "native_runtime": {
+    "diagnostic_config": {
+      "executable": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe",
+      "model_file": "D:\\PersianASR\\external-assets\\models\\bc640142c66e1fdd12af0bd68f40445458f3869b\\Qwen3-4B-Q4_K_M.gguf",
+      "model_id": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+      "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "runtime_sha256": "dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+      "context_tokens": 4096,
+      "output_tokens": 768,
+      "safety_tokens": 128,
+      "gpu_layers": 37,
+      "gpu_device": "CUDA0",
+      "mmap": false,
+      "repack": false,
+      "kv_offload": true,
+      "dependency_directory": "D:\\PersianASR\\external-assets\\runtime\\cuda_dlls",
+      "diagnostic_directory": "D:\\PersianASR\\external-assets\\diagnostics\\c12i\\candidate-scoped-final\\native",
+      "runtime_manifest": "D:\\PersianASR\\external-assets\\diagnostics\\installation.json",
+      "runtime_manifest_sha256": "8131aed42defc86549452e7a5212e42a8f0d731c2f6f644bf662d0f26d4790d1",
+      "temperature": 0.0,
+      "seed": 42,
+      "timeout_seconds": 1800.0,
+      "max_batches": 128,
+      "max_regions_per_batch": 32,
+      "batches_per_process": 1,
+      "pipeline": "evidence_first",
+      "cache_ram_mib": 0,
+      "host_buffer": true,
+      "synthesis": true,
+      "synthesis_output_tokens": 1024,
+      "synthesis_max_calls": 4
+    },
+    "baseline_and_candidate": {
+      "baseline-h": {
+        "pipeline_runs": 26,
+        "native_loads": 34,
+        "synthesis_and_audit_calls": 69,
+        "failed_native_calls": [
+          {
+            "case": "real_asr",
+            "stage": "synthesis",
+            "error": "Model output/context limit reached; no partial report committed",
+            "raw_preserved": true
+          }
+        ]
+      },
+      "candidate-scoped-final": {
+        "pipeline_runs": 26,
+        "native_loads": 34,
+        "synthesis_and_audit_calls": 63,
+        "failed_native_calls": [
+          {
+            "case": "real_asr",
+            "stage": "synthesis",
+            "error": "Model output/context limit reached; no partial report committed",
+            "raw_preserved": true
+          }
+        ]
+      }
+    },
+    "actual_settings_log_count": 71,
+    "actual_offload": "37/37",
+    "actual_GPU_KV_mib": 576,
+    "actual_slots": 1,
+    "actual_context_tokens": 4096,
+    "prompt_cache_disabled": true,
+    "GGUF_mapped_and_resident_bytes": 0,
+    "cpu_fallback_observed": false,
+    "ASR_LLM_resource_exclusion_unchanged": true,
+    "active_instance_snapshot": {
+      "observed_utc": "2026-11-15T11:58:55.7004159Z",
+      "cim_query_succeeded": true,
+      "instance_count": 1,
+      "instances": [
+        {
+          "ProcessId": 17640,
+          "Name": "llama-server.exe",
+          "ExecutablePath": "D:\\PersianASR\\external-assets\\runtime\\cuda\\llama-server.exe"
+        }
+      ],
+      "gpu": [
+        "NVIDIA GeForce RTX 3050 Laptop GPU, 3063, 4096"
+      ]
+    },
+    "cleanup_snapshot": {
+      "observed_utc": "2026-11-15T12:25:08.9397676Z",
+      "cim_query_succeeded": true,
+      "llama_instance_count": 0,
+      "instances": [],
+      "gpu": [
+        "NVIDIA GeForce RTX 3050 Laptop GPU, 0, 4096"
+      ]
+    }
+  },
+  "resources": {
+    "requirement_bytes": 2147483648,
+    "requirement_weakened": false,
+    "baseline": {
+      "minimum_available_ram_bytes": 3688079360,
+      "peak_child_working_set_bytes": 787550208,
+      "peak_child_private_bytes": 4054306816,
+      "peak_gpu_mib": 3063.0,
+      "total_pipeline_seconds": 653.3928835000843
+    },
+    "candidate": {
+      "minimum_available_ram_bytes": 4038868992,
+      "peak_child_working_set_bytes": 785195008,
+      "peak_child_private_bytes": 4055801856,
+      "peak_gpu_mib": 3063.0,
+      "total_pipeline_seconds": 608.9760775000323
+    },
+    "all_candidate_cases_RAM_passed": true,
+    "measurement_note": "100 ms timeline / 200 ms runtime targets; sampled peaks, estimated prompt/decode phases; shared desktop drift; see memory-checkpoints.json"
+  },
+  "native_generation_failures": [
+    {
+      "case": "real_asr",
+      "stage": "synthesis",
+      "error": "Model output/context limit reached; no partial report committed",
+      "raw_preserved": true
+    }
+  ],
+  "tests": {
+    "python_ordinary_passed": 672,
+    "javascript_passed": 126,
+    "native_CPU_runtime_no_download_passed": 7,
+    "ruff": "passed",
+    "new_ASR_accuracy_evaluation_run": false,
+    "optional_model_GPU_media_checks_not_run": 4,
+    "matched_final_full_Qwen_pipelines": 52,
+    "additional_final_revised_native_pipelines": 2,
+    "python_seconds": 79.05,
+    "javascript_seconds": 0.9825141,
+    "native_CPU_runtime_seconds": 8.53
+  },
+  "studio": {
+    "status": "technical API acceptance passed",
+    "store": "D:\\PersianASR\\.test-temp\\c12i-studio-scoped",
+    "job_id": "1e717152-4824-4705-92c2-afcf88c687b4",
+    "source_kind": "existing completed real ASR job; single-speaker software test",
+    "new_asr_inference_run": false,
+    "historical_asr_files_unchanged": true,
+    "asr_file_sha256": {
+      "execution.json": "c137e3d1f36075c81b317d6012e677198d6e496c1e60eb570bfd95e8a9ab8521",
+      "input.wav": "9053cbba7047109a09e06cab800833ef6c0406969e1d81f5490d58de803f7107",
+      "routing-request.json": "526414df9dff2e6e4d3b53aa58e800a05ac9daf0e710ddae060272a2c1552557",
+      "routing.json": "3064f3219d047d15c22ea8e485cd902c83a371fc89096f257191506fd15f9ce2",
+      "status.json": "d55334a3dcb334a0c95b857216d4e35721edcbffe703b3a1416ff7185420c33f",
+      "transcript.v1.json": "51b1e0d733bcd9f03a96b0b6d31f901430c5576307cedc5c93e1bcfdc1e1a6f5",
+      "checkpoints.v1\\chunk-00000.json": "f7672570cae4be616043c8b7f3332fabb8f8dded44bc068185f0ec7b4d327601",
+      "checkpoints.v1\\chunk-00001.json": "9cafa4852e2960b063f1318956857626ec60a19fa6040fb4ebd913628bb191fc",
+      "checkpoints.v1\\chunk-00002.json": "bc5d228f54707602eeab916dad3479a8088a057a9b0d864c4ad7123d806a3fb3",
+      "checkpoints.v1\\chunk-00003.json": "62d7b27d11758158aeb5cff9610404df678aa749d3c31bed16893cbe94296f83",
+      "checkpoints.v1\\chunk-00004.json": "2dab6063e3de5bf16eace9d5efa667584a4f2fe08ef85bba035822c6d4a1015c",
+      "checkpoints.v1\\chunk-00005.json": "d29beb6faaacf1f6aaea7e39ac209f03832393b67b5269ef99c34b331abbfbe8",
+      "checkpoints.v1\\chunk-00006.json": "7cbcded4c2b5630d60e36a7a5ce75f4540d0ff7b617b341b58b8919cea560d48",
+      "checkpoints.v1\\manifest.json": "b894e07ca19eeeeb14b6f267a4e4e1af7c2ebbfa35bab711f2023e2bca1570f9",
+      "exports\\400925c2-ab98-4877-9c43-f889b0bfb394.chunks.json": "c29f8845c874d852558bb3f5ebb45f944ee761cfa0b52c550a56271d8e59dda8",
+      "exports\\400925c2-ab98-4877-9c43-f889b0bfb394.json": "acc5c4fcd1aa5a74b5a421bedf4fa6f51082e676f3b720a82fbd0a0cedc474cd",
+      "exports\\400925c2-ab98-4877-9c43-f889b0bfb394.srt": "b8da925dcb001a1dbf8a35956ff0cafb9a10e92622e0ab334b237792799c6d80",
+      "exports\\400925c2-ab98-4877-9c43-f889b0bfb394.txt": "ffaf596e96aaaf67d27307ea59b3955114adb0814f68c8dd03772b346c9189d3"
+    },
+    "initial_review_status": "needs_review",
+    "saved_revision": 2,
+    "saved_review_status": "edited",
+    "independent_human_review": "pending",
+    "model": {
+      "provider": "local-llama.cpp",
+      "model": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+      "revision": "gguf-sha256:7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5;runtime-sha256:dfd23267c514f055ec7a0357175d47d79af79bfced21be0e969e08e8de24d1f6",
+      "simulated": false
+    },
+    "analysis": {
+      "status": "completed",
+      "model": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+      "source_fingerprint": "c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb",
+      "stage": "saved",
+      "batch": 1,
+      "source_regions_done": 0,
+      "source_regions_total": 24,
+      "attempt": 2,
+      "metrics": {
+        "pipeline": "evidence_first_v1",
+        "prompt_sha256": "8c042eec07e6c4602c6163db3cb1f868f99e1574d61c2656843b218b201ccb80",
+        "source_fingerprint": "c212fa7a7ed09cce42dc225bbaf2a80899abe4afc26af77c481954b854b5e8fb",
+        "source_region_count": 24,
+        "covered_source_region_count": 24,
+        "load_seconds": 5.937999999994645,
+        "preparation_seconds": 0.0,
+        "native_seconds": 48.780999999988126,
+        "consolidation_validation_seconds": 0.0,
+        "calls": [
+          {
+            "source_ids": [
+              "r-90ccf1e5acea5346bed581e7ee605a06",
+              "r-006eece808b553e59c0589e392d2a531",
+              "r-0bfcf28252ec5446869425cd8effef6c",
+              "r-a37f34e850e35ac396a6852e6637d4d3",
+              "r-6bf9ed3654c55571a5fe5dc1040dc055",
+              "r-dc4d70472e1b5d9aaf444678cf5ee5a5",
+              "r-2be5ef1246815b46b4179a6d7b2eeb7e",
+              "r-80c50edff2be54f9abf033012bd64cc3",
+              "r-0121a38bfcfe5c708f10bbaad32f13f4",
+              "r-9b0dc1e34cfb5008a787cf2ace162fa3",
+              "r-c3deb4f41a6b5788b9edc9f78aba93c8",
+              "r-fb9aacc1f35557c9bf1132f27211f589",
+              "r-5adec26a3af1530ab0b3bf9c56af886e",
+              "r-38bc116494045dd48c7ddfda55f286f1",
+              "r-4e6dd3b93dbb542aacc50046dec0e5b5",
+              "r-91df39ef213a55f3a22d8b55508db26a",
+              "r-38c6b44b04f256f99e7bdc3e38a1e919",
+              "r-a9093ee15ee859c394c468622ff66e10",
+              "r-d574619064325855bbe33f1a9b394134",
+              "r-99375a9ca14a52fe9412387d536702dd",
+              "r-03ff88258de4548b9ddb54f907324ee5",
+              "r-b4c7633f5bde543abd7195d82e5403fc",
+              "r-39ee0d49b6fe52739d7489b90815c4ee",
+              "r-896462d7bb0957318e0e1e15ef68e603"
+            ],
+            "source_slot_map": {
+              "s0": "r-90ccf1e5acea5346bed581e7ee605a06",
+              "s1": "r-006eece808b553e59c0589e392d2a531",
+              "s2": "r-0bfcf28252ec5446869425cd8effef6c",
+              "s3": "r-a37f34e850e35ac396a6852e6637d4d3",
+              "s4": "r-6bf9ed3654c55571a5fe5dc1040dc055",
+              "s5": "r-dc4d70472e1b5d9aaf444678cf5ee5a5",
+              "s6": "r-2be5ef1246815b46b4179a6d7b2eeb7e",
+              "s7": "r-80c50edff2be54f9abf033012bd64cc3",
+              "s8": "r-0121a38bfcfe5c708f10bbaad32f13f4",
+              "s9": "r-9b0dc1e34cfb5008a787cf2ace162fa3",
+              "s10": "r-c3deb4f41a6b5788b9edc9f78aba93c8",
+              "s11": "r-fb9aacc1f35557c9bf1132f27211f589",
+              "s12": "r-5adec26a3af1530ab0b3bf9c56af886e",
+              "s13": "r-38bc116494045dd48c7ddfda55f286f1",
+              "s14": "r-4e6dd3b93dbb542aacc50046dec0e5b5",
+              "s15": "r-91df39ef213a55f3a22d8b55508db26a",
+              "s16": "r-38c6b44b04f256f99e7bdc3e38a1e919",
+              "s17": "r-a9093ee15ee859c394c468622ff66e10",
+              "s18": "r-d574619064325855bbe33f1a9b394134",
+              "s19": "r-99375a9ca14a52fe9412387d536702dd",
+              "s20": "r-03ff88258de4548b9ddb54f907324ee5",
+              "s21": "r-b4c7633f5bde543abd7195d82e5403fc",
+              "s22": "r-39ee0d49b6fe52739d7489b90815c4ee",
+              "s23": "r-896462d7bb0957318e0e1e15ef68e603"
+            },
+            "input_tokens": 1906,
+            "output_token_estimate_with_margin": 405,
+            "native_seconds": 6.2189999999827705,
+            "completion": {
+              "stop_type": "eos",
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 1906,
+                "prompt_ms": 1312.291,
+                "prompt_per_token_ms": 0.6885052465897167,
+                "prompt_per_second": 1452.4217570645535,
+                "predicted_n": 247,
+                "predicted_ms": 4881.032,
+                "predicted_per_token_ms": 19.84159349593496,
+                "predicted_per_second": 50.399177878776456
+              },
+              "tokens_evaluated": 1906,
+              "truncated": false
+            },
+            "schema_sha256": "e6876ac101b2c2542ca0bfd6db39a8e171012e4289a27d88e81830097b7f0404",
+            "raw": {
+              "labels": {
+                "s0": "uncertain",
+                "s1": "discussion",
+                "s2": "discussion",
+                "s3": "proposal",
+                "s4": "proposal",
+                "s5": "discussion",
+                "s6": "discussion",
+                "s7": "discussion",
+                "s8": "discussion",
+                "s9": "discussion",
+                "s10": "uncertain",
+                "s11": "uncertain",
+                "s12": "discussion",
+                "s13": "proposal",
+                "s14": "proposal",
+                "s15": "discussion",
+                "s16": "discussion",
+                "s17": "discussion",
+                "s18": "uncertain",
+                "s19": "uncertain",
+                "s20": "tentative",
+                "s21": "tentative",
+                "s22": "discussion",
+                "s23": "discussion"
+              },
+              "topic_ids": [
+                "s3",
+                "s13",
+                "s14",
+                "s20"
+              ]
+            }
+          }
+        ],
+        "inference_call_count": 3,
+        "runtime_process_count": 1,
+        "resource_cycles": [
+          {
+            "peak_gpu_mib": 3063.0,
+            "peak_ram_bytes": 766554112,
+            "peak_private_bytes": 4038610944,
+            "minimum_system_available_bytes": 4110958592,
+            "ram_sample_count": 250,
+            "gpu_sample_count": 249,
+            "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+          }
+        ],
+        "placement": [
+          [
+            "37",
+            "37"
+          ]
+        ],
+        "peak_gpu_mib": 3063.0,
+        "peak_ram_bytes": 766554112,
+        "peak_private_bytes": 4038610944,
+        "minimum_system_available_bytes": 4110958592,
+        "memory_note": "200 ms target; sampled device GPU, child working set/private, system RAM.",
+        "synthesis": {
+          "status": "fallback_needs_review",
+          "calls": [
+            {
+              "stage": "synthesis",
+              "input_tokens": 2114,
+              "output_budget": 1024,
+              "status": "failed",
+              "error": "Model output/context limit reached; no partial report committed",
+              "raw": "{\n  \"topics\": [\n    {\n      \"text\": \"تکرار شدن سگمنت بندی در زمان پردازش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تغییر در روش پردازش و افزایش قابلیت ها\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تکرار محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تکرار محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تکرار محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    }\n  ],\n  \"sentences\": [\n    {\n      \"text\": \"تکرار شدن سگمنت بندی در زمان پردازش به دلیل محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش ایجاد شده است.\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"محدودیت زمانی در پردازش به دلیل تأثیر بر نتیجه نمایش و افزایش قابلیت ها در این دفعه ایجاد شده است.\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تغییر در روش پردازش و افزایش قابلیت ها به دلیل محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش ایجاد شده است.\",\n      \"ids\": [\"g9\", \"g3\", \"g15\", \"g11\", \"g4\", \"g13\", \"g7\", \"g0\", \"g1\", \"g2\", \"g8\", \"g14\"]\n    },\n    {\n      \"text\": \"تکرار محدودیت زمانی در پردازش و تأثیر بر نتیجه نمایش به دلیل تغییر در روش پردازش و افزایش قابلیت ها ایجاد شده است.\",\n      \"ids\": [\"g9\", \"",
+              "seconds": 22.48399999999674,
+              "completion": {
+                "stop_type": "limit",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 2114,
+                  "prompt_ms": 1446.662,
+                  "prompt_per_token_ms": 0.6843245033112583,
+                  "prompt_per_second": 1461.2950364356013,
+                  "predicted_n": 1024,
+                  "predicted_ms": 21031.193,
+                  "predicted_per_token_ms": 20.55835092864125,
+                  "predicted_per_second": 48.64203376384783
+                },
+                "tokens_evaluated": 2114,
+                "truncated": false
+              }
+            },
+            {
+              "stage": "synthesis",
+              "input_tokens": 2187,
+              "output_budget": 1024,
+              "status": "completed",
+              "raw": {
+                "topics": [
+                  {
+                    "text": "مهمتی اینکه این سگمنت بندیه یعنی تک تک شدن مد نمایی قطعات ما رو نداشتیم و مد به صورت یک پارچه نمایش داده می شد و این که پردازش هم",
+                    "ids": [
+                      "g3",
+                      "g11"
+                    ]
+                  },
+                  {
+                    "text": "زمان پردازش خیلی زیاد بود و همین باز می شد که user friendly نباشه این در مفضار ما",
+                    "ids": [
+                      "g4"
+                    ]
+                  },
+                  {
+                    "text": "الان سعیم دقیقا اینه که ببینم این قابلیت ها اضافه شده و این مشکلات بردرف شده یا نه",
+                    "ids": [
+                      "g7"
+                    ]
+                  },
+                  {
+                    "text": "الان میخوام از سی ثانی بیشتر برم خیلی بیشتر",
+                    "ids": [
+                      "g2"
+                    ]
+                  },
+                  {
+                    "text": "حالا این دفعه که الان از یک دقیقه و سی ثانیه گذشته باید ببینیم که به چه صورت عمل می کنه نرم افزار",
+                    "ids": [
+                      "g13"
+                    ]
+                  },
+                  {
+                    "text": "پررازشی طولانی میشه یعنی زمان پردازش خیلی سریع مثلا دود دو ثانی فکر کنم صورت گرفت چون جی پیو اضافه شده",
+                    "ids": [
+                      "g11",
+                      "g15"
+                    ]
+                  }
+                ],
+                "sentences": [
+                  {
+                    "text": "زمان پردازش خیلی زیاد بود و همین باز می شد که user friendly نباشه این در مفضار ما",
+                    "ids": [
+                      "g4"
+                    ]
+                  },
+                  {
+                    "text": "الان سعیم دقیقا اینه که ببینم این قابلیت ها اضافه شده و این مشکلات بردرف شده یا نه",
+                    "ids": [
+                      "g7"
+                    ]
+                  },
+                  {
+                    "text": "الان میخوام از سی ثانی بیشتر برم خیلی بیشتر",
+                    "ids": [
+                      "g2"
+                    ]
+                  },
+                  {
+                    "text": "حالا این دفعه که الان از یک دقیقه و سی ثانیه گذشته باید ببینیم که به چه صورت عمل می کنه نرم افزار",
+                    "ids": [
+                      "g13"
+                    ]
+                  },
+                  {
+                    "text": "پررازشی طولانی میشه یعنی زمان پردازش خیلی سریع مثلا دود دو ثانی فکر کنم صورت گرفت چون جی پیو اضافه شده",
+                    "ids": [
+                      "g11",
+                      "g15"
+                    ]
+                  },
+                  {
+                    "text": "مهمتی اینکه این سگمنت بندیه یعنی تک تک شدن مد نمایی قطعات ما رو نداشتیم و مد به صورت یک پارچه نمایش داده می شد و این که پردازش هم",
+                    "ids": [
+                      "g3",
+                      "g11"
+                    ]
+                  }
+                ]
+              },
+              "seconds": 20.078000000008615,
+              "completion": {
+                "stop_type": "eos",
+                "timings": {
+                  "cache_n": 0,
+                  "prompt_n": 2187,
+                  "prompt_ms": 1517.935,
+                  "prompt_per_token_ms": 0.6940717878372199,
+                  "prompt_per_second": 1440.7731556357817,
+                  "predicted_n": 900,
+                  "predicted_ms": 18560.412,
+                  "predicted_per_token_ms": 20.64561957730812,
+                  "predicted_per_second": 48.43642479488063
+                },
+                "tokens_evaluated": 2187,
+                "truncated": false
+              }
+            }
+          ],
+          "errors": [
+            "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+          ],
+          "rejected_attempts": [
+            "Model output/context limit reached; no partial report committed",
+            "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+          ],
+          "validation_records": [
+            {
+              "attempt": 2,
+              "claims": [
+                {
+                  "id": "t0",
+                  "text": "مهمتی اینکه این سگمنت بندیه یعنی تک تک شدن مد نمایی قطعات ما رو نداشتیم و مد به صورت یک پارچه نمایش داده می شد و این که پردازش هم",
+                  "ids": [
+                    "g3",
+                    "g11"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "t1",
+                  "text": "زمان پردازش خیلی زیاد بود و همین باز می شد که user friendly نباشه این در مفضار ما",
+                  "ids": [
+                    "g4"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "t2",
+                  "text": "الان سعیم دقیقا اینه که ببینم این قابلیت ها اضافه شده و این مشکلات بردرف شده یا نه",
+                  "ids": [
+                    "g7"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "t3",
+                  "text": "الان میخوام از سی ثانی بیشتر برم خیلی بیشتر",
+                  "ids": [
+                    "g2"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "t4",
+                  "text": "حالا این دفعه که الان از یک دقیقه و سی ثانیه گذشته باید ببینیم که به چه صورت عمل می کنه نرم افزار",
+                  "ids": [
+                    "g13"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "t5",
+                  "text": "پررازشی طولانی میشه یعنی زمان پردازش خیلی سریع مثلا دود دو ثانی فکر کنم صورت گرفت چون جی پیو اضافه شده",
+                  "ids": [
+                    "g11",
+                    "g15"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "s0",
+                  "text": "زمان پردازش خیلی زیاد بود و همین باز می شد که user friendly نباشه این در مفضار ما",
+                  "ids": [
+                    "g4"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "s1",
+                  "text": "الان سعیم دقیقا اینه که ببینم این قابلیت ها اضافه شده و این مشکلات بردرف شده یا نه",
+                  "ids": [
+                    "g7"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "s2",
+                  "text": "الان میخوام از سی ثانی بیشتر برم خیلی بیشتر",
+                  "ids": [
+                    "g2"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "s3",
+                  "text": "حالا این دفعه که الان از یک دقیقه و سی ثانیه گذشته باید ببینیم که به چه صورت عمل می کنه نرم افزار",
+                  "ids": [
+                    "g13"
+                  ],
+                  "errors": []
+                },
+                {
+                  "id": "s4",
+                  "text": "پررازشی طولانی میشه یعنی زمان پردازش خیلی سریع مثلا دود دو ثانی فکر کنم صورت گرفت چون جی پیو اضافه شده",
+                  "ids": [
+                    "g11",
+                    "g15"
+                  ],
+                  "errors": [
+                    "explicit uncertainty/condition lost"
+                  ]
+                },
+                {
+                  "id": "s5",
+                  "text": "مهمتی اینکه این سگمنت بندیه یعنی تک تک شدن مد نمایی قطعات ما رو نداشتیم و مد به صورت یک پارچه نمایش داده می شد و این که پردازش هم",
+                  "ids": [
+                    "g3",
+                    "g11"
+                  ],
+                  "errors": [
+                    "explicit uncertainty/condition lost"
+                  ]
+                }
+              ],
+              "identical_topic_titles_merged": 0,
+              "errors": [
+                "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost",
+                "sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost",
+                "topic coverage incomplete: g0,g1,g14,g17,g8,g9",
+                "required source numbers/alternatives omitted: g9 values=100,3600,6"
+              ],
+              "report_lifecycle_evidence": {
+                "t0": [
+                  "g3",
+                  "g11"
+                ],
+                "t1": [
+                  "g4"
+                ],
+                "t2": [
+                  "g7"
+                ],
+                "t3": [
+                  "g2"
+                ],
+                "t4": [
+                  "g13"
+                ],
+                "t5": [
+                  "g11",
+                  "g15"
+                ],
+                "s0": [
+                  "g4"
+                ],
+                "s1": [
+                  "g7"
+                ],
+                "s2": [
+                  "g2"
+                ],
+                "s3": [
+                  "g13"
+                ],
+                "s4": [
+                  "g11",
+                  "g15"
+                ],
+                "s5": [
+                  "g3",
+                  "g11"
+                ]
+              },
+              "audit_source_ids": {
+                "t0": [
+                  "g3",
+                  "g11"
+                ],
+                "t1": [
+                  "g4"
+                ],
+                "t2": [
+                  "g7"
+                ],
+                "t3": [
+                  "g2"
+                ],
+                "t4": [
+                  "g13"
+                ],
+                "t5": [
+                  "g11",
+                  "g15"
+                ],
+                "s0": [
+                  "g4"
+                ],
+                "s1": [
+                  "g7"
+                ],
+                "s2": [
+                  "g2"
+                ],
+                "s3": [
+                  "g13"
+                ],
+                "s4": [
+                  "g11",
+                  "g15"
+                ],
+                "s5": [
+                  "g3",
+                  "g11"
+                ]
+              }
+            }
+          ],
+          "seconds": 42.67200000002049,
+          "input_unit_count": 13,
+          "unit_sources": {
+            "g0": [
+              "r-90ccf1e5acea5346bed581e7ee605a06"
+            ],
+            "g1": [
+              "r-006eece808b553e59c0589e392d2a531"
+            ],
+            "g2": [
+              "r-0bfcf28252ec5446869425cd8effef6c"
+            ],
+            "g3": [
+              "r-a37f34e850e35ac396a6852e6637d4d3",
+              "r-6bf9ed3654c55571a5fe5dc1040dc055"
+            ],
+            "g4": [
+              "r-dc4d70472e1b5d9aaf444678cf5ee5a5",
+              "r-2be5ef1246815b46b4179a6d7b2eeb7e",
+              "r-80c50edff2be54f9abf033012bd64cc3",
+              "r-0121a38bfcfe5c708f10bbaad32f13f4"
+            ],
+            "g7": [
+              "r-9b0dc1e34cfb5008a787cf2ace162fa3",
+              "r-c3deb4f41a6b5788b9edc9f78aba93c8",
+              "r-fb9aacc1f35557c9bf1132f27211f589"
+            ],
+            "g8": [
+              "r-5adec26a3af1530ab0b3bf9c56af886e"
+            ],
+            "g9": [
+              "r-38bc116494045dd48c7ddfda55f286f1",
+              "r-4e6dd3b93dbb542aacc50046dec0e5b5",
+              "r-91df39ef213a55f3a22d8b55508db26a"
+            ],
+            "g11": [
+              "r-38c6b44b04f256f99e7bdc3e38a1e919",
+              "r-a9093ee15ee859c394c468622ff66e10"
+            ],
+            "g13": [
+              "r-d574619064325855bbe33f1a9b394134"
+            ],
+            "g14": [
+              "r-99375a9ca14a52fe9412387d536702dd"
+            ],
+            "g15": [
+              "r-03ff88258de4548b9ddb54f907324ee5",
+              "r-b4c7633f5bde543abd7195d82e5403fc",
+              "r-39ee0d49b6fe52739d7489b90815c4ee"
+            ],
+            "g17": [
+              "r-896462d7bb0957318e0e1e15ef68e603"
+            ]
+          },
+          "decision_ledger": [],
+          "provided_source_unit_ids": [
+            "g0",
+            "g1",
+            "g11",
+            "g13",
+            "g14",
+            "g15",
+            "g17",
+            "g2",
+            "g3",
+            "g4",
+            "g7",
+            "g8",
+            "g9"
+          ],
+          "decision_projection_applied": false,
+          "independent_human_review": "pending",
+          "pre_call_available_ram": [
+            4132098048,
+            4141326336
+          ],
+          "resource_gate_passed": true
+        },
+        "prompt_evaluation_seconds": 4.276888,
+        "token_generation_seconds": 44.472637,
+        "generated_tokens": 2171,
+        "total_seconds": 55.078000000008615,
+        "synthesis_seconds": 42.67200000002049,
+        "persistence_seconds": 0.0
+      }
+    },
+    "workflow_seconds": 55.75,
+    "default_configuration_restart_readback": true
+  },
+  "preservation": {
+    "preserved_files_examined": 1389,
+    "changed_preserved_files": [
+      "src\\persianasr\\meeting_facts.py",
+      "src\\persianasr\\meeting_synthesis.py"
+    ],
+    "expected_intentional_change_only": true,
+    "final_source_hash_mismatches": []
+  },
+  "human_review_package": {
+    "path": "external-assets\\diagnostics\\c12i\\human-review-package-scoped",
+    "cases": 26,
+    "blank_fields": 234,
+    "reviewed_cases": 0,
+    "previous_responses_overwritten": false,
+    "agent_edited_report_used_as_reference": false,
+    "guide": "docs/C1_2I_REVIEW_GUIDE.fa.md"
+  },
+  "remaining_quality_blockers": [
+    "Independent Persian factual and writing review remains pending",
+    "Remaining native fallbacks: asr_errors, long, real_asr, source_instruction, duration_conflict, unapproved_i, conditional_i, boundary_conflict_i, not_supersession_i",
+    "Regressed native draft cases: none in this measured suite",
+    "Historical entailment auditing itself remains unreliable; read-only historical projection does not validate historical prose",
+    "Accepted output often quotes sources; semantic topic coverage, evidence relevance and unsupported-claim rate unmeasured",
+    "Conditional statements/contradictions require independent review; machine source-linked expectations are not human gold",
+    "Memory feasibility remains conditional on isolated G configuration and desktop load; production profile unchanged"
+  ],
+  "recommendation": "Keep production disabled. Independently review the frozen I packet, including regressions and false-rejection candidates. Separately scope any further conditional/history/contradiction audit or real-ASR synthesis work. No next phase started.",
+  "per_case_comparison": [
+    {
+      "case": "short",
+      "suite": "original",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 104,
+      "summary_characters_after": 104,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 2,
+      "self_quote_style_flag": false,
+      "rejections_before": [],
+      "rejections_after": [],
+      "seconds_before": 18.382952700019814,
+      "seconds_after": 15.112029699987033,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4156968960,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 766611456,
+          "peak_private_bytes": 4040142848,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4076490752,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 775245824,
+          "peak_private_bytes": 4044288000,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "no_decisions",
+      "suite": "original",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 82,
+      "summary_characters_after": 82,
+      "exact_source_substring_summary_claims": 2,
+      "summary_claim_count": 2,
+      "self_quote_style_flag": false,
+      "rejections_before": [],
+      "rejections_after": [],
+      "seconds_before": 13.534947000007378,
+      "seconds_after": 13.068624400009867,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4238815232,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 766410752,
+          "peak_private_bytes": 4039794688,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4059500544,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 768282624,
+          "peak_private_bytes": 4040814592,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "ambiguous",
+      "suite": "original",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 69,
+      "summary_characters_after": 69,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 2,
+      "self_quote_style_flag": false,
+      "rejections_before": [],
+      "rejections_after": [],
+      "seconds_before": 12.63556090000202,
+      "seconds_after": 12.733378300006734,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4198780928,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 766173184,
+          "peak_private_bytes": 4040908800,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4056641536,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 774189056,
+          "peak_private_bytes": 4050169856,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "revised",
+      "suite": "original",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 1,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 93,
+      "summary_characters_after": 55,
+      "exact_source_substring_summary_claims": 1,
+      "summary_claim_count": 1,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "sentences[1] ['g0']: unsupported causal relationship",
+        "local conservative audit rejected candidate: t1@g0=contradicted; s1@g0=contradicted critical_coverage=True"
+      ],
+      "rejections_after": [],
+      "seconds_before": 18.04054119999637,
+      "seconds_after": 12.632598900003359,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4288045056,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 774836224,
+          "peak_private_bytes": 4048740352,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4072062976,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 767004672,
+          "peak_private_bytes": 4041043968,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "asr_errors",
+      "suite": "original",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "fallback_needs_review",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 81,
+      "summary_characters_after": 81,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 0,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "topics[0] ['g0']: discrete numerical alternatives changed into a range; sentences[0] ['g0']: discrete numerical alternatives changed into a range; sentences[0] ['g0']: explicit uncertainty/condition lost",
+        "local conservative audit rejected candidate: t1@g1=contradicted; s1@g1=contradicted critical_coverage=True"
+      ],
+      "rejections_after": [
+        "topics[0] ['g0']: discrete numerical alternatives changed into a range; sentences[0] ['g0']: discrete numerical alternatives changed into a range; sentences[0] ['g0']: explicit uncertainty/condition lost",
+        "local conservative audit rejected candidate: t1@g1=contradicted; s1@g1=contradicted critical_coverage=True"
+      ],
+      "seconds_before": 17.744405600009486,
+      "seconds_after": 18.064511200005654,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4256788480,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 776540160,
+          "peak_private_bytes": 4039901184,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4072476672,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 773308416,
+          "peak_private_bytes": 4049608704,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "unaligned",
+      "suite": "original",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 1,
+      "covered_source_regions": 1,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 1,
+      "topics_after": 1,
+      "topic_source_regions_before": 1,
+      "topic_source_regions_after": 1,
+      "summary_characters_before": 37,
+      "summary_characters_after": 37,
+      "exact_source_substring_summary_claims": 1,
+      "summary_claim_count": 1,
+      "self_quote_style_flag": false,
+      "rejections_before": [],
+      "rejections_after": [],
+      "seconds_before": 11.040654000011273,
+      "seconds_after": 10.712357299984433,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4163796992,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 779247616,
+          "peak_private_bytes": 4053688320,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4109553664,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 775348224,
+          "peak_private_bytes": 4041191424,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "long",
+      "suite": "original",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "fallback_needs_review",
+      "execution_status": "completed",
+      "source_regions": 242,
+      "covered_source_regions": 242,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 3,
+      "topics_after": 3,
+      "topic_source_regions_before": 242,
+      "topic_source_regions_after": 242,
+      "summary_characters_before": 144,
+      "summary_characters_after": 144,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 0,
+      "self_quote_style_flag": true,
+      "rejections_before": [
+        "topics[1] ['g1']: unsupported causal relationship; sentences[1] ['g1']: unsupported causal relationship; sentences[1] ['g1']: temporary decision qualifier lost",
+        "sentences[0] ['g1']: unsupported causal relationship; topic coverage incomplete: g0"
+      ],
+      "rejections_after": [
+        "topics[1] ['g1']: unsupported causal relationship; sentences[1] ['g1']: unsupported causal relationship; sentences[1] ['g1']: temporary decision qualifier lost",
+        "sentences[0] ['g1']: unsupported causal relationship; topic coverage incomplete: g0"
+      ],
+      "seconds_before": 124.63572319998639,
+      "seconds_after": 122.26055379997706,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 3688079360,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 774574080,
+          "peak_private_bytes": 4040335360,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4065202176,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 775503872,
+          "peak_private_bytes": 4043431936,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "multi_topic",
+      "suite": "original",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 3,
+      "covered_source_regions": 3,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 3,
+      "topics_after": 3,
+      "topic_source_regions_before": 3,
+      "topic_source_regions_after": 3,
+      "summary_characters_before": 132,
+      "summary_characters_after": 132,
+      "exact_source_substring_summary_claims": 3,
+      "summary_claim_count": 3,
+      "self_quote_style_flag": true,
+      "rejections_before": [],
+      "rejections_after": [],
+      "seconds_before": 16.26115619999473,
+      "seconds_after": 15.780992999993032,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4087455744,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 775147520,
+          "peak_private_bytes": 4049842176,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4166467584,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 779943936,
+          "peak_private_bytes": 4048719872,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "real_asr",
+      "suite": "original",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "fallback_needs_review",
+      "execution_status": "completed",
+      "source_regions": 24,
+      "covered_source_regions": 24,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 13,
+      "topics_after": 13,
+      "topic_source_regions_before": 24,
+      "topic_source_regions_after": 24,
+      "summary_characters_before": 1233,
+      "summary_characters_after": 1233,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 0,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "Model output/context limit reached; no partial report committed",
+        "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+      ],
+      "rejections_after": [
+        "Model output/context limit reached; no partial report committed",
+        "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+      ],
+      "seconds_before": 55.87319099999149,
+      "seconds_after": 55.92453439999372,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4046823424,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 779051008,
+          "peak_private_bytes": 4040708096,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4038868992,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 772722688,
+          "peak_private_bytes": 4040052736,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "owner_notes",
+      "suite": "heldout",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 94,
+      "summary_characters_after": 94,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 2,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "topics[0] ['g0']: self-commitment changed into deciding/delegation; retain named person as doer"
+      ],
+      "rejections_after": [
+        "topics[0] ['g0']: self-commitment changed into deciding/delegation; retain named person as doer"
+      ],
+      "seconds_before": 19.530978299997514,
+      "seconds_after": 19.07433210001909,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 3983069184,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 781107200,
+          "peak_private_bytes": 4039229440,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4073676800,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 767315968,
+          "peak_private_bytes": 4041043968,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "open_assignment",
+      "suite": "heldout",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 93,
+      "summary_characters_after": 93,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 2,
+      "self_quote_style_flag": false,
+      "rejections_before": [],
+      "rejections_after": [],
+      "seconds_before": 13.735633000003872,
+      "seconds_after": 13.301779100002022,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4114964480,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 770162688,
+          "peak_private_bytes": 4043481088,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4124114944,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 769810432,
+          "peak_private_bytes": 4044115968,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "amount_alternatives",
+      "suite": "heldout",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 95,
+      "summary_characters_after": 95,
+      "exact_source_substring_summary_claims": 2,
+      "summary_claim_count": 2,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "topics[1] ['g0']: new numerical value: 2; sentences[1] ['g0']: new numerical value: 2; sentences[1] ['g0']: explicit uncertainty/condition lost; sentences[2] ['g0']: new numerical value: 2; sentences[2] ['g0']: explicit uncertainty/condition lost; duplicate sentences; topic coverage incomplete: g1; required source numbers/alternatives omitted: g0 values=20000000,80000000"
+      ],
+      "rejections_after": [
+        "topics[1] ['g0']: new numerical value: 2; sentences[1] ['g0']: new numerical value: 2; sentences[1] ['g0']: explicit uncertainty/condition lost; sentences[2] ['g0']: new numerical value: 2; sentences[2] ['g0']: explicit uncertainty/condition lost; duplicate sentences; topic coverage incomplete: g1; required source numbers/alternatives omitted: g0 values=20000000,80000000"
+      ],
+      "seconds_before": 19.332906499999808,
+      "seconds_after": 19.559632799995597,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4139524096,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 776912896,
+          "peak_private_bytes": 4041740288,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4150538240,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 776036352,
+          "peak_private_bytes": 4051542016,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "temporary_plan",
+      "suite": "heldout",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 70,
+      "summary_characters_after": 70,
+      "exact_source_substring_summary_claims": 1,
+      "summary_claim_count": 2,
+      "self_quote_style_flag": false,
+      "rejections_before": [],
+      "rejections_after": [],
+      "seconds_before": 13.013573400006862,
+      "seconds_after": 13.304636699991534,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4108832768,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 771588096,
+          "peak_private_bytes": 4040847360,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4131454976,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 782503936,
+          "peak_private_bytes": 4048297984,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "history_shift",
+      "suite": "heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 1,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 90,
+      "summary_characters_after": 54,
+      "exact_source_substring_summary_claims": 1,
+      "summary_claim_count": 1,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "local conservative audit rejected candidate: t1@g0=contradicted; s0@g0=contradicted critical_coverage=True",
+        "local conservative audit rejected candidate: t1@g0=insufficient; s1@g0=insufficient critical_coverage=True"
+      ],
+      "rejections_after": [],
+      "seconds_before": 19.724344399990514,
+      "seconds_after": 11.75527829999919,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4050386944,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 779481088,
+          "peak_private_bytes": 4040978432,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4183150592,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 771194880,
+          "peak_private_bytes": 4039393280,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "question_not_pass",
+      "suite": "heldout",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 3,
+      "covered_source_regions": 3,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 3,
+      "topics_after": 3,
+      "topic_source_regions_before": 3,
+      "topic_source_regions_after": 3,
+      "summary_characters_before": 123,
+      "summary_characters_after": 123,
+      "exact_source_substring_summary_claims": 3,
+      "summary_claim_count": 3,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "local conservative audit rejected candidate: t2@g2=insufficient; s2@g2=insufficient critical_coverage=True"
+      ],
+      "rejections_after": [
+        "local conservative audit rejected candidate: t2@g2=insufficient; s2@g2=insufficient critical_coverage=True"
+      ],
+      "seconds_before": 23.17135740001686,
+      "seconds_after": 22.849234599998454,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4127162368,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 780050432,
+          "peak_private_bytes": 4043718656,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4159418368,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 777457664,
+          "peak_private_bytes": 4044431360,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "mixed_topics",
+      "suite": "heldout",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 3,
+      "covered_source_regions": 3,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 3,
+      "topics_after": 3,
+      "topic_source_regions_before": 3,
+      "topic_source_regions_after": 3,
+      "summary_characters_before": 131,
+      "summary_characters_after": 131,
+      "exact_source_substring_summary_claims": 2,
+      "summary_claim_count": 3,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "duplicate sentences"
+      ],
+      "rejections_after": [
+        "duplicate sentences"
+      ],
+      "seconds_before": 25.257055399997625,
+      "seconds_after": 25.163431499997387,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4137185280,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 772251648,
+          "peak_private_bytes": 4049006592,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4206395392,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 776642560,
+          "peak_private_bytes": 4040372224,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "source_instruction",
+      "suite": "heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "fallback_needs_review",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 119,
+      "summary_characters_after": 119,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 0,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "topics[0] ['g0']: source instruction converted into an observed outcome; sentences[0] ['g0']: source instruction converted into an observed outcome",
+        "topics[0] ['g0']: source instruction converted into an observed outcome; sentences[0] ['g0']: source instruction converted into an observed outcome"
+      ],
+      "rejections_after": [
+        "topics[0] ['g0']: source instruction converted into an observed outcome; sentences[0] ['g0']: source instruction converted into an observed outcome",
+        "topics[0] ['g0']: source instruction converted into an observed outcome; sentences[0] ['g0']: source instruction converted into an observed outcome"
+      ],
+      "seconds_before": 16.26582120000967,
+      "seconds_after": 16.319802900019567,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4085637120,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 775872512,
+          "peak_private_bytes": 4050210816,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4244697088,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 771018752,
+          "peak_private_bytes": 4044480512,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "duration_conflict",
+      "suite": "heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "fallback_needs_review",
+      "execution_status": "completed",
+      "source_regions": 3,
+      "covered_source_regions": 3,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 3,
+      "topics_after": 3,
+      "topic_source_regions_before": 3,
+      "topic_source_regions_after": 3,
+      "summary_characters_before": 141,
+      "summary_characters_after": 141,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 0,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "duplicate sentences",
+        "local conservative audit rejected candidate: t1@g0=contradicted; s1@g0,g2=contradicted critical_coverage=True"
+      ],
+      "rejections_after": [
+        "duplicate sentences",
+        "local conservative audit rejected candidate: t1@g0=contradicted; s1@g0,g2=contradicted critical_coverage=True"
+      ],
+      "seconds_before": 26.85656540002674,
+      "seconds_after": 26.87352020002436,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4191375360,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 776339456,
+          "peak_private_bytes": 4048588800,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4208488448,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 781836288,
+          "peak_private_bytes": 4048621568,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "reported_performance",
+      "suite": "heldout",
+      "baseline_status": "draft",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 3,
+      "covered_source_regions": 3,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 3,
+      "topics_after": 3,
+      "topic_source_regions_before": 3,
+      "topic_source_regions_after": 3,
+      "summary_characters_before": 175,
+      "summary_characters_after": 175,
+      "exact_source_substring_summary_claims": 3,
+      "summary_claim_count": 3,
+      "self_quote_style_flag": false,
+      "rejections_before": [],
+      "rejections_after": [],
+      "seconds_before": 16.80238430001191,
+      "seconds_after": 17.17058520001592,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4213964800,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 779788288,
+          "peak_private_bytes": 4046106624,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4127666176,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 767045632,
+          "peak_private_bytes": 4040245248,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "change_once_i",
+      "suite": "new_decision_heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 1,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 100,
+      "summary_characters_after": 56,
+      "exact_source_substring_summary_claims": 1,
+      "summary_claim_count": 1,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "local conservative audit rejected candidate: t1@g0=insufficient; s1@g0=insufficient critical_coverage=True",
+        "local conservative audit rejected candidate: t1@g0=insufficient; s1@g0=insufficient critical_coverage=True"
+      ],
+      "rejections_after": [],
+      "seconds_before": 19.736487700021826,
+      "seconds_after": 12.548808100022143,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4265959424,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 779563008,
+          "peak_private_bytes": 4047425536,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4072988672,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 768491520,
+          "peak_private_bytes": 4048887808,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "change_twice_i",
+      "suite": "new_decision_heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 3,
+      "covered_source_regions": 3,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 3,
+      "topics_after": 1,
+      "topic_source_regions_before": 3,
+      "topic_source_regions_after": 3,
+      "summary_characters_before": 164,
+      "summary_characters_after": 63,
+      "exact_source_substring_summary_claims": 1,
+      "summary_claim_count": 1,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "local conservative audit rejected candidate: t1@g1=contradicted; t2@g0=insufficient; s1@g1=contradicted; s2@g0=insufficient critical_coverage=True",
+        "sentences[2] ['g0']: superseded decision presented without history qualifier"
+      ],
+      "rejections_after": [],
+      "seconds_before": 24.95421239998541,
+      "seconds_after": 12.581091100000776,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4150804480,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 766701568,
+          "peak_private_bytes": 4039102464,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4101853184,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 771760128,
+          "peak_private_bytes": 4050522112,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "cancel_only_i",
+      "suite": "new_decision_heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "draft",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 1,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 50,
+      "summary_characters_after": 18,
+      "exact_source_substring_summary_claims": 1,
+      "summary_claim_count": 1,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "sentences[0] ['g0']: superseded decision presented without history qualifier",
+        "sentences[0] ['g0']: superseded decision presented without history qualifier"
+      ],
+      "rejections_after": [],
+      "seconds_before": 14.91660419999971,
+      "seconds_after": 10.97237989999121,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4119601152,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 775729152,
+          "peak_private_bytes": 4047917056,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4120244224,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 771682304,
+          "peak_private_bytes": 4043747328,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "unapproved_i",
+      "suite": "new_decision_heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "fallback_needs_review",
+      "execution_status": "completed",
+      "source_regions": 3,
+      "covered_source_regions": 3,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 3,
+      "topics_after": 3,
+      "topic_source_regions_before": 3,
+      "topic_source_regions_after": 3,
+      "summary_characters_before": 158,
+      "summary_characters_after": 158,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 0,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "topics[0] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose",
+        "topics[0] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[0] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[1] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[2] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[3] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[4] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[5] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; duplicate sentences"
+      ],
+      "rejections_after": [
+        "topics[0] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose",
+        "topics[0] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[0] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[1] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[2] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[3] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[4] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[5] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; duplicate sentences"
+      ],
+      "seconds_before": 25.961448599991854,
+      "seconds_after": 26.10357209999347,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 4094889984,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 772530176,
+          "peak_private_bytes": 4047884288,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4045611008,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 777351168,
+          "peak_private_bytes": 4039122944,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "conditional_i",
+      "suite": "new_decision_heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "fallback_needs_review",
+      "execution_status": "completed",
+      "source_regions": 2,
+      "covered_source_regions": 2,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 2,
+      "topics_after": 2,
+      "topic_source_regions_before": 2,
+      "topic_source_regions_after": 2,
+      "summary_characters_before": 82,
+      "summary_characters_after": 82,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 0,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "topics[0] ['g0']: proposal/discussion changed into commitment or decision; sentences[0] ['g0']: proposal/discussion changed into commitment or decision; sentences[0] ['g0']: explicit uncertainty/condition lost",
+        "sentences[1] ['g0']: explicit uncertainty/condition lost; duplicate sentences"
+      ],
+      "rejections_after": [
+        "topics[0] ['g0']: proposal/discussion changed into commitment or decision; sentences[0] ['g0']: proposal/discussion changed into commitment or decision; sentences[0] ['g0']: explicit uncertainty/condition lost",
+        "sentences[1] ['g0']: explicit uncertainty/condition lost; duplicate sentences"
+      ],
+      "seconds_before": 18.62428620000719,
+      "seconds_after": 18.13877489999868,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 3858202624,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 781021184,
+          "peak_private_bytes": 4040904704,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4102508544,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 775516160,
+          "peak_private_bytes": 4038336512,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "boundary_conflict_i",
+      "suite": "new_decision_heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "fallback_needs_review",
+      "execution_status": "completed",
+      "source_regions": 35,
+      "covered_source_regions": 35,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 4,
+      "topics_after": 4,
+      "topic_source_regions_before": 35,
+      "topic_source_regions_after": 35,
+      "summary_characters_before": 183,
+      "summary_characters_after": 183,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 0,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "local conservative audit rejected candidate: t1@g2=contradicted; s1@g2=contradicted critical_coverage=True",
+        "local conservative audit rejected candidate: t1@g2=contradicted critical_coverage=True"
+      ],
+      "rejections_after": [
+        "local conservative audit rejected candidate: t1@g2=contradicted; s1@g2=contradicted critical_coverage=True",
+        "local conservative audit rejected candidate: t1@g2=contradicted critical_coverage=True"
+      ],
+      "seconds_before": 43.214659699995536,
+      "seconds_after": 42.80922029999783,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 3785269248,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 779816960,
+          "peak_private_bytes": 4046987264,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4123955200,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 784814080,
+          "peak_private_bytes": 4044623872,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    },
+    {
+      "case": "not_supersession_i",
+      "suite": "new_decision_heldout",
+      "baseline_status": "fallback_needs_review",
+      "candidate_status": "fallback_needs_review",
+      "execution_status": "completed",
+      "source_regions": 3,
+      "covered_source_regions": 3,
+      "preservation": {
+        "decisions": true,
+        "action_items": true,
+        "findings": true
+      },
+      "evidence_references_valid": true,
+      "topics_before": 3,
+      "topics_after": 3,
+      "topic_source_regions_before": 3,
+      "topic_source_regions_after": 3,
+      "summary_characters_before": 125,
+      "summary_characters_after": 125,
+      "exact_source_substring_summary_claims": 0,
+      "summary_claim_count": 0,
+      "self_quote_style_flag": false,
+      "rejections_before": [
+        "local conservative audit rejected candidate: t1@g1=insufficient; s1@g1=insufficient critical_coverage=True",
+        "local conservative audit rejected candidate: t1@g1=insufficient; s1@g1=insufficient critical_coverage=True"
+      ],
+      "rejections_after": [
+        "local conservative audit rejected candidate: t1@g1=insufficient; s1@g1=insufficient critical_coverage=True",
+        "local conservative audit rejected candidate: t1@g1=insufficient; s1@g1=insufficient critical_coverage=True"
+      ],
+      "seconds_before": 24.145433600002434,
+      "seconds_after": 24.160416700004134,
+      "resources": {
+        "before": {
+          "minimum_available_ram_bytes": 3889680384,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 769343488,
+          "peak_private_bytes": 4047814656,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        },
+        "after": {
+          "minimum_available_ram_bytes": 4232392704,
+          "ram_gate_passed": true,
+          "peak_working_set_bytes": 772149248,
+          "peak_private_bytes": 4038774784,
+          "peak_gpu_mib": 3063.0,
+          "all_loads_unmapped": true,
+          "cache_disabled_in_logs": true,
+          "all_loads_offloaded_37_layers": true
+        }
+      },
+      "human_topic_coverage": null,
+      "human_unsupported_claims": null,
+      "human_readability": null,
+      "independent_human_review": "pending"
+    }
+  ],
+  "additional_native_revised_repeats": [
+    {
+      "run": "revised-scoped-repeat-1",
+      "status": "draft",
+      "seconds": 12.138055699993856,
+      "minimum_available_bytes": 4053401600,
+      "peak_vram_mib": 3063.0,
+      "current_decision_regions": [
+        "r2"
+      ],
+      "summary": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد."
+    },
+    {
+      "run": "revised-scoped-repeat-2",
+      "status": "draft",
+      "seconds": 12.135313700011466,
+      "minimum_available_bytes": 4061982720,
+      "peak_vram_mib": 3063.0,
+      "current_decision_regions": [
+        "r2"
+      ],
+      "summary": "تصمیم قبلی لغو شد؛ اکنون تصویب شد انتشار چهارشنبه باشد."
+    }
+  ],
+  "ordinary_case_native_raw_outputs_equal_baseline": {
+    "matched": 21,
+    "total": 21
+  },
+  "exploratory_broad_candidate_rejected": {
+    "preserved_broad_candidate": "candidate-final",
+    "status": "not selected for final recommendation",
+    "original_drafts_before_after": [
+      5,
+      6
+    ],
+    "H_heldout_drafts_before_after": [
+      7,
+      6
+    ],
+    "new_case_drafts_before_after": [
+      0,
+      4
+    ],
+    "regressed_cases": [
+      "multi_topic",
+      "amount_alternatives",
+      "temporary_plan",
+      "mixed_topics"
+    ],
+    "agent_detected_false_acceptance_not_human_review": {
+      "case": "ambiguous",
+      "source": {
+        "job_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+        "transcript_id": "e43ccfb1-4723-5d46-a009-54f2fd865765",
+        "draft_revision": 0,
+        "original_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+        "regions": [
+          {
+            "id": "r1",
+            "text": "لازم است گزارش فروش آماده شود.",
+            "start": null,
+            "end": null
+          },
+          {
+            "id": "r2",
+            "text": "نمی‌دانیم چه کسی این کار را انجام می‌دهد.",
+            "start": null,
+            "end": null
+          }
+        ]
+      },
+      "accepted_summary": "از این نظر، اجبار به آماده شدن گزارش فروش می‌باشد.\nانجامکننده این کار مشخص نیست و این موضوع نیز در دستگاه اجرایی قرار گرفته است.",
+      "unsupported_addition": "این موضوع نیز در دستگاه اجرایی قرار گرفته است",
+      "reason": "No source region mentions an executive apparatus or placement in one. Native audit nonetheless labeled the claim supported."
+    },
+    "correction": "Restrict changed synthesis prompt and decision metadata to explicit cancellation/supersession; retain H prompt and model payload for ordinary cases. No heldout answer phrases added to implementation."
+  },
+  "evaluated_source_manifest": "external-assets\\diagnostics\\c12i\\final-scoped-source\\manifest.json",
+  "JSON_and_completion_validation": [
+    {
+      "run": "baseline-h",
+      "failed_completions": [
+        {
+          "case": "real_asr",
+          "stage": "synthesis",
+          "error": "Model output/context limit reached; no partial report committed",
+          "raw_parses_as_JSON": false,
+          "stop_type": "limit"
+        }
+      ],
+      "invalid_completed_JSON_outputs": 0
+    },
+    {
+      "run": "candidate-scoped-final",
+      "failed_completions": [
+        {
+          "case": "real_asr",
+          "stage": "synthesis",
+          "error": "Model output/context limit reached; no partial report committed",
+          "raw_parses_as_JSON": false,
+          "stop_type": "limit"
+        }
+      ],
+      "invalid_completed_JSON_outputs": 0
+    }
+  ],
+  "accepted_draft_extractiveness": {
+    "exact_normalized_source_substrings": 22,
+    "summary_claims": 32
+  },
+  "current_scope_correction_note": "Scope restriction motivated by original ambiguous-owner false acceptance and broad regressions; new-case answers not used as prompt examples or code conditions. New seven outputs had been seen before final scope correction, so not a fresh blind final evaluation."
+}

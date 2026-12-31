@@ -1,0 +1,175 @@
+{
+  "fixture_sha256": "a8d2bd7d99363e4430418374e5e490e235472370aea2f4db3d4d7ad642600bfb",
+  "fixture": "Three repetitions of the authorized synthetic garden fixture",
+  "profile": "small-cpu",
+  "readiness": {
+    "id": "small-cpu",
+    "label": "Whisper Small \u00b7 CPU",
+    "model_id": "faster-whisper/small",
+    "backend": "faster-whisper/ctranslate2",
+    "device": "cpu",
+    "compute_type": "int8",
+    "allow_cpu_fallback": false,
+    "beam_size": 1,
+    "file_transcription": true,
+    "assets_present": true,
+    "runtime_ready": true,
+    "available": true,
+    "reason": null,
+    "asset_verification": "on_load"
+  },
+  "gpu_before_mib": 0,
+  "elapsed_seconds": 9.375379800010705,
+  "job": {
+    "id": "d2815562-c3c8-430f-9793-84ea078681f4",
+    "status": "cancelled",
+    "error": "Cancelled at a safe processing boundary",
+    "routing": {
+      "schema_version": "studio-file-routing-1.0",
+      "requested_mode": "auto",
+      "resolved_mode": "long",
+      "duration_seconds": 33.09687074829932,
+      "frames": 729786,
+      "sample_rate": 22050,
+      "total_chunks": 2
+    },
+    "execution": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "small-cpu",
+        "label": "Whisper Small \u00b7 CPU",
+        "model_id": "faster-whisper/small",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cpu",
+        "compute_type": "int8",
+        "allow_cpu_fallback": false,
+        "beam_size": 1,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/small",
+      "requested_device": "cpu",
+      "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+      "actual_model_id": null,
+      "actual_backend": null,
+      "actual_device": null,
+      "actual_compute_type": null,
+      "fallback_occurred": null,
+      "chunks": [],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "completed_chunks": 1,
+    "total_chunks": 2,
+    "checkpoints": {
+      "schema_version": "studio-checkpoint-view-1.0",
+      "available": true,
+      "identity_sha256": "e9cdae52093f5d8821d1b8bf72648b4458d1825e20ea882f723003ebca291993",
+      "total_chunks": 2,
+      "durable_chunks": 1,
+      "reused_chunks": 0,
+      "completed": [
+        {
+          "index": 0,
+          "start_frame": 0,
+          "end_frame": 441000
+        }
+      ],
+      "missing": [
+        {
+          "index": 1,
+          "start_frame": 441000,
+          "end_frame": 729786
+        }
+      ],
+      "invalid": [],
+      "temporary_files": [],
+      "blocker": null,
+      "compatibility": "requires_full_validation_before_retry",
+      "activity": null
+    }
+  },
+  "loaded_after_job": [],
+  "retry": {
+    "elapsed_seconds": 7.554244200000539,
+    "status": "done",
+    "error": null,
+    "retry_of": "d2815562-c3c8-430f-9793-84ea078681f4",
+    "execution": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "small-cpu",
+        "label": "Whisper Small \u00b7 CPU",
+        "model_id": "faster-whisper/small",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cpu",
+        "compute_type": "int8",
+        "allow_cpu_fallback": false,
+        "beam_size": 1,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/small",
+      "requested_device": "cpu",
+      "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+      "actual_model_id": "faster-whisper/small",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cpu",
+      "actual_compute_type": "int8_float32",
+      "fallback_occurred": false,
+      "chunks": [
+        {
+          "index": 0,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        },
+        {
+          "index": 1,
+          "device": "cpu",
+          "compute_type": "int8_float32",
+          "warnings": []
+        }
+      ],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "checkpoints": {
+      "schema_version": "studio-checkpoint-view-1.0",
+      "available": true,
+      "identity_sha256": "e9cdae52093f5d8821d1b8bf72648b4458d1825e20ea882f723003ebca291993",
+      "total_chunks": 2,
+      "durable_chunks": 2,
+      "reused_chunks": 1,
+      "completed": [
+        {
+          "index": 0,
+          "start_frame": 0,
+          "end_frame": 441000
+        },
+        {
+          "index": 1,
+          "start_frame": 441000,
+          "end_frame": 729786
+        }
+      ],
+      "missing": [],
+      "invalid": [],
+      "temporary_files": [],
+      "blocker": null,
+      "compatibility": "requires_full_validation_before_retry",
+      "activity": null
+    },
+    "processing": null
+  },
+  "loaded_after_cleanup": [],
+  "gpu_after_cleanup_mib": 0,
+  "resources": {
+    "peak_gpu_mib": 0.0,
+    "peak_ram_bytes": 1028415488,
+    "peak_private_bytes": 1582944256,
+    "minimum_system_available_bytes": 4371722240,
+    "ram_sample_count": 92,
+    "gpu_sample_count": 89,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+  },
+  "resource_gate_passed": true
+}

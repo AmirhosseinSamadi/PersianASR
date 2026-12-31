@@ -1,0 +1,118 @@
+{
+  "schema_version": "persianasr-w2-acceptance-1.0",
+  "milestone": "W2.4 production workspace integration",
+  "date": "2026-11-26",
+  "disposition": "PASS",
+  "release_scope": "controlled single-user offline Windows Studio",
+  "baseline": {
+    "commit": "37e356e65f39590549fb28d7b8e41a55ebadb284",
+    "working_tree_modified_tracked": 23,
+    "working_tree_untracked_entries_normal_status": 103,
+    "python": {
+      "passed": 772,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 2
+    },
+    "javascript": {
+      "passed": 134,
+      "failed": 0,
+      "skipped": 0,
+      "suites": 6
+    }
+  },
+  "results": {
+    "python": {
+      "passed": 778,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 2,
+      "blocked": 0,
+      "seconds": 79.48,
+      "skipped_tests": [
+        "test_actual_flac_roundtrip (FFmpeg/ffprobe missing)",
+        "test_actual_corrupt_compressed_file_fails (FFmpeg/ffprobe missing)"
+      ],
+      "deselected_tests": [
+        "test_real_cuda_load_infer_reuse_and_unload (gpu)",
+        "test_real_persian_recording (real_model)"
+      ]
+    },
+    "javascript": {
+      "passed": 138,
+      "failed": 0,
+      "skipped": 0,
+      "cancelled": 0,
+      "suites": 7
+    },
+    "browser": {
+      "engine": "Chrome 158.0.8127.37",
+      "platform": "Windows",
+      "scenario_passed": 12,
+      "scenario_failed": 0,
+      "skipped": 0,
+      "data": "isolated synthetic Persian W1 report and WAV, supplemental grounded synthetic notes, fake microphone",
+      "viewports": [
+        "1920x1080",
+        "1440x900",
+        "1366x768",
+        "1024x768",
+        "390x844",
+        "320x720"
+      ]
+    },
+    "static": {
+      "ruff_lint": "PASS",
+      "ruff_format": "PASS",
+      "ruff_scope": "src tests scripts",
+      "pip_check": "PASS",
+      "git_diff_check": "PASS",
+      "offline_wheel_build_and_assets": "PASS",
+      "default_cli_launch_and_assets": "PASS"
+    }
+  },
+  "scenarios": {
+    "A": "PASS: HTTP-backed persisted report with decisions, nullable action metadata and an open question",
+    "B": "PASS: exact citations and multiple source regions in the inspector",
+    "C": "PASS: jump selects and focuses the matching canonical transcript region",
+    "D": "PASS: seek with qualified WAV, text-only inspection with missing audio",
+    "E": "PASS: invalid save preserved revision, structured title and fact revision saved and reloaded",
+    "F": "PASS: separate review acknowledgment appends a reviewed revision",
+    "G": "PASS: historical read-only version resolves its exact snapshot",
+    "H": "PASS: concurrent update preserves the stored report and local draft",
+    "I": "PASS: source draft edit marks report stale and blocks current transcript jump",
+    "J": "PASS: fresh Studio instance reads all revisions and retains the reviewed record",
+    "K": "PASS: existing regressions plus browser fake microphone recording and actual Studio upload",
+    "L": "PASS: responsive drawer, multi-reference selection, and Escape focus restoration"
+  },
+  "production_ai_generation_enabled": false,
+  "native_pretrained_acceptance_executed": false,
+  "w1_persisted_schema_changes": false,
+  "captures": [
+    "w2-screenshots/conflict-1920x1080.png",
+    "w2-screenshots/drawer-390x844.png",
+    "w2-screenshots/empty-1920x1080.png",
+    "w2-screenshots/history-1920x1080.png",
+    "w2-screenshots/missing-audio-stale-1920x1080.png",
+    "w2-screenshots/recap-1920x1080.png",
+    "w2-screenshots/report-1920x1080.png",
+    "w2-screenshots/report-320x720.png",
+    "w2-screenshots/report-long-scroll-320x720.png",
+    "w2-screenshots/stale-1920x1080.png",
+    "w2-screenshots/studio-1024x768.png",
+    "w2-screenshots/studio-1366x768.png",
+    "w2-screenshots/studio-1440x900.png",
+    "w2-screenshots/studio-1920x1080.png",
+    "w2-screenshots/studio-320x720.png",
+    "w2-screenshots/studio-390x844.png",
+    "w2-screenshots/timeline-1920x1080.png"
+  ],
+  "remaining_release_work": [
+    "physical devices and assistive technologies",
+    "independent Persian semantic review",
+    "second Windows host and long-meeting resource qualification",
+    "FFmpeg/ffprobe coverage",
+    "stronger identity for out-of-band same-metadata WAV replacement",
+    "expanded structured fact authoring and conflict merge interaction if approved"
+  ]
+}

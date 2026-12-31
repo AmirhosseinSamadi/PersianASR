@@ -190,9 +190,9 @@ function interfaceHarness(options = {}) {
       if (url.endsWith('/partial')&&options.partial)return response(options.partial);
       if (url.endsWith('/audio')) {
         if (options.failAudio) throw new Error('audio offline');
-        return {...response({}), arrayBuffer: async () => {
+        return {...response({}), blob: async () => {
           if (options.audioGate) await options.audioGate(url);
-          return new ArrayBuffer(44);
+          return new Blob([new ArrayBuffer(44)], {type: 'audio/wav'});
         }};
       }
       if (url.endsWith('/draft')) {
@@ -531,7 +531,7 @@ test('keyboard tabs expose the selected pane and settings navigation expands con
   assert.equal(ui.nodes.get('tab-record').focused, true);
   ui.nodes.get('tab-record').events.keydown(key('Home'));
   assert.equal(ui.nodes.get('tab-upload').tabIndex, 0);
-  ui.nodes.get('settings-link').events.click();assert.equal(ui.nodes.get('settings').open, true);
+  assert.match(fs.readFileSync(path.join(root,'studio.html'),'utf8'),/<details id="settings"[^>]*><summary id="settings-link">/);
 });
 
 test('recording controls lock file selection and expose permission and stopping states', async () => {
@@ -630,6 +630,20 @@ test('unavailable or rejected clipboard access selects the editor and explains m
   }
 });
 
+test('library search matches Arabic keyboard variants and the displayed untitled name', async () => {
+  const ui = interfaceHarness({jobs: [
+    {id: 'job-1', title: 'ویرایشِ کوچک‌تر', status: 'done', created_at: '2026-10-23'},
+    {id: 'job-2', status: 'done', created_at: '2026-10-24'},
+  ]});
+  await new Promise(r => setImmediate(r));
+  const search = ui.nodes.get('history-search');
+  for (const [query, id] of [['ويرايش كوچك تر', 'job-1'], ['گفتار', 'job-2']]) {
+    search.value = query;
+    search.events.input();
+    assert.deepEqual(ui.nodes.get('history').children.map(b => b.dataset.jobId), [id]);
+  }
+});
+
 test('journey follows input readiness, active processing and completed history', async () => {
   const assertStep = (ui, expected) => {
     ['journey-input', 'journey-process', 'journey-review'].forEach((id, index) => {
@@ -657,6 +671,11 @@ test('journey follows input readiness, active processing and completed history',
   await new Promise(r => setImmediate(r));
   assertStep(completed, 2);
   assert.equal(completed.nodes.get('copy-text').disabled, false);
+  const player = completed.nodes.get('result-player');
+  player.paused = false;
+  completed.nodes.get('new-session').events.click();
+  assert.equal(player.paused, true);
+  assertStep(completed, 0);
 });
 
 

@@ -1,0 +1,42 @@
+{
+  "milestone": "W1.1 Canonical Finding Review",
+  "date": "2026-12-06",
+  "contract": "docs/product/W1_1_CANONICAL_CONTRACT.md",
+  "verdicts": {
+    "canonical_contract": "pass",
+    "historical_compatibility": "pass",
+    "provenance_integrity": "pass",
+    "review_event_integrity": "pass",
+    "p1_end_to_end_usability": "pass_controlled_offline_mvp"
+  },
+  "schemas": [
+    "docs/meeting-intelligence-v1.1.schema.json",
+    "docs/meeting-intelligence-v1.1-read.schema.json",
+    "docs/meeting-intelligence-v1.1-history.schema.json",
+    "docs/meeting-intelligence-v1.1-findings-write.schema.json"
+  ],
+  "verification": {
+    "published_schemas_match_runtime_models": true,
+    "exact_original_v1_backup_verified": true,
+    "legacy_snapshot_and_reports_preserved": true,
+    "old_reader_fails_closed_on_new_history_envelope": true,
+    "legacy_approval_does_not_infer_finding_acceptance": true,
+    "machine_human_and_unknown_legacy_attribution": true,
+    "tampered_review_target_rejected": true,
+    "fabricated_and_unauthorized_source_rejected": true,
+    "stale_and_concurrent_writes_preserve_review": true,
+    "atomic_failure_preserves_canonical_original_and_retry_succeeds": true,
+    "history_reopens_after_restart": true,
+    "ordinary_generation_route_remains_disabled": true
+  },
+  "tests": [
+    "tests/unit/test_meeting_finding_review.py",
+    "tests/integration/test_studio_finding_review.py",
+    "tests/studio_intelligence.test.cjs",
+    "tests/browser/p1_acceptance.py"
+  ],
+  "p1_acceptance": "docs/product/P1_ACCEPTANCE.json",
+  "research_preservation": "outputs/p1-w11-2026-12-06/w3_9-preservation.json",
+  "release_scope": "isolated demonstration data",
+  "production_activation": false
+}

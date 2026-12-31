@@ -1,0 +1,75 @@
+{
+  "id": "stamps",
+  "title": "جلسهٔ مصنوعی W3.8 | انجمن تمبر",
+  "synthetic": true,
+  "regions": [
+    "انجمن تمبر دربارهٔ نمایش آلبوم‌های نمونه جلسه گذاشت. پایه‌های فلزی در اتاق کوچک بوده و شمارهٔ قدیمی روی پایۀ راست دیده می‌شود.",
+    "مقرر شد آلبوم‌های تمرینی فقط در ویترین داخلی به نمایش درآیند.",
+    "شروین وعده داد که برگهٔ معرفی آلبوم‌ها را تا جمعه آماده کند. فهرست آلبوم‌ها روی میز بازبین قرار داشت.",
+    "من، آوا، نسخهٔ بدون تصویر برگه را تا چهارشنبه می‌فرستم.",
+    "احتمالاً یکی از داوطلبان پایهٔ فلزی تازه‌ای می‌آورد. کسی به نام خودش این کار را قبول نکرد.",
+    "آیا ویترین داخلی برای نمایش آلبوم عمودی مناسب است؟ پاسخ روشن نشده است."
+  ],
+  "gold": [
+    {
+      "id": "stamps-d",
+      "kind": "confirmed_decision",
+      "state": "active",
+      "regions": [
+        2
+      ],
+      "claim": "نمایش در ویترین داخلی"
+    },
+    {
+      "id": "stamps-a",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        3
+      ],
+      "claim": "آماده‌سازی برگه معرفی",
+      "construction": "third",
+      "owner": "شروین",
+      "deadline": "تا جمعه"
+    },
+    {
+      "id": "stamps-b",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        4
+      ],
+      "claim": "ارسال نسخهٔ بدون تصویر",
+      "construction": "first",
+      "owner": "آوا",
+      "deadline": "تا چهارشنبه"
+    },
+    {
+      "id": "stamps-n",
+      "kind": "unconfirmed_prediction",
+      "state": null,
+      "regions": [
+        5
+      ],
+      "claim": "آمدن پایه پیش‌بینی است",
+      "non_finding": true
+    },
+    {
+      "id": "stamps-q",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        6
+      ],
+      "claim": "مناسب بودن ویترین برای آلبوم عمودی"
+    }
+  ],
+  "guards": [
+    {
+      "code": "necessity_committed",
+      "slots": [
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "minutes": 2,
+  "profile": "small-cpu",
+  "source_sha256": "e9ebe5ceef6ee319bdc86a5d40832c87e57cdd538ceeb79aaaf762adbc23eede",
+  "strategy": "single global Sherpa CPU, count requested 2",
+  "reference": "5f489cbdc596228085a1410684cb9b07a6af97b17d2d432a85bc499de56e4871",
+  "stages": [
+    {
+      "event": "admission",
+      "seconds": 0.031,
+      "free": 3945050112,
+      "ws": null
+    },
+    {
+      "event": "update",
+      "seconds": 4.562,
+      "free": 3530928128,
+      "ws": 408739840
+    },
+    {
+      "event": "queued",
+      "seconds": 4.625,
+      "free": 3530088448,
+      "ws": 408739840
+    },
+    {
+      "event": "running",
+      "seconds": 4.64,
+      "free": 3522285568,
+      "ws": 430825472
+    },
+    {
+      "event": "0",
+      "seconds": 4.687,
+      "free": 3515850752,
+      "ws": 430825472
+    },
+    {
+      "event": "0",
+      "seconds": 5.187,
+      "free": 3526385664,
+      "ws": 440020992
+    },
+    {
+      "event": "load_or_reuse",
+      "seconds": 5.187,
+      "free": 3530235904,
+      "ws": 440020992
+    },
+    {
+      "event": "loaded",
+      "seconds": 7.187,
+      "free": 3274866688,
+      "ws": 719544320
+    },
+    {
+      "event": "load_or_reuse",
+      "seconds": 7.203,
+      "free": 3270742016,
+      "ws": 719544320
+    },
+    {
+      "event": "loaded",
+      "seconds": 7.203,
+      "free": 3270742016,
+      "ws": 719544320
+    },
+    {
+      "event": "1",
+      "seconds": 9.312,
+      "free": 3215437824,
+      "ws": 863768576
+    },
+    {
+      "event": "load_or_reuse",
+      "seconds": 9.312,
+      "free": 3215437824,
+      "ws": 863768576
+    },
+    {
+      "event": "loaded",
+      "seconds": 9.312,
+      "free": 3215437824,
+      "ws": 863768576
+    },
+    {
+      "event": "2",
+      "seconds": 11.5,
+      "free": 3214221312,
+      "ws": 748716032
+    },
+    {
+      "event": "load_or_reuse",
+      "seconds": 11.5,
+      "free": 3214221312,
+      "ws": 748716032
+    },
+    {
+      "event": "loaded",
+      "seconds": 11.5,
+      "free": 3214221312,
+      "ws": 748716032
+    },
+    {
+      "event": "3",
+      "seconds": 13.921,
+      "free": 3214286848,
+      "ws": 865341440
+    },
+    {
+      "event": "load_or_reuse",
+      "seconds": 13.921,
+      "free": 3214286848,
+      "ws": 865341440
+    },
+    {
+      "event": "loaded",
+      "seconds": 13.921,
+      "free": 3214286848,
+      "ws": 865341440
+    },
+    {
+      "event": "4",
+      "seconds": 16.109,
+      "free": 3217178624,
+      "ws": 865378304
+    },
+    {
+      "event": "load_or_reuse",
+      "seconds": 16.109,
+      "free": 3217178624,
+      "ws": 865378304
+    },
+    {
+      "event": "loaded",
+      "seconds": 16.109,
+      "free": 3217178624,
+      "ws": 865378304
+    },
+    {
+      "event": "5",
+      "seconds": 18.578,
+      "free": 3209035776,
+      "ws": 865415168
+    },
+    {
+      "event": "load_or_reuse",
+      "seconds": 18.578,
+      "free": 3209035776,
+      "ws": 865415168
+    },
+    {
+      "event": "loaded",
+      "seconds": 18.578,
+      "free": 3209035776,
+      "ws": 865415168
+    },
+    {
+      "event": "6",
+      "seconds": 20.843,
+      "free": 3211603968,
+      "ws": 865431552
+    },
+    {
+      "event": "done",
+      "seconds": 20.875,
+      "free": 3215331328,
+      "ws": 865431552
+    },
+    {
+      "event": "asr_end",
+      "seconds": 21.078,
+      "free": 3489427456,
+      "ws": 470679552
+    },
+    {
+      "event": "released",
+      "seconds": 21.203,
+      "free": 3486887936,
+      "ws": 470728704
+    },
+    {
+      "event": "speaker_end",
+      "seconds": 43.062,
+      "free": 3486109696,
+      "ws": 477270016
+    },
+    {
+      "event": "closed",
+      "seconds": 43.109,
+      "free": 3485851648,
+      "ws": 477270016
+    }
+  ],
+  "passed": true,
+  "job": "815eef2e-d54d-43fc-aada-02560c70765d",
+  "status": "done",
+  "error": null,
+  "chunks": 6,
+  "execution": {
+    "schema_version": "studio-file-execution-1.0",
+    "requested": {
+      "id": "small-cpu",
+      "label": "Whisper Small \u00b7 CPU",
+      "model_id": "faster-whisper/small",
+      "backend": "faster-whisper/ctranslate2",
+      "device": "cpu",
+      "compute_type": "int8",
+      "allow_cpu_fallback": false,
+      "beam_size": 1,
+      "file_transcription": true
+    },
+    "requested_backend": "faster-whisper/small",
+    "requested_device": "cpu",
+    "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+    "actual_model_id": "faster-whisper/small",
+    "actual_backend": "faster-whisper/ctranslate2",
+    "actual_device": "cpu",
+    "actual_compute_type": "int8_float32",
+    "fallback_occurred": false,
+    "chunks": [
+      {
+        "index": 0,
+        "device": "cpu",
+        "compute_type": "int8_float32",
+        "warnings": []
+      },
+      {
+        "index": 1,
+        "device": "cpu",
+        "compute_type": "int8_float32",
+        "warnings": []
+      },
+      {
+        "index": 2,
+        "device": "cpu",
+        "compute_type": "int8_float32",
+        "warnings": []
+      },
+      {
+        "index": 3,
+        "device": "cpu",
+        "compute_type": "int8_float32",
+        "warnings": []
+      },
+      {
+        "index": 4,
+        "device": "cpu",
+        "compute_type": "int8_float32",
+        "warnings": []
+      },
+      {
+        "index": 5,
+        "device": "cpu",
+        "compute_type": "int8_float32",
+        "warnings": []
+      }
+    ],
+    "failure_stage": null,
+    "failure_code": null
+  },
+  "asr_seconds": 21.187000000005355,
+  "coverage": {
+    "contiguous_frames": 1920000,
+    "missing_frames": 0,
+    "duplicate_frames": 0,
+    "regions": 16,
+    "alignment_complete": true
+  },
+  "speaker": {
+    "status": "completed",
+    "phase": "diarizing",
+    "attempt": "b44875f3-5281-4870-bec7-d32378b76f54",
+    "metrics": {
+      "peak_gpu_mib": 0.0,
+      "peak_ram_bytes": 198688768,
+      "peak_private_bytes": 203538432,
+      "minimum_system_available_bytes": 3233300480,
+      "ram_sample_count": 100,
+      "gpu_sample_count": 94,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    },
+    "error": null
+  },
+  "speaker_count": 2,
+  "scores": {
+    "centers": 12,
+    "correct": 12,
+    "unknown": 0,
+    "wrong": 0,
+    "point_hits": 0,
+    "first_last": [
+      true,
+      true
+    ],
+    "mixed_midpoints": 0,
+    "duplicate_turns": 0,
+    "invalid": 0,
+    "interval_count": 36,
+    "overlap_seconds": 0.0,
+    "voiced_seconds": 85.5228125,
+    "attributions": {
+      "unknown": 12,
+      "single": 4
+    }
+  },
+  "resources": {
+    "peak_gpu_mib": 0.0,
+    "peak_ram_bytes": 993804288,
+    "peak_private_bytes": 1289236480,
+    "minimum_system_available_bytes": 2932207616,
+    "ram_sample_count": 207,
+    "gpu_sample_count": 204,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+  },
+  "seconds": 43.187000000005355,
+  "rtf": 0.3598916666667113
+}

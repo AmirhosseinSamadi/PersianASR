@@ -1,0 +1,34 @@
+{
+  "milestone": "P2 Saffron & Iris Canvas integration",
+  "date": "2026-12-10",
+  "scope": "Controlled single-user offline Windows Studio",
+  "verdicts": {
+    "visual": "pass_engineering_comparison_pending_integrated_owner_signoff",
+    "functional": "pass_native_asr_to_reviewed_export_and_recovery",
+    "integration": "pass_checkout_browser_and_offline_wheel_contents",
+    "data_integrity": "pass_exercised_history_source_review_and_export"
+  },
+  "browser_run": "p2-canvas/browser-run.json",
+  "evidence_directory": "p2-canvas/",
+  "comparison": "p2-canvas/visual-comparison.png",
+  "recovery_screenshot": "p2-canvas/recovered-report-1440x900.png",
+  "export": {
+    "file": "p2-canvas/reviewed-report.fa.md",
+    "report_revision": 5,
+    "composition_revision": 2,
+    "sha256": "95c1f8f13f8331e39492b00c1aaa9e92cbecd9ce270f975217c60045b49282f0",
+    "recovered_bytes_match": true
+  },
+  "input": "11.032290249433107 seconds of synthetic speech; real faster-whisper/small CPU transcription; 5 regions",
+  "regression": {
+    "python_default": {"passed": 886, "skipped": 2, "deselected": 11},
+    "javascript": {"passed": 139, "failed": 0},
+    "offline_wheel_asset_check": "pass"
+  },
+  "resources": {"minimum_available_bytes": 2984566784, "sampled_peak_gpu_mib": 0, "required_minimum_available_bytes": 2147483648, "permitted_peak_gpu_mib": 3584},
+  "earlier_attempts": ["Native timeout and cancellation", "RAM floor breach on an unsuccessful run", "Browser test attempted to act while a report revision was still loading"],
+  "limits": ["Synthetic speech", "Virtual microphone", "Mobile viewport emulation", "Automated review acknowledgements", "Physical microphones, natural long meetings, second-machine qualification and independent Persian review outstanding", "Classic tab teardown logged client disconnects on outstanding reads"],
+  "diarization_available": false,
+  "ordinary_generation_activated": false,
+  "broader_release_approved": false
+}

@@ -1,0 +1,63 @@
+{
+  "hashes": {
+    "DAVID": "ebfc2902245468acf4b168c1654c2c0a85fa7acfd39c996c9aecf73987f065ab",
+    "ZIRA": "e2c2b6f92a1ecab8e5e1f0cbcbf14ca066e99a8271348bf6d12a1c3e8a41bb9c"
+  },
+  "repeat_seconds": 60,
+  "clip_spans": [
+    [
+      "DAVID",
+      1,
+      10.48
+    ],
+    [
+      "ZIRA",
+      11,
+      20.28
+    ],
+    [
+      "DAVID",
+      21,
+      30.48
+    ],
+    [
+      "ZIRA",
+      31,
+      40.28
+    ],
+    [
+      "DAVID",
+      40,
+      49.480000000000004
+    ],
+    [
+      "ZIRA",
+      48.8,
+      58.08
+    ]
+  ],
+  "scoring": "Map two clusters by maximum total clip overlap. Score exclusive clip centers, annotated mix midpoint and ASR region center coverage. Clip edges include silence, not DER.",
+  "gate": "Success, 2 clusters, >=90% exclusive clip centers, all ASR chunks contiguous, no duplicate identical turns, bounds, cleanup and resource gates. No natural claims.",
+  "files": {
+    "2": {
+      "rate": 16000,
+      "sha256": "e9ebe5ceef6ee319bdc86a5d40832c87e57cdd538ceeb79aaaf762adbc23eede"
+    },
+    "5": {
+      "rate": 16000,
+      "sha256": "aba483592bd2138416a9c1a0a8f574c7c535fad708b0907847bcdb6e34c19cf3"
+    },
+    "15": {
+      "rate": 16000,
+      "sha256": "080bac661b4877c431729f255630fb8d83bd254d29a315ce5ce3d798da18ac2d"
+    },
+    "30": {
+      "rate": 16000,
+      "sha256": "96fc343b12363c83b863f67f4668b562b753069ba8b93cb228e7ebbc2fbd1628"
+    },
+    "60": {
+      "rate": 12000,
+      "sha256": "605ea815eba5ea368cdad890591e86e782c176b6ff83c5b80f37ba0db219499f"
+    }
+  }
+}

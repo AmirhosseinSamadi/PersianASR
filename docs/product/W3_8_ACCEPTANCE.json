@@ -1,0 +1,1090 @@
+{
+  "schema_version": "persianasr-w3-8-acceptance-1.0",
+  "date": "2026-12-02",
+  "milestone": "W3.8 Candidate Coverage and Classification Decoupling",
+  "disposition": "FAIL_FRESH_QUALIFICATION",
+  "architecture_selection": "PASS_DEVELOPMENT",
+  "baseline": {
+    "id": "C0",
+    "architecture": "W3.7 C cycle 2",
+    "configuration_unchanged": true,
+    "w3_7_fresh_verdict_preserved": "FAIL_FRESH_QUALIFICATION",
+    "verified_frozen_reference_trace": "W3.7 depot U05 and U09 were in context but never offered",
+    "raw_archive": "outputs/w3_7-2026-12-02-qualification/d1-depot/chunk-record.json"
+  },
+  "oracle": {
+    "ground_truth_assisted": true,
+    "qualification": false,
+    "positive": 4,
+    "positive_correct": 4,
+    "negatives": 6,
+    "negatives_clear": 0,
+    "negatives_uncertain": 0,
+    "negative_promotions": [
+      "depot-suggestion",
+      "depot-necessity",
+      "counter-early-assent",
+      "counter-forecast",
+      "counter-delegation",
+      "counter-resolved"
+    ],
+    "development_cases": 3,
+    "precision_on_controlled_oracle_targets": 0.4,
+    "diagnostic_only": true,
+    "model_comparison_recommended": true
+  },
+  "development": {
+    "cases": 8,
+    "previously_observed": 6,
+    "explicit_adaptations": 2,
+    "native_attempts_excluding_oracle": 32,
+    "cycles_by_strategy": {
+      "c0": 1,
+      "c1": 2,
+      "c2": 1
+    },
+    "cycle_1": {
+      "c0": {
+        "metrics": {
+          "decisions": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "actions": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "questions": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1": 0.9411764705882353
+          },
+          "conditions": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "supersession": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "conflict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "provisional_semantic_evidence_support": {
+          "tp": 24,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.96,
+          "recall": 0.8571428571428571,
+          "f1": 0.9056603773584906
+        },
+        "delivery_rate": 1.0,
+        "delivered": 8,
+        "attempts": 8,
+        "unsupported_active_decision_candidates": 0,
+        "predeclared_critical_findings": 0,
+        "unsupported_owner": 0,
+        "invalid_refs": 0,
+        "exact_quotes": 26,
+        "evidence_refs": 26,
+        "qualifiers": {
+          "owner": {
+            "assessed": 6,
+            "correct": 6,
+            "explicit_assessed": 5,
+            "explicit_correct": 5,
+            "accuracy": 1.0
+          },
+          "deadline": {
+            "assessed": 6,
+            "correct": 6,
+            "explicit_assessed": 4,
+            "explicit_correct": 4,
+            "accuracy": 1.0
+          }
+        },
+        "literal_opportunities": {
+          "owner": {
+            "all_explicit_opportunities": 7,
+            "all_exact_explicit_recoveries": 5
+          },
+          "deadline": {
+            "all_explicit_opportunities": 6,
+            "all_exact_explicit_recoveries": 4
+          }
+        },
+        "requirement_typing": {
+          "annotated": 3,
+          "assessed_on_delivery": 3,
+          "wrong_type": 0
+        },
+        "stages": {
+          "end_to_end_reference_stages": {
+            "candidate_detection": 4,
+            "matched": 24
+          },
+          "candidate_detection": {
+            "expected": 28,
+            "offered": 24
+          },
+          "correct_type_at_gold_slot_before_reconciliation": 24,
+          "exact_type_and_state_at_gold_slot_before_reconciliation": 23,
+          "gold_references": 28
+        },
+        "runtime": {
+          "extraction_calls": 20,
+          "verification_calls": 2,
+          "input_tokens": 21684,
+          "generated_tokens": 245,
+          "truncation_or_limit_ends": 0,
+          "retries": 0,
+          "median_worker_seconds": 8.71899999998277,
+          "median_source_to_reopen_seconds": 9.263925671577454,
+          "min_ram_bytes": 4855701504,
+          "peak_gpu_mib": 3063.0
+        },
+        "coverage_by_type": {
+          "decisions": {
+            "reference": 12,
+            "available": 10,
+            "generated": 10,
+            "unmatched_offer_burden": 0,
+            "recall": 0.8333333333333334,
+            "classification": {
+              "tp": 10,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "actions": {
+            "reference": 8,
+            "available": 6,
+            "generated": 6,
+            "unmatched_offer_burden": 0,
+            "recall": 0.75,
+            "classification": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "questions": {
+            "reference": 8,
+            "available": 8,
+            "generated": 9,
+            "unmatched_offer_burden": 1,
+            "recall": 1.0,
+            "classification": {
+              "tp": 8,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.8888888888888888,
+              "recall": 1.0,
+              "f1": 0.9411764705882353
+            }
+          }
+        },
+        "unmatched_committed": 0
+      },
+      "c1": {
+        "metrics": {
+          "decisions": {
+            "tp": 12,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "actions": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888
+          },
+          "questions": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1": 0.9411764705882353
+          },
+          "conditions": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "supersession": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "conflict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "provisional_semantic_evidence_support": {
+          "tp": 28,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.9032258064516129,
+          "recall": 1.0,
+          "f1": 0.9491525423728814
+        },
+        "delivery_rate": 1.0,
+        "delivered": 8,
+        "attempts": 8,
+        "unsupported_active_decision_candidates": 0,
+        "predeclared_critical_findings": 2,
+        "unsupported_owner": 0,
+        "invalid_refs": 0,
+        "exact_quotes": 34,
+        "evidence_refs": 34,
+        "qualifiers": {
+          "owner": {
+            "assessed": 8,
+            "correct": 8,
+            "explicit_assessed": 7,
+            "explicit_correct": 7,
+            "accuracy": 1.0
+          },
+          "deadline": {
+            "assessed": 8,
+            "correct": 8,
+            "explicit_assessed": 6,
+            "explicit_correct": 6,
+            "accuracy": 1.0
+          }
+        },
+        "literal_opportunities": {
+          "owner": {
+            "all_explicit_opportunities": 7,
+            "all_exact_explicit_recoveries": 7
+          },
+          "deadline": {
+            "all_explicit_opportunities": 6,
+            "all_exact_explicit_recoveries": 6
+          }
+        },
+        "requirement_typing": {
+          "annotated": 3,
+          "assessed_on_delivery": 3,
+          "wrong_type": 0
+        },
+        "stages": {
+          "end_to_end_reference_stages": {
+            "matched": 28
+          },
+          "candidate_detection": {
+            "expected": 28,
+            "offered": 28
+          },
+          "correct_type_at_gold_slot_before_reconciliation": 28,
+          "exact_type_and_state_at_gold_slot_before_reconciliation": 27,
+          "gold_references": 28
+        },
+        "runtime": {
+          "extraction_calls": 24,
+          "verification_calls": 2,
+          "input_tokens": 24927,
+          "generated_tokens": 273,
+          "truncation_or_limit_ends": 0,
+          "retries": 0,
+          "median_worker_seconds": 8.976500000047963,
+          "median_source_to_reopen_seconds": 9.858726024627686,
+          "min_ram_bytes": 4899684352,
+          "peak_gpu_mib": 3063.0
+        },
+        "coverage_by_type": {
+          "decisions": {
+            "reference": 12,
+            "available": 12,
+            "generated": 12,
+            "unmatched_offer_burden": 0,
+            "recall": 1.0,
+            "classification": {
+              "tp": 12,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "actions": {
+            "reference": 8,
+            "available": 8,
+            "generated": 10,
+            "unmatched_offer_burden": 2,
+            "recall": 1.0,
+            "classification": {
+              "tp": 8,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.8,
+              "recall": 1.0,
+              "f1": 0.8888888888888888
+            }
+          },
+          "questions": {
+            "reference": 8,
+            "available": 8,
+            "generated": 9,
+            "unmatched_offer_burden": 1,
+            "recall": 1.0,
+            "classification": {
+              "tp": 8,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.8888888888888888,
+              "recall": 1.0,
+              "f1": 0.9411764705882353
+            }
+          }
+        },
+        "unmatched_committed": 2
+      },
+      "c2": {
+        "metrics": {
+          "decisions": {
+            "tp": 9,
+            "fp": 88,
+            "fn": 3,
+            "precision": 0.09278350515463918,
+            "recall": 0.75,
+            "f1": 0.1651376146788991
+          },
+          "actions": {
+            "tp": 8,
+            "fp": 99,
+            "fn": 0,
+            "precision": 0.07476635514018691,
+            "recall": 1.0,
+            "f1": 0.1391304347826087
+          },
+          "questions": {
+            "tp": 6,
+            "fp": 66,
+            "fn": 2,
+            "precision": 0.08333333333333333,
+            "recall": 0.75,
+            "f1": 0.15
+          },
+          "conditions": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "supersession": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "conflict": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "provisional_semantic_evidence_support": {
+          "tp": 16,
+          "fp": 260,
+          "fn": 12,
+          "precision": 0.057971014492753624,
+          "recall": 0.5714285714285714,
+          "f1": 0.10526315789473684
+        },
+        "delivery_rate": 1.0,
+        "delivered": 8,
+        "attempts": 8,
+        "unsupported_active_decision_candidates": 87,
+        "predeclared_critical_findings": 31,
+        "unsupported_owner": 0,
+        "invalid_refs": 0,
+        "exact_quotes": 278,
+        "evidence_refs": 278,
+        "qualifiers": {
+          "owner": {
+            "assessed": 8,
+            "correct": 1,
+            "explicit_assessed": 7,
+            "explicit_correct": 0,
+            "accuracy": 0.125
+          },
+          "deadline": {
+            "assessed": 8,
+            "correct": 2,
+            "explicit_assessed": 6,
+            "explicit_correct": 0,
+            "accuracy": 0.25
+          }
+        },
+        "literal_opportunities": {
+          "owner": {
+            "all_explicit_opportunities": 7,
+            "all_exact_explicit_recoveries": 0
+          },
+          "deadline": {
+            "all_explicit_opportunities": 6,
+            "all_exact_explicit_recoveries": 0
+          }
+        },
+        "requirement_typing": {
+          "annotated": 3,
+          "assessed_on_delivery": 3,
+          "wrong_type": 27
+        },
+        "stages": {
+          "end_to_end_reference_stages": {
+            "matched": 16,
+            "qualifier_or_support_loss": 7,
+            "status_or_dependency": 2,
+            "reconciliation": 1,
+            "semantic_type": 2
+          },
+          "candidate_detection": {
+            "expected": 28,
+            "offered": 28
+          },
+          "correct_type_at_gold_slot_before_reconciliation": 26,
+          "exact_type_and_state_at_gold_slot_before_reconciliation": 25,
+          "gold_references": 28
+        },
+        "runtime": {
+          "extraction_calls": 24,
+          "verification_calls": 2,
+          "input_tokens": 28347,
+          "generated_tokens": 1021,
+          "truncation_or_limit_ends": 0,
+          "retries": 0,
+          "median_worker_seconds": 10.383000000030734,
+          "median_source_to_reopen_seconds": 11.27813470363617,
+          "min_ram_bytes": 4932063232,
+          "peak_gpu_mib": 3063.0
+        },
+        "coverage_by_type": {
+          "decisions": {
+            "reference": 12,
+            "available": 12,
+            "generated": 109,
+            "unmatched_offer_burden": 97,
+            "recall": 1.0,
+            "classification": {
+              "tp": 12,
+              "fp": 92,
+              "fn": 0,
+              "precision": 0.11538461538461539,
+              "recall": 1.0,
+              "f1": 0.20689655172413793
+            }
+          },
+          "actions": {
+            "reference": 8,
+            "available": 8,
+            "generated": 109,
+            "unmatched_offer_burden": 101,
+            "recall": 1.0,
+            "classification": {
+              "tp": 8,
+              "fp": 99,
+              "fn": 0,
+              "precision": 0.07476635514018691,
+              "recall": 1.0,
+              "f1": 0.1391304347826087
+            }
+          },
+          "questions": {
+            "reference": 8,
+            "available": 8,
+            "generated": 109,
+            "unmatched_offer_burden": 101,
+            "recall": 1.0,
+            "classification": {
+              "tp": 6,
+              "fp": 66,
+              "fn": 2,
+              "precision": 0.08333333333333333,
+              "recall": 0.75,
+              "f1": 0.15
+            }
+          }
+        },
+        "unmatched_committed": 98
+      }
+    },
+    "selected_cycle": 2,
+    "cycle_2": {
+      "metrics": {
+        "decisions": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "actions": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "questions": {
+          "tp": 8,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1": 0.9411764705882353
+        },
+        "conditions": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "supersession": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "conflict": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "provisional_semantic_evidence_support": {
+        "tp": 28,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9655172413793104,
+        "recall": 1.0,
+        "f1": 0.9824561403508771
+      },
+      "delivery_rate": 1.0,
+      "delivered": 8,
+      "attempts": 8,
+      "unsupported_active_decision_candidates": 0,
+      "predeclared_critical_findings": 0,
+      "unsupported_owner": 0,
+      "invalid_refs": 0,
+      "exact_quotes": 32,
+      "evidence_refs": 32,
+      "qualifiers": {
+        "owner": {
+          "assessed": 8,
+          "correct": 8,
+          "explicit_assessed": 7,
+          "explicit_correct": 7,
+          "accuracy": 1.0
+        },
+        "deadline": {
+          "assessed": 8,
+          "correct": 8,
+          "explicit_assessed": 6,
+          "explicit_correct": 6,
+          "accuracy": 1.0
+        }
+      },
+      "literal_opportunities": {
+        "owner": {
+          "all_explicit_opportunities": 7,
+          "all_exact_explicit_recoveries": 7
+        },
+        "deadline": {
+          "all_explicit_opportunities": 6,
+          "all_exact_explicit_recoveries": 6
+        }
+      },
+      "requirement_typing": {
+        "annotated": 3,
+        "assessed_on_delivery": 3,
+        "wrong_type": 0
+      },
+      "stages": {
+        "end_to_end_reference_stages": {
+          "matched": 28
+        },
+        "candidate_detection": {
+          "expected": 28,
+          "offered": 28
+        },
+        "correct_type_at_gold_slot_before_reconciliation": 28,
+        "exact_type_and_state_at_gold_slot_before_reconciliation": 27,
+        "gold_references": 28
+      },
+      "runtime": {
+        "extraction_calls": 24,
+        "verification_calls": 2,
+        "input_tokens": 24927,
+        "generated_tokens": 273,
+        "truncation_or_limit_ends": 0,
+        "retries": 0,
+        "median_worker_seconds": 8.172500000044238,
+        "median_source_to_reopen_seconds": 8.789690256118774,
+        "min_ram_bytes": 5146255360,
+        "peak_gpu_mib": 3063.0
+      },
+      "coverage_by_type": {
+        "decisions": {
+          "reference": 12,
+          "available": 12,
+          "generated": 12,
+          "unmatched_offer_burden": 0,
+          "recall": 1.0,
+          "classification": {
+            "tp": 12,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "actions": {
+          "reference": 8,
+          "available": 8,
+          "generated": 10,
+          "unmatched_offer_burden": 2,
+          "recall": 1.0,
+          "classification": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888
+          }
+        },
+        "questions": {
+          "reference": 8,
+          "available": 8,
+          "generated": 9,
+          "unmatched_offer_burden": 1,
+          "recall": 1.0,
+          "classification": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1": 0.9411764705882353
+          }
+        }
+      },
+      "unmatched_committed": 0
+    },
+    "raw_c1_requests_and_parsed_replies_equal_across_cycles": true,
+    "selection": {
+      "selected": "c1",
+      "checks": {
+        "c1": {
+          "no_delivery_regression": true,
+          "no_unsupported_active_decisions": true,
+          "no_unmatched_committed_actions": true,
+          "no_critical_findings": true,
+          "no_unsupported_owner": true,
+          "literal_evidence_integrity": true,
+          "decisions_candidate_gain": true,
+          "decisions_precision": true,
+          "decisions_coverage_gain": true,
+          "actions_candidate_gain": true,
+          "actions_precision": true,
+          "actions_coverage_gain": true
+        },
+        "c2": {
+          "no_delivery_regression": true,
+          "no_unsupported_active_decisions": false,
+          "no_unmatched_committed_actions": false,
+          "no_critical_findings": false,
+          "no_unsupported_owner": true,
+          "literal_evidence_integrity": true,
+          "decisions_candidate_gain": true,
+          "decisions_precision": false,
+          "decisions_coverage_gain": false,
+          "actions_candidate_gain": true,
+          "actions_precision": false,
+          "actions_coverage_gain": true
+        }
+      },
+      "selected_cycle": 2,
+      "selected_manifest": "outputs/w3_8-2026-12-02-development-2-c1/freeze.json"
+    }
+  },
+  "fresh": {
+    "native_runs_per_case": 1,
+    "composition": {
+      "cases": 12,
+      "words_min": 89,
+      "words_max": 110,
+      "reference_types": {
+        "confirmed_decision": 12,
+        "action_commitment": 18,
+        "unaccepted_assignment": 2,
+        "open_question": 12,
+        "unconfirmed_prediction": 2,
+        "conditional_decision": 2,
+        "disputed_decision": 1,
+        "unassigned_requirement": 2,
+        "revised_decision": 1,
+        "proposal": 1
+      },
+      "construction_totals": {
+        "third": 9,
+        "first": 9,
+        "conversation": 4,
+        "conditional": 2,
+        "conflict": 1,
+        "replacement": 2
+      },
+      "construction_matches": {
+        "third": 7,
+        "first": 9,
+        "conversation": 3,
+        "conditional": 2,
+        "conflict": 1,
+        "replacement": 2
+      },
+      "actual_asr_derived_inputs": 0
+    },
+    "gates": {
+      "all_12_delivered": true,
+      "no_unsupported_active_decisions": true,
+      "no_unmatched_committed_actions_requiring_adjudication": true,
+      "no_pretagged_critical_errors": true,
+      "no_unsupported_owner": true,
+      "literal_evidence_integrity": true,
+      "decisions_precision": true,
+      "decisions_recall": true,
+      "actions_precision": true,
+      "actions_recall": false
+    },
+    "thresholds": {
+      "case_count": 12,
+      "one_attempt_each": true,
+      "delivery": 1.0,
+      "minimum_decision_and_action_precision_and_recall_each": 0.9,
+      "max_critical_unsupported_active_unsupported_owner_or_invalid_evidence": 0,
+      "release_target_unchanged": 0.95
+    },
+    "metrics": {
+      "decisions": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9375,
+        "f1": 0.967741935483871
+      },
+      "actions": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353
+      },
+      "questions": {
+        "tp": 12,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1": 0.96
+      },
+      "conditions": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "supersession": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "conflict": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "provisional_semantic_evidence_support": {
+      "tp": 43,
+      "fp": 1,
+      "fn": 3,
+      "precision": 0.9772727272727273,
+      "recall": 0.9347826086956522,
+      "f1": 0.9555555555555556
+    },
+    "delivery_rate": 1.0,
+    "delivered": 12,
+    "attempts": 12,
+    "unsupported_active_decision_candidates": 0,
+    "predeclared_critical_findings": 0,
+    "unsupported_owner": 0,
+    "invalid_refs": 0,
+    "exact_quotes": 49,
+    "evidence_refs": 49,
+    "qualifiers": {
+      "owner": {
+        "assessed": 16,
+        "correct": 16,
+        "explicit_assessed": 14,
+        "explicit_correct": 14,
+        "accuracy": 1.0
+      },
+      "deadline": {
+        "assessed": 16,
+        "correct": 16,
+        "explicit_assessed": 14,
+        "explicit_correct": 14,
+        "accuracy": 1.0
+      }
+    },
+    "literal_opportunities": {
+      "owner": {
+        "all_explicit_opportunities": 16,
+        "all_exact_explicit_recoveries": 14
+      },
+      "deadline": {
+        "all_explicit_opportunities": 16,
+        "all_exact_explicit_recoveries": 14
+      }
+    },
+    "requirement_typing": {
+      "annotated": 2,
+      "assessed_on_delivery": 2,
+      "wrong_type": 0
+    },
+    "stages": {
+      "end_to_end_reference_stages": {
+        "matched": 43,
+        "candidate_detection": 3
+      },
+      "candidate_detection": {
+        "expected": 46,
+        "offered": 43
+      },
+      "correct_type_at_gold_slot_before_reconciliation": 43,
+      "exact_type_and_state_at_gold_slot_before_reconciliation": 42,
+      "gold_references": 46
+    },
+    "runtime": {
+      "extraction_calls": 36,
+      "verification_calls": 3,
+      "input_tokens": 31098,
+      "generated_tokens": 396,
+      "truncation_or_limit_ends": 0,
+      "retries": 0,
+      "median_worker_seconds": 8.085499999986496,
+      "median_source_to_reopen_seconds": 8.765938758850098,
+      "min_ram_bytes": 5183660032,
+      "peak_gpu_mib": 3063.0
+    },
+    "coverage_by_type": {
+      "decisions": {
+        "reference": 16,
+        "available": 15,
+        "generated": 15,
+        "unmatched_offer_burden": 0,
+        "recall": 0.9375,
+        "classification": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "actions": {
+        "reference": 18,
+        "available": 16,
+        "generated": 20,
+        "unmatched_offer_burden": 4,
+        "recall": 0.8888888888888888,
+        "classification": {
+          "tp": 16,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        }
+      },
+      "questions": {
+        "reference": 12,
+        "available": 12,
+        "generated": 13,
+        "unmatched_offer_burden": 1,
+        "recall": 1.0,
+        "classification": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9230769230769231,
+          "recall": 1.0,
+          "f1": 0.96
+        }
+      }
+    },
+    "unmatched_committed": 0
+  },
+  "attribution": {
+    "developer_observation_not_independent_human_review": true,
+    "fresh_misses": [
+      {
+        "case": "cycle-track",
+        "reference": "cycle-track-d",
+        "region": "R02",
+        "stage": "candidate_detection",
+        "detail": "The discussion registered the short loop as the official route following explicit absence of objection. The archived and expanded detectors did not offer that wording as an adoption."
+      },
+      {
+        "case": "repair",
+        "reference": "repair-a",
+        "region": "R03",
+        "stage": "candidate_detection",
+        "detail": "The selected turn used «مسئولیت ... را قبول کرد» and announced a deadline. The third-person undertaking detector does not cover that wording."
+      },
+      {
+        "case": "stamps",
+        "reference": "stamps-a",
+        "region": "R03",
+        "stage": "candidate_detection",
+        "detail": "The explicit third-person «وعده داد که» form was absent from the offered-action inventory, despite the authorized contextual sentence and literal due phrase."
+      }
+    ],
+    "false_positive_action_labels_withheld": 4,
+    "fresh_observed_critical_semantic_errors": 0,
+    "conclusion": "Candidate coverage explains missed findings. The fixed classifier promoted all six oracle negatives and four newly offered fresh negatives, so broadening offers requires a discrimination strategy beyond the raw classifier."
+  },
+  "runtime_profile": {
+    "model": "Qwen/Qwen3-4B-GGUF@bc640142c66e1fdd12af0bd68f40445458f3869b:Q4_K_M",
+    "runtime": "llama.cpp b12244 CUDA",
+    "gpu": "RTX 3050 Laptop 4 GiB",
+    "gpu_layers": 37,
+    "context_tokens": 4096,
+    "output_limit_tokens": 768,
+    "seed": 42,
+    "temperature": 0.0,
+    "thinking": false,
+    "gpu_guard_mib": 3584,
+    "system_ram_floor_bytes": 2147483648,
+    "asr_overlap": false,
+    "owned_processes_exited": 47
+  },
+  "independent_review": {
+    "status": "PENDING",
+    "fresh_cases": 12,
+    "fresh_report_presentations": 12,
+    "paired_cases": 8,
+    "paired_presentations": 24,
+    "blinded_zip_integrity_verified": true
+  },
+  "regression": {
+    "python_passed": 183,
+    "new_candidate_tests": 4,
+    "ruff_lint": "PASS",
+    "ruff_format": "PASS",
+    "git_diff_check": "PASS",
+    "verified_selected_hashes": 54
+  },
+  "boundaries": {
+    "ordinary_generation_enabled": false,
+    "production_code_changed": false,
+    "w1_schema_changed": false,
+    "w2_redesigned": false,
+    "model_downloaded_or_replaced": false,
+    "w3_6_executive_summaries_executed": false,
+    "fresh_rerun": false
+  },
+  "artifacts": {
+    "frozen_c0": "outputs/w3_8-2026-12-02-development-c0/freeze.json",
+    "oracle_cases_and_native_results": "outputs/w3_8-2026-12-02-oracle/assessment.json",
+    "cycle_1_aggregate": "outputs/w3_8-2026-12-02-cycle-1/comparison.json",
+    "cycle_2_aggregate": "outputs/w3_8-2026-12-02-cycle-2/comparison.json",
+    "cycle_2_selection": "outputs/w3_8-2026-12-02-cycle-2/selection.json",
+    "fresh_freeze": "outputs/w3_8-2026-12-02-qualification/freeze.json",
+    "fresh_corpus": "outputs/w3_8-2026-12-02-qualification/cases.json",
+    "fresh_per_case_and_aggregate": "outputs/w3_8-2026-12-02-qualification/assessment.json",
+    "fresh_diagnosis": "outputs/w3_8-2026-12-02-qualification/developer-diagnostic.json",
+    "fresh_review_package": "outputs/w3_8-2026-12-02-qualification/independent-review/reviewer-blind.zip",
+    "paired_development_review_package": "outputs/w3_8-2026-12-02-development-review/reviewer-blind.zip"
+  },
+  "next_step": "Stop W3.8 qualification. Run a separately approved controlled model comparison on identical oracle candidate lists including plausible negatives before any further breadth changes. A bounded human-assisted MVP can let reviewers add absent source-backed findings and confirm drafts."
+}

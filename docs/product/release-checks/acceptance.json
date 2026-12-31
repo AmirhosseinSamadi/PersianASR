@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-17",
+  "version": "0.9.0",
+  "platform": "Windows x64, Python 3.12",
+  "private_workflow": "PASS controlled single-machine CPU trial",
+  "release_candidate": "HOLD",
+  "published": false,
+  "automatic_extraction": false,
+  "archive": "releases/private/4212a076eda06450/PersianASR-Windows-CPU-private.zip",
+  "archive_sha256": "587fdf24818c2653b827e45ef58283d365a012a631da862ef407749a6ef57939",
+  "origin_checks": 35,
+  "prior_hashes_verified": 94,
+  "notices_pending": [
+    "ctranslate2",
+    "flatbuffers",
+    "persianasr",
+    "sherpa-onnx-core",
+    "tokenizers"
+  ],
+  "regression": {
+    "python": 981,
+    "additional": 7,
+    "javascript": 139,
+    "skipped": 4,
+    "remote_ci": "unrun"
+  },
+  "browser": {
+    "synthetic": true,
+    "restored_revisions": [
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "export_sha256": "0e22b70833f5d48b66168bbb34ac41c2b7fddcf1d9027033797bf1dbec488ce8",
+    "screenshots": 19
+  },
+  "speaker_check": {
+    "joined_clips": true,
+    "detected": 2,
+    "der": null
+  },
+  "assistant_development_replay": {
+    "complete": 48,
+    "total": 48,
+    "p5": 12,
+    "independent": false
+  },
+  "spontaneous_speech": {
+    "dataset": "shenasa/persian-colloquial-spontaneous-test",
+    "revision": "434379cbe6c44e5cd5e66bd8a8704b0c580d41ba",
+    "profile": "small-cpu",
+    "count": 40,
+    "duration_seconds": 2782.6585,
+    "timed_job_seconds": 679.7830000001704,
+    "metrics": {
+      "raw_wer": 0.8087312016352752,
+      "raw_cer": 0.40998178277529995,
+      "normalized_wer": 0.7995060293476681,
+      "normalized_cer": 0.415252880921895
+    },
+    "resources": [
+      {
+        "peak_gpu_mib": 9.0,
+        "peak_ram_bytes": 1081434112,
+        "peak_private_bytes": 2141741056,
+        "minimum_system_available_bytes": 2962296832,
+        "ram_sample_count": 3464,
+        "gpu_sample_count": 3487,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      }
+    ],
+    "independent_review": false
+  },
+  "blockers": [
+    "Small CPU spontaneous Persian recognition errors",
+    "Consented multi-party meeting qualification and independent review",
+    "Second physical Windows machine, supported device and format matrix",
+    "Distribution decision, rights, notices, signing and clean delivery"
+  ],
+  "evidence_sha256": {
+    "assistant.json": "1bdcc161c1be76cc594d90b3c9dadc6b9f6106a18cd1a3eb54086e27f9b73b2f",
+    "browser/alias-1440x900.png": "db8af30a0578c4b742d947f1378477940fb6e7d8f6ca5293d9b87562ad899853",
+    "browser/alias-library-1440x900.png": "2f517a156df70b61b7f4f1330b7bc2062cf086ebe7bad0e614f43dab37e10c5d",
+    "browser/alias-reopened-1440x900.png": "a6b27529c640558658a78b00a3033ac4001bb2976bfcc553abc189f3dc3ea79f",
+    "browser/browser-progress.json": "034ffaa68726d2f174f3ec6f99df4b26f867c4950a94c3d9ec4af024e9c902b1",
+    "browser/browser-run.json": "034ffaa68726d2f174f3ec6f99df4b26f867c4950a94c3d9ec4af024e9c902b1",
+    "browser/dark-1440x900.png": "c4fdd6188af5cb92a93edd15a314974f78dbe121bdf3384162190e51b7cb83eb",
+    "browser/document-1366x768.png": "01da14bfbadb1ea3fab51108fdbc0b3a1cbd2e3260cd68c65e687a08ad57b4c7",
+    "browser/document-1440x900.png": "4be3f9be2da8fa92661e6728b8acaead382060aa6f6fbf7e609aa4de04d8d4fe",
+    "browser/document-1920x1080.png": "434546abb61553412d44f41a1220a1eaa5be762b90dd44f6d418ba8347995ab6",
+    "browser/document-390x844.png": "788b4c8a2c4d207498da66df79603e6416da6398d520da8875a112b906b3f20d",
+    "browser/evidence-1440x900.png": "f649117026d77512cc3d07f568c28976a203ddb90716842b94853dc2676e73a7",
+    "browser/first-launch-1440x900.png": "8ffb52a713f5c87f063d321b4df5692ce58cb4377fdf071bfbc9bf0f106a8a16",
+    "browser/history-1440x900.png": "ef788315d318f4e3cbef287cbcd5993ae8af68563e3bf971f495c729e5349c66",
+    "browser/inline-review-1440x900.png": "f7751cb551b793f599f61f338d84fdbcbdab6d571875e184861a0d639d82a497",
+    "browser/intake-1440x900.png": "1955eccc7622528c62613b0fd5efacb0147b2e70576028cb3ac311f029f36d39",
+    "browser/library-1440x900.png": "b78f7e420bb9239bd937e637db2ed8d9ee72f68c3eb903e63cf64c1fb986a77d",
+    "browser/pagination.pdf": "69941876176a8f7c8687c28d96fd5e1cec47c279341dc9e77ff9430f9a6f1f1c",
+    "browser/reader-mobile-390x844.png": "3592e9f3923ed617dc434b319a9ee9521eb4728b8c5fcada39abe000b4d4a389",
+    "browser/recovered-report-1440x900.png": "8167fd71dde33ad341d4377b47f03420bdb283ba4e44a20c3a9a285d1beaed94",
+    "browser/reviewed-report.fa.md": "0e22b70833f5d48b66168bbb34ac41c2b7fddcf1d9027033797bf1dbec488ce8",
+    "browser/title-review-1440x900.png": "89dbbe1f74a0a723d68770f117c0b08183abb56cefcacca3e95e234549cffa6e",
+    "browser/transcript-1440x900.png": "10d372f3bc6ee90c45ec70151d1f2487844f65d31ab66a9469d6f757ff17d809",
+    "browser/transcription-1440x900.png": "8c8e79227d6bf2c489b5a8a6cdf84fc1221892ab158952ea20763bcb825e7f2d",
+    "browser.log": "4cbd4be1a165d66a662dd6674e2250f23a24ca039f9946ff656cc2fec9d64093",
+    "extra.txt": "78ee4754e597838fbba6f964aa3215186116b9396ab8ff3c5125f27fa1b550cd",
+    "install.json": "96e7f594be0f06db29243bf5f1db086c12b95eee8930950fb641ba18945a88c5",
+    "installed-speakers.json": "ed03803c2114af5c664e3070fa18428feab273a0e1cd2bb842e1923daf1086d6",
+    "js.txt": "48889e59c0bc23c948e71126d00c9a2afe21c13c52ce3521a44e17a5471c6c9f",
+    "kit.json": "199d3a485ce43a309e835514493fc1e361c5bb80a7943599cf123f73fc114483",
+    "launcher.txt": "0cd0b52f4eba332c6a9494914d960e80d9f54f6e0d7cb97e8604e200cc13d6c2",
+    "origins-original.json": "0c6d117477152680b4051069b00d67d16d20e5ec16beb239e38ebe27f0cdc89d",
+    "origins.json": "5915128e777f648e47cbf4d06b5ea48d982935c8649773aa80916fff2ab85bf5",
+    "p5-questions.json": "d7c8c40db930c30579ee71ea0080f8d27708145f3f358fdcb13893f9b424b6ba",
+    "PERSIAN_PROTOCOL.md": "fbbb0fb02be4649c0c6b1344d111e27d7df980d5c103a9a47b7140a8fa0776ea",
+    "python.txt": "3bb6a4238a61938ce3a2635b690801642a53ac77e9edf5e03fe461fa7850eab3",
+    "restore.json": "45121c6ea5c36a137b7bc2ff535bf77660cee508d11696cf2c9941291576ef3b",
+    "speech-audit.json": "65a2f26f7778637017d6f6960246b968033fc153c26e691a45d9390d8e036ea1",
+    "speech.json": "caf9c2b49d6941cccf119948b91a8c4161666bff44849ce532e537579c0364db"
+  }
+}

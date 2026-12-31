@@ -1,0 +1,62 @@
+{
+  "milestone": "P1 Human-Assisted Meeting Intelligence MVP",
+  "date": "2026-12-06",
+  "verdict": "passed_controlled_offline_mvp",
+  "w1_1_acceptance": "docs/product/W1_1_ACCEPTANCE.json",
+  "scope": "Offline single-user Windows Studio, current checkout, isolated synthetic jobs",
+  "mvp_accepted": true,
+  "ordinary_production_generation_activated": false,
+  "browser": {
+    "replay_and_manual": "outputs/p1-w11-2026-12-06/browser-verified/browser-acceptance.json",
+    "archived_native_origin": "outputs/p1-w11-2026-12-06/browser-provenance/native-origin-acceptance.json",
+    "w2_existing_scenarios": "A-L passed",
+    "external_page_requests": 0,
+    "mobile_scope": "Chrome device emulation",
+    "screenshots": {
+      "desktop_final": "outputs/p1-w11-2026-12-06/browser-provenance/p1-native-origin-final-1440x900.png",
+      "mobile_final": "outputs/p1-w11-2026-12-06/browser-provenance/p1-native-origin-final-mobile-390x844.png",
+      "mobile_authoring": "outputs/p1-w11-2026-12-06/browser-verified/p1-mobile-authoring-390x844.png",
+      "mobile_evidence": "outputs/p1-w11-2026-12-06/browser-verified/p1-mobile-evidence-390x844.png",
+      "native_finding_provenance": "outputs/p1-w11-2026-12-06/browser-provenance/p1-native-origin-provenance-1440x900.png",
+      "rejected_history": "outputs/p1-w11-2026-12-06/browser-verified/p1-rejected-history-1440x900.png"
+    }
+  },
+  "scenarios": {
+    "accept_correct_ai_finding": "passed",
+    "reject_incorrect_ai_decision": "passed",
+    "add_missed_conversational_decision": "passed",
+    "add_missed_third_person_commitment": "passed",
+    "edit_ai_action_and_qualifiers": "passed",
+    "add_unresolved_question": "passed",
+    "attach_exact_source_evidence": "passed",
+    "reject_fabricated_or_unauthorized_evidence": "passed",
+    "preserve_conditional_semantics": "passed",
+    "preserve_human_and_machine_provenance": "passed",
+    "inspect_rejected_historical_findings": "passed",
+    "reopen_w1_legacy": "passed",
+    "reopen_w1_1_after_restart": "passed",
+    "preserve_earlier_versions": "passed",
+    "reject_stale_concurrent_updates": "passed",
+    "prevent_reviewed_overwrite": "passed",
+    "finalize_eligible_reviewed_report": "passed"
+  },
+  "regression": {
+    "python_default_passed": 905,
+    "python_deselected": 11,
+    "studio_javascript_passed": 139
+  },
+  "research": {
+    "baseline": "Qwen3-4B Q4_K_M and guarded C1 cycle 2",
+    "candidate": "Qwen3.5-4B Q4_K_M, installed separately",
+    "w3_9_verdict": "candidate_not_selected",
+    "preservation": "outputs/p1-w11-2026-12-06/w3_9-preservation.json",
+    "new_model_downloads": 0,
+    "new_native_inference_runs": 0,
+    "gpu_limit_mib": 3584,
+    "minimum_available_ram_bytes": 2147483648
+  },
+  "w3_6": {
+    "status": "plan_only",
+    "plan": "docs/product/W3_6_IMPLEMENTATION_PLAN.md"
+  }
+}

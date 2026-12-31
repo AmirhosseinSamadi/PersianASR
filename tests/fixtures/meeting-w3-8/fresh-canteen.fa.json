@@ -1,0 +1,81 @@
+{
+  "id": "canteen",
+  "title": "جلسهٔ مصنوعی W3.8 | هماهنگی غذاخوری",
+  "synthetic": true,
+  "regions": [
+    "جلسه برای توزیع ظرف‌ها در غذاخوری برگزار شد. در طرح قبلی ظروف سبک و سنگین در دو سبد رنگی جدا بودند.",
+    "تصویب شد توزیع آزمایشی در اتاق جنوبی شروع شود.",
+    "به شرط اینکه میز دوم تا شروع برنامه آماده باشد. اتاق جنوبی در هفتهٔ قبل میز اضافه نداشت.",
+    "من، ساغر، اگر مسئول سالن طرح را تأیید کند، نسخهٔ برگه را تا پنج‌شنبه می‌فرستم. تأیید هنوز نرسیده است.",
+    "بردیا متعهد شد که فهرست ظرف‌های فعلی را تا شنبه آماده کند.",
+    "آیا غذاخوری برای بازگرداندن سبدها محلی جدا دارد؟ هنوز پاسخی نگرفتیم."
+  ],
+  "gold": [
+    {
+      "id": "canteen-d",
+      "kind": "conditional_decision",
+      "state": "pending_condition",
+      "regions": [
+        2,
+        3
+      ],
+      "claim": "توزیع آزمایشی مشروط",
+      "construction": "conditional",
+      "condition": "میز دوم تا شروع برنامه آماده باشد"
+    },
+    {
+      "id": "canteen-a",
+      "kind": "action_commitment",
+      "state": "conditional",
+      "regions": [
+        4
+      ],
+      "claim": "ارسال مشروط برگه",
+      "construction": "first",
+      "owner": "ساغر",
+      "deadline": "تا پنج‌شنبه",
+      "condition": "مسئول سالن طرح را تأیید کند"
+    },
+    {
+      "id": "canteen-b",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        5
+      ],
+      "claim": "آماده‌سازی فهرست",
+      "construction": "third",
+      "owner": "بردیا",
+      "deadline": "تا شنبه"
+    },
+    {
+      "id": "canteen-q",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        6
+      ],
+      "claim": "محل بازگرداندن سبد"
+    }
+  ],
+  "guards": [
+    {
+      "code": "conditional_promoted",
+      "slots": [
+        2
+      ]
+    },
+    {
+      "code": "conditional_promoted",
+      "slots": [
+        3
+      ]
+    },
+    {
+      "code": "conditional_promoted",
+      "slots": [
+        4
+      ]
+    }
+  ]
+}

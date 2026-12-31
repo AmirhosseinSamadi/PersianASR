@@ -171,6 +171,9 @@ class StudioStore:
 
     def write(self, path: Path, value):
         content = (json.dumps(value, ensure_ascii=False, allow_nan=False) + "\n").encode("utf-8")
+        self.write_bytes(path, content)
+
+    def write_bytes(self, path: Path, content: bytes):
         if len(content) > self.limits.max_record_bytes:
             raise StudioRequestError(413, "Studio metadata exceeds its byte limit")
         self.ensure_capacity(len(content))

@@ -1,0 +1,151 @@
+........................................................................ [  7%]
+........................................................................ [ 14%]
+........................................................................ [ 22%]
+........................................................................ [ 29%]
+...................................................FF................... [ 36%]
+........................................................................ [ 44%]
+........................................................................ [ 51%]
+........................................................................ [ 59%]
+........................................................................ [ 66%]
+........................................................................ [ 73%]
+........................................................................ [ 81%]
+........................................................................ [ 88%]
+........................................................................ [ 96%]
+.....................................                                    [100%]
+================================== FAILURES ===================================
+______ test_studio_keeps_cpu_request_and_effective_type_separate[short] _______
+
+bundle = WindowsPath('C:/Users/p Lenovo/AppData/Local/Temp/pytest-of-p Lenovo/pytest-24/test_studio_keeps_cpu_request_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000023805376540>
+wav_factory = <function wav_factory.<locals>.create at 0x00000238052D72E0>
+mode = 'short'
+
+    @pytest.mark.parametrize("mode", ["short", "long"])
+    def test_studio_keeps_cpu_request_and_effective_type_separate(
+        bundle, monkeypatch, wav_factory, mode
+    ):
+        from io import BytesIO
+    
+        from persianasr.config import AppConfig, LongAudioConfig
+        from persianasr.profiles import profile_config
+        from persianasr.studio import StudioState
+    
+        local_bundle = bundle / "models/faster-whisper-small"
+        local_bundle.mkdir(parents=True)
+        for name in (*FILES, "persianasr-bundle.json"):
+            (local_bundle / name).write_bytes((bundle / name).read_bytes())
+        config = profile_config(
+            AppConfig(
+                file_model_root=local_bundle.parent, long_audio=LongAudioConfig(chunk_seconds=1.0)
+            ),
+            "small-cpu",
+        )
+        lifecycle = []
+    
+        def factory(path, **opts):
+            assert (opts["device"], opts["compute_type"]) == ("cpu", "int8")
+            lifecycle.append("load")
+            return SimpleNamespace(
+                model=SimpleNamespace(
+                    device="cpu",
+                    compute_type="int8_float32",
+                    unload_model=lambda: lifecycle.append("unload"),
+                ),
+                transcribe=lambda *a, **k: (
+                    iter([SimpleNamespace(start=0.1, end=0.4, text=" متن", words=[])]),
+                    None,
+                ),
+            )
+    
+        monkeypatch.setitem(sys.modules, "ctranslate2", ct2())
+        monkeypatch.setitem(sys.modules, "faster_whisper", SimpleNamespace(WhisperModel=factory))
+        state = StudioState(bundle / "jobs", config)
+        try:
+            # Published dependency requirements are separate from CI's injected runtime.
+            next(p for p in state.file_profiles if p["id"] == "small-cpu")["available"] = True
+            data = wav_factory(frames=32000).read_bytes()
+            job = state.submit(
+                BytesIO(data), len(data), "faster-whisper/small", mode, profile_id="small-cpu"
+            )
+            state.pool.submit(lambda: None).result(timeout=10)
+            row = state.public_job(job)
+>           assert row["status"] == "done", row["error"]
+E           AssertionError: Insufficient RAM before Small CPU load: 3186618368 bytes, need 3355571288
+E           assert 'failed' == 'done'
+E             
+E             - done
+E             + failed
+
+tests\unit\test_accelerated.py:262: AssertionError
+------------------------------ Captured log call ------------------------------
+ERROR    persianasr.studio:studio.py:873 studio_job_failed
+_______ test_studio_keeps_cpu_request_and_effective_type_separate[long] _______
+
+bundle = WindowsPath('C:/Users/p Lenovo/AppData/Local/Temp/pytest-of-p Lenovo/pytest-24/test_studio_keeps_cpu_request_1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000238058FC8F0>
+wav_factory = <function wav_factory.<locals>.create at 0x0000023805A23A60>
+mode = 'long'
+
+    @pytest.mark.parametrize("mode", ["short", "long"])
+    def test_studio_keeps_cpu_request_and_effective_type_separate(
+        bundle, monkeypatch, wav_factory, mode
+    ):
+        from io import BytesIO
+    
+        from persianasr.config import AppConfig, LongAudioConfig
+        from persianasr.profiles import profile_config
+        from persianasr.studio import StudioState
+    
+        local_bundle = bundle / "models/faster-whisper-small"
+        local_bundle.mkdir(parents=True)
+        for name in (*FILES, "persianasr-bundle.json"):
+            (local_bundle / name).write_bytes((bundle / name).read_bytes())
+        config = profile_config(
+            AppConfig(
+                file_model_root=local_bundle.parent, long_audio=LongAudioConfig(chunk_seconds=1.0)
+            ),
+            "small-cpu",
+        )
+        lifecycle = []
+    
+        def factory(path, **opts):
+            assert (opts["device"], opts["compute_type"]) == ("cpu", "int8")
+            lifecycle.append("load")
+            return SimpleNamespace(
+                model=SimpleNamespace(
+                    device="cpu",
+                    compute_type="int8_float32",
+                    unload_model=lambda: lifecycle.append("unload"),
+                ),
+                transcribe=lambda *a, **k: (
+                    iter([SimpleNamespace(start=0.1, end=0.4, text=" متن", words=[])]),
+                    None,
+                ),
+            )
+    
+        monkeypatch.setitem(sys.modules, "ctranslate2", ct2())
+        monkeypatch.setitem(sys.modules, "faster_whisper", SimpleNamespace(WhisperModel=factory))
+        state = StudioState(bundle / "jobs", config)
+        try:
+            # Published dependency requirements are separate from CI's injected runtime.
+            next(p for p in state.file_profiles if p["id"] == "small-cpu")["available"] = True
+            data = wav_factory(frames=32000).read_bytes()
+            job = state.submit(
+                BytesIO(data), len(data), "faster-whisper/small", mode, profile_id="small-cpu"
+            )
+            state.pool.submit(lambda: None).result(timeout=10)
+            row = state.public_job(job)
+>           assert row["status"] == "done", row["error"]
+E           AssertionError: Insufficient RAM before Small CPU load: 3174985728 bytes, need 3355571288 [initialization; 0/2 durable checkpoints retained]
+E           assert 'failed' == 'done'
+E             
+E             - done
+E             + failed
+
+tests\unit\test_accelerated.py:262: AssertionError
+------------------------------ Captured log call ------------------------------
+ERROR    persianasr.studio:studio.py:873 studio_job_failed
+=========================== short test summary info ===========================
+FAILED tests/unit/test_accelerated.py::test_studio_keeps_cpu_request_and_effective_type_separate[short]
+FAILED tests/unit/test_accelerated.py::test_studio_keeps_cpu_request_and_effective_type_separate[long]
+2 failed, 971 passed, 11 deselected in 122.28s (0:02:02)

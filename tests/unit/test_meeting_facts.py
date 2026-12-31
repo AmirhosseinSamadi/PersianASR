@@ -74,6 +74,42 @@ def test_unknown_deadline_does_not_delete_known_task_or_owner():
     assert action.responsible_person == "نگار" and action.due_date is None
 
 
+@pytest.mark.parametrize(
+    "text",
+    [
+        "نباید هیچ‌یک از این دو زمان را نتیجهٔ قطعی معرفی کنیم.",
+        "اندازه‌گیری رطوبت هنوز آماده نیست و نباید مناسب بودن آن را قطعی دانست.",
+        "نباید دستگاه را خاموش کنیم.",
+    ],
+)
+def test_negative_modal_does_not_match_the_positive_task_cue(text):
+    src = source(text)
+    assert source_kind(text) != "task"
+    report = build_report(src, classify(src, ["task"]), ["region-0"])
+    assert not report.action_items
+    assert report.findings[0].verification == "insufficient_evidence"
+    assert report.findings[0].evidence[0].quote == text
+    assert report.findings[0].responsible_person is None
+    assert report.findings[0].due_date is None
+    verify(report, src)
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "باید راهنمای دستگاه نوشته شود.",
+        "نباید رقم را قطعی بدانیم؛ باید خطای اندازه‌گیری بررسی شود.",
+        "لازم است گزارش نوشته شود؛ مسئول و موعد تعیین نشده است.",
+    ],
+)
+def test_explicit_work_cues_remain_tasks_with_unknown_fields(text):
+    src = source(text)
+    report = build_report(src, classify(src, ["task"]), ["region-0"])
+    assert len(report.action_items) == 1
+    assert report.action_items[0].responsible_person is None
+    assert report.action_items[0].due_date is None
+
+
 def test_boundary_cue_and_question_keep_both_original_region_ids():
     src = source("تصویب شد", "آزمایش متوقف شود.")
     findings = classify(src, ["decision", "decision"])
@@ -119,6 +155,20 @@ def test_ambiguous_supersession_does_not_invent_a_target_or_keep_obsolete_consen
     assert all(f.verification == "requires_human_review" for f in report.findings[:2])
 
 
+def test_identical_repeated_approval_is_superseded_with_every_original_region_retained():
+    src = source(
+        "تصویب شد آزمون چهارشنبه باشد.",
+        "تصویب شد آزمون چهارشنبه باشد.",
+        "تصمیم قبلی لغو شد؛ اکنون تصویب شد آزمون پنجشنبه باشد.",
+    )
+    report = build_report(src, classify(src, ["decision", "decision", "revision"]), [])
+    assert len(report.findings) == 3 and len(report.decisions) == 1
+    target = report.findings[2].finding_id
+    assert all(f.superseded_by == (target,) for f in report.findings[:2])
+    assert report.decisions[0].evidence[0].region_id == "region-2"
+    verify(report, src)
+
+
 def test_nonlocal_owner_and_deadline_are_not_transferred():
     src = source("کاوه گفت من تا جمعه گزارش را می‌نویسم.", "لازم است راهنما نوشته شود.")
     report = build_report(src, classify(src, ["task", "task"]), [])
@@ -149,3 +199,30 @@ def test_investigative_question_is_reviewable_not_an_automatic_assignment():
     # A decision to investigate is still an explicit decision, even with a question object.
     decision = source("تصویب شد بررسی کنیم آیا نتیجه درست است.")
     assert build_report(decision, classify(decision, ["decision"]), []).decisions
+
+
+def test_composed_report_quotes_current_state_and_preserves_cancellation_history():
+    from persianasr.meeting_facts import compose_from_evidence
+
+    src = source("تصویب شد انتشار دوشنبه باشد.", "تصمیم قبلی لغو شد.", "شاید دوباره بررسی کنیم.")
+    findings = classify(src, ["decision", "cancellation", "tentative"])
+    base = build_report(src, findings, [r.id for r in src.regions])
+    rejected = base.model_copy(update={"synthesis_status": "fallback_needs_review"})
+    result = compose_from_evidence(rejected, src)
+    assert result.synthesis_status == "evidence_composed"
+    assert result.findings == base.findings and result.decisions == base.decisions == ()
+    assert "لغو ثبت‌شده" in result.executive_summary and "دوشنبه" not in result.executive_summary
+    assert result.summary_evidence and all(c.evidence for c in result.summary_evidence)
+    assert verify(result, src) == result
+    assert compose_from_evidence(base, src) is base
+
+
+def test_composer_keeps_fallback_without_a_complete_ledger_or_safe_excerpt():
+    from persianasr.meeting_facts import compose_from_evidence
+
+    src = source("متن " * 185)
+    base = build_report(src, classify(src, ["discussion"]), [])
+    rejected = base.model_copy(update={"synthesis_status": "fallback_needs_review"})
+    assert compose_from_evidence(rejected, src) is rejected
+    missing = rejected.model_copy(update={"findings": ()})
+    assert compose_from_evidence(missing, src) is missing

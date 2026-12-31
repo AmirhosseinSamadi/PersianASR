@@ -1,0 +1,141 @@
+{
+  "steps": [
+    "Native ASR completed through Canvas and issued a valid intake receipt.",
+    "Canvas renamed, filtered, played verified WAV, corrected a region, merged and split speaker turns.",
+    "Restart recovered revision 15, and historical revision 1 retained the exact native turns."
+  ],
+  "captures": [
+    "participant-inspector-1440x900.png",
+    "speaker-reader-1440x900.png",
+    "speaker-reader-mobile-390x844.png",
+    "speaker-history-after-restart-1440x900.png"
+  ],
+  "resources": [
+    {
+      "peak_gpu_mib": 0,
+      "peak_ram_bytes": 531382272,
+      "peak_private_bytes": 738611200,
+      "minimum_system_available_bytes": 3358380032,
+      "ram_sample_count": 14,
+      "gpu_sample_count": 13,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    },
+    {
+      "peak_gpu_mib": 0,
+      "peak_ram_bytes": 476397568,
+      "peak_private_bytes": 729620480,
+      "minimum_system_available_bytes": 3305140224,
+      "ram_sample_count": 5,
+      "gpu_sample_count": 4,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    }
+  ],
+  "passed": true,
+  "asr": {
+    "job": "0ac29563-fd5f-4b44-9dc0-71dd0e1a0244",
+    "model": "faster-whisper/small",
+    "regions": 1
+  },
+  "native": {
+    "tracks": [
+      {
+        "id": "a9e312d5-f5b0-403b-ae9c-23706eca8ebf",
+        "ordinal": 1,
+        "label": null,
+        "merged_into": null,
+        "seconds": 7.7625
+      },
+      {
+        "id": "49abe5ed-36a3-41c0-aad5-1b8bd4f82639",
+        "ordinal": 2,
+        "label": null,
+        "merged_into": null,
+        "seconds": 5.5349375
+      }
+    ],
+    "overlap_seconds": 0.6075,
+    "turns": [
+      {
+        "id": "ef57f6b3-4f38-4d3a-87d3-31ad5d7b6ee5",
+        "speaker_id": "a9e312d5-f5b0-403b-ae9c-23706eca8ebf",
+        "start_frame": 9675,
+        "end_frame": 36945,
+        "origin": "model",
+        "event_id": "690fd435-930e-48c8-a683-7a009a13b997"
+      },
+      {
+        "id": "070a7576-451e-4443-bb05-61c9939e1ef7",
+        "speaker_id": "a9e312d5-f5b0-403b-ae9c-23706eca8ebf",
+        "start_frame": 49096,
+        "end_frame": 81226,
+        "origin": "model",
+        "event_id": "690fd435-930e-48c8-a683-7a009a13b997"
+      },
+      {
+        "id": "35264f70-4db5-4247-adee-8ecffe332c23",
+        "speaker_id": "a9e312d5-f5b0-403b-ae9c-23706eca8ebf",
+        "start_frame": 93376,
+        "end_frame": 122266,
+        "origin": "model",
+        "event_id": "690fd435-930e-48c8-a683-7a009a13b997"
+      },
+      {
+        "id": "474b493c-7f3d-4a92-9669-fed0fe5b74d9",
+        "speaker_id": "49abe5ed-36a3-41c0-aad5-1b8bd4f82639",
+        "start_frame": 112546,
+        "end_frame": 139275,
+        "origin": "model",
+        "event_id": "690fd435-930e-48c8-a683-7a009a13b997"
+      },
+      {
+        "id": "3a883153-04b2-49fe-a116-4450ff7a75f3",
+        "speaker_id": "49abe5ed-36a3-41c0-aad5-1b8bd4f82639",
+        "start_frame": 151426,
+        "end_frame": 184096,
+        "origin": "model",
+        "event_id": "690fd435-930e-48c8-a683-7a009a13b997"
+      },
+      {
+        "id": "0ca68ec8-00d5-4414-a5ac-2afcaff38993",
+        "speaker_id": "49abe5ed-36a3-41c0-aad5-1b8bd4f82639",
+        "start_frame": 195976,
+        "end_frame": 225136,
+        "origin": "model",
+        "event_id": "690fd435-930e-48c8-a683-7a009a13b997"
+      },
+      {
+        "id": "9998fc85-54b4-4ddc-89e9-6e2eb59526f8",
+        "speaker_id": "a9e312d5-f5b0-403b-ae9c-23706eca8ebf",
+        "start_frame": 225136,
+        "end_frame": 252676,
+        "origin": "model",
+        "event_id": "690fd435-930e-48c8-a683-7a009a13b997"
+      },
+      {
+        "id": "d34d1cf1-4b73-484e-ac1c-45b8d4c0d221",
+        "speaker_id": "a9e312d5-f5b0-403b-ae9c-23706eca8ebf",
+        "start_frame": 264826,
+        "end_frame": 273196,
+        "origin": "model",
+        "event_id": "690fd435-930e-48c8-a683-7a009a13b997"
+      }
+    ],
+    "attribution": {
+      "r-5b69ed7bd7bb52f79bf337e01419a72e": {
+        "state": "unknown",
+        "speakers": [],
+        "origin": "model",
+        "coverage": 0.7049965277777778
+      }
+    },
+    "task": {
+      "status": "idle",
+      "enabled": true
+    }
+  },
+  "reportIntegrity": {
+    "report_revision": 4,
+    "summary_revision": 2,
+    "export_bytes_match": true
+  }
+}

@@ -1,0 +1,748 @@
+[
+  {
+    "case_id": "split_approval_and_revision",
+    "source_fixture_index": 0,
+    "overview": {
+      "title": "آزمون گزارش محلی",
+      "meeting_date": {
+        "calendar": "persian",
+        "date": "1406-02-14"
+      },
+      "duration_seconds": 60,
+      "context_fact_ids": [
+        "a-f1"
+      ]
+    },
+    "batches": [
+      {
+        "outcomes": [
+          {
+            "region_id": "a1",
+            "facts": [
+              {
+                "id": "a-f1",
+                "kind": "discussion",
+                "text": "در آزمون داخلی، آماده‌شدن گزارش پنج دقیقه طول کشید.",
+                "state": null,
+                "evidence": [
+                  {
+                    "region_id": "a1",
+                    "quote": "در آزمون داخلی، آماده‌شدن گزارش پنج دقیقه طول کشید.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "a2",
+            "facts": [
+              {
+                "id": "a-f2",
+                "kind": "proposal",
+                "text": "قالب کوچک‌تر PDF برای آزمون بعدی پیشنهاد شد.",
+                "state": null,
+                "evidence": [
+                  {
+                    "region_id": "a2",
+                    "quote": "پیشنهاد می‌کنم قالب کوچک‌تر PDF را برای آزمون بعدی انتخاب کنیم.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "a3",
+            "facts": [
+              {
+                "id": "a-f3",
+                "kind": "agreement",
+                "text": "اعضا بر ساده‌کردن ظاهر گزارش توافق داشتند.",
+                "state": null,
+                "evidence": [
+                  {
+                    "region_id": "a3",
+                    "quote": "همه با ساده‌کردن ظاهر گزارش موافقیم؛ انتخاب قالب هنوز نهایی نشده است.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "a4",
+            "facts": [
+              {
+                "id": "a-f4",
+                "kind": "confirmed_decision",
+                "text": "ابتدا ماندن گزارش آزمایشی فقط در پوشهٔ محلی تصویب شد.",
+                "state": "superseded",
+                "evidence": [
+                  {
+                    "region_id": "a4",
+                    "quote": "تصویب شد",
+                    "role": "support"
+                  },
+                  {
+                    "region_id": "a5",
+                    "quote": "گزارش آزمایشی فقط در پوشهٔ محلی بماند.",
+                    "role": "support"
+                  },
+                  {
+                    "region_id": "a6",
+                    "quote": "تصمیم ماندن گزارش آزمایشی در پوشهٔ محلی لغو شد؛ تصویب شد گزارش فقط در مخزن آفلاین تیم بماند.",
+                    "role": "history"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          }
+        ],
+        "context_region_ids": [
+          "a5",
+          "a6"
+        ]
+      },
+      {
+        "outcomes": [
+          {
+            "region_id": "a5",
+            "facts": [],
+            "abstention": null
+          },
+          {
+            "region_id": "a6",
+            "facts": [
+              {
+                "id": "a-f5",
+                "kind": "revised_decision",
+                "text": "تصویب شد گزارش فقط در مخزن آفلاین تیم بماند.",
+                "state": "active",
+                "evidence": [
+                  {
+                    "region_id": "a4",
+                    "quote": "تصویب شد",
+                    "role": "history"
+                  },
+                  {
+                    "region_id": "a5",
+                    "quote": "گزارش آزمایشی فقط در پوشهٔ محلی بماند.",
+                    "role": "history"
+                  },
+                  {
+                    "region_id": "a6",
+                    "quote": "تصمیم ماندن گزارش آزمایشی در پوشهٔ محلی لغو شد؛ تصویب شد گزارش فقط در مخزن آفلاین تیم بماند.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": [
+                  {
+                    "type": "supersedes",
+                    "target_id": "a-f4"
+                  }
+                ]
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "a7",
+            "facts": [
+              {
+                "id": "a-f6",
+                "kind": "action_commitment",
+                "text": "رها تهیهٔ نسخهٔ PDF را پذیرفت.",
+                "state": "committed",
+                "evidence": [
+                  {
+                    "region_id": "a7",
+                    "quote": "رها گفت من نسخهٔ PDF را تا چهارشنبه آماده می‌کنم.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": {
+                  "text": "رها",
+                  "evidence": [
+                    {
+                      "region_id": "a7",
+                      "quote": "رها گفت من نسخهٔ PDF را تا چهارشنبه آماده می‌کنم.",
+                      "role": "support"
+                    }
+                  ]
+                },
+                "deadline": {
+                  "text": "تا چهارشنبه",
+                  "normalized": null,
+                  "evidence": [
+                    {
+                      "region_id": "a7",
+                      "quote": "رها گفت من نسخهٔ PDF را تا چهارشنبه آماده می‌کنم.",
+                      "role": "support"
+                    }
+                  ]
+                },
+                "relations": []
+              }
+            ],
+            "abstention": null
+          }
+        ],
+        "context_region_ids": [
+          "a4"
+        ]
+      },
+      {
+        "outcomes": [
+          {
+            "region_id": "a8",
+            "facts": [
+              {
+                "id": "a-f7",
+                "kind": "action_commitment",
+                "text": "تهیهٔ یک نسخهٔ پشتیبان تعهد شد.",
+                "state": "committed",
+                "evidence": [
+                  {
+                    "region_id": "a8",
+                    "quote": "متعهد شدیم یک نسخهٔ پشتیبان تهیه کنیم؛ مسئول و موعد تعیین نشد.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "a9",
+            "facts": [
+              {
+                "id": "a-f8",
+                "kind": "open_question",
+                "text": "چه کسی مجوز انتشار گزارش را بررسی می‌کند؟",
+                "state": "open",
+                "evidence": [
+                  {
+                    "region_id": "a9",
+                    "quote": "چه کسی مجوز انتشار گزارش را بررسی می‌کند؟",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          }
+        ],
+        "context_region_ids": []
+      }
+    ],
+    "presentation": {
+      "quick_recap": [
+        {
+          "text": "تصویب شد گزارش فقط در مخزن آفلاین تیم بماند.",
+          "fact_ids": [
+            "a-f5"
+          ]
+        },
+        {
+          "text": "رها تهیهٔ نسخهٔ PDF را پذیرفت.",
+          "fact_ids": [
+            "a-f6"
+          ]
+        },
+        {
+          "text": "تهیهٔ یک نسخهٔ پشتیبان تعهد شد.",
+          "fact_ids": [
+            "a-f7"
+          ]
+        },
+        {
+          "text": "چه کسی مجوز انتشار گزارش را بررسی می‌کند؟",
+          "fact_ids": [
+            "a-f8"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "a-t1",
+          "title": "آزمون و ظاهر گزارش",
+          "fact_ids": [
+            "a-f1",
+            "a-f2",
+            "a-f3"
+          ]
+        },
+        {
+          "id": "a-t2",
+          "title": "نگه‌داری و انتشار",
+          "fact_ids": [
+            "a-f4",
+            "a-f5",
+            "a-f8"
+          ]
+        },
+        {
+          "id": "a-t3",
+          "title": "کارهای پیگیری",
+          "fact_ids": [
+            "a-f6",
+            "a-f7"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "conditional_and_questions",
+    "source_fixture_index": 1,
+    "overview": {
+      "title": null,
+      "meeting_date": null,
+      "duration_seconds": 84,
+      "context_fact_ids": [
+        "b-f9"
+      ]
+    },
+    "batches": [
+      {
+        "outcomes": [
+          {
+            "region_id": "b1",
+            "facts": [
+              {
+                "id": "b-f1",
+                "kind": "confirmed_decision",
+                "text": "ابتدا حذف فایل پشتیبان آزمایشی تصویب شد.",
+                "state": "cancelled",
+                "evidence": [
+                  {
+                    "region_id": "b1",
+                    "quote": "تصویب شد فایل پشتیبان آزمایشی حذف شود.",
+                    "role": "support"
+                  },
+                  {
+                    "region_id": "b2",
+                    "quote": "تصمیم حذف فایل پشتیبان آزمایشی لغو شد.",
+                    "role": "history"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "b2",
+            "facts": [
+              {
+                "id": "b-f2",
+                "kind": "cancelled_decision",
+                "text": "تصمیم حذف فایل پشتیبان آزمایشی لغو شد.",
+                "state": "cancelled",
+                "evidence": [
+                  {
+                    "region_id": "b1",
+                    "quote": "تصویب شد فایل پشتیبان آزمایشی حذف شود.",
+                    "role": "history"
+                  },
+                  {
+                    "region_id": "b2",
+                    "quote": "تصمیم حذف فایل پشتیبان آزمایشی لغو شد.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": [
+                  {
+                    "type": "cancels",
+                    "target_id": "b-f1"
+                  }
+                ]
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "b3",
+            "facts": [
+              {
+                "id": "b-f3",
+                "kind": "proposal",
+                "text": "انتخاب حالت شبانه در صورت کافی‌بودن ظرفیت پیشنهاد شد.",
+                "state": null,
+                "evidence": [
+                  {
+                    "region_id": "b3",
+                    "quote": "اگر ظرفیت کافی بود، پیشنهاد می‌کنم حالت شبانه را انتخاب کنیم.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "b4",
+            "facts": [
+              {
+                "id": "b-f4",
+                "kind": "conditional_decision",
+                "text": "اجرای آزمون شبانه به تأیید ظرفیت مشروط شد.",
+                "state": "pending_condition",
+                "evidence": [
+                  {
+                    "region_id": "b4",
+                    "quote": "تصویب شد در صورت تأیید ظرفیت، آزمون شبانه اجرا شود.",
+                    "role": "support"
+                  }
+                ],
+                "condition": {
+                  "text": "تأیید ظرفیت",
+                  "evidence": [
+                    {
+                      "region_id": "b4",
+                      "quote": "تصویب شد در صورت تأیید ظرفیت، آزمون شبانه اجرا شود.",
+                      "role": "support"
+                    }
+                  ]
+                },
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          }
+        ],
+        "context_region_ids": []
+      },
+      {
+        "outcomes": [
+          {
+            "region_id": "b5",
+            "facts": [],
+            "abstention": null
+          },
+          {
+            "region_id": "b6",
+            "facts": [
+              {
+                "id": "b-f5",
+                "kind": "disputed_decision",
+                "text": "دربارهٔ حذف نسخهٔ آفلاین اختلاف نظر وجود دارد و تصمیمی ثبت نشد.",
+                "state": "disputed",
+                "evidence": [
+                  {
+                    "region_id": "b5",
+                    "quote": "من با حذف نسخهٔ آفلاین مخالفم.",
+                    "role": "contradicts"
+                  },
+                  {
+                    "region_id": "b6",
+                    "quote": "من با حذف نسخهٔ آفلاین موافقم؛ هنوز دربارهٔ آن تصمیم نگرفتیم.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "b7",
+            "facts": [
+              {
+                "id": "b-f6",
+                "kind": "suggested_action",
+                "text": "پرس‌وجو از واحد پشتیبانی پیشنهاد شد.",
+                "state": null,
+                "evidence": [
+                  {
+                    "region_id": "b7",
+                    "quote": "بهتر است از واحد پشتیبانی بپرسیم.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "b8",
+            "facts": [
+              {
+                "id": "b-f7",
+                "kind": "action_commitment",
+                "text": "گروه آزمون تعهد کرد نتیجه را ثبت کند.",
+                "state": "conditional",
+                "evidence": [
+                  {
+                    "region_id": "b8",
+                    "quote": "اگر ظرفیت تأیید شود، گروه آزمون متعهد شد نتیجه را ثبت کند.",
+                    "role": "support"
+                  }
+                ],
+                "condition": {
+                  "text": "تأیید ظرفیت",
+                  "evidence": [
+                    {
+                      "region_id": "b8",
+                      "quote": "اگر ظرفیت تأیید شود، گروه آزمون متعهد شد نتیجه را ثبت کند.",
+                      "role": "support"
+                    }
+                  ]
+                },
+                "owner": {
+                  "text": "گروه آزمون",
+                  "evidence": [
+                    {
+                      "region_id": "b8",
+                      "quote": "اگر ظرفیت تأیید شود، گروه آزمون متعهد شد نتیجه را ثبت کند.",
+                      "role": "support"
+                    }
+                  ]
+                },
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          }
+        ],
+        "context_region_ids": []
+      },
+      {
+        "outcomes": [
+          {
+            "region_id": "b9",
+            "facts": [
+              {
+                "id": "b-f8",
+                "kind": "risk",
+                "text": "پرشدن دیسک ممکن است آزمون را به تأخیر بیندازد.",
+                "state": null,
+                "evidence": [
+                  {
+                    "region_id": "b9",
+                    "quote": "ممکن است پرشدن دیسک باعث تأخیر در آزمون شود.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "b10",
+            "facts": [
+              {
+                "id": "b-f9",
+                "kind": "blocker",
+                "text": "اجرای آزمون تا دریافت مجوز دسترسی متوقف است.",
+                "state": null,
+                "evidence": [
+                  {
+                    "region_id": "b10",
+                    "quote": "تا دریافت مجوز دسترسی، اجرای آزمون متوقف است.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "b11",
+            "facts": [
+              {
+                "id": "b-f10",
+                "kind": "open_question",
+                "text": "حجم فایل نمونه چقدر است؟",
+                "state": "resolved",
+                "evidence": [
+                  {
+                    "region_id": "b11",
+                    "quote": "حجم فایل نمونه چقدر است؟",
+                    "role": "support"
+                  },
+                  {
+                    "region_id": "b12",
+                    "quote": "فایل نمونه ۲۰ مگابایت است.",
+                    "role": "answer"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": []
+              }
+            ],
+            "abstention": null
+          }
+        ],
+        "context_region_ids": [
+          "b12"
+        ]
+      },
+      {
+        "outcomes": [
+          {
+            "region_id": "b12",
+            "facts": [
+              {
+                "id": "b-f11",
+                "kind": "discussion",
+                "text": "حجم فایل نمونه ۲۰ مگابایت اعلام شد.",
+                "state": null,
+                "evidence": [
+                  {
+                    "region_id": "b12",
+                    "quote": "فایل نمونه ۲۰ مگابایت است.",
+                    "role": "support"
+                  }
+                ],
+                "condition": null,
+                "owner": null,
+                "deadline": null,
+                "relations": [
+                  {
+                    "type": "answers",
+                    "target_id": "b-f10"
+                  }
+                ]
+              }
+            ],
+            "abstention": null
+          },
+          {
+            "region_id": "b13",
+            "facts": [],
+            "abstention": {
+              "code": "unreadable_source",
+              "region_ids": [
+                "b13"
+              ]
+            }
+          }
+        ],
+        "context_region_ids": []
+      }
+    ],
+    "presentation": {
+      "quick_recap": [
+        {
+          "text": "تصمیم حذف فایل پشتیبان آزمایشی لغو شد.",
+          "fact_ids": [
+            "b-f2"
+          ]
+        },
+        {
+          "text": "اجرای آزمون شبانه به تأیید ظرفیت مشروط شد.",
+          "fact_ids": [
+            "b-f4"
+          ]
+        },
+        {
+          "text": "دربارهٔ حذف نسخهٔ آفلاین اختلاف نظر وجود دارد و تصمیمی ثبت نشد.",
+          "fact_ids": [
+            "b-f5"
+          ]
+        },
+        {
+          "text": "اجرای آزمون تا دریافت مجوز دسترسی متوقف است.",
+          "fact_ids": [
+            "b-f9"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "b-t1",
+          "title": "نسخهٔ پشتیبان و نسخهٔ آفلاین",
+          "fact_ids": [
+            "b-f1",
+            "b-f2",
+            "b-f5"
+          ]
+        },
+        {
+          "id": "b-t2",
+          "title": "شرایط و پیگیری آزمون",
+          "fact_ids": [
+            "b-f3",
+            "b-f4",
+            "b-f6",
+            "b-f7",
+            "b-f8",
+            "b-f9"
+          ]
+        },
+        {
+          "id": "b-t3",
+          "title": "حجم فایل نمونه",
+          "fact_ids": [
+            "b-f10",
+            "b-f11"
+          ]
+        }
+      ]
+    }
+  }
+]

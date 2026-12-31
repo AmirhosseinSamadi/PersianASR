@@ -1,0 +1,1317 @@
+{
+  "milestone": "W6.1.1",
+  "date": "2026-12-16",
+  "version": "0.9.0",
+  "verdicts": {
+    "alignment": "PASS controlled only. 12/12 eligible singles, 0 incorrect definite",
+    "attribution_safety": "PASS controlled. Mixed stays ambiguous, overlap not established on native audio",
+    "resource_reliability": "PASS bounded Small CPU sessions after isolation. No universal admission guarantee",
+    "long_meeting_integration": "PASS 60 minutes synthetic with live Canvas",
+    "historical_integrity": "PASS tested source, revision, export and restart",
+    "natural_persian": "BLOCKED no authorized corpus or independent review",
+    "rc1": "HOLD"
+  },
+  "limits": {
+    "ram_floor_bytes": 2147483648,
+    "gpu_ceiling_mib": 3584,
+    "sequential": true
+  },
+  "maximum_fresh_integrated_minutes": 60,
+  "scope": "Windows, actual Chrome with loopback Canvas, repeated synthetic English DAVID/ZIRA in Persian ASR profile. Two clusters requested. No native DER, natural meeting or semantic quality claim.",
+  "baseline_verified_files": 51,
+  "original_hour": {
+    "sample_rate": 12000,
+    "words": 0,
+    "turn_frames": {
+      "min": 20045,
+      "max": 41918,
+      "mean": 28920.569444444445
+    },
+    "region_frames": {
+      "min": 120000,
+      "max": 240000,
+      "mean": 144000.0
+    },
+    "uncovered_frames": 11965785,
+    "overlap_frames": 0,
+    "coverage": {
+      "min": 0.7019833333333333,
+      "max": 0.752625,
+      "mean": 0.7229081388888889
+    },
+    "reasons": {
+      "single": 1,
+      "below_75_1_tracks": 239,
+      "below_75_2_tracks": 60
+    },
+    "after": {
+      "single": 240,
+      "ambiguous": 60
+    }
+  },
+  "development": {
+    "before": {
+      "eligible": 6,
+      "correct": 4,
+      "definite": 7,
+      "precision": 0.5714285714285714,
+      "eligible_precision": 1.0,
+      "coverage": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "incorrect": [
+        "development-7",
+        "development-9",
+        "development-18"
+      ],
+      "mismatches": [
+        "development-2",
+        "development-4",
+        "development-7",
+        "development-9",
+        "development-12",
+        "development-18"
+      ],
+      "strata": {
+        "single / single": 2,
+        "single / unknown": 2,
+        "long / single": 1,
+        "offset / single": 1,
+        "mixed / single": 2,
+        "mixed / ambiguous": 1,
+        "rapid / ambiguous": 1,
+        "overlap / overlap": 1,
+        "mixed-gap / unknown": 1,
+        "silence / unknown": 1,
+        "uncovered / unknown": 1,
+        "uncertain / unknown": 1,
+        "interior-gap / unknown": 1,
+        "spurious / unknown": 1,
+        "conflict / single": 1
+      }
+    },
+    "after": {
+      "eligible": 6,
+      "correct": 6,
+      "definite": 6,
+      "precision": 1.0,
+      "eligible_precision": 1.0,
+      "coverage": 1.0,
+      "recall": 1.0,
+      "incorrect": [],
+      "mismatches": [],
+      "strata": {
+        "single / single": 4,
+        "long / single": 1,
+        "offset / single": 1,
+        "mixed / ambiguous": 3,
+        "rapid / ambiguous": 1,
+        "overlap / overlap": 1,
+        "mixed-gap / ambiguous": 1,
+        "silence / unknown": 1,
+        "uncovered / unknown": 1,
+        "uncertain / unknown": 1,
+        "interior-gap / unknown": 1,
+        "spurious / unknown": 1,
+        "conflict / ambiguous": 1
+      }
+    },
+    "turn_errors": {
+      "reference_ms": 71781,
+      "miss_ms": 5162,
+      "false_ms": 690,
+      "confused_ms": 350
+    },
+    "synthetic_der": 0.08640169404159875
+  },
+  "frozen": {
+    "before": {
+      "eligible": 12,
+      "correct": 7,
+      "definite": 10,
+      "precision": 0.7,
+      "eligible_precision": 1.0,
+      "coverage": 0.5833333333333334,
+      "recall": 0.5833333333333334,
+      "incorrect": [
+        "evaluation-13",
+        "evaluation-15",
+        "evaluation-24"
+      ],
+      "mismatches": [
+        "evaluation-2",
+        "evaluation-4",
+        "evaluation-6",
+        "evaluation-8",
+        "evaluation-10",
+        "evaluation-13",
+        "evaluation-15",
+        "evaluation-18",
+        "evaluation-24"
+      ],
+      "strata": {
+        "single / single": 5,
+        "single / unknown": 5,
+        "long / single": 1,
+        "offset / single": 1,
+        "mixed / single": 2,
+        "mixed / ambiguous": 1,
+        "rapid / ambiguous": 1,
+        "overlap / overlap": 1,
+        "mixed-gap / unknown": 1,
+        "silence / unknown": 1,
+        "uncovered / unknown": 1,
+        "uncertain / unknown": 1,
+        "interior-gap / unknown": 1,
+        "spurious / unknown": 1,
+        "conflict / single": 1
+      }
+    },
+    "after": {
+      "eligible": 12,
+      "correct": 12,
+      "definite": 12,
+      "precision": 1.0,
+      "eligible_precision": 1.0,
+      "coverage": 1.0,
+      "recall": 1.0,
+      "incorrect": [],
+      "mismatches": [],
+      "strata": {
+        "single / single": 10,
+        "long / single": 1,
+        "offset / single": 1,
+        "mixed / ambiguous": 3,
+        "rapid / ambiguous": 1,
+        "overlap / overlap": 1,
+        "mixed-gap / ambiguous": 1,
+        "silence / unknown": 1,
+        "uncovered / unknown": 1,
+        "uncertain / unknown": 1,
+        "interior-gap / unknown": 1,
+        "spurious / unknown": 1,
+        "conflict / ambiguous": 1
+      }
+    },
+    "turn_errors": {
+      "reference_ms": 100063,
+      "miss_ms": 5877,
+      "false_ms": 727,
+      "confused_ms": 387
+    },
+    "synthetic_der": 0.06986598442980922
+  },
+  "targets": {
+    "precision": 0.95,
+    "eligible_coverage": 0.9,
+    "unsafe_definite": 0
+  },
+  "resources": {
+    "probe_ws_bytes": [
+      37273600,
+      225280000,
+      409493504,
+      409935872
+    ],
+    "probe_order": [
+      "imports",
+      "small-cpu",
+      "small-gpu-strict",
+      "turbo-gpu-strict"
+    ],
+    "old_denials_available": [
+      3207479296,
+      3202691072
+    ],
+    "old_requirement": 3356416336
+  },
+  "runs": [
+    {
+      "minutes": 5,
+      "sha256": "aba483592bd2138416a9c1a0a8f574c7c535fad708b0907847bcdb6e34c19cf3",
+      "wav_bytes": 9600044,
+      "passed": true,
+      "browser_exit": 0,
+      "job": "4310efc6-9589-4ffc-ace6-29233c783ca2",
+      "status": "done",
+      "error": null,
+      "chunks": 15,
+      "speaker": {
+        "status": "completed",
+        "phase": "diarizing",
+        "attempt": "b74e0d92-6336-41da-a05c-b58e50ae4acc",
+        "metrics": {
+          "peak_gpu_mib": 0.0,
+          "peak_ram_bytes": 248066048,
+          "peak_private_bytes": 251244544,
+          "minimum_system_available_bytes": 3446349824,
+          "ram_sample_count": 248,
+          "gpu_sample_count": 241,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        "error": null
+      },
+      "released": true,
+      "scores": {
+        "centers": 30,
+        "correct": 30,
+        "unknown": 0,
+        "wrong": 0,
+        "point_hits": 0,
+        "first_last": [
+          true,
+          true
+        ],
+        "mixed_midpoints": 0,
+        "duplicate_turns": 0,
+        "invalid": 0,
+        "interval_count": 90,
+        "overlap_seconds": 0.0,
+        "voiced_seconds": 213.7221875,
+        "attributions": {
+          "single": 35,
+          "ambiguous": 5
+        }
+      },
+      "seconds": 115.14100000000326,
+      "resources": {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 1132617728,
+        "peak_private_bytes": 1325219840,
+        "minimum_system_available_bytes": 3242405888,
+        "ram_sample_count": 559,
+        "gpu_sample_count": 560,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "receipt": "w611/live5a.json",
+      "execution": {
+        "schema_version": "studio-file-execution-1.0",
+        "requested": {
+          "id": "small-cpu",
+          "label": "Whisper Small · CPU",
+          "model_id": "faster-whisper/small",
+          "backend": "faster-whisper/ctranslate2",
+          "device": "cpu",
+          "compute_type": "int8",
+          "allow_cpu_fallback": false,
+          "beam_size": 1,
+          "file_transcription": true
+        },
+        "requested_backend": "faster-whisper/small",
+        "requested_device": "cpu",
+        "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+        "actual_model_id": "faster-whisper/small",
+        "actual_backend": "faster-whisper/ctranslate2",
+        "actual_device": "cpu",
+        "actual_compute_type": "int8_float32",
+        "fallback_occurred": false,
+        "failure_stage": null,
+        "failure_code": null
+      },
+      "rtf": 0.3838033333333442,
+      "min_observed_headroom": 4232011776,
+      "max_chrome_ws_sum": 1997852672
+    },
+    {
+      "minutes": 5,
+      "sha256": "aba483592bd2138416a9c1a0a8f574c7c535fad708b0907847bcdb6e34c19cf3",
+      "wav_bytes": 9600044,
+      "passed": true,
+      "browser_exit": 0,
+      "job": "74204749-5ea0-4ce8-bd13-f0ca94cd0f4b",
+      "status": "done",
+      "error": null,
+      "chunks": 15,
+      "speaker": {
+        "status": "completed",
+        "phase": "diarizing",
+        "attempt": "7a6787f7-3870-4612-9adc-b64fb991def3",
+        "metrics": {
+          "peak_gpu_mib": 0.0,
+          "peak_ram_bytes": 248332288,
+          "peak_private_bytes": 251363328,
+          "minimum_system_available_bytes": 3186290688,
+          "ram_sample_count": 238,
+          "gpu_sample_count": 232,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        "error": null
+      },
+      "released": true,
+      "scores": {
+        "centers": 30,
+        "correct": 30,
+        "unknown": 0,
+        "wrong": 0,
+        "point_hits": 0,
+        "first_last": [
+          true,
+          true
+        ],
+        "mixed_midpoints": 0,
+        "duplicate_turns": 0,
+        "invalid": 0,
+        "interval_count": 90,
+        "overlap_seconds": 0.0,
+        "voiced_seconds": 213.7221875,
+        "attributions": {
+          "single": 35,
+          "ambiguous": 5
+        }
+      },
+      "seconds": 93.78099999995902,
+      "resources": {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 1008377856,
+        "peak_private_bytes": 1300078592,
+        "minimum_system_available_bytes": 2688921600,
+        "ram_sample_count": 457,
+        "gpu_sample_count": 454,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "receipt": "w611/live5b.json",
+      "execution": {
+        "schema_version": "studio-file-execution-1.0",
+        "requested": {
+          "id": "small-cpu",
+          "label": "Whisper Small · CPU",
+          "model_id": "faster-whisper/small",
+          "backend": "faster-whisper/ctranslate2",
+          "device": "cpu",
+          "compute_type": "int8",
+          "allow_cpu_fallback": false,
+          "beam_size": 1,
+          "file_transcription": true
+        },
+        "requested_backend": "faster-whisper/small",
+        "requested_device": "cpu",
+        "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+        "actual_model_id": "faster-whisper/small",
+        "actual_backend": "faster-whisper/ctranslate2",
+        "actual_device": "cpu",
+        "actual_compute_type": "int8_float32",
+        "fallback_occurred": false,
+        "failure_stage": null,
+        "failure_code": null
+      },
+      "rtf": 0.31260333333319673,
+      "min_observed_headroom": 3547594752,
+      "max_chrome_ws_sum": 1991049216
+    },
+    {
+      "minutes": 15,
+      "sha256": "080bac661b4877c431729f255630fb8d83bd254d29a315ce5ce3d798da18ac2d",
+      "wav_bytes": 28800044,
+      "passed": false,
+      "browser_exit": 1,
+      "job": "031bb49b-bba7-4dd9-b3af-d175e21b3538",
+      "status": "failed",
+      "error": "Insufficient RAM before Small CPU load: 3405094912 bytes, need 3413043288 [initialization; 0/45 durable checkpoints retained]",
+      "chunks": 0,
+      "speaker": {
+        "status": "idle",
+        "enabled": true
+      },
+      "released": true,
+      "seconds": 7.688000000023749,
+      "resources": {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 471908352,
+        "peak_private_bytes": 655638528,
+        "minimum_system_available_bytes": 3373682688,
+        "ram_sample_count": 35,
+        "gpu_sample_count": 35,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "receipt": "w611/live15a.json",
+      "execution": {
+        "schema_version": "studio-file-execution-1.0",
+        "requested": {
+          "id": "small-cpu",
+          "label": "Whisper Small · CPU",
+          "model_id": "faster-whisper/small",
+          "backend": "faster-whisper/ctranslate2",
+          "device": "cpu",
+          "compute_type": "int8",
+          "allow_cpu_fallback": false,
+          "beam_size": 1,
+          "file_transcription": true
+        },
+        "requested_backend": "faster-whisper/small",
+        "requested_device": "cpu",
+        "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+        "actual_model_id": null,
+        "actual_backend": null,
+        "actual_device": null,
+        "actual_compute_type": null,
+        "fallback_occurred": null,
+        "failure_stage": "initialization",
+        "failure_code": "ValueError"
+      },
+      "min_observed_headroom": 4480036864,
+      "max_chrome_ws_sum": 1978638336
+    },
+    {
+      "minutes": 5,
+      "sha256": "aba483592bd2138416a9c1a0a8f574c7c535fad708b0907847bcdb6e34c19cf3",
+      "wav_bytes": 9600044,
+      "passed": true,
+      "profiles": [
+        {
+          "id": "legacy-large-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "float32"
+        },
+        {
+          "id": "small-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "turbo-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "small-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8"
+        }
+      ],
+      "browser_exit": 0,
+      "job": "0d31dd65-fda2-4e1a-9e9b-2988fbdc95c4",
+      "status": "done",
+      "error": null,
+      "chunks": 15,
+      "speaker": {
+        "status": "completed",
+        "phase": "diarizing",
+        "attempt": "14d9c191-1179-4658-bda8-608ec9ccfcd1",
+        "metrics": {
+          "peak_gpu_mib": 0.0,
+          "peak_ram_bytes": 248766464,
+          "peak_private_bytes": 251891712,
+          "minimum_system_available_bytes": 3462586368,
+          "ram_sample_count": 244,
+          "gpu_sample_count": 238,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        "error": null
+      },
+      "released": true,
+      "scores": {
+        "centers": 30,
+        "correct": 30,
+        "unknown": 0,
+        "wrong": 0,
+        "point_hits": 0,
+        "first_last": [
+          true,
+          true
+        ],
+        "mixed_midpoints": 0,
+        "duplicate_turns": 0,
+        "invalid": 0,
+        "interval_count": 90,
+        "overlap_seconds": 0.0,
+        "voiced_seconds": 213.7221875,
+        "attributions": {
+          "single": 35,
+          "ambiguous": 5
+        }
+      },
+      "seconds": 94.76500000001397,
+      "resources": {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 823156736,
+        "peak_private_bytes": 1150435328,
+        "minimum_system_available_bytes": 3133845504,
+        "ram_sample_count": 464,
+        "gpu_sample_count": 459,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "receipt": "w611/live5c.json",
+      "execution": {
+        "schema_version": "studio-file-execution-1.0",
+        "requested": {
+          "id": "small-cpu",
+          "label": "Whisper Small · CPU",
+          "model_id": "faster-whisper/small",
+          "backend": "faster-whisper/ctranslate2",
+          "device": "cpu",
+          "compute_type": "int8",
+          "allow_cpu_fallback": false,
+          "beam_size": 1,
+          "file_transcription": true
+        },
+        "requested_backend": "faster-whisper/small",
+        "requested_device": "cpu",
+        "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+        "actual_model_id": "faster-whisper/small",
+        "actual_backend": "faster-whisper/ctranslate2",
+        "actual_device": "cpu",
+        "actual_compute_type": "int8_float32",
+        "fallback_occurred": false,
+        "failure_stage": null,
+        "failure_code": null
+      },
+      "rtf": 0.3158833333333799,
+      "min_observed_headroom": 3968229376,
+      "max_chrome_ws_sum": 1995784192
+    },
+    {
+      "minutes": 5,
+      "sha256": "aba483592bd2138416a9c1a0a8f574c7c535fad708b0907847bcdb6e34c19cf3",
+      "wav_bytes": 9600044,
+      "passed": true,
+      "profiles": [
+        {
+          "id": "legacy-large-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "float32"
+        },
+        {
+          "id": "small-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "turbo-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "small-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8"
+        }
+      ],
+      "browser_exit": 0,
+      "job": "d87c33da-4d92-4794-bd52-5b2c4d401f78",
+      "status": "done",
+      "error": null,
+      "chunks": 15,
+      "speaker": {
+        "status": "completed",
+        "phase": "diarizing",
+        "attempt": "c680d14a-61ef-44f1-ab15-d0117df607fa",
+        "metrics": {
+          "peak_gpu_mib": 0.0,
+          "peak_ram_bytes": 248422400,
+          "peak_private_bytes": 251953152,
+          "minimum_system_available_bytes": 3158839296,
+          "ram_sample_count": 243,
+          "gpu_sample_count": 237,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        "error": null
+      },
+      "released": true,
+      "scores": {
+        "centers": 30,
+        "correct": 30,
+        "unknown": 0,
+        "wrong": 0,
+        "point_hits": 0,
+        "first_last": [
+          true,
+          true
+        ],
+        "mixed_midpoints": 0,
+        "duplicate_turns": 0,
+        "invalid": 0,
+        "interval_count": 90,
+        "overlap_seconds": 0.0,
+        "voiced_seconds": 213.7221875,
+        "attributions": {
+          "single": 35,
+          "ambiguous": 5
+        }
+      },
+      "seconds": 93.45299999997951,
+      "resources": {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 937689088,
+        "peak_private_bytes": 1168769024,
+        "minimum_system_available_bytes": 3138379776,
+        "ram_sample_count": 459,
+        "gpu_sample_count": 456,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "receipt": "w611/live5d.json",
+      "execution": {
+        "schema_version": "studio-file-execution-1.0",
+        "requested": {
+          "id": "small-cpu",
+          "label": "Whisper Small · CPU",
+          "model_id": "faster-whisper/small",
+          "backend": "faster-whisper/ctranslate2",
+          "device": "cpu",
+          "compute_type": "int8",
+          "allow_cpu_fallback": false,
+          "beam_size": 1,
+          "file_transcription": true
+        },
+        "requested_backend": "faster-whisper/small",
+        "requested_device": "cpu",
+        "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+        "actual_model_id": "faster-whisper/small",
+        "actual_backend": "faster-whisper/ctranslate2",
+        "actual_device": "cpu",
+        "actual_compute_type": "int8_float32",
+        "fallback_occurred": false,
+        "failure_stage": null,
+        "failure_code": null
+      },
+      "rtf": 0.31150999999993173,
+      "min_observed_headroom": 4113285120,
+      "max_chrome_ws_sum": 2066198528
+    },
+    {
+      "minutes": 15,
+      "sha256": "080bac661b4877c431729f255630fb8d83bd254d29a315ce5ce3d798da18ac2d",
+      "wav_bytes": 28800044,
+      "passed": true,
+      "profiles": [
+        {
+          "id": "legacy-large-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "float32"
+        },
+        {
+          "id": "small-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "turbo-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "small-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8"
+        }
+      ],
+      "browser_exit": 0,
+      "job": "c77d0234-a50b-46ca-ab11-02d2e5a6250d",
+      "status": "done",
+      "error": null,
+      "chunks": 45,
+      "speaker": {
+        "status": "completed",
+        "phase": "diarizing",
+        "attempt": "aa7827d4-3865-4b79-858c-25defb67339d",
+        "metrics": {
+          "peak_gpu_mib": 68.0,
+          "peak_ram_bytes": 407810048,
+          "peak_private_bytes": 413007872,
+          "minimum_system_available_bytes": 3320881152,
+          "ram_sample_count": 667,
+          "gpu_sample_count": 661,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        "error": null
+      },
+      "released": true,
+      "scores": {
+        "centers": 90,
+        "correct": 90,
+        "unknown": 0,
+        "wrong": 0,
+        "point_hits": 0,
+        "first_last": [
+          true,
+          true
+        ],
+        "mixed_midpoints": 0,
+        "duplicate_turns": 0,
+        "invalid": 0,
+        "interval_count": 270,
+        "overlap_seconds": 0.0,
+        "voiced_seconds": 641.0141875,
+        "attributions": {
+          "single": 105,
+          "ambiguous": 15
+        }
+      },
+      "seconds": 236.64000000001397,
+      "resources": {
+        "peak_gpu_mib": 81.0,
+        "peak_ram_bytes": 883548160,
+        "peak_private_bytes": 1171542016,
+        "minimum_system_available_bytes": 3024027648,
+        "ram_sample_count": 1154,
+        "gpu_sample_count": 1151,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "receipt": "w611/live15b.json",
+      "execution": {
+        "schema_version": "studio-file-execution-1.0",
+        "requested": {
+          "id": "small-cpu",
+          "label": "Whisper Small · CPU",
+          "model_id": "faster-whisper/small",
+          "backend": "faster-whisper/ctranslate2",
+          "device": "cpu",
+          "compute_type": "int8",
+          "allow_cpu_fallback": false,
+          "beam_size": 1,
+          "file_transcription": true
+        },
+        "requested_backend": "faster-whisper/small",
+        "requested_device": "cpu",
+        "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+        "actual_model_id": "faster-whisper/small",
+        "actual_backend": "faster-whisper/ctranslate2",
+        "actual_device": "cpu",
+        "actual_compute_type": "int8_float32",
+        "fallback_occurred": false,
+        "failure_stage": null,
+        "failure_code": null
+      },
+      "rtf": 0.26293333333334884,
+      "min_observed_headroom": 4007292928,
+      "max_chrome_ws_sum": 2060746752
+    },
+    {
+      "minutes": 30,
+      "sha256": "96fc343b12363c83b863f67f4668b562b753069ba8b93cb228e7ebbc2fbd1628",
+      "wav_bytes": 57600044,
+      "passed": true,
+      "profiles": [
+        {
+          "id": "legacy-large-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "float32"
+        },
+        {
+          "id": "small-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "turbo-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "small-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8"
+        }
+      ],
+      "browser_exit": 0,
+      "job": "d6e19b48-c72c-4eff-9fb8-4af29c91316c",
+      "status": "done",
+      "error": null,
+      "chunks": 90,
+      "speaker": {
+        "status": "completed",
+        "phase": "diarizing",
+        "attempt": "aa2037a2-7cfc-4c84-84f2-3bddb027c4d4",
+        "metrics": {
+          "peak_gpu_mib": 68.0,
+          "peak_ram_bytes": 645033984,
+          "peak_private_bytes": 686964736,
+          "minimum_system_available_bytes": 3165921280,
+          "ram_sample_count": 1340,
+          "gpu_sample_count": 1335,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        "error": null
+      },
+      "released": true,
+      "scores": {
+        "centers": 180,
+        "correct": 180,
+        "unknown": 0,
+        "wrong": 0,
+        "point_hits": 0,
+        "first_last": [
+          true,
+          true
+        ],
+        "mixed_midpoints": 0,
+        "duplicate_turns": 0,
+        "invalid": 0,
+        "interval_count": 540,
+        "overlap_seconds": 0.0,
+        "voiced_seconds": 1281.92625,
+        "attributions": {
+          "single": 210,
+          "ambiguous": 30
+        }
+      },
+      "seconds": 455.14100000000326,
+      "resources": {
+        "peak_gpu_mib": 68.0,
+        "peak_ram_bytes": 895598592,
+        "peak_private_bytes": 1203703808,
+        "minimum_system_available_bytes": 3069980672,
+        "ram_sample_count": 2215,
+        "gpu_sample_count": 2212,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "receipt": "w611/live30a.json",
+      "execution": {
+        "schema_version": "studio-file-execution-1.0",
+        "requested": {
+          "id": "small-cpu",
+          "label": "Whisper Small · CPU",
+          "model_id": "faster-whisper/small",
+          "backend": "faster-whisper/ctranslate2",
+          "device": "cpu",
+          "compute_type": "int8",
+          "allow_cpu_fallback": false,
+          "beam_size": 1,
+          "file_transcription": true
+        },
+        "requested_backend": "faster-whisper/small",
+        "requested_device": "cpu",
+        "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+        "actual_model_id": "faster-whisper/small",
+        "actual_backend": "faster-whisper/ctranslate2",
+        "actual_device": "cpu",
+        "actual_compute_type": "int8_float32",
+        "fallback_occurred": false,
+        "failure_stage": null,
+        "failure_code": null
+      },
+      "rtf": 0.25285611111111295,
+      "min_observed_headroom": 4049166336,
+      "max_chrome_ws_sum": 2062721024
+    },
+    {
+      "minutes": 60,
+      "sha256": "605ea815eba5ea368cdad890591e86e782c176b6ff83c5b80f37ba0db219499f",
+      "wav_bytes": 86400044,
+      "passed": true,
+      "profiles": [
+        {
+          "id": "legacy-large-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "float32"
+        },
+        {
+          "id": "small-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "turbo-gpu-strict",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8_float16"
+        },
+        {
+          "id": "small-cpu",
+          "available": true,
+          "runtime_ready": true,
+          "compute_type": "int8"
+        }
+      ],
+      "browser_exit": 0,
+      "job": "1d1f012d-7422-4c19-8a53-aa576ed51195",
+      "status": "done",
+      "error": null,
+      "chunks": 180,
+      "speaker": {
+        "status": "completed",
+        "phase": "diarizing",
+        "attempt": "a8e66533-2d68-4fa2-ac5a-f4e94be39671",
+        "metrics": {
+          "peak_gpu_mib": 0.0,
+          "peak_ram_bytes": 1179860992,
+          "peak_private_bytes": 1246785536,
+          "minimum_system_available_bytes": 2988167168,
+          "ram_sample_count": 2717,
+          "gpu_sample_count": 2712,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        "error": null
+      },
+      "released": true,
+      "scores": {
+        "centers": 360,
+        "correct": 360,
+        "unknown": 0,
+        "wrong": 0,
+        "point_hits": 60,
+        "first_last": [
+          true,
+          true
+        ],
+        "mixed_midpoints": 0,
+        "duplicate_turns": 0,
+        "invalid": 0,
+        "interval_count": 1080,
+        "overlap_seconds": 0.0,
+        "voiced_seconds": 2602.85125,
+        "attributions": {
+          "single": 240,
+          "ambiguous": 60
+        }
+      },
+      "seconds": 992.905999999959,
+      "resources": {
+        "peak_gpu_mib": 81.0,
+        "peak_ram_bytes": 959254528,
+        "peak_private_bytes": 1513439232,
+        "minimum_system_available_bytes": 2988163072,
+        "ram_sample_count": 4823,
+        "gpu_sample_count": 4821,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "receipt": "w611/live60a.json",
+      "execution": {
+        "schema_version": "studio-file-execution-1.0",
+        "requested": {
+          "id": "small-cpu",
+          "label": "Whisper Small · CPU",
+          "model_id": "faster-whisper/small",
+          "backend": "faster-whisper/ctranslate2",
+          "device": "cpu",
+          "compute_type": "int8",
+          "allow_cpu_fallback": false,
+          "beam_size": 1,
+          "file_transcription": true
+        },
+        "requested_backend": "faster-whisper/small",
+        "requested_device": "cpu",
+        "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+        "actual_model_id": "faster-whisper/small",
+        "actual_backend": "faster-whisper/ctranslate2",
+        "actual_device": "cpu",
+        "actual_compute_type": "int8_float32",
+        "fallback_occurred": false,
+        "failure_stage": null,
+        "failure_code": null
+      },
+      "rtf": 0.2758072222222108,
+      "min_observed_headroom": 3878400000,
+      "max_chrome_ws_sum": 2023821312
+    }
+  ],
+  "browsers": {
+    "garden": {
+      "source": "authored garden WAV, synthetic reconstructed speech",
+      "steps": [
+        "Microphone worklet captured WAV through a Chromium virtual input.",
+        "Visible alias on untitled job, library row, reopen and direct reload with same fingerprint.",
+        "Native result opened, retained audio played and exact report-bound evidence was fetched.",
+        "Automated operator added and replaced a finding, assessed coverage, finalized the report, composed it, acknowledged the separate composition review and downloaded Markdown.",
+        "Historical read-only revision and byte-identical reviewed export recovered after Studio restart.",
+        "Original Studio served on /classic."
+      ],
+      "captures": [
+        "first-launch-1440x900.png",
+        "intake-1440x900.png",
+        "transcription-1440x900.png",
+        "alias-1440x900.png",
+        "alias-library-1440x900.png",
+        "alias-reopened-1440x900.png",
+        "transcript-1440x900.png",
+        "evidence-1440x900.png",
+        "inline-review-1440x900.png",
+        "title-review-1440x900.png",
+        "document-1366x768.png",
+        "document-1440x900.png",
+        "document-1920x1080.png",
+        "document-390x844.png",
+        "reader-mobile-390x844.png",
+        "dark-1440x900.png",
+        "library-1440x900.png",
+        "history-1440x900.png",
+        "recovered-report-1440x900.png"
+      ],
+      "resources": [
+        {
+          "peak_gpu_mib": 0,
+          "peak_ram_bytes": 727519232,
+          "peak_private_bytes": 1276821504,
+          "minimum_system_available_bytes": 3231449088,
+          "ram_sample_count": 105,
+          "gpu_sample_count": 102,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 0,
+          "peak_ram_bytes": 259997696,
+          "peak_private_bytes": 473837568,
+          "minimum_system_available_bytes": 3684827136,
+          "ram_sample_count": 9,
+          "gpu_sample_count": 6,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        }
+      ],
+      "job": "380097ad-e1f9-4870-b9be-0281f77830ac",
+      "reportRevision": 5,
+      "summaryRevision": 2,
+      "exportSha256": "5ec6c7eb065352626ef75ef7d498ff6753e87d490daf66f1a01a635dd552ded1",
+      "duration": 11.032290249433107
+    },
+    "canvas-live60a": {
+      "source": "live60a synthetic two voices, fresh native result copied to isolated UI store",
+      "steps": [
+        "Visible alias on untitled job, library row, reopen and direct reload with same fingerprint.",
+        "Native result opened, retained audio played and exact report-bound evidence was fetched.",
+        "Automated operator added and replaced a finding, assessed coverage, finalized the report, composed it, acknowledged the separate composition review and downloaded Markdown.",
+        "Historical read-only revision and byte-identical reviewed export recovered after Studio restart.",
+        "Original Studio served on /classic."
+      ],
+      "captures": [
+        "first-launch-1440x900.png",
+        "alias-1440x900.png",
+        "alias-library-1440x900.png",
+        "alias-reopened-1440x900.png",
+        "filtered-1440x900.png",
+        "mixed-1440x900.png",
+        "timeline-1440x900.png",
+        "retrieval-1440x900.png",
+        "speaker-query-1440x900.png",
+        "transcript-1440x900.png",
+        "evidence-1440x900.png",
+        "inline-review-1440x900.png",
+        "title-review-1440x900.png",
+        "document-1366x768.png",
+        "document-1440x900.png",
+        "document-1920x1080.png",
+        "document-390x844.png",
+        "reader-mobile-390x844.png",
+        "dark-1440x900.png",
+        "library-1440x900.png",
+        "history-1440x900.png",
+        "recovered-report-1440x900.png"
+      ],
+      "resources": [
+        {
+          "peak_gpu_mib": 0,
+          "peak_ram_bytes": 375463936,
+          "peak_private_bytes": 607875072,
+          "minimum_system_available_bytes": 3126456320,
+          "ram_sample_count": 97,
+          "gpu_sample_count": 96,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        },
+        {
+          "peak_gpu_mib": 0,
+          "peak_ram_bytes": 353796096,
+          "peak_private_bytes": 567422976,
+          "minimum_system_available_bytes": 3544145920,
+          "ram_sample_count": 18,
+          "gpu_sample_count": 13,
+          "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+        }
+      ],
+      "job": "1d1f012d-7422-4c19-8a53-aa576ed51195",
+      "long": {
+        "regions": 300,
+        "render_ms": 94,
+        "filtered": 180,
+        "filter_ms": 63,
+        "ambiguous": 60,
+        "target": 3594.05175,
+        "actual": 3594.05175,
+        "citation": "r-c2a5eb32a3cc5e8f88af214abe073d10",
+        "speakerCitations": [
+          "r-77c30146f94950b3b29e152edf170017",
+          "r-c0b7677578c657fdafae005841a10d21"
+        ],
+        "evidenceStart": 3580
+      },
+      "reportRevision": 5,
+      "summaryRevision": 2,
+      "exportSha256": "c3706a25d2354f998bf2dd4729a2c14f8ea832bcb25699f0f3f0aed13c08314e",
+      "duration": 3600
+    }
+  },
+  "recovery": {
+    "cancelled_asr": "cancelled",
+    "retained": 1,
+    "resumed_asr": "done",
+    "reused": 1,
+    "chunk_ranges": [
+      [
+        0,
+        320000
+      ],
+      [
+        320000,
+        640000
+      ],
+      [
+        640000,
+        960000
+      ],
+      [
+        960000,
+        1280000
+      ],
+      [
+        1280000,
+        1600000
+      ],
+      [
+        1600000,
+        1920000
+      ]
+    ],
+    "cancelled_speaker": "cancelled",
+    "completed_speaker": {
+      "status": "completed",
+      "phase": "diarizing",
+      "attempt": "9e3981f3-ce04-406e-880f-490cab5a13cb",
+      "metrics": {
+        "peak_gpu_mib": 0.0,
+        "peak_ram_bytes": 201441280,
+        "peak_private_bytes": 203866112,
+        "minimum_system_available_bytes": 3412914176,
+        "ram_sample_count": 93,
+        "gpu_sample_count": 92,
+        "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+      },
+      "error": null
+    },
+    "speaker_history_sha256": "e9a4c12247d4480fdc12b26263887f9736eef9407d50be5017bb33c928e9ac0b",
+    "restored": true,
+    "seconds": 61.32799999997951,
+    "resources": {
+      "peak_gpu_mib": 0.0,
+      "peak_ram_bytes": 818163712,
+      "peak_private_bytes": 1160695808,
+      "minimum_system_available_bytes": 3111530496,
+      "ram_sample_count": 298,
+      "gpu_sample_count": 293,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    }
+  },
+  "regression": {
+    "w61": 1102,
+    "default_python": 975,
+    "extra_python": 7,
+    "skipped": 4,
+    "javascript": 139,
+    "passed": 1121,
+    "added": 19,
+    "first_attempts": [
+      "Torch disabled for runtime smoke test, passed in standard environment",
+      "Windows busy request aborted in both initial runs. Bounded response cleanup added and full suite rerun.",
+      "Two simulated Small CPU tests hit real RAM denials in a later suite. Added deterministic acceptance and refusal conditions with mock models only."
+    ]
+  },
+  "evidence_sha256": {
+    "w611/audit-cpu-60.json": "c8e60db5467c789286b32cff3439bc418a671b823746bbbb32d80e9b8d5076be",
+    "w611/audit-development.json": "f1e42c3ab4a412a8a3723423c7267741fd95fd7766a4f64bd1bc61a418382669",
+    "w611/audit-evaluation.json": "b42dfbc5a472834500cd218bb03baae357ce99eb6270daad2d3b8029b7199ffa",
+    "w611/audit-live15b.json": "ba745aab89ed506ae10b0a157cd5b846698687caec436811de8d4fa368bcd5a5",
+    "w611/audit-live30a.json": "ec5ca2d0bdab4127b1f9a87f710f186d035973d19843267426d3af3153ced41f",
+    "w611/audit-live5a.json": "265dd00b32415b7ba4d8b0b1f69b20c16e20f995470bb229513010925a001004",
+    "w611/audit-live5b.json": "3959b858709a97d2a14f98e04c051ba67cb54f7d056edcd6e69f13c39d40e866",
+    "w611/audit-live5c.json": "95096367bd03756e3e77358a4891762b68cc11113e50c3befd249ea5c7a920fe",
+    "w611/audit-live5d.json": "cef20b9a631859d34d11ca3c0bd995582a76bad65cee9633e238a26b568d288f",
+    "w611/audit-live60a.json": "6045649655a332f024aef0531878a41d01001662cc4adb0e00ac8d1b4bb4952a",
+    "w611/browser.log": "1c2fa177169f32ecde252b794b2e449d799b25fc73cee167ad10a79c5849c0a1",
+    "w611/canvas-live60a/alias-1440x900.png": "2458183abcc45dc0201c15964b6acf7475141f921248c7f6c93f27849a43c068",
+    "w611/canvas-live60a/alias-library-1440x900.png": "2319b1f301212816a00b7264592900c55ce63a8e60c31adb7fb214a42fddd086",
+    "w611/canvas-live60a/alias-reopened-1440x900.png": "cac8700ddfd7719df0d59a1c10cf936f66513b742bd3462c1ecfafdd5213e5fa",
+    "w611/canvas-live60a/browser-progress.json": "0725fd88c4dca4b20323b87b3cd8bb668334af812fdd48d2882cfb50574d9643",
+    "w611/canvas-live60a/browser-run.json": "0725fd88c4dca4b20323b87b3cd8bb668334af812fdd48d2882cfb50574d9643",
+    "w611/canvas-live60a/dark-1440x900.png": "cfcab83ca64ee2631f0fb6fee1cff0a24e3a414e031fedfd2c668fd09241a3ff",
+    "w611/canvas-live60a/document-1366x768.png": "8382a1e78c5e5475dd07250da856573e6208078745b8732edd713961da52d9dd",
+    "w611/canvas-live60a/document-1440x900.png": "9689373953eea9279910ddf6c1209498d442109d882169c8c4710e91829e2173",
+    "w611/canvas-live60a/document-1920x1080.png": "832af67e2a0760213383e60f3f4d1f0bad43fe567a58d49eccb04b6246aa503b",
+    "w611/canvas-live60a/document-390x844.png": "93775144818fc8227d89cbc162f969403b60761bf3bd047c24fc76b7155dd325",
+    "w611/canvas-live60a/evidence-1440x900.png": "066c971d4de46c0279f370b1435f60f0446d71389dfa64d84e864355e7b33c87",
+    "w611/canvas-live60a/filtered-1440x900.png": "c21c229c97c70d672f777139a420ec8b39eea788b56bec55de7e968c9b614792",
+    "w611/canvas-live60a/first-launch-1440x900.png": "ea82b82f9a372515b7996046191be9b5109491284300bbc536a0e517e39faec7",
+    "w611/canvas-live60a/history-1440x900.png": "ee588e7f5e03ed1dadc17fc39e4d4808c9fa07e8f3e720a7286526c38a19c574",
+    "w611/canvas-live60a/inline-review-1440x900.png": "dfb8c77a755712a2697c6621347faff0a99eb21433cf64901f3783f3074b4190",
+    "w611/canvas-live60a/library-1440x900.png": "563333f2bec04a12daa344c832e5c5c7f3585d263ee9b195f8677cd59f9ca50c",
+    "w611/canvas-live60a/mixed-1440x900.png": "e6d2a488f4fa92f5eb8d0c1b9366a97696b6d5ee44c94af4eb06b817b72dbf88",
+    "w611/canvas-live60a/pagination.pdf": "c7d8d6829d2d632ea9ac1dc156ea932d2b91928f1220471c5e6d31168ad3fa0c",
+    "w611/canvas-live60a/reader-mobile-390x844.png": "1372924f74dea21f1f09179e34ccae928b41dc4ed38098a8556a2e9d8c605a58",
+    "w611/canvas-live60a/recovered-report-1440x900.png": "bf8e5fad7d8663a9e1fae34a7bedec1596871151440f80d570b497850def5e0b",
+    "w611/canvas-live60a/retrieval-1440x900.png": "280a75699c90f18f05c7f0bdce9ae43d38f9370ce80bbb40e4d6b34e82ec033a",
+    "w611/canvas-live60a/reviewed-report.fa.md": "c3706a25d2354f998bf2dd4729a2c14f8ea832bcb25699f0f3f0aed13c08314e",
+    "w611/canvas-live60a/speaker-query-1440x900.png": "555ace91d8f6165db1d1328032924223253a73ce542b92d35dd958cf68a5b8a5",
+    "w611/canvas-live60a/timeline-1440x900.png": "5697f0fe121fca22e40aa5b4150996373249de06508a6e83f50f25ec43f0f53f",
+    "w611/canvas-live60a/title-review-1440x900.png": "6dda1738c6f8a6e120a8647a6609478567b1882fb6396e2d90cf6d2a7268080f",
+    "w611/canvas-live60a/transcript-1440x900.png": "052db6c26a85f73deb3df408bb1249ec3e5332cefed2462ec956001b4de386a9",
+    "w611/canvas-live60a/transcript.txt": "1e90e0a9e613113b98034ccac31ed29932f5401e8cfd566092a373e82580d508",
+    "w611/cpu-guards.txt": "baf5ea10aa0285b44a5d1b43e48f9f8100ab2784dbc46c5aace68cb7f4fae818",
+    "w611/development.json": "0435af663854fcafb224a903ce3da949adcad93834c974c222e20f6786f61c1b",
+    "w611/evaluation.json": "ddbdec07142e0c5de5d1acc10cec4f1fff42c5185d026ce6848a304f5bf20a6b",
+    "w611/extra-final.txt": "a8119bf207394aec62efa28c80fdf495d3b6feb57ff08acf00fd43b0773d3a2d",
+    "w611/extra-standard.txt": "93b865ac3d592d06ba040bd6d17de60e9c0d51d4a603a47969be842d2bb05861",
+    "w611/extra-verified.txt": "4ee1539788939eb9fc0cfffe2827309e1999ff18e8fa42e4c0ee14beaad789de",
+    "w611/extra.txt": "43b5df6415cfb642dc9967bfe60b1a27ac9968e361e90149cc92924e3aa265ae",
+    "w611/focused.txt": "641f705ba1f7a97db2ecceee1152c36024878c05348ba823edc5d7a23771ebe8",
+    "w611/freeze.json": "35e7c0ccb6d153c7b8db89c4a8d9aa3a082dc186fa6bb1f981cf230c9e1430d4",
+    "w611/garden/alias-1440x900.png": "469911d68d0924e4be245fe908290bdaa69063b63cc2139aa2d545f02194423f",
+    "w611/garden/alias-library-1440x900.png": "3c8007f294bffa32c0aff9972bebfbedd5e4f506e7f01226c7822962a909b9ba",
+    "w611/garden/alias-reopened-1440x900.png": "ace5e54d3dde87d931b36e3386684fd079d48ed40f3462f52f3d3d4ccc8a6500",
+    "w611/garden/browser-progress.json": "6c3a6f2296fd984b12e51203134c1cc0484fdd3069fc0c99dc1286a4c90a4b06",
+    "w611/garden/browser-run.json": "6c3a6f2296fd984b12e51203134c1cc0484fdd3069fc0c99dc1286a4c90a4b06",
+    "w611/garden/dark-1440x900.png": "68a1038430932e515254b6903ee7e1a9c5a62a9aab5a89de9e46d55cbe5e0370",
+    "w611/garden/document-1366x768.png": "01da14bfbadb1ea3fab51108fdbc0b3a1cbd2e3260cd68c65e687a08ad57b4c7",
+    "w611/garden/document-1440x900.png": "4be3f9be2da8fa92661e6728b8acaead382060aa6f6fbf7e609aa4de04d8d4fe",
+    "w611/garden/document-1920x1080.png": "434546abb61553412d44f41a1220a1eaa5be762b90dd44f6d418ba8347995ab6",
+    "w611/garden/document-390x844.png": "788b4c8a2c4d207498da66df79603e6416da6398d520da8875a112b906b3f20d",
+    "w611/garden/evidence-1440x900.png": "44dcf293bc9b94a264281973587ba9ee4f4df5e4d29feaf23f8176874b27d5e4",
+    "w611/garden/first-launch-1440x900.png": "8ffb52a713f5c87f063d321b4df5692ce58cb4377fdf071bfbc9bf0f106a8a16",
+    "w611/garden/history-1440x900.png": "06cfbe7254578be8e2a133114ab233ddddf866c3ff9829bd55a315ba7accc83c",
+    "w611/garden/inline-review-1440x900.png": "46501c35ee24d73842c218e82f20dec71b35aa8e2caa9032ffa3bd920e51a8f7",
+    "w611/garden/intake-1440x900.png": "1955eccc7622528c62613b0fd5efacb0147b2e70576028cb3ac311f029f36d39",
+    "w611/garden/library-1440x900.png": "ac9170e8f47fc550805489fee5403ec4b6a48ca430bfe37cb15c7978572dec86",
+    "w611/garden/pagination.pdf": "eff0f9f14f4a77739b600cce61012d01d5bbf6e8e4b34c7bc19e7ed5488df646",
+    "w611/garden/reader-mobile-390x844.png": "3592e9f3923ed617dc434b319a9ee9521eb4728b8c5fcada39abe000b4d4a389",
+    "w611/garden/recovered-report-1440x900.png": "c11610aa19262e3558221afa202cc4ecf79129e95c4d7076de93164d13f26bfe",
+    "w611/garden/reviewed-report.fa.md": "5ec6c7eb065352626ef75ef7d498ff6753e87d490daf66f1a01a635dd552ded1",
+    "w611/garden/title-review-1440x900.png": "0c478dd996fc68e83350783b63f8aade0e9c5df649421c3fcec3699598765c7a",
+    "w611/garden/transcript-1440x900.png": "10d372f3bc6ee90c45ec70151d1f2487844f65d31ab66a9469d6f757ff17d809",
+    "w611/garden/transcription-1440x900.png": "88cae3259162b097cdcd259cb4cdfbd25d3067acc632843c3bebe4a953817a25",
+    "w611/garden.log": "e57d5a1a17d665806f3f683c5421dc807ae90fc2e4f6e37f6258c10187bd76d7",
+    "w611/js.txt": "5d054a9f51330706d0a29a756626cd0984872f83683c5e89f4d73ef038f31104",
+    "w611/live15a.json": "9c4733b85b382030fe5b04436f61aa73045379ef21ac103ba8335a31b9d1138c",
+    "w611/live15b.json": "d6296e54d220d7f77580598501e1af46ab6805d24dd9861e6327e5bb6bdd9904",
+    "w611/live15b.png": "44f831434ec1f24b5987ab97e0a90b6cca7ff333eb62e19dc52aaf4c4567612b",
+    "w611/live30a.json": "57f92999db8ab597c0118e4f2ad75563d943685260e4cc1273f1760e93e5b414",
+    "w611/live30a.png": "230fe32ef864ac7306d42fa4d991ac87bb25691da0b9a42024e5abe2bc50b112",
+    "w611/live5a.json": "6af08dc2f5e85a274f848fef3195ad6838509201b5aa1c23c767e3a1f26f8af8",
+    "w611/live5a.png": "9847e63bd0ef01836f006dd3ea683691b3f7ce90d9fc3ba7de02031d38352ffa",
+    "w611/live5b.json": "c7e5376b686cbe1785d83842531ce1f79d49e0027cd7d3e45291d9f9e74b8943",
+    "w611/live5b.png": "677ee91cee3bd58a475d6ed4c62eb0e42d89e40118f458d6cb4b088a8dce0a91",
+    "w611/live5c.json": "6b07099d45013158fa09ca5c5ebc660ef6863f9aa0ee359a0e1411e3f23a4e05",
+    "w611/live5c.png": "f0bb1bee5f1e5f70605799ad0a27fb207fe5006aa85ef22e582300c9dd162aa9",
+    "w611/live5d.json": "55e3b6162f53212a3ef2eea844ef92b331288485cadc807dce1425c5ac4cf81e",
+    "w611/live5d.png": "83f31b0a84242e289a40f5017f6c75ff3a2080c3ad61ae6ca5b44e44c2cf9c16",
+    "w611/live60a.json": "df8f76c2e675e99bf2834d84bd9989275c361cfe4dbb16a1969df9dae1ec9e3b",
+    "w611/live60a.png": "40620095cc561d7a2c4718dc6d5cbf8847cd09b4f80a4599273a50d71aa7df1a",
+    "w611/loopback.txt": "25e45a2b18d4041bd155bea904e35e58dd6a8d971addb976db8d7ecee674e411",
+    "w611/protocol.md": "a5e3d7ddef9be991bfeae5ffc5afe1451a1997dda8f100b2780f997b4cb45a3b",
+    "w611/python-final.txt": "02e1bd5a6d84f6c5cd7ce16d4fbd2c126d2cea775e921d9ad4a884ca67576e95",
+    "w611/python-standard.txt": "cc472a6746fca7bbc558c29518d2d4a74c4d02b9d75cb067d8417dcb7bd92547",
+    "w611/python-verified.txt": "ae40a1416d7c15d8238869b4ede8993ee8cf92aece386ae8f6e6b50b79faaf09",
+    "w611/python.txt": "7bc91095fa9876d52f16560bd640ffd14122e4fbd25a82ff6ef4a9d6ef337776",
+    "w611/recovery.json": "1178bca4132ab450f3c61f0924ee2224d54ee01a4a58b358471eb00e7fb347c4"
+  }
+}

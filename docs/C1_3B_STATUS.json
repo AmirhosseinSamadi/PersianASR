@@ -1,0 +1,234 @@
+{
+  "phase": "C1.3B",
+  "date": "2026-11-17",
+  "execution": "report experience improved and isolated technical demo verified; prose quality recovery not achieved",
+  "production_generation_enabled": false,
+  "production_config_changed": false,
+  "model_changed": false,
+  "new_weights_or_dependencies": false,
+  "inference_or_validation_changed": false,
+  "ASR_Live_diarization_changed": false,
+  "independent_Persian_quality_assessment": "pending",
+  "human_review_records_generated_or_modified": false,
+  "C1_3A_priorities_considered": [
+    "independent J Persian review",
+    "consented real meeting protocol",
+    "operational resource/recovery evidence"
+  ],
+  "root_cause": {
+    "first_attempt": "output-token limit (1024), incomplete JSON; partial repetitive causal prose never accepted/audited",
+    "second_attempt": "complete JSON; lost uncertainty in s4/s5, missing six topic IDs, omitted 100/3600/6; valid conservative guard rejection before native audit",
+    "decision_action_extraction_defect_demonstrated": false,
+    "validator_bypass_supported": false
+  },
+  "changes": [
+    "UI separates automated-generation outcome, edits, and user-declared human-review state",
+    "concise Persian diagnostics with collapsed raw warnings/model details",
+    "read API derives generation status/revision from first immutable revision with current report_id; no persisted report schema change"
+  ],
+  "regression": {
+    "Python": {
+      "passed": 702,
+      "deselected": 11,
+      "seconds": 81.03
+    },
+    "JavaScript": {
+      "passed": 130,
+      "failed": 0,
+      "milliseconds": 977.6765
+    },
+    "lint": "passed",
+    "format": "134 files pass",
+    "dependencies": "passed",
+    "earlier_test_failure": "new test initially used Python-mode validation for JSON lists; corrected to strict JSON boundary, focused and clean full reruns passed",
+    "frozen_suite_scope": "offline structural/evidence/extraction replay and UI rendering, not fresh native generalization evaluation",
+    "frozen_cases": 26,
+    "suites": {
+      "original": 9,
+      "heldout": 10,
+      "new_decision_heldout": 7
+    },
+    "regions": 354,
+    "historical_machine_outcomes_replayed": {
+      "draft": 17,
+      "fallback_needs_review": 9
+    },
+    "source_hashes_match_I": true
+  },
+  "demo": {
+    "directory": "D:\\PersianASR\\outputs\\c13b-demo-20261117",
+    "job_id": "5977284a-65e8-403d-95ec-3fba0d9ce5e0",
+    "new_ASR_inference": true,
+    "audio_kind": "previously authorized 122.021333-second single-speaker software-test recording; not representative meeting",
+    "source_audio_sha256": "9053cbba7047109a09e06cab800833ef6c0406969e1d81f5490d58de803f7107",
+    "ASR": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "turbo-gpu-strict",
+        "label": "Whisper Large-v3-Turbo · GPU (strict)",
+        "model_id": "faster-whisper/large-v3-turbo",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "allow_cpu_fallback": false,
+        "beam_size": 5,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/large-v3-turbo",
+      "requested_device": "cuda",
+      "fingerprint": "b2c45d05321b1d17fbb01a80ef5d62b04464a928ee340e00d821cea9558fd23d",
+      "actual_model_id": "faster-whisper/large-v3-turbo",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cuda",
+      "actual_compute_type": "int8_float16",
+      "fallback_occurred": false,
+      "chunks": [
+        {
+          "index": 0,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 1,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 2,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 3,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 4,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 5,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 6,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        }
+      ],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "ASR_core_seconds": 7.94716740000149,
+    "native": {
+      "C1_3A": {
+        "total_seconds": 59.76599999999962,
+        "load_seconds": 10.56300000000192,
+        "prompt_evaluation_seconds": 4.286774,
+        "token_generation_seconds": 44.484294,
+        "peak_gpu_mib": 3148.0,
+        "peak_ram_bytes": 776585216,
+        "peak_private_bytes": 4039454720,
+        "minimum_system_available_bytes": 2983714816,
+        "placement": [
+          [
+            "37",
+            "37"
+          ]
+        ],
+        "source_region_count": 24,
+        "covered_source_region_count": 24
+      },
+      "C1_3B": {
+        "total_seconds": 58.26599999999962,
+        "load_seconds": 9.640999999999622,
+        "prompt_evaluation_seconds": 4.265356,
+        "token_generation_seconds": 43.93911,
+        "peak_gpu_mib": 3148.0,
+        "peak_ram_bytes": 775995392,
+        "peak_private_bytes": 4039770112,
+        "minimum_system_available_bytes": 3229286400,
+        "placement": [
+          [
+            "37",
+            "37"
+          ]
+        ],
+        "source_region_count": 24,
+        "covered_source_region_count": 24
+      },
+      "raw_synthesis_candidates_identical": true,
+      "rejections_identical": true
+    },
+    "fresh_accepted_model_drafts": 0,
+    "fresh_conservative_fallbacks": 1,
+    "prose_passed_validation": false,
+    "rejection_reasons": [
+      "Model output/context limit reached; no partial report committed",
+      "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+    ],
+    "source_regions_preserved": 24,
+    "original_ASR_files_unchanged": 18,
+    "report_versions": 2,
+    "initial_review_status": "needs_review",
+    "final_review_status": "edited",
+    "agent_manual_edit_is_human_quality_review": false,
+    "browser_checks": [
+      "fresh upload/transcription",
+      "draft save",
+      "fallback/review labels and diagnostic hints",
+      "evidence focuses segment-edit-0",
+      "invalid JSON edit rejected",
+      "agent manual storage edit",
+      "save/reload revision 2",
+      "restart retains fallback provenance and edit; generation disabled"
+    ],
+    "runtime_instances_max_observed": 1,
+    "ASR_models_unloaded_at_observed_LLM_stages": true,
+    "restart": {
+      "revision": 2,
+      "generation_available": false,
+      "generation_synthesis_status": "fallback_needs_review",
+      "generation_revision": 1,
+      "production_generation_POST_status": 503,
+      "response": {
+        "error": "No validated local Persian meeting-analysis provider configured"
+      },
+      "independent_human_review": "pending"
+    }
+  },
+  "preservation": {
+    "baseline_files": 7457,
+    "unchanged": 7455,
+    "expected_source_changes": [
+      "src/persianasr/meeting.js",
+      "src/persianasr/studio_meeting.py"
+    ],
+    "unexpected_changes": [],
+    "historical_reports_review_records_fixtures_configs_preserved": true
+  },
+  "remaining_blockers": [
+    "prose still fails complete source coverage/modality/number gates",
+    "independent Persian factual/writing review pending",
+    "no consented multi-speaker reference evaluation",
+    "one fresh native run does not establish reliability under varying Windows loads",
+    "analysis task/error state remains in-memory across restart; only report/transcript history is durable",
+    "reviewed is a user-set status, not authenticated independent attestation"
+  ],
+  "next_three_priorities": [
+    "complete J independent review and adjudication before evidence-based synthesis work",
+    "evaluate the same workflow on consented real Persian meetings with reviewed ASR and report references",
+    "measure and address durable analysis-status recovery and initialization responsiveness under repeated sequential runs"
+  ],
+  "following_phase_started": false
+}

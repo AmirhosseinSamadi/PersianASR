@@ -1,0 +1,113 @@
+{
+  "minutes": 15,
+  "sha256": "080bac661b4877c431729f255630fb8d83bd254d29a315ce5ce3d798da18ac2d",
+  "wav_bytes": 28800044,
+  "stages": [
+    {
+      "event": "before",
+      "t": 0.016,
+      "ram": 4258324480,
+      "commit": 14635442176,
+      "headroom": 5672648704,
+      "ws": null,
+      "chrome_count": 12,
+      "chrome_ws_sum": 1216831488
+    },
+    {
+      "event": "server",
+      "t": 3.313,
+      "ram": 3861852160,
+      "commit": 15279337472,
+      "headroom": 5028753408,
+      "ws": 431902720,
+      "chrome_count": 12,
+      "chrome_ws_sum": 1224687616
+    },
+    {
+      "event": "browser",
+      "t": 3.328,
+      "ram": 3860484096,
+      "commit": 15282044928,
+      "headroom": 5026045952,
+      "ws": 431902720,
+      "chrome_count": 12,
+      "chrome_ws_sum": 1224687616
+    },
+    {
+      "event": "('running', 0, None)",
+      "t": 4.75,
+      "ram": 3406319616,
+      "commit": 15824986112,
+      "headroom": 4483104768,
+      "ws": 469798912,
+      "chrome_count": 23,
+      "chrome_ws_sum": 1954484224
+    },
+    {
+      "event": "('failed', 0, None)",
+      "t": 5.36,
+      "ram": 3402764288,
+      "commit": 15828054016,
+      "headroom": 4480036864,
+      "ws": 442413056,
+      "chrome_count": 23,
+      "chrome_ws_sum": 1978638336
+    },
+    {
+      "event": "closed",
+      "t": 7.688,
+      "ram": 3804950528,
+      "commit": 15311204352,
+      "headroom": 4996886528,
+      "ws": 442462208,
+      "chrome_count": 12,
+      "chrome_ws_sum": 1221713920
+    }
+  ],
+  "passed": false,
+  "browser_exit": 1,
+  "job": "031bb49b-bba7-4dd9-b3af-d175e21b3538",
+  "status": "failed",
+  "error": "Insufficient RAM before Small CPU load: 3405094912 bytes, need 3413043288 [initialization; 0/45 durable checkpoints retained]",
+  "execution": {
+    "schema_version": "studio-file-execution-1.0",
+    "requested": {
+      "id": "small-cpu",
+      "label": "Whisper Small \u00b7 CPU",
+      "model_id": "faster-whisper/small",
+      "backend": "faster-whisper/ctranslate2",
+      "device": "cpu",
+      "compute_type": "int8",
+      "allow_cpu_fallback": false,
+      "beam_size": 1,
+      "file_transcription": true
+    },
+    "requested_backend": "faster-whisper/small",
+    "requested_device": "cpu",
+    "fingerprint": "627a0bf6e653cee2da01fe5c15e68b284312875359614d2f2d846c5538be75ee",
+    "actual_model_id": null,
+    "actual_backend": null,
+    "actual_device": null,
+    "actual_compute_type": null,
+    "fallback_occurred": null,
+    "chunks": [],
+    "failure_stage": "initialization",
+    "failure_code": "ValueError"
+  },
+  "chunks": 0,
+  "speaker": {
+    "status": "idle",
+    "enabled": true
+  },
+  "released": true,
+  "seconds": 7.688000000023749,
+  "resources": {
+    "peak_gpu_mib": 0.0,
+    "peak_ram_bytes": 471908352,
+    "peak_private_bytes": 655638528,
+    "minimum_system_available_bytes": 3373682688,
+    "ram_sample_count": 35,
+    "gpu_sample_count": 35,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+  }
+}

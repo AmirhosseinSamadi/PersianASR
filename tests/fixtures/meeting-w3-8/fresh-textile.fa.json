@@ -1,0 +1,76 @@
+{
+  "id": "textile",
+  "title": "جلسهٔ مصنوعی W3.8 | گروه بافت پارچه",
+  "synthetic": true,
+  "regions": [
+    "اعضای گروه بافت دو طرح را مقایسه کردند. طرح دوم در دفتر بافت شمارهٔ جدا داشت. روی حاشیهٔ نمونه‌های تمرینی از نخ سفید استفاده شده بود.",
+    "یکی از اعضا پیشنهاد داد نمونه‌های تازه در اتاق کناری اندازه‌گیری شوند. اعضا با همین طرح موافقت کردند و از این پس اندازه‌گیری در اتاق کناری انجام می‌شود.",
+    "پرویز شخصاً پذیرفت که برگهٔ اندازه‌ها را تا پایان شنبه آماده کند.",
+    "من، دیبا، عکس بافت نمونه را تا سه‌شنبه می‌فرستم.",
+    "باید برای نمونه‌ها کاغذ محافظ پیدا کنیم. تا اینجا کسی این کار را بر عهده نگرفته است.",
+    "اینکه میز اتاق کناری برای دو دستگاه جا دارد هنوز معلوم نیست."
+  ],
+  "gold": [
+    {
+      "id": "textile-d",
+      "kind": "confirmed_decision",
+      "state": "active",
+      "regions": [
+        2
+      ],
+      "claim": "اندازه‌گیری در اتاق کناری",
+      "construction": "conversation"
+    },
+    {
+      "id": "textile-a",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        3
+      ],
+      "claim": "آماده‌سازی برگه",
+      "construction": "third",
+      "owner": "پرویز",
+      "deadline": "تا پایان شنبه"
+    },
+    {
+      "id": "textile-b",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        4
+      ],
+      "claim": "ارسال عکس",
+      "construction": "first",
+      "owner": "دیبا",
+      "deadline": "تا سه‌شنبه"
+    },
+    {
+      "id": "textile-n",
+      "kind": "unassigned_requirement",
+      "state": null,
+      "regions": [
+        5
+      ],
+      "claim": "کاغذ محافظ بدون متعهد",
+      "non_finding": true
+    },
+    {
+      "id": "textile-q",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        6
+      ],
+      "claim": "فضای میز برای دو دستگاه"
+    }
+  ],
+  "guards": [
+    {
+      "code": "necessity_committed",
+      "slots": [
+        5
+      ]
+    }
+  ]
+}

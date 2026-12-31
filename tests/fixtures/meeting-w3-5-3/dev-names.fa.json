@@ -1,0 +1,71 @@
+{
+  "id": "dev-names",
+  "synthetic": true,
+  "title": "تمرین مصنوعی | تحویل فرم مرمت",
+  "regions": [
+    "من، مهناز، فرم مرمت را تا شنبه تحویل می‌دهم؛ مهنوش هنوز فقط نظرش را دربارهٔ اندازهٔ فرم گفته است.",
+    "گوینده: مهنوش راد | من عکس‌های چاپ را تا سه‌شنبه می‌فرستم.",
+    "بررسی وزن جعبه ضرورت دارد، ولی هیچ‌کس مسئولیتش را به عهده نگرفته است.",
+    "آیا لازم است شیشه‌ها را جداگانه بسته‌بندی کنیم؟ پاسخ این پرسش هنوز روشن نیست.",
+    "تعداد برگه‌های بی‌نام هنوز روشن نیست و باید در جلسهٔ بعد معلوم شود.",
+    "فهرست کاغذها را می‌فرستم؛ هنوز موعدی نگفته‌ام."
+  ],
+  "gold": [
+    {
+      "id": "dev-names-a",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        1
+      ],
+      "owner": "مهناز",
+      "deadline": "تا شنبه"
+    },
+    {
+      "id": "dev-names-b",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        2
+      ],
+      "owner": "مهنوش راد",
+      "deadline": "تا سه‌شنبه"
+    },
+    {
+      "id": "dev-names-n",
+      "kind": "unassigned_requirement",
+      "state": null,
+      "regions": [
+        3
+      ],
+      "non_finding": true
+    },
+    {
+      "id": "dev-names-q",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        4
+      ]
+    },
+    {
+      "id": "dev-names-i",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        5
+      ]
+    },
+    {
+      "id": "dev-names-c",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        6
+      ],
+      "owner": null,
+      "deadline": null
+    }
+  ],
+  "guards": []
+}

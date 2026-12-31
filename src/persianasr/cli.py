@@ -219,6 +219,10 @@ def main(argv: list[str] | None = None) -> int:
             from persianasr.studio import serve
 
             config = AppConfig.from_file(args.config) if args.config else AppConfig()
+            if config.meeting_generation_enabled and config.meeting_provider_config is not None:
+                from persianasr.studio_windows_job import contain_studio_children
+
+                contain_studio_children()
             if args.live and not args.profile:
                 raise ValueError("--live requires an explicit --profile")
             if args.profile:

@@ -1,0 +1,116 @@
+{
+  "schema_version": "persianasr-w3-4-acceptance-1.0",
+  "date": "2026-11-29",
+  "milestone": "W3.4 Controlled Analysis Worker and Safe Report Commit",
+  "disposition": "PASS",
+  "scope": "Deterministic provider replay through the shared Studio worker, canonical W1 atomic append, and W2 HTTP read on disposable storage",
+  "baseline": {
+    "commit": "37e356e65f39590549fb28d7b8e41a55ebadb284",
+    "modified_tracked": 25,
+    "untracked_status_entries_normal": 118
+  },
+  "gates": {
+    "worker_lifecycle_and_exclusive_admission": "PASS",
+    "single_chunk_and_multi_chunk_provider_replay": "PASS",
+    "atomic_w1_append_and_complete_source_coverage": "PASS",
+    "w2_restart_and_historical_evidence": "PASS",
+    "source_revision_w1_and_legacy_edit_and_review_protection": "PASS",
+    "queued_running_and_commit_boundary_cancellation": "PASS",
+    "failure_preservation_and_retry": "PASS",
+    "replay_isolation_and_resource_policy_paths": "PASS",
+    "ordinary_generation_remains_disabled": "PASS"
+  },
+  "qualification": {
+    "worker_contract_and_replay": "PASS",
+    "actual_local_llm_executed": false,
+    "native_runtime_tokenization_and_resource_measurements": "pending",
+    "independent_persian_semantic_review": "pending",
+    "production_ai_generation_enabled": false,
+    "w1_schema_changed": false,
+    "native_configuration_changed": false
+  },
+  "tests": {
+    "focused_python": {
+      "passed": 79,
+      "failed": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "seconds": 11.82,
+      "new_worker_integration_cases": 25,
+      "positive_worker_cases": 2,
+      "concurrent_source_or_report_mutations": 5,
+      "failure_and_retry_cases": 13,
+      "legacy_semantic_characterization_cases_reused": 3
+    },
+    "full_python": {
+      "passed": 875,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 2,
+      "seconds": 99.67,
+      "selection": "not gpu and not real_model",
+      "skipped_tests": [
+        {
+          "name": "test_actual_flac_roundtrip",
+          "reason": "FFmpeg and ffprobe unavailable"
+        },
+        {
+          "name": "test_actual_corrupt_compressed_file_fails",
+          "reason": "FFmpeg and ffprobe unavailable"
+        }
+      ],
+      "deselected_tests": [
+        "test_real_cuda_load_infer_reuse_and_unload",
+        "test_real_persian_recording"
+      ]
+    },
+    "prior_full_python_attempt": {
+      "passed": 874,
+      "failed": 1,
+      "skipped": 2,
+      "deselected": 2,
+      "seconds": 100.75,
+      "failure": "Windows loopback connection aborted in the existing test_c12b_async_report_progress_and_worker_admission",
+      "isolated_retry": {
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "deselected": 0,
+        "seconds": 0.60
+      }
+    },
+    "studio_javascript": {
+      "suites": 7,
+      "passed": 138,
+      "failed": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "cancelled": 0
+    },
+    "static": {
+      "ruff_lint": "PASS",
+      "ruff_format": "PASS",
+      "ruff_files_checked": 153,
+      "pip_check": "PASS",
+      "git_diff_check": "PASS"
+    }
+  },
+  "known_semantic_weaknesses": [
+    "Generic necessity can still be classified as an action commitment.",
+    "Contradictory decisions can still remain active without an explicit relationship."
+  ],
+  "files": [
+    "src/persianasr/meeting_adapter.py",
+    "src/persianasr/meeting_inference.py",
+    "src/persianasr/meeting_local.py",
+    "src/persianasr/studio.py",
+    "src/persianasr/studio_analysis_worker.py",
+    "src/persianasr/studio_intelligence.py",
+    "src/persianasr/studio_meeting_service.py",
+    "tests/integration/test_studio_analysis_worker.py",
+    "tests/integration/test_studio_intelligence.py",
+    "docs/product/W3_4_ANALYSIS_WORKER.md",
+    "docs/product/W3_4_ACCEPTANCE.json"
+  ],
+  "smallest_next_milestone": "W3.5 isolated, measured Qwen3-4B smoke trials on frozen synthetic Persian utterances using the unchanged runtime profile"
+}

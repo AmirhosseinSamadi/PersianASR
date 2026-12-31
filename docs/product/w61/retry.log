@@ -1,0 +1,55 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Capturing first-launch
+Capturing intake
+Capturing transcription
+studio_job_failed
+{
+  screen: 'progress',
+  notice: '',
+  body: 'Persian\n' +
+    'ASR\n' +
+    'دفتر جلسه‌ها\n' +
+    'رونویسی محلی\n' +
+    'رونویسی ناموفق\n' +
+    '\n' +
+    '۰ از ۱ بخش ذخیره شد.\n' +
+    '\n' +
+    'نسخهٔ کامل ثبت نشد. برای تلاش دوباره، فایل WAV و فضای خالی دستگاه را بررسی کنید.\n' +
+    '\n' +
+    'تلاش دوباره\n' +
+    'دفتر جلسه‌ها\n' +
+    'ظاهر دفتر\n' +
+    'زمینهٔ بوم\n' +
+    'رؤیای زعفران\n' +
+    'باغ زنبق\n' +
+    'سوربه\n' +
+    'مهتاب\n' +
+    'شبانه\n' +
+    'تصویر روی جلد\n' +
+    'گل زعفران\n' +
+    'تغییر تصویر…\n' +
+    'نمایش روی جلد\n' +
+    'فشرده\n' +
+    'معمولی\n' +
+    'تمام‌نما\n' +
+    'خواندن سند\n' +
+    'عرض صفحه\n' +
+    'باریک\n' +
+    'معمولی\n' +
+    'عریض\n' +
+    'اندازهٔ نوشته\n' +
+    'فشرده\n' +
+    'معمولی\n' +
+    'درشت\n' +
+    'عنوان جلسه\n' +
+    'اطلاعات جلسه\n' +
+    'نمای تیره\n' +
+    'رنگ ابزارها'
+}
+Error: Native transcription ended without a transcript Insufficient RAM before Small CPU load: 3202691072 bytes, need 3356416336
+    at D:\PersianASR\scripts\accept_p2_canvas.cjs:146:157
+    at async until (D:\PersianASR\scripts\accept_p2_canvas.cjs:15:20)
+    at async wait (D:\PersianASR\scripts\accept_p2_canvas.cjs:145:49)
+    at async D:\PersianASR\scripts\accept_p2_canvas.cjs:176:7
+    at async useChrome (D:\PersianASR\scripts\accept_p2_canvas.cjs:74:11)
+    at async run (D:\PersianASR\scripts\accept_p2_canvas.cjs:143:5)

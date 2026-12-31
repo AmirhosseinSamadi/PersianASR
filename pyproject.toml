@@ -28,8 +28,9 @@ persianasr = "persianasr.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-persianasr = ["studio.html", "studio.css", "studio.js", "workspace.js", "meeting.js", "recorder.js", "capture-worklet.js", "drafts.js", "live.js", "live-worklet.js", "live-ui.js"]
+persianasr = ["studio.html", "studio.css", "studio.js", "workspace.js", "meeting.js", "recorder.js", "capture-worklet.js", "drafts.js", "live.js", "live-worklet.js", "live-ui.js", "intelligence.js", "intelligence.css", "assets/Vazirmatn-*.woff2", "assets/Vazirmatn-OFL.txt"]
 "persianasr.backends" = ["whisper-trusted-assets.json"]
+"persianasr.canvas" = ["*.html", "*.css", "*.js", "assets/*.jpg"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

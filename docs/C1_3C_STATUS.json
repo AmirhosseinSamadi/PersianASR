@@ -1,0 +1,1194 @@
+{
+  "phase": "C1.3C",
+  "date": "2026-11-17",
+  "execution": "completed investigation, task-cue correction and native verification; integrated prose blocker remains unresolved",
+  "report_generation_blocker_resolved": false,
+  "production_generation_enabled": false,
+  "independent_Persian_quality_assessment": "pending",
+  "human_judgments_generated": false,
+  "model_changed": false,
+  "new_models_or_dependencies_downloaded": false,
+  "ASR_Live_diarization_changed": false,
+  "runtime_resource_limits_changed": false,
+  "historical_reports_or_review_records_changed": false,
+  "root_causes": {
+    "integrated_demo": "repetitive global synthesis hits 1024-token limit; completed retry omits mandatory coverage/numbers and loses modality; all input evidence is present and context budget fits",
+    "software_conservatism": "whole-cited-unit lexical guard can inherit unrelated conditions through broad citations; no valid basis to bypass other missing coverage/number checks",
+    "new_extraction_defect": "substring positive task cue باید also matched نباید; rule/model agreement incorrectly supported two epistemic cautions as actions"
+  },
+  "retained_product_change": {
+    "file": "src/persianasr/meeting_facts.py",
+    "change": "positive باید uses Unicode word boundaries; unmatched prohibitions remain source-grounded reviewable findings",
+    "validators_weakened": false
+  },
+  "discarded_experiment": {
+    "path": "external-assets/diagnostics/c13c/pilot-limit-retry/real_asr.json",
+    "scope": "source-derived completion-limit retry checklist",
+    "result": "two output-limit failures, conservative fallback",
+    "synthesis_source_restored_exactly": true
+  },
+  "regression_before_cue_fix": {
+    "fresh_native_cases": 30,
+    "outcomes": {
+      "fresh_c": {
+        "fallback_needs_review": 4
+      },
+      "heldout": {
+        "draft": 8,
+        "fallback_needs_review": 2
+      },
+      "new_decision_heldout": {
+        "fallback_needs_review": 4,
+        "draft": 3
+      },
+      "original": {
+        "draft": 6,
+        "fallback_needs_review": 3
+      }
+    },
+    "reference": "external-assets/diagnostics/c13c/native-before-cue-fix-summary.json"
+  },
+  "regression_final": {
+    "run": "postfix-native",
+    "cases_completed": 30,
+    "failures": [],
+    "cases": [
+      {
+        "case": "ambiguous",
+        "suite": "original",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 1,
+        "rejections": [],
+        "seconds": 12.359000000004016,
+        "minimum_available_bytes": 6004326400,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 4
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "amount_alternatives",
+        "suite": "heldout",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [
+          "topics[1] ['g0']: new numerical value: 2; sentences[1] ['g0']: new numerical value: 2; sentences[1] ['g0']: explicit uncertainty/condition lost; sentences[2] ['g0']: new numerical value: 2; sentences[2] ['g0']: explicit uncertainty/condition lost; duplicate sentences; topic coverage incomplete: g1; required source numbers/alternatives omitted: g0 values=20000000,80000000"
+        ],
+        "seconds": 19.18699999999808,
+        "minimum_available_bytes": 5929443328,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 4
+        },
+        "automated_coverage_rejections": 1,
+        "unsupported_claim_guard_rejections": 1,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "archive_revision_c",
+        "suite": "fresh_c",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 9,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 1,
+        "rejections": [
+          "topic coverage incomplete: g7",
+          "topic coverage incomplete: g7"
+        ],
+        "seconds": 35.28100000000268,
+        "minimum_available_bytes": 6007652352,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {},
+        "automated_coverage_rejections": 2,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "source_linked_mechanical_expectations": {
+          "independent_human_gold": false,
+          "expected_current_decision_regions": [],
+          "actual_current_decision_regions": [],
+          "expected_action_regions": [
+            "c-archive_revision_c-05"
+          ],
+          "actual_action_regions": [
+            "c-archive_revision_c-05"
+          ],
+          "matches": true
+        },
+        "before_cue_fix_action_regions": [
+          "c-archive_revision_c-04",
+          "c-archive_revision_c-05"
+        ]
+      },
+      {
+        "case": "asr_errors",
+        "suite": "original",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [
+          "topics[0] ['g0']: discrete numerical alternatives changed into a range; sentences[0] ['g0']: discrete numerical alternatives changed into a range; sentences[0] ['g0']: explicit uncertainty/condition lost",
+          "local conservative audit rejected candidate: t1@g1=contradicted; s1@g1=contradicted critical_coverage=True"
+        ],
+        "seconds": 17.67199999999866,
+        "minimum_available_bytes": 5964079104,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 2,
+          "contradicted": 2
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "fallback_needs_review",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "boundary_conflict_i",
+        "suite": "new_decision_heldout",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 35,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 2,
+        "actions": 0,
+        "rejections": [
+          "local conservative audit rejected candidate: t1@g2=contradicted; s1@g2=contradicted critical_coverage=True",
+          "local conservative audit rejected candidate: t1@g2=contradicted critical_coverage=True"
+        ],
+        "seconds": 42.11000000000058,
+        "minimum_available_bytes": 5864103936,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 13,
+          "contradicted": 3
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "fallback_needs_review",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "cancel_only_i",
+        "suite": "new_decision_heldout",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [],
+        "seconds": 10.406999999999243,
+        "minimum_available_bytes": 5895467008,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 2
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "change_once_i",
+        "suite": "new_decision_heldout",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 0,
+        "rejections": [],
+        "seconds": 11.860000000000582,
+        "minimum_available_bytes": 5949796352,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 2
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "change_twice_i",
+        "suite": "new_decision_heldout",
+        "synthesis_status": "draft",
+        "source_regions": 3,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 0,
+        "rejections": [],
+        "seconds": 12.68699999999808,
+        "minimum_available_bytes": 5740912640,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 2
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "conditional_i",
+        "suite": "new_decision_heldout",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [
+          "topics[0] ['g0']: proposal/discussion changed into commitment or decision; sentences[0] ['g0']: proposal/discussion changed into commitment or decision; sentences[0] ['g0']: explicit uncertainty/condition lost",
+          "sentences[1] ['g0']: explicit uncertainty/condition lost; duplicate sentences"
+        ],
+        "seconds": 17.48399999999674,
+        "minimum_available_bytes": 5853310976,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {},
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 1,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "fallback_needs_review",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "duration_conflict",
+        "suite": "heldout",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 3,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [
+          "duplicate sentences",
+          "local conservative audit rejected candidate: t1@g0=contradicted; s1@g0,g2=contradicted critical_coverage=True"
+        ],
+        "seconds": 26.48399999999674,
+        "minimum_available_bytes": 5903753216,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 4,
+          "contradicted": 2
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "fallback_needs_review",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "history_shift",
+        "suite": "heldout",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 0,
+        "rejections": [],
+        "seconds": 11.64100000000326,
+        "minimum_available_bytes": 5955706880,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 2
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "library_notes_c",
+        "suite": "fresh_c",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 9,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 1,
+        "rejections": [
+          "sentences[0] ['g6']: unsupported person/assignment; topic coverage incomplete: g0,g3,g8",
+          "topic coverage incomplete: g0,g3,g5"
+        ],
+        "seconds": 35.062999999994645,
+        "minimum_available_bytes": 5524959232,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {},
+        "automated_coverage_rejections": 2,
+        "unsupported_claim_guard_rejections": 1,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "source_linked_mechanical_expectations": {
+          "independent_human_gold": false,
+          "expected_current_decision_regions": [],
+          "actual_current_decision_regions": [],
+          "expected_action_regions": [
+            "c-library_notes_c-06"
+          ],
+          "actual_action_regions": [
+            "c-library_notes_c-06"
+          ],
+          "matches": true
+        },
+        "before_cue_fix_action_regions": [
+          "c-library_notes_c-06"
+        ]
+      },
+      {
+        "case": "long",
+        "suite": "original",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 242,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 1,
+        "rejections": [
+          "topics[1] ['g1']: unsupported causal relationship; sentences[1] ['g1']: unsupported causal relationship; sentences[1] ['g1']: temporary decision qualifier lost",
+          "sentences[0] ['g1']: unsupported causal relationship; topic coverage incomplete: g0"
+        ],
+        "seconds": 119.5940000000046,
+        "minimum_available_bytes": 5917097984,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {},
+        "automated_coverage_rejections": 1,
+        "unsupported_claim_guard_rejections": 2,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "fallback_needs_review",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "mixed_topics",
+        "suite": "heldout",
+        "synthesis_status": "draft",
+        "source_regions": 3,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 1,
+        "rejections": [
+          "duplicate sentences"
+        ],
+        "seconds": 25.093999999997322,
+        "minimum_available_bytes": 5790887936,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 6
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "multi_topic",
+        "suite": "original",
+        "synthesis_status": "draft",
+        "source_regions": 3,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 1,
+        "rejections": [],
+        "seconds": 16.25,
+        "minimum_available_bytes": 5796646912,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 6
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "museum_options_c",
+        "suite": "fresh_c",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 10,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 2,
+        "rejections": [
+          "topics[1] ['g8']: self-commitment changed into deciding/delegation; retain named person as doer; sentences[1] ['g8']: self-commitment changed into deciding/delegation; retain named person as doer; topic coverage incomplete: g1,g4,g5,g9",
+          "topic coverage incomplete: g1,g4,g5,g9"
+        ],
+        "seconds": 40.57800000000134,
+        "minimum_available_bytes": 5980844032,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {},
+        "automated_coverage_rejections": 2,
+        "unsupported_claim_guard_rejections": 1,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "source_linked_mechanical_expectations": {
+          "independent_human_gold": false,
+          "expected_current_decision_regions": [
+            "c-museum_options_c-07"
+          ],
+          "actual_current_decision_regions": [
+            "c-museum_options_c-07"
+          ],
+          "expected_action_regions": [
+            "c-museum_options_c-06",
+            "c-museum_options_c-08"
+          ],
+          "actual_action_regions": [
+            "c-museum_options_c-06",
+            "c-museum_options_c-08"
+          ],
+          "matches": true
+        },
+        "before_cue_fix_action_regions": [
+          "c-museum_options_c-06",
+          "c-museum_options_c-08"
+        ]
+      },
+      {
+        "case": "not_supersession_i",
+        "suite": "new_decision_heldout",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 3,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 0,
+        "rejections": [
+          "local conservative audit rejected candidate: t1@g1=insufficient; s1@g1=insufficient critical_coverage=True",
+          "local conservative audit rejected candidate: t1@g1=insufficient; s1@g1=insufficient critical_coverage=True"
+        ],
+        "seconds": 23.514999999999418,
+        "minimum_available_bytes": 5972291584,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 8,
+          "insufficient": 4
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "fallback_needs_review",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "no_decisions",
+        "suite": "original",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [],
+        "seconds": 13.68699999999808,
+        "minimum_available_bytes": 5734596608,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 4
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "open_assignment",
+        "suite": "heldout",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 1,
+        "rejections": [],
+        "seconds": 12.985000000000582,
+        "minimum_available_bytes": 5932101632,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 4
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "orchard_measurements_c",
+        "suite": "fresh_c",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 8,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 1,
+        "rejections": [
+          "topics[1] ['g6']: unsupported causal relationship; topic coverage incomplete: g4",
+          "topic coverage incomplete: g0,g4"
+        ],
+        "seconds": 38.29699999999866,
+        "minimum_available_bytes": 5804916736,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {},
+        "automated_coverage_rejections": 2,
+        "unsupported_claim_guard_rejections": 1,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "source_linked_mechanical_expectations": {
+          "independent_human_gold": false,
+          "expected_current_decision_regions": [
+            "c-orchard_measurements_c-06"
+          ],
+          "actual_current_decision_regions": [
+            "c-orchard_measurements_c-06"
+          ],
+          "expected_action_regions": [
+            "c-orchard_measurements_c-07"
+          ],
+          "actual_action_regions": [
+            "c-orchard_measurements_c-07"
+          ],
+          "matches": true
+        },
+        "before_cue_fix_action_regions": [
+          "c-orchard_measurements_c-02",
+          "c-orchard_measurements_c-07"
+        ]
+      },
+      {
+        "case": "owner_notes",
+        "suite": "heldout",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 1,
+        "rejections": [
+          "topics[0] ['g0']: self-commitment changed into deciding/delegation; retain named person as doer"
+        ],
+        "seconds": 18.75,
+        "minimum_available_bytes": 5886484480,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 4
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 1,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "question_not_pass",
+        "suite": "heldout",
+        "synthesis_status": "draft",
+        "source_regions": 3,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [
+          "local conservative audit rejected candidate: t2@g2=insufficient; s2@g2=insufficient critical_coverage=True"
+        ],
+        "seconds": 22.796000000002095,
+        "minimum_available_bytes": 5926801408,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 10,
+          "insufficient": 2
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "real_asr",
+        "suite": "original",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 24,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [
+          "Model output/context limit reached; no partial report committed",
+          "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+        ],
+        "seconds": 55.84300000000076,
+        "minimum_available_bytes": 5758492672,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 1,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {},
+        "automated_coverage_rejections": 1,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "fallback_needs_review",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "reported_performance",
+        "suite": "heldout",
+        "synthesis_status": "draft",
+        "source_regions": 3,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [],
+        "seconds": 16.812000000005355,
+        "minimum_available_bytes": 5938573312,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 6
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "revised",
+        "suite": "original",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 0,
+        "rejections": [],
+        "seconds": 11.485000000000582,
+        "minimum_available_bytes": 5915582464,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 2
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "short",
+        "suite": "original",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 1,
+        "rejections": [],
+        "seconds": 15.14100000000326,
+        "minimum_available_bytes": 5695614976,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 4
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "source_instruction",
+        "suite": "heldout",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 0,
+        "rejections": [
+          "topics[0] ['g0']: source instruction converted into an observed outcome; sentences[0] ['g0']: source instruction converted into an observed outcome",
+          "topics[0] ['g0']: source instruction converted into an observed outcome; sentences[0] ['g0']: source instruction converted into an observed outcome"
+        ],
+        "seconds": 16.235000000000582,
+        "minimum_available_bytes": 5794000896,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {},
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 2,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "fallback_needs_review",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "temporary_plan",
+        "suite": "heldout",
+        "synthesis_status": "draft",
+        "source_regions": 2,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 1,
+        "rejections": [],
+        "seconds": 13.140999999995984,
+        "minimum_available_bytes": 5888864256,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 4
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "unaligned",
+        "suite": "original",
+        "synthesis_status": "draft",
+        "source_regions": 1,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 1,
+        "actions": 0,
+        "rejections": [],
+        "seconds": 10.530999999995402,
+        "minimum_available_bytes": 5999702016,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {
+          "supported": 2
+        },
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": 1.0,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "draft",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      },
+      {
+        "case": "unapproved_i",
+        "suite": "new_decision_heldout",
+        "synthesis_status": "fallback_needs_review",
+        "source_regions": 3,
+        "source_regions_preserved": true,
+        "evidence_validation": "passed",
+        "extraction_reconciliation_invariant": true,
+        "decisions": 0,
+        "actions": 1,
+        "rejections": [
+          "topics[0] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose",
+          "topics[0] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[0] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[1] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[2] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[3] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[4] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; sentences[5] ['g2', 'g0', 'g1']: technical boilerplate in meeting prose; duplicate sentences"
+        ],
+        "seconds": 25.656000000002678,
+        "minimum_available_bytes": 5738336256,
+        "peak_vram_mib": 3063.0,
+        "resource_gate_passed": true,
+        "output_limit_failures": 0,
+        "failed_JSON_calls": 0,
+        "native_audit_verdicts": {},
+        "automated_coverage_rejections": 0,
+        "unsupported_claim_guard_rejections": 0,
+        "topic_coverage_of_accepted_draft": null,
+        "coverage_note": "mandatory unit-ID gate, not independent semantic topic-coverage judgment",
+        "baseline_synthesis_status": "fallback_needs_review",
+        "previously_accepted_regressed": false,
+        "findings_decisions_actions_equal_baseline": true,
+        "raw_synthesis_and_audit_equal_baseline": true
+      }
+    ],
+    "outcomes_by_suite": {
+      "fresh_c": {
+        "fallback_needs_review": 4
+      },
+      "heldout": {
+        "draft": 8,
+        "fallback_needs_review": 2
+      },
+      "new_decision_heldout": {
+        "fallback_needs_review": 4,
+        "draft": 3
+      },
+      "original": {
+        "draft": 6,
+        "fallback_needs_review": 3
+      }
+    },
+    "previously_accepted_regressions": [],
+    "minimum_available_bytes": 5524959232,
+    "peak_vram_mib": 3063.0,
+    "total_native_wall_seconds": 748.625,
+    "independent_human_factual_quality": "pending; audit verdicts and agent mechanical expectations are not human approval",
+    "unsupported_claim_frequency_human": null
+  },
+  "automated_tests": {
+    "Python": {
+      "passed": 710,
+      "deselected": 11,
+      "seconds": 88.35
+    },
+    "JavaScript": {
+      "passed": 130,
+      "failed": 0,
+      "milliseconds": 1198.164
+    },
+    "lint": "passed",
+    "format": "passed",
+    "dependencies": "passed"
+  },
+  "demo": {
+    "directory": "D:\\PersianASR\\outputs\\c13c-demo-final-20261117",
+    "job_id": "4f5d1815-deb5-4c70-b11b-d611a05ed784",
+    "source_audio_sha256": "9053cbba7047109a09e06cab800833ef6c0406969e1d81f5490d58de803f7107",
+    "audio_scope": "previously authorized 122-second single-speaker software test; not representative multi-speaker meeting",
+    "new_ASR_inference": true,
+    "ASR": {
+      "schema_version": "studio-file-execution-1.0",
+      "requested": {
+        "id": "turbo-gpu-strict",
+        "label": "Whisper Large-v3-Turbo · GPU (strict)",
+        "model_id": "faster-whisper/large-v3-turbo",
+        "backend": "faster-whisper/ctranslate2",
+        "device": "cuda",
+        "compute_type": "int8_float16",
+        "allow_cpu_fallback": false,
+        "beam_size": 5,
+        "file_transcription": true
+      },
+      "requested_backend": "faster-whisper/large-v3-turbo",
+      "requested_device": "cuda",
+      "fingerprint": "b2c45d05321b1d17fbb01a80ef5d62b04464a928ee340e00d821cea9558fd23d",
+      "actual_model_id": "faster-whisper/large-v3-turbo",
+      "actual_backend": "faster-whisper/ctranslate2",
+      "actual_device": "cuda",
+      "actual_compute_type": "int8_float16",
+      "fallback_occurred": false,
+      "chunks": [
+        {
+          "index": 0,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 1,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 2,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 3,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 4,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 5,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        },
+        {
+          "index": 6,
+          "device": "cuda",
+          "compute_type": "int8_float16",
+          "warnings": []
+        }
+      ],
+      "failure_stage": null,
+      "failure_code": null
+    },
+    "ASR_core_seconds": 8.48513549999916,
+    "native": {
+      "total_seconds": 55.2809999999954,
+      "load_seconds": 6.296999999998661,
+      "prompt_evaluation_seconds": 4.30389,
+      "token_generation_seconds": 44.26366300000001,
+      "peak_gpu_mib": 3148.0,
+      "peak_ram_bytes": 767377408,
+      "peak_private_bytes": 4038918144,
+      "minimum_system_available_bytes": 4463550464,
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "source_region_count": 24,
+      "covered_source_region_count": 24
+    },
+    "prose_accepted": false,
+    "synthesis_status": "fallback_needs_review",
+    "rejections": [
+      "Model output/context limit reached; no partial report committed",
+      "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+    ],
+    "versions": 2,
+    "agent_storage_edit_is_human_review": false,
+    "ASR_artifacts_unchanged": 18,
+    "all_24_source_regions_preserved": true,
+    "evidence_navigation_and_editor": "browser verified; invalid JSON rejected; marked agent storage edit saved/reloaded",
+    "restart": {
+      "revision": 2,
+      "generation_available": false,
+      "generation_synthesis_status": "fallback_needs_review",
+      "generation_revision": 1,
+      "generation_POST_status": 503,
+      "generation_response": {
+        "error": "No validated local Persian meeting-analysis provider configured"
+      },
+      "independent_human_review": "pending"
+    },
+    "max_observed_llama_instances": 1,
+    "ASR_unloaded_at_observed_LLM_stages": true
+  },
+  "preservation": {
+    "baseline_files": 7493,
+    "unchanged": 7492,
+    "expected_source_changes": [
+      "src/persianasr/meeting_facts.py"
+    ],
+    "unexpected_changes": [],
+    "historical_reports_reviews_and_fixtures_unchanged": true
+  },
+  "remaining_blockers": [
+    "integrated noisy-source prose fails strict validation",
+    "fresh complex sources still require conservative rejection or review",
+    "independent Persian factual/writing review pending",
+    "reference-linked mechanical checks are not human decision/action precision or recall",
+    "single repeated desktop measurements do not certify resource reliability under all loads",
+    "word-boundary correction is not a complete Persian negation system"
+  ],
+  "next_implementation_step": "separately evaluate bounded source-unit synthesis within the existing provider, preserving all evidence, call/context/resource limits and final factual/audit gates; do not replace production pipeline without regressions and independent review",
+  "following_phase_started": false
+}

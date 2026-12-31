@@ -1,0 +1,41 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "expected_report_revision": {
+      "minimum": 1,
+      "title": "Expected Report Revision",
+      "type": "integer"
+    },
+    "expected_source_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Expected Source Fingerprint",
+      "type": "string"
+    },
+    "expected_summary_revision": {
+      "minimum": 0,
+      "title": "Expected Summary Revision",
+      "type": "integer"
+    },
+    "operation": {
+      "enum": [
+        "generate",
+        "review"
+      ],
+      "title": "Operation",
+      "type": "string"
+    },
+    "acknowledge_review": {
+      "default": false,
+      "title": "Acknowledge Review",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "expected_report_revision",
+    "expected_source_fingerprint",
+    "expected_summary_revision",
+    "operation"
+  ],
+  "title": "SummaryWrite",
+  "type": "object"
+}

@@ -10,7 +10,11 @@ permissions:
 
 jobs:
   reference:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,10 +34,11 @@ jobs:
         run: |
           python -m ruff check src tests scripts
           python -m ruff format --check src tests scripts
-      - name: Python and recorder tests
+      - name: Python and Studio tests
         run: |
           python -m pytest -q
-          node --test tests/studio_recorder.test.cjs tests/studio_drafts.test.cjs tests/studio_live.test.cjs
+      - name: All JavaScript suites including review and live recovery
+        run: node --test "tests/*.test.cjs"
       - name: Build and inspect wheel
         run: |
           python -m pip wheel --no-deps --no-build-isolation --wheel-dir dist .

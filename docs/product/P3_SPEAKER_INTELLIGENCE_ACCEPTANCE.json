@@ -1,0 +1,79 @@
+{
+  "milestone": "P3 Offline Speaker Intelligence implementation",
+  "date": "2026-12-10",
+  "disposition": "pass_controlled_offline_pilot_natural_persian_qualification_pending",
+  "verdicts": {
+    "native_runtime": "pass_windows_cpu_two_voice_load_inference_and_cancel",
+    "diarization_quality": "two_synthetic_tracks_observed_persian_quality_unscored",
+    "temporal_alignment": "pass_conservative_projection_and_verified_playback_scope_natural_alignment_unscored",
+    "data_integrity": "pass_exact_input_binding_history_recovery_and_unchanged_reviewed_w36_export",
+    "speaker_management": "pass_controlled_rename_reassign_merge_split_and_history",
+    "canvas_integration": "pass_desktop_and_mobile_viewport_controlled_browser",
+    "real_world_qualification": "pending_authorized_natural_persian_audio_and_long_audio"
+  },
+  "acquisition": {
+    "verified": true,
+    "artifacts": 4,
+    "total_bytes": 54674222,
+    "receipt": "p3-speakers/acquisition-receipt.json"
+  },
+  "native": {
+    "preflight": "p3-speakers/native-preflight.json",
+    "synthetic_reference": "p3-speakers/synthetic-reference.json",
+    "automatic_tracks": 2,
+    "fixed_count_tracks": 2,
+    "fixture_duration_seconds": 38.52,
+    "automatic_processing_seconds": 4.98624369999743,
+    "automatic_rtf": 0.1294,
+    "fixed_count_processing_seconds": 5.14464090000547,
+    "fixed_count_rtf": 0.1336,
+    "peak_child_working_set_bytes_all_runs": 143396864,
+    "minimum_system_available_bytes_all_runs": 3381497856,
+    "peak_sampled_gpu_mib": 0,
+    "minimum_allowed_available_bytes": 2147483648,
+    "maximum_allowed_gpu_mib": 3584,
+    "cancelled_child_exited": true,
+    "der": null,
+    "false_alarm_seconds": null,
+    "missed_speech_seconds": null,
+    "speaker_confusion_seconds": null,
+    "scoring_limit": "Only known synthetic clip placements, including internal silence. No adjudicated RTTM/UEM or independent Persian annotation."
+  },
+  "browser": {
+    "evidence": "p3-speakers/browser-acceptance.json",
+    "fixture_duration_seconds": 18,
+    "asr_regions": 1,
+    "native_speaker_tracks": 2,
+    "native_turns": 8,
+    "observed_overlap_seconds": 0.6075,
+    "initial_automatic_region_attribution": "unknown",
+    "historical_native_speaker_revision": 1,
+    "recovered_latest_speaker_revision": 15,
+    "protected_report_revision": 4,
+    "protected_summary_revision": 2,
+    "reviewed_export_bytes_match": true,
+    "transcript_attribution_accuracy": null,
+    "screenshots": [
+      "p3-speakers/participant-inspector-1440x900.png",
+      "p3-speakers/speaker-reader-1440x900.png",
+      "p3-speakers/speaker-reader-mobile-390x844.png",
+      "p3-speakers/speaker-history-after-restart-1440x900.png"
+    ]
+  },
+  "regression": {
+    "python_passed": 914,
+    "python_deselected": 11,
+    "websockets_modules_collected": true,
+    "javascript_passed": 139
+  },
+  "blocking_qualification": [
+    "No authorized natural Persian corpus with independent speech annotations",
+    "Multi-chunk small-cpu ASR rejected existing checkpoint compute-type mismatch on integrated 38.52-second trial",
+    "Long-duration resource, alignment and playback qualification is pending",
+    "Second-machine Windows and physical mobile qualification are pending"
+  ],
+  "ordinary_extraction_enabled": false,
+  "production_configuration_changed": false,
+  "asr_or_llm_models_downloaded": false,
+  "w3_9_verdict_changed": false
+}

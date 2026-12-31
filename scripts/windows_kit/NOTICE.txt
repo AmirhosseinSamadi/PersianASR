@@ -1,0 +1,14 @@
+PersianASR Studio 0.9.0 · Private Windows CPU evaluation
+No public distribution clearance. No product license is granted by this staging build.
+See components.json for package identities, SHA-256 values and paths to notices within wheels.
+Vazirmatn by Saber Rastikerdar and contributors, SIL Open Font License (see Vazirmatn-OFL.txt).
+Speech recognition uses the local Systran/faster-whisper-small conversion of OpenAI Whisper.
+https://huggingface.co/Systran/faster-whisper-small/tree/536b0662742c02347bc0e980a01041f333bce120
+Diarization uses k2-fsa/sherpa-onnx 2.0.4, pyannote segmentation-3.0 (see SEGMENTATION-LICENSE.txt)
+and the WeSpeaker VoxCeleb ResNet34 LM ONNX artifact, credited to the WeSpeaker contributors.
+https://github.com/k2-fsa/sherpa-onnx
+https://github.com/wenet-e2e/wespeaker
+https://creativecommons.org/licenses/by/4.0/
+The staged ONNX files are unchanged from the locally verified conversion artifacts.
+This preliminary inventory does not settle third-party rights, bundled codec or dataset terms.
+No evaluation recordings, meeting store, experimental language model or GPU runtime is included.

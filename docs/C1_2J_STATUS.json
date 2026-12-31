@@ -1,0 +1,215 @@
+{
+  "phase": "C1.2J",
+  "date": "2026-11-16",
+  "execution": "offline evaluation workflow prepared and tested; stop after J",
+  "independent_human_evaluation_status": "pending",
+  "production_generation_enabled": false,
+  "inference_pipeline_modified": false,
+  "ASR_modified": false,
+  "model_changed": false,
+  "memory_threshold_changed": false,
+  "minimum_available_RAM_requirement_bytes_unchanged": 2147483648,
+  "real_model_inference_performed_in_J": false,
+  "new_RAM_or_CUDA_acceptance_claimed": false,
+  "weights_downloaded": false,
+  "dependencies_installed": false,
+  "external_cloud_services_introduced": false,
+  "external_LLM_APIs_used": false,
+  "Live_or_diarization_developed": false,
+  "next_phase_started": false,
+  "dataset": {
+    "package_id": "c12j-64cc1bcefc6305db",
+    "dataset_sha256": "64cc1bcefc6305db57091e141a9155d4a96f36f3bcc900c74e4a743e7b2bd728",
+    "cases": 26,
+    "source_regions": 354,
+    "suites": {
+      "original": 9,
+      "heldout": 10,
+      "new_decision_heldout": 7
+    },
+    "automatic_provenance_not_human_quality": {
+      "accepted_model_draft": 17,
+      "conservative_fallback": 9
+    },
+    "source_transcripts_and_original_native_JSON_preserved": true,
+    "original_native_files_copied_byte_for_byte": 26,
+    "edited_reports_used_as_references": false,
+    "known_representativeness_limit": "25 synthetic/paraphrased cases; one historical single-speaker software-test ASR transcript; no attached audio"
+  },
+  "review_workflow": {
+    "independent_reviewer_slots": 2,
+    "adjudication_slot": 1,
+    "actual_reviewers_identified": 0,
+    "actual_completed_case_judgments": 0,
+    "reviewer_records": {
+      "A": {
+        "cases": 26,
+        "submitted": 0,
+        "blank_dimension_scores": 208
+      },
+      "B": {
+        "cases": 26,
+        "submitted": 0,
+        "blank_dimension_scores": 208
+      },
+      "ADJUDICATOR": {
+        "cases": 26,
+        "submitted": 0,
+        "blank_dimension_scores": 208
+      }
+    },
+    "human_scores_prefilled": false,
+    "AI_reference_answers_distributed_to_reviewers": false,
+    "automatic_acceptance_labels_hidden_in_reviewer_data": true,
+    "source_and_region_identifiers_aliased_with_private_reversible_map": true,
+    "source_first_reference_entry": true,
+    "raw_attempts_separate_and_hidden_until_initial_submission": true,
+    "raw_exposure_and_reopening_recorded": true,
+    "reference_alignment_and_adjudication_require_humans": true,
+    "blinding_limitation": "Content and raw attempts can reveal likely mechanism; no claim of complete double blinding",
+    "independence_limitation": "Self-attestation and distinct names need coordinator verification",
+    "disagreement_process": "Lock A/B records; share queue with third named human; use separate blank adjudication record and written source-based rationale; never average into gold"
+  },
+  "human_results": {
+    "decision_precision": null,
+    "decision_recall": null,
+    "action_precision": null,
+    "action_recall": null,
+    "unsupported_claim_frequency": null,
+    "topic_coverage": null,
+    "reviewer_agreement": null,
+    "critical_error_count": null,
+    "accepted_vs_fallback_quality_difference": null,
+    "reason": "No real independent human responses have been submitted"
+  },
+  "analysis": {
+    "script": "scripts/analyze_meeting_independent_review.py",
+    "pending_result": "external-assets\\diagnostics\\c12j\\analysis-pending-final-release.json",
+    "schema": "docs/C1_2J_RESPONSE.schema.json",
+    "cross_field_validator": "scripts/meeting_review_contract.py",
+    "minimum_paired_observations_for_each_agreement_statistic": 10,
+    "undefined_or_uncertain_metrics_are_null_not_perfect": true,
+    "group_comparison_waits_for_both_complete_26_case_records": true,
+    "synthetic_QA_records_rejected_by_normal_CLI": true,
+    "existing_analysis_files_never_overwritten": true,
+    "advisory_gate_can_never_enable_production": true
+  },
+  "deliverables": {
+    "protocol": "docs/C1_2J_EVALUATION_PROTOCOL.md",
+    "reviewer_instructions_Persian": "docs/C1_2J_REVIEWER_GUIDE.fa.md",
+    "package_root": "external-assets\\diagnostics\\c12j\\package",
+    "reviewer_archives": [
+      {
+        "role": "reviewer-A",
+        "path": "external-assets\\diagnostics\\c12j\\distribution\\reviewer-A.zip",
+        "bytes": 37124,
+        "sha256": "a118cb95b4909926b5f5d3d1a22acfe5d0a3176e02b298d39e0a7ebd488b8799"
+      },
+      {
+        "role": "reviewer-B",
+        "path": "external-assets\\diagnostics\\c12j\\distribution\\reviewer-B.zip",
+        "bytes": 37061,
+        "sha256": "9dc744872bba099562209c557d6474f6fb6efa624916ac8552ebcbabe9e53a8a"
+      },
+      {
+        "role": "adjudicator",
+        "path": "external-assets\\diagnostics\\c12j\\distribution\\adjudicator.zip",
+        "bytes": 37216,
+        "sha256": "ca1c4e62b40561a5d5a0c09e002d122839697b3a676240dc1903bedf414b95cf"
+      }
+    ],
+    "builder": "scripts/prepare_meeting_independent_review.py",
+    "real_meeting_protocol": "Section 10 of the protocol; consented future collection not started"
+  },
+  "recommended_thresholds_not_approval": {
+    "two_independent_complete_records_and_human_adjudication": true,
+    "adjudicated_critical_errors_maximum": 0,
+    "decision_action_precision_and_recall_minimum": 0.95,
+    "unsupported_claim_frequency_maximum": 0.01,
+    "weighted_topic_coverage_minimum": 0.9,
+    "essential_topic_full_coverage_minimum": 1.0,
+    "every_case_dimension_score_minimum": 4,
+    "rating_weighted_kappa_minimum": 0.6,
+    "constant_marginal_exception": "Sufficient pairs and exact 100% agreement with explicitly undefined kappa; not evidence of truth",
+    "existing_native_generation_and_resource_gates_remain_required": true
+  },
+  "tests": {
+    "final_python_regression_passed": 698,
+    "python_deselected_optional_checks": 11,
+    "final_javascript_regression_passed": 126,
+    "focused_evaluation_contract_tests_passed": 26,
+    "review_UI_JavaScript_syntax": "passed",
+    "ruff": "passed",
+    "browser_software_QA": {
+      "synthetic_only": true,
+      "real_cases_reviewed": 0,
+      "source_first_entry": true,
+      "incomplete_submission_blocked": true,
+      "eight_ratings_and_item_matching_tested_on_synthetic_case": true,
+      "raw_model_hidden_until_initial_submission": true,
+      "json_export_downloaded_and_validated": true,
+      "explicit_browser_storage_restore_passed": true,
+      "json_file_import_passed": true,
+      "wrong_reviewer_file_rejected_without_losing_current_record": true,
+      "real_analysis_rejects_test_export": true,
+      "loopback_server_stopped": true,
+      "direct_file_preview": "blocked by browser URL policy; no workaround attempted",
+      "screenshot": "external-assets/diagnostics/c12j/synthetic-interface-test.jpg"
+    },
+    "CLI_negative_tests": [
+      {
+        "check": "overwrite",
+        "rejected": true,
+        "diagnostic": "ValueError: Choose a new output file; preserve previous analyses and reviewer records"
+      },
+      {
+        "check": "swapped_roles",
+        "rejected": true,
+        "diagnostic": "ValueError: Supply separate A and B records in the assigned roles"
+      },
+      {
+        "check": "synthetic_qa",
+        "rejected": true,
+        "diagnostic": "ValueError: Synthetic QA records are not human evaluation responses"
+      }
+    ],
+    "test_values_are_synthetic_not_human_evaluation_results": true,
+    "native_model_tests_not_run": "No inference pipeline change; optional real-model/runtime/GPU/media checks excluded"
+  },
+  "preservation": {
+    "preserved_files": 745,
+    "changed_preserved_files": [],
+    "historical_review_records_additionally_verified": 19,
+    "historical_review_records_changed": 0,
+    "case_count": 26,
+    "source_regions": 354,
+    "archive_originals_byte_identical": true,
+    "review_records": {
+      "A": {
+        "cases": 26,
+        "submitted": 0,
+        "blank_dimension_scores": 208
+      },
+      "B": {
+        "cases": 26,
+        "submitted": 0,
+        "blank_dimension_scores": 208
+      },
+      "ADJUDICATOR": {
+        "cases": 26,
+        "submitted": 0,
+        "blank_dimension_scores": 208
+      }
+    },
+    "production_generation_enabled_default": false,
+    "inference_pipeline_changed": false
+  },
+  "remaining_blockers": [
+    "Two actual independent Persian reviewers have not supplied completed records",
+    "Human source-reference alignment and adjudication remain pending",
+    "Current I model-quality/fallback blockers are unchanged; conservative text is not LLM synthesis success",
+    "Representative consented real multi-person meeting assessment remains unperformed; diarization not implemented",
+    "Direct file:// preview was blocked by the browser tool policy; localhost synthetic UI tested and real packages statically verified; no workaround attempted"
+  ],
+  "recommendation": "Distribute only each reviewer’s own offline zip, collect actual independent responses, then run analysis and human adjudication. Keep production disabled. Stop after J; no later phase or real meeting collection started."
+}

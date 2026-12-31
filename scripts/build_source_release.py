@@ -8,38 +8,18 @@ from zipfile import ZIP_DEFLATED, ZipFile
 from persianasr import __version__
 
 root = Path(__file__).resolve().parents[1]
-archive = root / "releases" / f"PersianASR-v{__version__}-preview.zip"
+archive = root / "releases/private" / f"PersianASR-v{__version__}-source-only.zip"
 archive.parent.mkdir(parents=True, exist_ok=True)
-folders = ("src", "tests", "scripts", "configs", "docs", "examples", ".github")
-files = {
-    root / name
-    for name in (
-        "README.md",
-        "SECURITY.md",
-        "pyproject.toml",
-        "requirements-dev.lock",
-        "requirements-whisper-cpu.lock",
-        "requirements-streaming-windows-py312.lock",
-        "requirements-cuda-windows-py312.lock",
-        "start-studio.cmd",
-        ".gitignore",
-        ".env.example",
-    )
-}
-for folder in folders:
-    files.update((root / folder).rglob("*"))
+# Do not traverse docs, tests, evaluation runs, examples or user data.
+approved = (root / "scripts/windows_kit/package-files.txt").read_text().splitlines()
+files = [root / "src" / name for name in approved]
+files.extend(root / name for name in ("pyproject.toml", "SECURITY.md"))
 manifest = {}
 payloads = {}
 for path in sorted(files):
     relative = path.relative_to(root)
-    if not path.is_file() or path.is_symlink():
-        continue
-    if any(p.endswith(".egg-info") or p == "__pycache__" for p in relative.parts):
-        continue
-    if path.suffix in {".pyc", ".safetensors", ".mp3", ".flac", ".bin", ".onnx", ".pt", ".pth"}:
-        continue
-    if path.suffix == ".wav" and relative.as_posix() != "examples/sample.wav":
-        continue
+    if not path.is_file() or path.is_symlink() or path.resolve() != path or ".." in relative.parts:
+        raise ValueError("Unverified source input " + relative.as_posix())
     data = path.read_bytes()
     name = relative.as_posix()
     payloads[name] = data

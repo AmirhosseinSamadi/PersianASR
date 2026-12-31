@@ -1,0 +1,107 @@
+{
+  "milestone": "W4 + W5 real-world meeting qualification",
+  "date": "2026-12-07",
+  "status": "blocked_at_authorized_audio_intake",
+  "qualified": false,
+  "authorized_recordings_admitted": 0,
+  "evaluation_cases_executed": 0,
+  "report": "docs/product/W4_W5_REAL_WORLD_QUALIFICATION.md",
+  "authorized_audio_manifest": "docs/product/W4_W5_AUDIO_MANIFEST.json",
+  "independent_review_packet": {
+    "path": "docs/product/W4_W5_PERSIAN_REVIEW_PACKET.fa.md",
+    "status": "blank_intake_and_annotation_forms_only",
+    "case_packets_prepared": 0,
+    "independent_reviews_completed": 0
+  },
+  "verdicts": {
+    "asr": {
+      "status": "not_run",
+      "word_error_rate": null,
+      "character_error_rate": null,
+      "person_name_accuracy": null,
+      "number_and_date_accuracy": null,
+      "technical_term_accuracy": null,
+      "timestamp_alignment_error": null,
+      "real_time_factor": null
+    },
+    "meeting_intelligence": {
+      "status": "not_run",
+      "raw_ai_draft_metrics": null,
+      "reviewed_final_metrics": null,
+      "decision_precision_and_recall": null,
+      "action_precision_and_recall": null,
+      "owner_deadline_condition_and_question_metrics": null,
+      "evidence_authorization_and_entailment_metrics": null
+    },
+    "persian_report_quality": {
+      "status": "unverified_on_natural_meetings",
+      "natural_meeting_report_count": 0,
+      "independent_scores": null
+    },
+    "human_review_efficiency": {
+      "status": "not_measured",
+      "accepted_rejected_corrected_added": null,
+      "evidence_inspections": null,
+      "active_review_time_seconds": null,
+      "manual_comparison": null,
+      "final_report_usefulness": null
+    },
+    "long_meeting_reliability": {
+      "status": "not_run",
+      "end_to_end_processing_time": null,
+      "actual_asr_and_extraction_chunk_counts": null,
+      "cross_chunk_coverage": null,
+      "cancellation_and_restart": null
+    },
+    "evidence_playback": {
+      "status": "not_run_on_authorized_real_meetings",
+      "seek_alignment_error": null,
+      "responsiveness": null
+    },
+    "resource_safety": {
+      "status": "not_measured_under_w4_w5_load",
+      "target_gpu": "RTX 3050 Laptop GPU",
+      "dedicated_gpu_mib_detected": 4096,
+      "gpu_limit_mib": 3584,
+      "available_physical_ram_floor_bytes": 2147483648,
+      "peak_gpu_mib": null,
+      "minimum_available_physical_ram_bytes": null,
+      "commit_headroom_bytes": null,
+      "sequential_asr_and_llm_required": true,
+      "offline_execution_required": true
+    }
+  },
+  "artifacts_unavailable_without_admitted_audio": [
+    "real_meeting_transcripts",
+    "actual_native_drafts",
+    "reviewed_real_meeting_reports",
+    "real_studio_screenshots",
+    "per_case_measurements",
+    "scorable_blinded_cases"
+  ],
+  "verified_baseline": {
+    "w1_1_and_p1": "controlled offline single-user Studio",
+    "w3_6": "pass_controlled_offline_studio",
+    "w3_6_fixture_and_implementation_pins_verified": 7,
+    "w3_9": "candidate_not_selected",
+    "w3_9_original_source_pins_verified": 54,
+    "w3_9_archived_diagnostic_pins_verified": 159,
+    "installed_model_sha256_verified": 2,
+    "whisper_file_profile": "turbo-gpu-strict",
+    "experimental_baseline": "Qwen3-4B with guarded C1 cycle 2",
+    "native_inference_runs_this_milestone": 0,
+    "model_or_audio_downloads_this_milestone": 0,
+    "ordinary_production_generation_activated": false,
+    "product_contract_or_configuration_changes": false
+  },
+  "current_release_constraints": {
+    "ffmpeg_on_path": false,
+    "ffprobe_on_path": false,
+    "second_machine_new_qualification": "not_executed",
+    "physical_mobile_new_qualification": "not_executed",
+    "default_audio_max_bytes": 104857600,
+    "default_audio_max_seconds": 3600,
+    "preserved_c1_max_segmented_text_units": 48
+  },
+  "w6_recommendation": "hold_release_readiness_pending_authorized_real_input_and_qualification"
+}

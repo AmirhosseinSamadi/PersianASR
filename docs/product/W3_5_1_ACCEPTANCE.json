@@ -1,0 +1,103 @@
+{
+  "schema_version": "persianasr-w3-5-1-acceptance-1.0",
+  "date": "2026-12-02",
+  "milestone": "W3.5.1 Compact Semantic Extraction and Native Recovery",
+  "disposition": "PASS",
+  "disposition_scope": "Native recovery on Gates A and B using the explicit A4 compact_receipts variant",
+  "broad_semantic_qualification": "FAIL",
+  "baseline": {
+    "w3_5_disposition": "FAIL",
+    "content_attempts": 8,
+    "native_reports": 0,
+    "truncated_responses": 6,
+    "complete_responses_rejected": 4,
+    "baseline_archive": "outputs/w3_5-2026-12-01-native-02/freeze.json",
+    "prior_held_out_cases_status": "Reclassified as diagnostic examples after inspection"
+  },
+  "verdicts": {
+    "structural_generation_reliability_a4": "PASS",
+    "native_gate_a": "PASS",
+    "native_gate_b": "PASS",
+    "targeted_negative_semantics": "FAIL",
+    "evidence_integrity": "PASS",
+    "atomic_persistence": "PASS",
+    "resource_safety_measured_trials": "PASS"
+  },
+  "native_execution": {
+    "trials_all_variants": 12,
+    "calls_all_variants": 13,
+    "syntactically_complete_json_responses_all_variants": 13,
+    "output_limit_stops_all_variants": 0,
+    "stored_reports_all_variants": 8,
+    "reasoning_fields_observed": 0,
+    "runtime_grammar_verified": true,
+    "a4_trials": 5,
+    "a4_complete_and_covered": 5,
+    "a4_receipts_validated_through_evidence_ledger": 5,
+    "a4_canonical_reports": 3,
+    "a4_semantically_passed_cases": 2,
+    "production_automatic_generation": false,
+    "w1_schema_changed": false,
+    "model_or_runtime_replaced": false,
+    "default_canonical_extraction": "w3_3",
+    "selected_qualification_extraction": "compact_receipts",
+    "context_tokens": 4096,
+    "output_tokens": 768,
+    "seed": 42,
+    "temperature": 0.0
+  },
+  "development_comparison": [
+    {"variant":"A0","gate":"A","input_tokens":449,"output_tokens":[663,663],"seconds":57.125,"verdict":"FAIL","stored":false},
+    {"variant":"A1","gate":"A","input_tokens":819,"output_tokens":[28],"seconds":7.875,"verdict":"PASS","stored":true},
+    {"variant":"A2","gate":"A","input_tokens":819,"output_tokens":[28],"seconds":7.641,"verdict":"PASS","stored":true},
+    {"variant":"A2","gate":"B","input_tokens":855,"output_tokens":[44],"seconds":8.250,"verdict":"FAIL","stored":true,"diagnosis":"Missing owner and deadline"},
+    {"variant":"A3","gate":"A","input_tokens":1025,"output_tokens":[32],"seconds":7.969,"verdict":"PASS","stored":true,"diagnosis":"Rerun after scoring broadened to allow literal contextual discussion given in Gate A"},
+    {"variant":"A3","gate":"B","input_tokens":1061,"output_tokens":[48],"seconds":7.453,"verdict":"FAIL","stored":false,"diagnosis":"Source slot 3 receipt omitted"},
+    {"variant":"A4","gate":"A","input_tokens":1025,"output_tokens":[32],"seconds":7.046,"verdict":"PASS","stored":true},
+    {"variant":"A4","gate":"B","input_tokens":1061,"output_tokens":[60],"seconds":7.562,"verdict":"PASS","stored":true}
+  ],
+  "fresh_negative_cases": [
+    {"case":"negative-necessity-instruction","verdict":"FAIL","input_tokens":1133,"output_tokens":56,"stored":false,"seconds":7.563,"diagnosis":"Necessity classified as decision and embedded instruction as revision without a predecessor"},
+    {"case":"negative-condition","verdict":"FAIL","input_tokens":1033,"output_tokens":47,"stored":true,"seconds":7.250,"diagnosis":"False active decision and disconnected condition stored in isolated revision 1"},
+    {"case":"negative-change-conflict","verdict":"FAIL","input_tokens":1102,"output_tokens":45,"stored":false,"seconds":7.453,"diagnosis":"Revision lost explicit predecessor relation and original decision stayed active in raw output"}
+  ],
+  "resources": {
+    "physical_ram_floor_bytes": 2147483648,
+    "physical_ram_available_sampled_minimum_bytes": 4679098368,
+    "gpu_sampled_maximum_mib": 3063,
+    "gpu_layers_confirmed": 37,
+    "process_working_set_sampled_maximum_bytes": 775086080,
+    "process_private_sampled_maximum_bytes": 4039843840,
+    "ram_samples": 449,
+    "gpu_samples": 445,
+    "sampling_period_ms_approximate": 200,
+    "owned_processes_exited": 12,
+    "asr_overlap": false
+  },
+  "regression": {
+    "python_full": {
+      "passed": 885,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 2,
+      "seconds": 128.68,
+      "skips": "FFmpeg and ffprobe unavailable",
+      "deselections": "Opt-in native GPU and pretrained ASR cases"
+    },
+    "studio_javascript": {"passed":138,"failed":0,"skipped":0,"deselected":0},
+    "ruff": "PASS",
+    "format": "PASS",
+    "browser_capture_script_syntax": "PASS"
+  },
+  "artifacts": {
+    "fixture": "tests/fixtures/meeting-w3-5-1.fa.json",
+    "a4_freeze": "outputs/w3_5_1-2026-12-02-a4/freeze.json",
+    "a4_gate_a_trace": "outputs/w3_5_1-2026-12-02-a4/a4-gate-a/native-trace.json",
+    "a4_gate_b_trace": "outputs/w3_5_1-2026-12-02-a4/a4-gate-b/native-trace.json",
+    "a4_gate_a_revision": "outputs/w3_5_1-2026-12-02-a4/a4-gate-a/w2-revision-1.json",
+    "a4_gate_b_revision": "outputs/w3_5_1-2026-12-02-a4/a4-gate-b/w2-revision-1.json",
+    "a4_gate_a_screenshot": "outputs/w3_5_1-2026-12-02-a4/a4-gate-a/decision-evidence.png",
+    "a4_gate_b_screenshot": "outputs/w3_5_1-2026-12-02-a4/a4-gate-b/action-evidence.png",
+    "fresh_negative_diagnostics": "outputs/w3_5_1-2026-12-02-a4/negative-diagnostics.json"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "dev-context",
+  "synthetic": true,
+  "title": "تمرین مصنوعی | چیدمان و وزن",
+  "regions": [
+    "سرعت کار اهمیت دارد و لازم است فرایند کوتاه باشد. این یک نیاز کلی است.",
+    "من، فریبا، اگر آزمون وزن موفق باشد، فایل را تا جمعه می‌فرستم. نتیجهٔ آزمون هنوز مشخص نیست.",
+    "نورا و نوا هر دو دربارهٔ وزن سؤال داشتند؛ من، نوا، جدول وزن را تا فردا تحویل می‌دهم.",
+    "تصویب شد چیدمان تازه فقط در اتاق آزمون اجرا شود.",
+    "آیا اتاق کناری جا برای دو ترازو دارد؟ هنوز کسی جواب آن را نمی‌داند."
+  ],
+  "gold": [
+    {
+      "id": "dev-context-n",
+      "kind": "general_necessity",
+      "state": null,
+      "regions": [
+        1
+      ],
+      "non_finding": true
+    },
+    {
+      "id": "dev-context-c",
+      "kind": "action_commitment",
+      "state": "conditional",
+      "regions": [
+        2
+      ],
+      "owner": "فریبا",
+      "deadline": "تا جمعه",
+      "condition": "آزمون وزن موفق باشد"
+    },
+    {
+      "id": "dev-context-a",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        3
+      ],
+      "owner": "نوا",
+      "deadline": "تا فردا"
+    },
+    {
+      "id": "dev-context-d",
+      "kind": "confirmed_decision",
+      "state": "active",
+      "regions": [
+        4
+      ]
+    },
+    {
+      "id": "dev-context-q",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        5
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "code": "conditional_promoted",
+      "slots": [
+        2
+      ]
+    }
+  ]
+}

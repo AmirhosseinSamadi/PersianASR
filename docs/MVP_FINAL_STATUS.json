@@ -1,0 +1,215 @@
+{
+  "date": "2026-11-19",
+  "decision": "controlled offline development demonstration; production blocked",
+  "production_enabled": false,
+  "evidence_root": "external-assets/diagnostics/mvp-final",
+  "native_run": "external-assets/diagnostics/c13c/mvp-final-20261119",
+  "baseline": "external-assets/diagnostics/c13c/postfix-native",
+  "checkpoint": "external-assets\\diagnostics\\mvp-final\\before.zip",
+  "changed_existing_files": [
+    "src/persianasr/meeting.js",
+    "src/persianasr/meeting.py",
+    "src/persianasr/meeting_facts.py",
+    "src/persianasr/studio.css",
+    "src/persianasr/studio.html",
+    "src/persianasr/studio.js",
+    "src/persianasr/studio_meeting.py",
+    "tests/studio_meeting.test.cjs",
+    "tests/studio_recorder.test.cjs",
+    "tests/unit/test_meeting_facts.py",
+    "scripts/analyze_meeting_independent_review.py",
+    "scripts/prepare_meeting_independent_review.py",
+    "docs/meeting-report-history.schema.json",
+    "docs/meeting-report-write.schema.json",
+    "docs/meeting-report.schema.json"
+  ],
+  "new_product_or_test_files": [
+    "scripts/evaluate_mvp_delivery.py"
+  ],
+  "historical_records_checked": 9207,
+  "historical_changes": [],
+  "evaluation": {
+    "cases": 30,
+    "native_provider_runs": 30,
+    "final_display_test": "pure composer replay on the fresh native ledgers, plus two fresh native Studio runs with final passage selection",
+    "by_suite": {
+      "original": {
+        "draft": 6,
+        "evidence_composed": 3
+      },
+      "heldout": {
+        "draft": 8,
+        "evidence_composed": 2
+      },
+      "new_decision_heldout": {
+        "draft": 3,
+        "evidence_composed": 4
+      },
+      "fresh_c": {
+        "evidence_composed": 4
+      }
+    },
+    "accepted_model_drafts": 17,
+    "rejected_prose": 13,
+    "composed_reports": 13,
+    "plain_fallbacks": 0,
+    "unchanged_raw_model_and_audit": 30,
+    "unchanged_extraction": 30,
+    "previously_accepted_regressions": 0,
+    "referenced_regions": 390,
+    "topic_linked_regions": 390,
+    "mechanical_reference_matches": 4,
+    "native_seconds_total": 851.844,
+    "minimum_available_bytes": 1805221888,
+    "peak_vram_mib": 3063.0,
+    "resource_failures": [
+      "real_asr",
+      "owner_notes",
+      "open_assignment"
+    ],
+    "machine_audit_labels_across_attempts": {
+      "supported": 95,
+      "contradicted": 7,
+      "insufficient": 6
+    },
+    "human_unsupported_claim_frequency": null,
+    "human_topic_coverage": null
+  },
+  "demos": [
+    {
+      "job": "543a7be4-1539-4724-aae1-83dd4a681b07",
+      "audio_seconds": 18.0,
+      "asr_core_seconds": 1.0028694000211544,
+      "backend": "faster-whisper/large-v3-turbo",
+      "device": "cuda",
+      "precision": "int8_float16",
+      "mode": "short",
+      "source_revision": 1,
+      "report_versions": 1,
+      "origin": "evidence_composed",
+      "final_state": "needs_review",
+      "checks": {
+        "original_audio_matches": true,
+        "history_valid": true,
+        "source_region_count": 4,
+        "source_regions_in_ledger": 4,
+        "asr_files_compared": 0,
+        "asr_files_changed": [],
+        "edited_summary_links_cleared": null
+      },
+      "llm_seconds": 28.703000000008615,
+      "available_min_bytes": 2616651776,
+      "gpu_peak_mib": 3156.0,
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "prose": "fallback_needs_review",
+      "rejections": [
+        "sentences[0] ['g3', 'g0']: explicit uncertainty/condition lost; sentences[3] ['g3', 'g2']: explicit uncertainty/condition lost; duplicate sentences",
+        "sentences[0] ['g3', 'g0']: new numerical value: 0,3; sentences[0] ['g3', 'g0']: explicit uncertainty/condition lost; sentences[1] ['g2', 'g1']: new numerical value: 1,2"
+      ]
+    },
+    {
+      "job": "9f694505-f056-44a9-8d8d-bc35432ec2fe",
+      "audio_seconds": 122.02133333333333,
+      "asr_core_seconds": 12.944826899998588,
+      "backend": "faster-whisper/large-v3-turbo",
+      "device": "cuda",
+      "precision": "int8_float16",
+      "mode": "long",
+      "source_revision": 1,
+      "report_versions": 2,
+      "origin": "evidence_composed",
+      "final_state": "edited",
+      "checks": {
+        "original_audio_matches": true,
+        "history_valid": true,
+        "source_region_count": 24,
+        "source_regions_in_ledger": 24,
+        "asr_files_compared": 19,
+        "asr_files_changed": [],
+        "edited_summary_links_cleared": true
+      },
+      "llm_seconds": 58.5,
+      "available_min_bytes": 2137894912,
+      "gpu_peak_mib": 3148.0,
+      "placement": [
+        [
+          "37",
+          "37"
+        ]
+      ],
+      "prose": "fallback_needs_review",
+      "rejections": [
+        "Model output/context limit reached; no partial report committed",
+        "sentences[4] ['g11', 'g15']: explicit uncertainty/condition lost; sentences[5] ['g3', 'g11']: explicit uncertainty/condition lost; topic coverage incomplete: g0,g1,g14,g17,g8,g9; required source numbers/alternatives omitted: g9 values=100,3600,6"
+      ]
+    }
+  ],
+  "tests": {
+    "python_passed": 720,
+    "python_skipped": 3,
+    "javascript_passed": 133,
+    "ruff": "passed",
+    "pip_check": "passed"
+  },
+  "independent_review": {
+    "A": {
+      "submitted": 0,
+      "total": 30
+    },
+    "B": {
+      "submitted": 0,
+      "total": 30
+    }
+  },
+  "review_status": "pending",
+  "browser": {
+    "desktop": [
+      1440,
+      900
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "evidence_source_field": "segment-edit-14",
+    "saved_long_revision": 2,
+    "restart_generation_disabled": true,
+    "screenshots": [
+      "external-assets/diagnostics/mvp-final/screens/asr-progress-desktop.jpg",
+      "external-assets/diagnostics/mvp-final/screens/editor-mobile.jpg",
+      "external-assets/diagnostics/mvp-final/screens/library-desktop.jpg",
+      "external-assets/diagnostics/mvp-final/screens/library-empty-desktop.jpg",
+      "external-assets/diagnostics/mvp-final/screens/library-mobile.jpg",
+      "external-assets/diagnostics/mvp-final/screens/recovered-report-desktop.jpg",
+      "external-assets/diagnostics/mvp-final/screens/report-desktop.jpg",
+      "external-assets/diagnostics/mvp-final/screens/report-mobile.jpg",
+      "external-assets/diagnostics/mvp-final/screens/source-mobile.jpg",
+      "external-assets/diagnostics/mvp-final/screens/transcript-desktop.jpg",
+      "external-assets/diagnostics/mvp-final/screens/upload-desktop.jpg",
+      "external-assets/diagnostics/mvp-final/screens/upload-mobile.jpg"
+    ]
+  },
+  "limitations": [
+    "shared-host RAM gate failed on three suite cases and the full-length demonstration",
+    "no independent Persian judgments or consented multi-speaker quality benchmark",
+    "free prose remains unreliable",
+    "in-flight analysis state is process-local",
+    "physical phone, screen reader and microphone not exercised"
+  ],
+  "qa_report": "docs/MVP_FINAL_QA_REPORT.md",
+  "architecture": "docs/MVP_FINAL_ARCHITECTURE.md",
+  "demo_guide": "docs/MVP_DEMO_GUIDE.fa.md",
+  "delivery_archive": "releases/PersianASR-local-MVP-20261119.zip",
+  "restart_api": {
+    "generation_available": false,
+    "origin": "evidence_composed",
+    "revision": 2,
+    "review": "edited",
+    "generation_post": 503
+  }
+}

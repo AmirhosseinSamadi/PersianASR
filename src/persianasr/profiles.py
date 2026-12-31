@@ -187,6 +187,31 @@ def readiness(config: AppConfig, identifier: str) -> dict:
     }
 
 
+def studio_readiness(config: AppConfig, *, isolate_cuda: bool) -> list[dict]:
+    """Keep inactive CUDA runtime handles out of a CPU Studio on Windows."""
+    import subprocess
+    import sys
+
+    cuda = [key for key, p in PROFILES.items() if p.device == "cuda"]
+    if isolate_cuda and sys.platform == "win32" and config.default_file_profile == "small-cpu":
+        try:
+            result = subprocess.run(
+                [sys.executable, "-B", "-m", "persianasr.profile_probe"],
+                input=json.dumps(str(config.file_model_root)).encode(),
+                capture_output=True,
+                check=True,
+                timeout=30,
+                creationflags=subprocess.CREATE_NO_WINDOW,
+            )
+            rows = json.loads(result.stdout)
+            if list(rows) == cuda and all(rows[k]["id"] == k for k in cuda):
+                return [rows[k] if k in rows else readiness(config, k) for k in PROFILES]
+        except (OSError, subprocess.SubprocessError, ValueError, TypeError, KeyError):
+            pass
+    # Support installations without a child module entry point. Still run all checks.
+    return [readiness(config, k) for k in PROFILES]
+
+
 class ChunkExecution(Contract):
     index: int = Field(ge=0)
     device: str

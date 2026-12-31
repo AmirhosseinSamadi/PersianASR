@@ -1,0 +1,154 @@
+{
+  "$defs": {
+    "SourceIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "job_id": {
+          "format": "uuid",
+          "title": "Job Id",
+          "type": "string"
+        },
+        "transcript_id": {
+          "format": "uuid",
+          "title": "Transcript Id",
+          "type": "string"
+        },
+        "draft_revision": {
+          "minimum": 0,
+          "title": "Draft Revision",
+          "type": "integer"
+        },
+        "fingerprint": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Fingerprint",
+          "type": "string"
+        }
+      },
+      "required": [
+        "job_id",
+        "transcript_id",
+        "draft_revision",
+        "fingerprint"
+      ],
+      "title": "SourceIdentity",
+      "type": "object"
+    },
+    "SummaryVersion": {
+      "additionalProperties": false,
+      "properties": {
+        "revision": {
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "report_revision": {
+          "minimum": 1,
+          "title": "Report Revision",
+          "type": "integer"
+        },
+        "report_id": {
+          "format": "uuid",
+          "title": "Report Id",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceIdentity"
+        },
+        "created_at": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?(Z|\\+00:00)$",
+          "title": "Created At",
+          "type": "string"
+        },
+        "template_version": {
+          "const": 1,
+          "title": "Template Version",
+          "type": "integer"
+        },
+        "document_fingerprint": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Document Fingerprint",
+          "type": "string"
+        },
+        "method": {
+          "enum": [
+            "evidence_composed",
+            "native_context_selection"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "model_id": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Model Id"
+        },
+        "context_regions": {
+          "items": {
+            "pattern": "^r-[0-9a-f]{32}$",
+            "type": "string"
+          },
+          "maxLength": 96,
+          "title": "Context Regions",
+          "type": "array"
+        },
+        "review_of": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Review Of"
+        }
+      },
+      "required": [
+        "revision",
+        "report_revision",
+        "report_id",
+        "source",
+        "created_at",
+        "template_version",
+        "document_fingerprint",
+        "method",
+        "model_id",
+        "context_regions",
+        "review_of"
+      ],
+      "title": "SummaryVersion",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "persianasr-meeting-reviewed-summary-history-1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "versions": {
+      "items": {
+        "$ref": "#/$defs/SummaryVersion"
+      },
+      "maxItems": 1024,
+      "title": "Versions",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "versions"
+  ],
+  "title": "SummaryHistory",
+  "type": "object"
+}

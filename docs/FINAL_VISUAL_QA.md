@@ -1,0 +1,22 @@
+# Visual and interaction QA
+
+Tested in the real local Studio in the desktop app's Chromium browser. The initial collection was a separate copy of two saved sessions. Before and after images use the same records. Dimensions below are CSS pixels. [Measurements](../external-assets/diagnostics/final-product/screens/viewports.json)
+
+| Viewport | Heading height before → after | Top of archive before → after | Captures |
+|---|---:|---:|---|
+| 1440 × 900 | 275 → 111 | 408 → 232 | [Before](../external-assets/diagnostics/final-product/screens/before-1440.jpg) · [After](../external-assets/diagnostics/final-product/screens/after-1440.jpg) |
+| 1024 × 768 | 253 → 109 | 386 → 230 | [Before](../external-assets/diagnostics/final-product/screens/before-1024.jpg) · [After](../external-assets/diagnostics/final-product/screens/after-1024.jpg) |
+| 390 × 844 | 225 → 95 | 380 → 250 | [Before](../external-assets/diagnostics/final-product/screens/before-390.jpg) · [After](../external-assets/diagnostics/final-product/screens/after-390.jpg) |
+
+The library shows two columns at desktop/tablet width and one on the phone. Both records fit on the first mobile screen. The measured document width stayed within the viewport in all captures. Long mixed-language passages wrapped and timecodes retained their reading order. The tablet and phone are browser viewport simulations.
+
+| Journey | Observed result |
+|---|---|
+| Search, sort and recovery | Typing Arabic-keyboard «ويرايش» found «ویرایش». An unmatched query displayed the empty result. Sorting by duration placed 122 s ahead of 18 s. Stopping the service and refreshing displayed a recovery message above the retained records. Reloading after restart restored both. [Connection failure](../external-assets/diagnostics/final-product/screens/disconnected-phone.jpg) |
+| New session and input | Fixed a completed, previously opened session causing step three to light up on a new input screen. Rechecked step one. A non-WAV file showed a Persian error with submit disabled. A valid WAV showed a 122 s preview and became eligible for conversion. [Phone input](../external-assets/diagnostics/final-product/screens/upload-phone.jpg) · [Tablet preview](../external-assets/diagnostics/final-product/screens/upload-tablet.jpg) |
+| Processing | One submission created one new job. The screen switched to running with progress and cancellation available. Analysis subsequently showed the speech model being released. [ASR in progress](../external-assets/diagnostics/final-product/screens/processing-tablet.jpg) · [Observed model stages](../external-assets/diagnostics/final-product/demo-stages.json) |
+| Transcript and playback | The timed second-region control sought to 00:07.50 on the copied long meeting. Fixed audio continuing on leaving its player view. The new run returned 24 editable regions. Title and «پردازش‌های» correction survived browser and server restarts. [Transcript](../external-assets/diagnostics/final-product/screens/transcript-desktop.jpg) |
+| Report and evidence | The new report showed rejected prose, an automatically composed summary and pending human review. The opening summary sentence's citation focused `segment-edit-0` with the quoted source text. [Report](../external-assets/diagnostics/final-product/screens/report-desktop.jpg) · [Focused evidence](../external-assets/diagnostics/final-product/screens/source-desktop.jpg) · [Mobile reading](../external-assets/diagnostics/final-product/screens/report-phone.jpg) |
+| Edit and reopen | An empty summary showed «متن خلاصه را وارد کنید». An explicit save persisted the existing summary plus a test note as revision 2. The review checkbox stayed clear. After subsequently correcting the transcript, Studio flagged the older report and blocked review/save against stale source. In the normal configuration the report and note reopened with generation disabled. [Recovered report](../external-assets/diagnostics/final-product/screens/recovered-desktop.jpg) |
+
+The independent Persian review remains open. The test used file input and a simulated mobile viewport. Physical phone keyboards, screen readers, microphone permission prompts and the full range of OS media controls still require device testing. Retry, cancellation, confirmation, revision conflict and report protection also have automated test coverage. The browser walkthrough did not deliberately interrupt a live model midway or delete a meeting.

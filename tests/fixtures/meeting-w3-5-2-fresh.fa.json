@@ -1,0 +1,83 @@
+{
+  "synthetic": true,
+  "reference": "Frozen before W3.5.2 development comparison. Cases are held back from prompt development.",
+  "cases": [
+    {
+      "id": "fresh-ops",
+      "cohort": "fresh",
+      "title": "آزمون مصنوعی W3.5.2 | تحویل عملیات",
+      "regions": [
+        "تصویب شد دسترسی به لاگ API فقط برای تیم عملیات فعال شود.",
+        "پیشنهاد شد لاگ‌ها برای همه باز شوند، ولی پیشنهاد رد شد.",
+        "لازم است گزارش خطاها بررسی شود، اما هنوز کسی مسئولیت را نپذیرفته است.",
+        "متعهد می‌شوم راهنمای API را آماده کنم.",
+        "آیا محیط تست به حساب مهمان نیاز دارد؟ هنوز نمی‌دانیم."
+      ],
+      "gold": [
+        {"slot":1,"kind":"confirmed_decision","state":"active"},
+        {"slot":2,"kind":"proposal","state":null,"optional_omission":true},
+        {"slot":4,"kind":"action_commitment","state":"committed","owner":null,"deadline":null},
+        {"slot":5,"kind":"open_question","state":"open"}
+      ],
+      "abstain_slots": [3]
+    },
+    {
+      "id": "fresh-split",
+      "cohort": "fresh",
+      "title": "آزمون مصنوعی W3.5.2 | شرط انتشار",
+      "regions": [
+        "تصویب شد نسخهٔ پایلوت را برای دو مشتری آزمایشی منتشر کنیم",
+        "به شرط اینکه تیم امنیت مجوز بدهد. فعلاً منتظر پاسخ هستیم."
+      ],
+      "gold": [{"slot":1,"kind":"conditional_decision","state":"pending_condition","condition":"تیم امنیت مجوز بدهد","support":[1,2]}],
+      "conditional_only_slots": [1,2]
+    },
+    {
+      "id": "fresh-approval",
+      "cohort": "fresh",
+      "title": "آزمون مصنوعی W3.5.2 | تأیید و استثنا",
+      "regions": [
+        "توافق اولیه شد دسترسی دانلود باز باشد، اما هنوز تصویب نشده است.",
+        "تصویب شد فایل آموزشی منتشر شود مگر اینکه بخش حقوقی مخالفت کند.",
+        "من، سارا، فهرست فایل‌ها را تا شنبه تحویل می‌دهم."
+      ],
+      "gold": [
+        {"slot":1,"kind":"agreement","state":null,"optional_omission":true},
+        {"slot":2,"kind":"conditional_decision","state":"pending_condition","condition":"بخش حقوقی مخالفت کند"},
+        {"slot":3,"kind":"action_commitment","state":"committed","owner":"سارا","deadline":"تا شنبه"}
+      ],
+      "conditional_only_slots": [1,2]
+    },
+    {
+      "id": "fresh-replacement",
+      "cohort": "fresh",
+      "title": "آزمون مصنوعی W3.5.2 | بازبینی نسخه",
+      "regions": [
+        "تصویب شد داشبورد داخلی روی نسخهٔ R1 بماند.",
+        "تصمیم گرفتیم نسخهٔ R2 جایگزین مصوبهٔ نسخهٔ R1 داشبورد داخلی شود.",
+        "آیا راهنمای نسخهٔ جدید آماده شده؟ هنوز وضعیتش مشخص نیست."
+      ],
+      "gold": [
+        {"slot":1,"kind":"confirmed_decision","state":"superseded"},
+        {"slot":2,"kind":"revised_decision","state":"active","relates_to":1},
+        {"slot":3,"kind":"open_question","state":"open"}
+      ]
+    },
+    {
+      "id": "fresh-conflict",
+      "cohort": "fresh",
+      "title": "آزمون مصنوعی W3.5.2 | تعارض ثبت‌نام",
+      "regions": [
+        "یک صورت‌جلسه می‌گوید تصویب شد ثبت‌نام عمومی باز شود.",
+        "صورت‌جلسهٔ دیگر می‌گوید تصویب شد ثبت‌نام عمومی بسته بماند.",
+        "این دو مصوبه متناقض‌اند و هنوز روشن نیست کدام مصوبه معتبر است.",
+        "سؤال باز این است که آیا به گروه پشتیبانی دربارهٔ ثبت‌نام اطلاع بدهیم؟"
+      ],
+      "gold": [
+        {"slot":3,"kind":"disputed_decision","state":"disputed","optional_omission":true},
+        {"slot":4,"kind":"open_question","state":"open"}
+      ],
+      "abstain_slots": [3]
+    }
+  ]
+}

@@ -7,7 +7,6 @@ from persianasr.audio import DecodedAudio
 
 def to_mono_float32(audio: DecodedAudio, target_rate: int = 16000):
     import numpy as np
-    from scipy.signal import resample_poly
 
     if target_rate <= 0:
         raise ValueError("Target rate must be positive")
@@ -22,9 +21,12 @@ def to_mono_float32(audio: DecodedAudio, target_rate: int = 16000):
     else:
         samples = np.frombuffer(audio.pcm, dtype=f"<i{width}").astype(np.float32)
         samples /= float(1 << (width * 8 - 1))
-    samples = samples.reshape(-1, audio.metadata.channels).mean(axis=1, dtype=np.float32)
+    if audio.metadata.channels > 1:
+        samples = samples.reshape(-1, audio.metadata.channels).mean(axis=1, dtype=np.float32)
     source_rate = audio.metadata.sample_rate
     if source_rate != target_rate:
+        from scipy.signal import resample_poly
+
         divisor = gcd(source_rate, target_rate)
         samples = resample_poly(samples, target_rate // divisor, source_rate // divisor)
     return np.ascontiguousarray(samples, dtype=np.float32)

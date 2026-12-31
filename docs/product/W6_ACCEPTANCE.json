@@ -1,0 +1,97 @@
+{
+  "stage": "W6",
+  "date": "2026-12-14",
+  "version": "0.9.0",
+  "release": "HOLD 1.0 RC1",
+  "head": "37e356e65f39590549fb28d7b8e41a55ebadb284",
+  "baseline": "w6/baseline.json",
+  "delta": "w6/delta.json",
+  "verdicts": {
+    "engineering_stability": "regressions_pass_native_memory_hold",
+    "product_usability": "pass_controlled_reopened_synthetic_job",
+    "packaging": "private_wheel_pass_distribution_hold",
+    "semantic_qualification": "blocked",
+    "real_world_audio_qualification": "blocked",
+    "release_readiness": "hold"
+  },
+  "regression": {
+    "python_collected": 955,
+    "default_pass": 944,
+    "default_deselected": 11,
+    "complement_pass": 7,
+    "complement_skip": 4,
+    "python_failed": 0,
+    "js_pass": 139,
+    "js_failed": 0,
+    "websockets": "15.0.1",
+    "skipped": [
+      "GPU authorized audio",
+      "real Persian ASR",
+      "FFmpeg roundtrip",
+      "FFmpeg corrupt media"
+    ],
+    "logs": [
+      "w6/python.txt",
+      "w6/extra.txt",
+      "w6/js.txt"
+    ]
+  },
+  "native_attempt": {
+    "status": "failed_resource_gate",
+    "source": "synthetic garden WAV",
+    "profile": "small-cpu",
+    "minimum_available_bytes": 1985781760,
+    "required_bytes": 2147483648,
+    "peak_working_set_bytes": 1048633344,
+    "log": "w6/operator.log"
+  },
+  "ui": {
+    "receipt": "w6/reopen/browser-run.json",
+    "source": "retained P5 synthetic native result in isolated copy",
+    "screenshots": 17,
+    "minimum_available_bytes": 2703962112,
+    "alias_verified": true,
+    "restart_identical_markdown_sha256": "aa203eb31a4d102383ae52949d53a3b8ee75f27682bd66a00109ad23fc00fa44",
+    "new_asr_in_replay": false
+  },
+  "exports": {
+    "p5_recorded_hashes_verified": true,
+    "layout_only_rows": 36,
+    "chrome_pages": 4,
+    "word_pages": 3,
+    "native_dialog_tested": false
+  },
+  "packaging": {
+    "wheel": {
+      "name": "persianasr-0.9.0-py3-none-any.whl",
+      "bytes": 4507798,
+      "sha256": "98cc2946f801775b7ea47c7bfb1092ed3619604b43c673fabd5e6405e6e2b596",
+      "identical_builds": 2
+    },
+    "inventory": "w6/inventory.json",
+    "model_groups_bytes": 4637683418,
+    "installer_bytes": null,
+    "second_machine": false,
+    "license_clearance": false
+  },
+  "natural": {
+    "authorized_cases": 0,
+    "independent_reviews": 0,
+    "speaker_pilot_seconds": 120,
+    "wer": null,
+    "der": null
+  },
+  "policy": {
+    "new_downloads": false,
+    "ordinary_extraction": false,
+    "activation": "proposal_only",
+    "w39": "candidate_not_selected",
+    "published": false,
+    "tagged": false
+  },
+  "docs": [
+    "W6_RELEASE_CANDIDATE.md",
+    "W6_WINDOWS.md",
+    "W6_QUICKSTART.fa.md"
+  ]
+}

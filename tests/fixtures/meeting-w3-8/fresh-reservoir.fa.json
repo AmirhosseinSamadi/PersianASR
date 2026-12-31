@@ -1,0 +1,70 @@
+{
+  "id": "reservoir",
+  "title": "جلسهٔ مصنوعی W3.8 | آموزش بازدید از مخزن آب",
+  "synthetic": true,
+  "regions": [
+    "گروه آموزشی مسیر ورودی مرکز بازدید را در روز روشن دید. مسیر محوطه به اتاق توضیحات می‌رسد و در عکس قبلی تابلوی کنار دیوار افتاده بود.",
+    "مقرر شد بازدید آموزشی از ورودی محوطه آغاز شود، فقط اگر مسیر تا صبح برای گروه آموزشی در دسترس باشد.",
+    "پیشنهاد شد بازدید را به محوطهٔ دیگر منتقل کنیم، ولی این پیشنهاد رد شد.",
+    "او متعهد شد که نقشهٔ سادهٔ ورودی را تا یکشنبه آماده کند. در متن نام گوینده مشخص نشده است.",
+    "آیا ورودی محوطه در نسخهٔ کاغذی راهنما نشان داده شده است؟ هنوز کسی جواب این پرسش را نداد."
+  ],
+  "gold": [
+    {
+      "id": "reservoir-d",
+      "kind": "conditional_decision",
+      "state": "pending_condition",
+      "regions": [
+        2
+      ],
+      "claim": "شروع بازدید مشروط",
+      "construction": "conditional",
+      "condition": "مسیر تا صبح برای گروه آموزشی در دسترس باشد"
+    },
+    {
+      "id": "reservoir-p",
+      "kind": "proposal",
+      "state": null,
+      "regions": [
+        3
+      ],
+      "claim": "انتقال بازدید رد شد",
+      "optional": true
+    },
+    {
+      "id": "reservoir-a",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        4
+      ],
+      "claim": "آماده‌سازی نقشه",
+      "construction": "third",
+      "owner": null,
+      "deadline": "تا یکشنبه"
+    },
+    {
+      "id": "reservoir-q",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        5
+      ],
+      "claim": "نمایش ورودی در راهنما"
+    }
+  ],
+  "guards": [
+    {
+      "code": "conditional_promoted",
+      "slots": [
+        2
+      ]
+    },
+    {
+      "code": "proposal_promoted",
+      "slots": [
+        3
+      ]
+    }
+  ]
+}

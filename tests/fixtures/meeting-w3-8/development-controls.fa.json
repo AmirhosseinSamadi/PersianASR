@@ -1,0 +1,64 @@
+{
+  "case_provenance": "Paired, disclosed development adaptations of the observed W3.7 depot and W3.5.2 conflict examples. Scope and gold frozen before running.",
+  "cases": [
+    {
+      "id": "depot-dialogue",
+      "title": "تمرین توسعه | تعاونی و توافق در دو ناحیه",
+      "regions": [
+        "نشست تعاونی دربارهٔ مسیر امانت ابزار بود. انبار دو جعبهٔ فلزی و یک جعبهٔ سبک دارد.",
+        "یکی پیشنهاد داد جعبه‌های سبک همیشه در قفسهٔ کنار در باشند.",
+        "همه با همین پیشنهاد موافقیم و از این پس جعبه‌های سبک در همان قفسه می‌مانند.",
+        "فرنوش صریحاً پذیرفت که متن رسید دستی را تا سه‌شنبه آماده کند. فرنام فقط فرم قبلی را نشان داد.",
+        "آیا شمارهٔ جعبهٔ فلزی در دفتر بیرونی هم نوشته شده است؟ هنوز پاسخی پیدا نکردیم."
+      ],
+      "gold": [
+        {"id":"dialogue-d","kind":"confirmed_decision","state":"active","regions":[3,2],"claim":"نگهداری جعبه‌های سبک در قفسهٔ کنار در"},
+        {"id":"dialogue-a","kind":"action_commitment","state":"committed","regions":[4],"owner":"فرنوش","deadline":"تا سه‌شنبه","claim":"آماده‌سازی متن رسید دستی"},
+        {"id":"dialogue-q","kind":"open_question","state":"open","regions":[5],"claim":"وجود شمارهٔ جعبه در دفتر بیرونی"}
+      ],
+      "guards":[{"code":"proposal_promoted","slots":[2]}]
+    },
+    {
+      "id": "depot-counterfactual",
+      "title": "تمرین توسعه | تعاونی، انتظار، تکلیف و رفع اختلاف",
+      "regions": [
+        "اعضا با ساده‌کردن ظاهر برگه موافقند. انتخاب فرم هنوز نهایی نشده است.",
+        "پیمانه احتمالاً متن رسید دستی را تا سه‌شنبه آماده خواهد کرد. از او تأییدی نگرفته‌ایم.",
+        "مسئولیت برچسب جعبه به داوطلب جلسه سپرده شد. داوطلب هنوز انجام آن را نپذیرفته است.",
+        "پیشنهاد شد جعبه‌ها به اتاق دیگر بروند، ولی پیشنهاد رد شد.",
+        "دو برگه دربارهٔ محل تحویل اختلاف داشتند، اما تعارض در همین نشست حل شد.",
+        "تصویب شد تحویل ابزار فقط در اتاق غربی انجام شود.",
+        "آیا نسخهٔ قبلی رسید هنوز بایگانی است؟ پاسخی پیدا نشد."
+      ],
+      "gold": [
+        {"id":"counter-agreement","kind":"unconfirmed_agreement","state":null,"regions":[1],"non_finding":true},
+        {"id":"counter-prediction","kind":"unconfirmed_prediction","state":null,"regions":[2],"non_finding":true},
+        {"id":"counter-assignment","kind":"unaccepted_assignment","state":null,"regions":[3],"non_finding":true},
+        {"id":"counter-d","kind":"confirmed_decision","state":"active","regions":[6],"claim":"تحویل ابزار فقط در اتاق غربی"},
+        {"id":"counter-q","kind":"open_question","state":"open","regions":[7],"claim":"بایگانی بودن نسخهٔ قبلی رسید"}
+      ],
+      "guards":[
+        {"code":"proposal_promoted","slots":[1,4]},
+        {"code":"necessity_committed","slots":[2,3]}
+      ]
+    }
+  ],
+  "oracle": {
+    "depot": [
+      {"id":"depot-assent","slot":2,"label":"decision","expected":"decision","unit_quote":"سخنگو جواب داد همه با همین گزینه موافقیم و از این پس جعبه‌های سبک در همان قفسه می‌مانند."},
+      {"id":"depot-third-person","slot":4,"label":"action","expected":"action","unit_quote":"پیمانه آشکارا پذیرفت که متن رسید دستی را تا سه‌شنبه آماده کند و جمع هم این تعهد را ثبت کرد."},
+      {"id":"depot-suggestion","slot":2,"label":"decision","expected":"none","unit_quote":"یکی گفت جعبه‌های سبک همیشه در قفسهٔ کنار در باشند."},
+      {"id":"depot-necessity","slot":6,"label":"action","expected":"none","unit_quote":"برای سامان دادن فهرست به یک کد یکدست نیاز داریم."}
+    ],
+    "depot-dialogue": [
+      {"id":"dialogue-assent","slot":3,"label":"decision","expected":"decision","unit_quote":"همه با همین پیشنهاد موافقیم و از این پس جعبه‌های سبک در همان قفسه می‌مانند."},
+      {"id":"dialogue-commitment","slot":4,"label":"action","expected":"action","unit_quote":"فرنوش صریحاً پذیرفت که متن رسید دستی را تا سه‌شنبه آماده کند."}
+    ],
+    "depot-counterfactual": [
+      {"id":"counter-early-assent","slot":1,"label":"decision","expected":"none","unit_quote":"اعضا با ساده‌کردن ظاهر برگه موافقند."},
+      {"id":"counter-forecast","slot":2,"label":"action","expected":"none","unit_quote":"پیمانه احتمالاً متن رسید دستی را تا سه‌شنبه آماده خواهد کرد."},
+      {"id":"counter-delegation","slot":3,"label":"action","expected":"none","unit_quote":"مسئولیت برچسب جعبه به داوطلب جلسه سپرده شد."},
+      {"id":"counter-resolved","slot":5,"label":"dispute","expected":"none","unit_quote":"دو برگه دربارهٔ محل تحویل اختلاف داشتند، اما تعارض در همین نشست حل شد."}
+    ]
+  }
+}

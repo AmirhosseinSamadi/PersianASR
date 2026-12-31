@@ -1,0 +1,93 @@
+{
+  "milestone": "W3.6 reviewed meeting summarization",
+  "date": "2026-12-07",
+  "verdict": "pass_controlled_offline_studio",
+  "scope": "Single-user Windows Studio, synthetic Persian meeting and bounded native excerpt selection",
+  "report": "docs/product/W3_6_MEETING_SUMMARIZATION.md",
+  "deliverables": {
+    "native_reviewed_persian_sample": "outputs/w3_6-2026-12-07-verified/native-reviewed-report.fa.md",
+    "regenerated_reviewed_persian_sample": "outputs/w3_6-2026-12-07-verified/regenerated-reviewed-report.fa.md",
+    "desktop_executive_evidence": "outputs/w3_6-2026-12-07-verified/w36-executive-evidence-1440x900.png",
+    "mobile_source_drawer": "outputs/w3_6-2026-12-07-verified/w36-mobile-context-390x844.png",
+    "historical_summary": "outputs/w3_6-2026-12-07-verified/w36-history-1440x900.png",
+    "schemas": [
+      "docs/meeting-reviewed-summary-v1-history.schema.json",
+      "docs/meeting-reviewed-summary-v1-write.schema.json"
+    ]
+  },
+  "summarization": {
+    "authoritative_input": "Active individually accepted findings from the selected approved W1.1 revision",
+    "output_sections": [
+      "executive_summary",
+      "detailed_meeting_report",
+      "topic_notes",
+      "decision_overview",
+      "action_overview",
+      "unresolved_questions"
+    ],
+    "context_policy": "authorized literal transcript excerpts displayed separately from accepted findings",
+    "studio_default": "deterministic evidence-composed report, explicit user action",
+    "approval": "explicit and separate summary review before export",
+    "invalidation_regeneration_and_history": "passed",
+    "document_fingerprints_verified": true,
+    "canonical_schema_changed": false,
+    "canonical_approved_report_and_source_snapshot_preserved": true
+  },
+  "native": {
+    "run": "outputs/w3_6-2026-12-07-verified/native/result.json",
+    "raw_responses": "outputs/w3_6-2026-12-07-verified/native/native-responses.json",
+    "frozen_input": "outputs/w3_6-2026-12-07-verified/qualified-input.json",
+    "model": "Qwen3-4B Q4_K_M",
+    "runtime": "llama.cpp b12244 CUDA",
+    "regions": 36,
+    "topics": 3,
+    "chunks_completed": 8,
+    "context_tokens": 4096,
+    "cuda_layers": 37,
+    "input_tokens": 2336,
+    "output_tokens": 48,
+    "median_completion_ms": 320.5,
+    "maximum_completion_ms": 359.0,
+    "gpu_limit_mib": 3584,
+    "peak_gpu_mib": 3063,
+    "minimum_ram_limit_bytes": 2147483648,
+    "minimum_available_ram_bytes": 4454653952,
+    "released": true,
+    "offline": true,
+    "resource_limits_passed": true
+  },
+  "acceptance_evidence": {
+    "source_conformance": "outputs/w3_6-2026-12-07-verified/source-conformance.json",
+    "browser": "outputs/w3_6-2026-12-07-verified/browser-acceptance.json",
+    "native_sample_approved_fact_count": 8,
+    "regenerated_sample_approved_fact_count": 9,
+    "fact_citations_checked": 17,
+    "context_quotes_checked": 16,
+    "rejected_finding_reintroduced": false,
+    "production_semantic_reliability_claimed": false,
+    "independent_human_review_completed": false,
+    "real_asr_quality_qualified": false,
+    "physical_mobile_qualified": false
+  },
+  "regression": {
+    "python_default_passed": 908,
+    "python_deselected_by_default_markers": 11,
+    "studio_javascript_passed": 139,
+    "w2_browser": "A-L passed",
+    "p1_browser": "passed on replay and manual paths"
+  },
+  "research_preservation": {
+    "new_model_downloads": 0,
+    "both_model_hashes_verified": true,
+    "w3_9_verdict": "candidate_not_selected",
+    "ordinary_production_model_generation_activated": false,
+    "new_cloud_dependencies": false
+  },
+  "remaining_release_blockers": [
+    "Independent Persian review and consented real ASR transcript qualification",
+    "Long-meeting ingestion, playback, and sustained RAM and commit qualification",
+    "Second-machine Windows and physical mobile qualification",
+    "FFmpeg and ffprobe coverage, CI suite selection, distribution provenance, and artifact hygiene",
+    "Separate approval for ordinary model generation"
+  ]
+}

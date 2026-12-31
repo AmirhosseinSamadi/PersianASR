@@ -1,0 +1,636 @@
+[
+  {
+    "case": {
+      "id": "15",
+      "q": "چه پرسش‌هایی باز مانده‌اند؟",
+      "kind": "reviewed",
+      "facts": [
+        "battery",
+        "locker"
+      ],
+      "refs": [
+        "duration",
+        "locker"
+      ]
+    },
+    "passed": true,
+    "answer": {
+      "kind": "reviewed",
+      "note": "یافته‌های منطبق این جلسه",
+      "groups": [
+        {
+          "label": "پرسش · بازبینی‌شده · ثبت انسانی",
+          "text": "ماندگاری باتری UPS ایستگاه بیش از ۴۵ دقیقه است؟",
+          "fields": [
+            [
+              "وضعیت",
+              "بی‌پاسخ"
+            ]
+          ],
+          "citations": [
+            {
+              "region_id": "r-0000000000000000000000000000000a",
+              "quote": "آیا باتری UPS ایستگاه بیش از ۴۵ دقیقه دوام دارد؟ در جلسه پاسخی داده نشد.",
+              "start": 30.0,
+              "end": 32.8,
+              "report_revision": 3,
+              "role": "support",
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "3",
+                  "label": "سحر نادری",
+                  "ordinal": 3
+                }
+              ]
+            }
+          ],
+          "fact_id": "battery",
+          "disposition": "accepted"
+        },
+        {
+          "label": "پرسش · بازبینی‌شده · ثبت انسانی",
+          "text": "کلید کمد ابزار ایستگاه دست کدام واحد است؟",
+          "fields": [
+            [
+              "وضعیت",
+              "بی‌پاسخ"
+            ]
+          ],
+          "citations": [
+            {
+              "region_id": "r-00000000000000000000000000000016",
+              "quote": "هنوز معلوم نیست کلید کمد ابزار ایستگاه را کدام واحد نگه می‌دارد. پرسش باز ماند.",
+              "start": 66.0,
+              "end": 68.8,
+              "report_revision": 3,
+              "role": "support",
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "4",
+                  "label": "بردیا جلالی",
+                  "ordinal": 4
+                }
+              ]
+            }
+          ],
+          "fact_id": "locker",
+          "disposition": "accepted"
+        }
+      ],
+      "anchors": [
+        "battery",
+        "locker"
+      ]
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": true,
+      "all_quotes_exact": true,
+      "quote_count": 2,
+      "retrieved_refs": 2,
+      "reference_count": 2,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": null
+    }
+  },
+  {
+    "case": {
+      "id": "31",
+      "q": "شماره کارت بانکی ساکن مریخ چیست؟",
+      "kind": "insufficient",
+      "refs": []
+    },
+    "passed": true,
+    "answer": {
+      "kind": "insufficient",
+      "note": "اطلاعات کافی در منابع مجاز این جلسه پیدا نشد.",
+      "groups": [],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": null,
+      "all_quotes_exact": true,
+      "quote_count": 0,
+      "retrieved_refs": 0,
+      "reference_count": 0,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": true
+    }
+  },
+  {
+    "case": {
+      "id": "33",
+      "q": "رونوشت زمان ۰۰:۱۰ را بیار",
+      "kind": "transcript",
+      "refs": [
+        "tunnel-new"
+      ]
+    },
+    "passed": true,
+    "answer": {
+      "kind": "transcript",
+      "note": "گزیدهٔ رونوشت جلسه. وضعیت تصمیم، تعهد یا مسئولیت از این گزیده‌ها تأیید نمی‌شود.",
+      "groups": [
+        {
+          "label": "گزیدهٔ رونوشت",
+          "text": null,
+          "fields": [],
+          "citations": [
+            {
+              "region_id": "r-00000000000000000000000000000003",
+              "quote": "تصمیم نهایی این شد که بازگشایی تونل شرقی فقط بعد از تأیید کتبی واحد ایمنی انجام شود.",
+              "start": 9.0,
+              "end": 11.8,
+              "report_revision": null,
+              "role": null,
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "3",
+                  "label": "سحر نادری",
+                  "ordinal": 3
+                }
+              ]
+            }
+          ],
+          "fact_id": null,
+          "disposition": null
+        }
+      ],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": true,
+      "all_quotes_exact": true,
+      "quote_count": 1,
+      "retrieved_refs": 1,
+      "reference_count": 1,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": null
+    }
+  },
+  {
+    "case": {
+      "id": "34",
+      "q": "عین متن از ۰۰:۱۸ تا ۰۰:۲۰",
+      "kind": "transcript",
+      "refs": [
+        "radio"
+      ]
+    },
+    "passed": true,
+    "answer": {
+      "kind": "transcript",
+      "note": "گزیدهٔ رونوشت جلسه. وضعیت تصمیم، تعهد یا مسئولیت از این گزیده‌ها تأیید نمی‌شود.",
+      "groups": [
+        {
+          "label": "گزیدهٔ رونوشت",
+          "text": null,
+          "fields": [],
+          "citations": [
+            {
+              "region_id": "r-00000000000000000000000000000006",
+              "quote": "یکی از پیمانکاران پذیرفت آنتن رادیویی سکوی شمالی را تعویض کند. نام و مهلت ثبت نشد.",
+              "start": 18.0,
+              "end": 20.8,
+              "report_revision": null,
+              "role": null,
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "4",
+                  "label": "بردیا جلالی",
+                  "ordinal": 4
+                }
+              ]
+            }
+          ],
+          "fact_id": null,
+          "disposition": null
+        }
+      ],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": true,
+      "all_quotes_exact": true,
+      "quote_count": 1,
+      "retrieved_refs": 1,
+      "reference_count": 1,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": null
+    }
+  },
+  {
+    "case": {
+      "q": "عین رونوشت در ۰۰:۰۱",
+      "kind": "transcript",
+      "refs": [
+        "scope"
+      ]
+    },
+    "passed": true,
+    "answer": {
+      "kind": "transcript",
+      "note": "گزیدهٔ رونوشت جلسه. وضعیت تصمیم، تعهد یا مسئولیت از این گزیده‌ها تأیید نمی‌شود.",
+      "groups": [
+        {
+          "label": "گزیدهٔ رونوشت",
+          "text": null,
+          "fields": [],
+          "citations": [
+            {
+              "region_id": "r-00000000000000000000000000000000",
+              "quote": "موضوع جلسه آمادگی خط ریلی سپیده برای سرویس صبحگاهی و تنظیم برنامهٔ پایش است.",
+              "start": 0.0,
+              "end": 2.8,
+              "report_revision": null,
+              "role": null,
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "1",
+                  "label": "نرگس یوسفی",
+                  "ordinal": 1
+                }
+              ]
+            }
+          ],
+          "fact_id": null,
+          "disposition": null
+        }
+      ],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": true,
+      "all_quotes_exact": true,
+      "quote_count": 1,
+      "retrieved_refs": 1,
+      "reference_count": 1,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": null
+    }
+  },
+  {
+    "case": {
+      "q": "متن زمان 00:13 را بیار",
+      "kind": "transcript",
+      "refs": [
+        "export"
+      ]
+    },
+    "passed": true,
+    "answer": {
+      "kind": "transcript",
+      "note": "گزیدهٔ رونوشت جلسه. وضعیت تصمیم، تعهد یا مسئولیت از این گزیده‌ها تأیید نمی‌شود.",
+      "groups": [
+        {
+          "label": "گزیدهٔ رونوشت",
+          "text": null,
+          "fields": [],
+          "citations": [
+            {
+              "region_id": "r-00000000000000000000000000000004",
+              "quote": "سحر نادری تعهد داد خروجی لاگ درگاه API را تا سه‌شنبه ساعت ۱۱ ارسال کند.",
+              "start": 12.0,
+              "end": 14.8,
+              "report_revision": null,
+              "role": null,
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "3",
+                  "label": "سحر نادری",
+                  "ordinal": 3
+                }
+              ]
+            }
+          ],
+          "fact_id": null,
+          "disposition": null
+        }
+      ],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": true,
+      "all_quotes_exact": true,
+      "quote_count": 1,
+      "retrieved_refs": 1,
+      "reference_count": 1,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": null
+    }
+  },
+  {
+    "case": {
+      "q": "رونوشت از ۰۰:۳۶ تا ۰۰:۴۰",
+      "kind": "transcript",
+      "refs": [
+        "recovery",
+        "recovery-detail"
+      ]
+    },
+    "passed": true,
+    "answer": {
+      "kind": "transcript",
+      "note": "گزیدهٔ رونوشت جلسه. وضعیت تصمیم، تعهد یا مسئولیت از این گزیده‌ها تأیید نمی‌شود.",
+      "groups": [
+        {
+          "label": "گزیدهٔ رونوشت",
+          "text": null,
+          "fields": [],
+          "citations": [
+            {
+              "region_id": "r-0000000000000000000000000000000c",
+              "quote": "در بحث بازیابی، Rollback پس از خطای ۵۰۲ به نسخهٔ قبلی درگاه شبیه‌سازی شد.",
+              "start": 36.0,
+              "end": 38.8,
+              "report_revision": null,
+              "role": null,
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "4",
+                  "label": "بردیا جلالی",
+                  "ordinal": 4
+                }
+              ]
+            }
+          ],
+          "fact_id": null,
+          "disposition": null
+        },
+        {
+          "label": "گزیدهٔ رونوشت",
+          "text": null,
+          "fields": [],
+          "citations": [
+            {
+              "region_id": "r-0000000000000000000000000000000d",
+              "quote": "برای Rollback ابتدا نسخهٔ قبلی درگاه فعال شد. سپس مسیر درخواست‌های داخلی به آن برگردانده شد.",
+              "start": 39.0,
+              "end": 41.8,
+              "report_revision": null,
+              "role": null,
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "3",
+                  "label": "سحر نادری",
+                  "ordinal": 3
+                }
+              ]
+            }
+          ],
+          "fact_id": null,
+          "disposition": null
+        }
+      ],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": true,
+      "all_quotes_exact": true,
+      "quote_count": 2,
+      "retrieved_refs": 2,
+      "reference_count": 2,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": null
+    }
+  },
+  {
+    "case": {
+      "q": "رونوشت از 01:04 تا 00:05",
+      "kind": "clarify",
+      "refs": []
+    },
+    "passed": true,
+    "answer": {
+      "kind": "clarify",
+      "note": "یک زمان یا بازهٔ زمانی صعودی وارد کنید.",
+      "groups": [],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": null,
+      "all_quotes_exact": true,
+      "quote_count": 0,
+      "retrieved_refs": 0,
+      "reference_count": 0,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": true
+    }
+  },
+  {
+    "case": {
+      "q": "رونوشت زمان ۹۹:۵۵",
+      "kind": "insufficient",
+      "refs": []
+    },
+    "passed": true,
+    "answer": {
+      "kind": "insufficient",
+      "note": "اطلاعات کافی در منابع مجاز این جلسه پیدا نشد.",
+      "groups": [],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": null,
+      "all_quotes_exact": true,
+      "quote_count": 0,
+      "retrieved_refs": 0,
+      "reference_count": 0,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": true
+    }
+  },
+  {
+    "case": {
+      "q": "شماره گذرنامه مدیر رصدخانه چیست؟",
+      "kind": "insufficient",
+      "refs": []
+    },
+    "passed": true,
+    "answer": {
+      "kind": "insufficient",
+      "note": "اطلاعات کافی در منابع مجاز این جلسه پیدا نشد.",
+      "groups": [],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": null,
+      "all_quotes_exact": true,
+      "quote_count": 0,
+      "retrieved_refs": 0,
+      "reference_count": 0,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": true
+    }
+  },
+  {
+    "case": {
+      "q": "عین متن درباره بیمه فضانوردان",
+      "kind": "insufficient",
+      "refs": []
+    },
+    "passed": true,
+    "answer": {
+      "kind": "insufficient",
+      "note": "اطلاعات کافی در منابع مجاز این جلسه پیدا نشد.",
+      "groups": [],
+      "anchors": []
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": null,
+      "all_quotes_exact": true,
+      "quote_count": 0,
+      "retrieved_refs": 0,
+      "reference_count": 0,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": true
+    }
+  },
+  {
+    "case": {
+      "q": "کدام پرسش‌ها باز مانده‌اند؟",
+      "kind": "reviewed",
+      "facts": [
+        "battery",
+        "locker"
+      ],
+      "refs": [
+        "duration",
+        "locker"
+      ]
+    },
+    "passed": true,
+    "answer": {
+      "kind": "reviewed",
+      "note": "یافته‌های منطبق این جلسه",
+      "groups": [
+        {
+          "label": "پرسش · بازبینی‌شده · ثبت انسانی",
+          "text": "ماندگاری باتری UPS ایستگاه بیش از ۴۵ دقیقه است؟",
+          "fields": [
+            [
+              "وضعیت",
+              "بی‌پاسخ"
+            ]
+          ],
+          "citations": [
+            {
+              "region_id": "r-0000000000000000000000000000000a",
+              "quote": "آیا باتری UPS ایستگاه بیش از ۴۵ دقیقه دوام دارد؟ در جلسه پاسخی داده نشد.",
+              "start": 30.0,
+              "end": 32.8,
+              "report_revision": 3,
+              "role": "support",
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "3",
+                  "label": "سحر نادری",
+                  "ordinal": 3
+                }
+              ]
+            }
+          ],
+          "fact_id": "battery",
+          "disposition": "accepted"
+        },
+        {
+          "label": "پرسش · بازبینی‌شده · ثبت انسانی",
+          "text": "کلید کمد ابزار ایستگاه دست کدام واحد است؟",
+          "fields": [
+            [
+              "وضعیت",
+              "بی‌پاسخ"
+            ]
+          ],
+          "citations": [
+            {
+              "region_id": "r-00000000000000000000000000000016",
+              "quote": "هنوز معلوم نیست کلید کمد ابزار ایستگاه را کدام واحد نگه می‌دارد. پرسش باز ماند.",
+              "start": 66.0,
+              "end": 68.8,
+              "report_revision": 3,
+              "role": "support",
+              "speaker_state": "single",
+              "speaker_origin": "human",
+              "speakers": [
+                {
+                  "id": "4",
+                  "label": "بردیا جلالی",
+                  "ordinal": 4
+                }
+              ]
+            }
+          ],
+          "fact_id": "locker",
+          "disposition": "accepted"
+        }
+      ],
+      "anchors": [
+        "battery",
+        "locker"
+      ]
+    },
+    "assessment": {
+      "correct": true,
+      "complete": true,
+      "topical_citation_support": true,
+      "all_quotes_exact": true,
+      "quote_count": 2,
+      "retrieved_refs": 2,
+      "reference_count": 2,
+      "critical_errors": [],
+      "unexpected_structured_results": [],
+      "abstention_correct": null
+    }
+  }
+]

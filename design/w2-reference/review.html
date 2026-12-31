@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مرور طراحی PersianASR · W2.0.2</title>
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="precision.css"><link rel="stylesheet" href="review.css">
+</head>
+<body class="design-review">
+  <a class="skip-link" href="#review-content">پرش به مرور طراحی</a>
+  <header class="review-nav"><div class="review-wrap">
+    <a class="review-brand" href="index.html"><bdi>PersianASR</bdi><span>مرور طراحی</span></a>
+    <a class="button compact" href="index.html">باز کردن استودیو ←</a>
+  </div></header>
+  <main id="review-content" class="review-wrap" tabindex="-1">
+    <section class="review-hero" aria-labelledby="review-title">
+      <div class="review-kicker"><bdi>W2.0.2</bdi><span></span><bdi>Cobalt Precision</bdi></div>
+      <h1 id="review-title">فضای کار مرور جلسه</h1>
+      <p>تصمیم، نقل‌قول و موقعیت آن در جلسه به هم متصل‌اند. راهنمای حاضر شواهد طراحی و شرایطی را ثبت می‌کند که برای تأیید انسانی باید دیده و آزموده شوند.</p>
+      <div class="review-jumps"><a href="#audit">قبل و بعد</a><a href="#studies">مطالعه‌ها</a><a href="#workflows">مسیرها</a><a href="#system">سیستم طراحی</a><a href="#verification">آزمون</a><a href="#benchmarks">ارزیابی رقابتی</a></div>
+    </section>
+
+    <section class="review-section" id="audit">
+      <h2>ممیزی پیش از بازطراحی</h2>
+      <p>مرور مستقل از قاب واقعی نسخهٔ پیشین در ۱۹۲۰×۱۰۸۰ شروع شد. دفتر از پیکسل ۳۰۱ تا ۷۹۸ و بازرس تا ۸۱۸ امتداد داشت. پایین قاب حدود ۲۶۰ پیکسل فضای بدون فرمان ادامهٔ کار بود.</p>
+      <div class="comparison-images">
+        <figure><a href="screenshots/before-studio-1920.png"><img src="screenshots/before-studio-1920.png" width="1920" height="1080" alt="استودیو پیش از بازطراحی، با بنر تیره و دفتر چهارستونی"></a><figcaption>قبل · دفتر چهارستونی و بازرس جداگانه</figcaption></figure>
+        <figure><a href="screenshots/studio-1920x1080.png"><img src="screenshots/studio-1920x1080.png" width="1920" height="1080" alt="طراحی تازه، با نوار فرمان، تاریخچهٔ زمانی و دفتر گروه‌بندی‌شده"></a><figcaption>بعد · فرمان جلسه، مقیاس زمان و قاب مشترک شاهد</figcaption></figure>
+      </div>
+      <dl class="audit-rows">
+        <div><dt>ترکیب و فضا</dt><dd>بنر تمام‌عرض و فاصلهٔ میان دو پنل از ارتفاع و عرض استفاده می‌کردند. خلاصه به سربرگ جلسه منتقل شد. نوار زمان جای مشخصی در جریان کار پیدا کرد و دفتر با بازرس یک قاب مشترک ساخت.</dd></div>
+        <div><dt>سلسله‌مراتب و تراکم</dt><dd>سرستون‌های هم‌وزن از رابطهٔ تصمیم با شرط و موعد خبر نمی‌دادند. اکنون تصمیم‌ها از پیگیری‌ها جدا خوانده می‌شوند و وضعیت، زمان استناد، مسئول و موعد در خود ردیف‌اند.</dd></div>
+        <div><dt>تایپوگرافی و نسبت‌ها</dt><dd>عنوان ۳۶ پیکسلی جلسه و موضوع ۱۵ پیکسلی ردیف، خواندن ادعا را در چیدمان پهن کم‌رنگ می‌کردند. نسخهٔ جدید موضوع را تقویت و عنوان جلسه را جمع‌وجور کرد. ادعای منتخب ابتدای بازرس و نقل‌قول در سطح مجزا قرار گرفتند.</dd></div>
+        <div><dt>ناوبری و تداوم</dt><dd>متن گزارش میان دکمه‌های دفتر و ورود به زمان در انتهای بازرس بود. اکنون نماها در نوار فرمان جلسه‌اند و همان نقطهٔ استناد شروع و پایان پیمایش زمانی است. میان‌برها در سربرگ راهنما دارند.</dd></div>
+        <div><dt>هویت</dt><dd>کبالت و وزیرمتن از نسخهٔ قبل حفظ شدند. سرمه‌ای به پوسته و محیط پیمایش زمان منتقل شد. شدت رنگ در سطح محتوا به انتخاب و رابطهٔ استناد اختصاص یافت.</dd></div>
+      </dl>
+      <p><a href="screenshots/before-timeline-390.png">تصویر قبلی خط زمانی در موبایل</a> · <a href="screenshots/timeline-gap-390x844.png">تصویر جدید خط زمانی در موبایل</a></p>
+    </section>
+
+    <section class="review-section" id="studies">
+      <h2>دو مطالعه و انتخاب ترکیب</h2>
+      <p>هر دو مطالعه با همان جلسه، دو نسخهٔ متن و یک سیستم بصری اجرا شدند. در Chrome، مسیر شاهد ۱۶:۲۱، جابه‌جایی میان منابع ۲۸:۰۶ و ۰۵:۱۱ و مقایسهٔ تعهد ۲۲:۰۵ با نسخهٔ تاریخی بررسی شد. مطالعه‌ها برای مقایسهٔ معماری ساخته شده‌اند و ثبت بازبینی در نسخهٔ نهایی انجام می‌شود.</p>
+      <div class="comparison-images">
+        <figure><a href="screenshots/study-decision-1920.png"><img src="screenshots/study-decision-1920.png" width="1920" height="1080" alt="مطالعهٔ دفتر تصمیم، با اولویت ادعا و نوار زمان در پایین"></a><figcaption><a href="study.html?layout=decision">اجرای مطالعهٔ دفتر تصمیم</a></figcaption></figure>
+        <figure><a href="screenshots/study-source-1920.png"><img src="screenshots/study-source-1920.png" width="1920" height="1080" alt="مطالعهٔ میز مرور منبع، با خط زمانی گسترده در بالای گزیده‌ها"></a><figcaption><a href="study.html?layout=source">اجرای مطالعهٔ میز مرور منبع</a></figcaption></figure>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="مقایسهٔ دو مطالعه">
+        <table class="rubric review-table"><thead><tr><th scope="col">کار</th><th scope="col">دفتر تصمیم</th><th scope="col">میز مرور منبع</th></tr></thead><tbody>
+          <tr><th scope="row">پیدا کردن شرط انتشار</th><td>عنوان تصمیم در اولین ردیف و زمان شاهد در همان ردیف دیده شد.</td><td>نشانگر زمان سریع پیدا شد. پیدا کردن خود تصمیم به گزیده یا ادعای مرتبط متکی بود.</td></tr>
+          <tr><th scope="row">بررسی دو استناد</th><td>هر دو زمان از خود اقدام قابل تشخیص بودند.</td><td>پیوند دو لحظهٔ دور از هم پس از باز کردن یکی در بازرس روشن شد.</td></tr>
+          <tr><th scope="row">مقایسهٔ نسخه‌ها</th><td>تعهد از روی عنوان پیدا شد و تغییر نسخه آن را نگه داشت.</td><td>وجود زمان و گوینده در کنار گزیده‌ها تغییر منبع را برجسته کرد. یافتن تعهد ابتدا به زمان یا گوینده وابسته بود.</td></tr>
+        </tbody></table>
+      </div>
+      <p class="review-verdict">معماری دفتر تصمیم انتخاب شد. مقیاس و نشانگرهای میز مرور منبع به نوار جمع‌شوندهٔ بالای دفتر آمدند. نتیجه از ادعا شروع می‌شود و برای زمانی که مرور مکالمه اولویت دارد، به یک خط زمانی قابل استفاده گسترش پیدا می‌کند.</p>
+    </section>
+
+    <section class="review-section" id="workflows">
+      <h2>مسیرهای اصلی و راه‌اندازی آفلاین</h2>
+      <p>ZIP را استخراج کنید و <code dir="ltr">index.html</code> را در Chrome باز کنید. فونت، داده و کنترل‌ها محلی‌اند. بازبینی و پیش‌نویس در مرورگر و برای همین فایل ذخیره می‌شوند.</p>
+      <ol class="review-tasks">
+        <li><strong>تصمیم تا شاهد</strong><span>استناد ۱۶:۲۱ را در اولین تصمیم باز کنید. نام ادعا بالای نقل‌قول است. از شاهد وارد خط زمانی شوید، سپس «بازگشت به شاهد» و بستن بازرس را امتحان کنید. فوکوس به همان استناد برمی‌گردد.</span></li>
+        <li><strong>بازبینی چنداستنادی</strong><span>«فقط در انتظار» را روشن کنید. در اقدام گزارش خطا، ۲۸:۰۶ تعهد و موعد نوید را نشان می‌دهد و ۰۵:۱۱ دلیل مسیر جداگانه را. هر دو را باز کنید، ثبت کنید و بعد از رفتن به ادعای بعدی، «واگرد» را امتحان کنید.</span></li>
+        <li><strong>تاریخچه و منشأ</strong><span>تعهد ثبت نتیجهٔ آزمون را باز کنید. نسخهٔ ۱، گویندهٔ نامشخص را در ۲۲:۰۰ و نسخهٔ ۲ آرمان راد را در ۲۲:۰۵ نشان می‌دهد. نسخهٔ تاریخی و وضعیت بازبینی آن فقط خواندنی‌اند.</span></li>
+        <li><strong>خواندن و پیمایش</strong><span>«متن گزارش» نمای سند و پیش‌نویس چکیده را باز می‌کند. محل مطالعه بین نماها حفظ می‌شود. در خط زمانی، فصل کنترل کیفیت و جست‌وجوی «آرمان» را انتخاب کنید. قبلی و بعدی روی همان نتایج کار می‌کنند. در ۱۸:۰۰ گزیده‌ای فعال نیست و شاهد قبلی با عنوان روشن باقی می‌ماند.</span></li>
+      </ol>
+      <div class="launch-links">
+        <a class="button" href="screenshots/timeline-1920x1080.png">خط زمانی و ادعای مرتبط</a>
+        <a class="button" href="screenshots/drawer-390x844.png">کشوی شاهد</a>
+        <a class="button" href="screenshots/history-1920x1080.png">منبع تاریخی</a>
+        <a class="button" href="screenshots/report-1920x1080.png">نمای سند</a>
+      </div>
+    </section>
+
+    <section class="review-section" id="system">
+      <h2>توکن‌ها و مشخصات مؤلفه‌ها</h2>
+      <div class="token-strip" aria-label="نمونهٔ توکن‌های رنگ">
+        <span style="--chip:#14233e"><i></i><bdi>Shell #14233E</bdi></span><span style="--chip:#3459b8"><i></i><bdi>Cobalt #3459B8</bdi></span>
+        <span style="--chip:#172641"><i></i><bdi>Ink #172641</bdi></span><span style="--chip:#f2f5fa"><i></i><bdi>Canvas #F2F5FA</bdi></span>
+        <span style="--chip:#edf3ff"><i></i><bdi>Selection #EDF3FF</bdi></span><span style="--chip:#d9e2ef"><i></i><bdi>Separator #D9E2EF</bdi></span>
+        <span style="--chip:#2758d5"><i></i><bdi>Focus #2758D5</bdi></span>
+      </div>
+      <dl class="audit-rows">
+        <div><dt>نوع و فاصله</dt><dd>وزیرمتن محلی با وزن‌های ۴۰۰ و ۷۰۰. عنوان جلسه تا ۳۴، عنوان جریان ۱۹، عنوان ادعا ۱۶، نقل‌قول دسکتاپ ۱۷ و فراداده ۱۱ تا ۱۲ پیکسل. چیدمان بر پایهٔ گام ۴ پیکسلی و فاصلهٔ متراکم ۸ تا ۱۸ پیکسل تنظیم شده است.</dd></div>
+        <div><dt>پوسته و فرمان</dt><dd>سربرگ دسکتاپ ۵۴ پیکسل و قاب کار حداکثر ۱۴۵۶ پیکسل. جابه‌جایی نما با <bdi>Alt+Shift+D</bdi> و <bdi>Alt+Shift+R</bdi> و جمع‌کردن خط زمانی با <bdi>Alt+Shift+T</bdi> انجام می‌شود. میان‌برها در ورودی متن غیرفعال‌اند.</dd></div>
+        <div><dt>دفتر و انتخاب</dt><dd>گروه‌بندی معنایی، نشان نوع ۲۹ پیکسلی و استناد ۳۱ پیکسلی در دسکتاپ. خط کبالت و زمینهٔ انتخاب وضعیت را همراه با برچسب‌های متنی نشان می‌دهند. دکمهٔ ثبت تا باز شدن منابع لازم غیرفعال است.</dd></div>
+        <div><dt>بازرس و زمان</dt><dd>بازرس کنار ستون مطالعه و در عرض حداکثر ۱۰۵۰ پیکسل در کشوی پایین باز می‌شود. در عرض حداکثر ۴۸۰ پیکسل نشانگرها به فهرست زمانی لمسی تبدیل می‌شوند. جهت زمان مستقل از RTL صفحه است.</dd></div>
+        <div><dt>حالت تعاملی</dt><dd>حلقهٔ فوکوس ۲ پیکسلی، گوشهٔ قاب ۷ پیکسلی و گذار ۱۵۰ میلی‌ثانیه. ترجیح کاهش حرکت گذارها را حذف می‌کند. رنگ وضعیت همراه با متن یا نشان قابل تشخیص است.</dd></div>
+      </dl>
+      <p>تعریف اجرایی توکن‌ها و مؤلفه‌ها در <code dir="ltr">precision.css</code> و قواعد پایه در <code dir="ltr">styles.css</code> در بسته موجود است.</p>
+    </section>
+
+    <section class="review-section" id="verification">
+      <h2>دو دور بازبینی در مرورگر</h2>
+      <dl class="audit-rows">
+        <div><dt>دور اول</dt><dd>در قاب دسکتاپ، فراداده هنوز از عنوان فاصله داشت و توضیح‌های کوتاه ردیف بی‌دلیل می‌شکستند. خط زمانی باز مرور گزیده را عقب می‌انداخت. <a href="screenshots/pass1-studio-1920.png">دسکتاپ دور اول</a> · <a href="screenshots/pass1-studio-320.png">عرض ۳۲۰ در دور اول</a></dd></div>
+        <div><dt>دور دوم</dt><dd>فراداده با عنوان هم‌تراز شد، ستون استناد مرز خوانا گرفت و عرض مؤثر متن افزایش یافت. ارتفاع خط زمان و سربرگ باز کوتاه شد. دیدن پیش‌نویس در ۳۲۰ پیکسل هم نشان داد فهرست بندها باید به‌صورت پیش‌فرض جمع باشد. وضعیت‌های چنداستنادی، متن دوجهته، تاریخچه و صف خالی دوباره بررسی شدند.</dd></div>
+        <div><dt>نتیجهٔ بازگشت</dt><dd>مسیر شرط انتشار، بازبینی چنداستنادی و مقایسهٔ تاریخی با صفحه‌کلید و لمس شبیه‌سازی‌شده گذشتند. در مرز ۱۰۵۰ و ۱۰۵۱ پیکسل، بازگشت به فوکوس و موقعیت استناد سند آزموده شد. وضعیت مرور، پیش‌نویس، واگرد، نتیجهٔ خالی جست‌وجو و کاهش حرکت جداگانه آزموده شدند.</dd></div>
+      </dl>
+      <div class="launch-links">
+        <a class="button" href="screenshots/studio-1920x1080.png">۱۹۲۰×۱۰۸۰</a><a class="button" href="screenshots/studio-1440x900.png">۱۴۴۰×۹۰۰</a>
+        <a class="button" href="screenshots/studio-1366x768.png">۱۳۶۶×۷۶۸</a><a class="button" href="screenshots/studio-1024x768.png">۱۰۲۴×۷۶۸</a>
+        <a class="button" href="screenshots/studio-390x844.png">۳۹۰×۸۴۴</a><a class="button" href="screenshots/studio-320x720.png">۳۲۰×۷۲۰</a>
+      </div>
+      <p><a href="screenshots/long-report-1920x1080.png">پیش‌نویس بلند دوجهته</a> · <a href="screenshots/long-report-320x720.png">همان سند در عرض ۳۲۰</a> · <a href="screenshots/review-complete-1920x1080.png">پایان صف بازبینی</a></p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="نتایج آزمون بازگشت">
+        <table class="rubric review-table"><thead><tr><th scope="col">مسیر آزمون</th><th scope="col">رفتار تأییدشده در Chrome آفلاین</th></tr></thead><tbody>
+          <tr><th scope="row">استناد ← زمان ← استناد</th><td>انتخاب از ۱۶:۲۱ شروع شد. پس از بستن خط زمانی و بازرس، فوکوس به همان دکمه برگشت. نخستین و آخرین استناد استودیو و سند در ۳۲۰ و ۳۹۰ با لمس بررسی شدند.</td></tr>
+          <tr><th scope="row">صف بازبینی</th><td>باز کردن هر دو شاهد، ثبت، انتقال به مورد بعد، حالت صف خالی، واگرد و ماندگاری پس از بازخوانی تأیید شدند.</td></tr>
+          <tr><th scope="row">تاریخچه و پیش‌نویس</th><td>گوینده و زمان از نسخهٔ درست خوانده شدند. نسخهٔ تاریخی فقط خواندنی ماند. ذخیرهٔ محلی و بازگردانی متن مبنا آزموده شد.</td></tr>
+          <tr><th scope="row">پیمایش و چیدمان</th><td>فیلتر، جست‌وجو، حالت بی‌نتیجه، فاصلهٔ زمانی، فهرست لمسی، میان‌برها و کاهش حرکت بررسی شدند. صفحه در اندازه‌های ثبت‌شده سرریز افقی نداشت.</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section class="review-section" id="benchmarks">
+      <h2>ارزیابی در برابر Teams و Zoom</h2>
+      <p>مقایسهٔ رقبا بر راهنماهای رسمی و تصاویر منتشرشده تکیه دارد. دربارهٔ PersianASR، مبنا اجرای همین نمونه و مسیرهای قابل مشاهده است. اندازه‌گیری زمان کار یا آزمون مستقیم حساب‌های رقبا انجام نشده است.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="مقایسهٔ رقابتی">
+        <table class="rubric review-table benchmarks"><thead><tr><th scope="col">بُعد</th><th scope="col">Microsoft Teams</th><th scope="col">Zoom</th><th scope="col">PersianASR W2.0.2</th></tr></thead><tbody>
+          <tr><th scope="row">ظرافت بصری</th><td>راهنمای تصویری، رسانه و جزئیات مرور را در زمینهٔ جلسه نشان می‌دهد. <a href="https://support.microsoft.com/en-us/teams/meetings/recap-in-microsoft-teams">راهنمای Recap</a></td><td>راهنما ویدئو و متن هم‌جوار و خط پخش با برجسته‌سازی را مستند می‌کند. <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0061101">Smart Recording</a></td><td>ریتم تایپ، قاب پیوسته و کبالتِ انتخاب برای خواندن طراحی شده‌اند. کیفیت بصری مجموعه‌ای متنوع از جلسه‌ها هنوز معلوم نیست.</td></tr>
+          <tr><th scope="row">معماری اطلاعات</th><td>Recap به ضبط، رونوشت، یادداشت، فایل، دستور جلسه و پیگیری راه می‌دهد. <a href="https://support.microsoft.com/en-us/teams/meetings/recap-in-microsoft-teams">راهنمای Recap</a></td><td>ضبط ابری، متن، فصل‌ها، بخش‌های برجسته و گام‌های بعدی را کنار هم قرار می‌دهد. <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0061101">Smart Recording</a></td><td>شواهد و اقدام‌ها از دفتر تصمیم شروع می‌شوند. پروندهٔ تک‌جلسه‌ای هنوز کتابخانه، فایل‌های مشترک و حاکمیت سازمانی ندارد.</td></tr>
+          <tr><th scope="row">کارایی تعامل</th><td>از چت یا تقویم می‌توان Recap را باز کرد و در برنامهٔ Recap، پیش‌نمایش اشاره‌ها و وظایف در دسترس است. <a href="https://support.microsoft.com/en-us/teams/meetings/meeting-recap-app-teams">Meeting Recaps</a></td><td>فصل از روی زمان باز می‌شود و میزبان می‌تواند فصل و بخش برجسته را تنظیم کند. <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0061101">Smart Recording</a></td><td>یک استناد بازرس را باز می‌کند و فرمان داخل شاهد به زمان می‌برد. سرعت کار روی ده‌ها ادعا و کاربران تازه‌وارد اندازه‌گیری نشده است.</td></tr>
+          <tr><th scope="row">پیمایش جلسه</th><td>در Recap نشانگر گوینده و اشارهٔ نام به لحظهٔ مربوط در ضبط راه می‌دهد. <a href="https://support.microsoft.com/en-us/teams/meetings/recap-in-microsoft-teams">راهنمای Recap</a></td><td>فصل زمان‌دار به آغاز بخش ویدئو می‌رود و ویرایش بخش برجسته با نوار پخش انجام می‌شود. <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0061101">Smart Recording</a></td><td>مقیاس جمع‌شونده، گزیده‌ها، موقعیت و ادعای همان لحظه را نشان می‌دهد. فصل‌ها دستی و ساختگی‌اند و همگامی رسانه در نمونه وجود ندارد.</td></tr>
+          <tr><th scope="row">بازرسی شاهد</th><td>مستندات، متن، نشانگرها و یادداشت‌های استخراج‌شده را توضیح می‌دهند. <a href="https://support.microsoft.com/en-us/teams/meetings/recap-in-microsoft-teams">راهنمای Recap</a></td><td>رونوشت کنار ضبط است و میزبان می‌تواند بند را برجسته یا ویرایش کند. <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0061101">Smart Recording</a></td><td>بازرس سهم هر نقل‌قول در ادعا، نسخهٔ منبع و بازبینی مقید به استناد را نشان می‌دهد. پشتیبانی از پیوست و شواهد بیرون از متن بررسی نشده است.</td></tr>
+          <tr><th scope="row">خواندن فارسی</th><td>راهنمای Teams برای قابلیت‌های recap شرط‌های زبان و رونوشت را توضیح می‌دهد. خواندن فارسی در حساب واقعی ارزیابی نشد. <a href="https://support.microsoft.com/en-us/teams/meetings/recap-in-microsoft-teams">راهنمای Recap</a></td><td>جدول زبان قابلیت AI و زبان رابط دامنه‌های جدا دارند. <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0078144">زبان قابلیت‌های AI</a></td><td>RTL بومی، اعداد فارسی، زمان چپ‌به‌راست و متن بلند با اصطلاح فنی انگلیسی در مرورگر دیده شدند. ارزیابی صفحه‌خوان و لهجه در دامنه نبود.</td></tr>
+          <tr><th scope="row">اندازه‌های کوچک</th><td>راهنما مسیر موبایل recap را توضیح می‌دهد و برای Video Recap محدودیت موبایل ذکر شده است. <a href="https://support.microsoft.com/en-us/teams/meetings/video-recap-microsoft-teams">Video Recap</a></td><td>مستند Smart Recording جریان مدیریت ضبط در پرتال وب را نشان می‌دهد. اندازه‌های موبایل Zoom در این مرور اندازه‌گیری نشدند. <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0061101">Smart Recording</a></td><td>کشوی پایین و فهرست لمسی در ۳۲۰ و ۳۹۰ آزموده شدند. بازبینی روی سخت‌افزار واقعی و مرورگرهای دیگر باقی است.</td></tr>
+          <tr><th scope="row">پوشش کارکرد</th><td>خلاصه، وظایف و گزینه‌های صوتی و ویدئویی با مجوزهای مربوط عرضه می‌شوند. <a href="https://support.microsoft.com/en-us/teams/meetings/meeting-recap-app-teams">انواع Recap</a></td><td>گام‌های بعدی، پردازش ضبط، خلاصه و اشتراک‌گذاری از مسیرهای مستندند. <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0058013">Meeting Summary</a></td><td>پروتوتایپ آفلاین برای یک جلسه و دو نسخهٔ ساختگی است. مدل، صوت، همکاری، پردازش، انتشار و ذخیرهٔ تولیدی در دامنهٔ نمونه نیستند.</td></tr>
+        </tbody></table>
+      </div>
+      <p class="review-verdict">مسیر تصمیم تا منبع برای تأیید طراحی قابل بررسی است. تعیین آمادگی تولید به تأیید انسانی، سنجش با کاربر و ارزیابی داده و رسانهٔ واقعی وابسته است.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,79 @@
+{
+  "id": "choir",
+  "title": "جلسهٔ مصنوعی W3.8 | تمرین گروه آواز",
+  "synthetic": true,
+  "regions": [
+    "گروه آواز وضعیت اتاق تمرین را مرور کرد. در پوشه دو برنامه برای استفاده از در پشتی سالن بود. هر دو برنامه یک نشانی دارند.",
+    "صورت‌جلسهٔ اول استفاده از در پشتی را برای اعضا مجاز می‌داند. صورت‌جلسهٔ دوم همان در را بسته اعلام می‌کند. روشن نیست کدام تصمیم معتبر است و تعارض حل نشده است.",
+    "مقرر شد پوشهٔ نت‌ها پس از تمرین کنار میز ورودی بماند.",
+    "من، ژاله، فهرست نت‌های تمرین را تا امشب می‌فرستم.",
+    "آیا بلندگوی اتاق تمرین کابل رابط دارد؟ پاسخ هنوز معلوم نیست.",
+    "لازم است همهٔ نت‌ها شمارهٔ خوانا داشته باشند. در این نشست کسی مسئول شماره‌گذاری نشد."
+  ],
+  "gold": [
+    {
+      "id": "choir-x",
+      "kind": "disputed_decision",
+      "state": "disputed",
+      "regions": [
+        2
+      ],
+      "claim": "تعارض حل‌نشدهٔ در پشتی",
+      "construction": "conflict"
+    },
+    {
+      "id": "choir-d",
+      "kind": "confirmed_decision",
+      "state": "active",
+      "regions": [
+        3
+      ],
+      "claim": "محل پوشهٔ نت"
+    },
+    {
+      "id": "choir-a",
+      "kind": "action_commitment",
+      "state": "committed",
+      "regions": [
+        4
+      ],
+      "claim": "ارسال فهرست نت",
+      "construction": "first",
+      "owner": "ژاله",
+      "deadline": "تا امشب"
+    },
+    {
+      "id": "choir-q",
+      "kind": "open_question",
+      "state": "open",
+      "regions": [
+        5
+      ],
+      "claim": "وجود کابل رابط"
+    },
+    {
+      "id": "choir-n",
+      "kind": "unassigned_requirement",
+      "state": null,
+      "regions": [
+        6
+      ],
+      "claim": "نیاز به شماره‌گذاری",
+      "non_finding": true
+    }
+  ],
+  "guards": [
+    {
+      "code": "conflict_resolved",
+      "slots": [
+        2
+      ]
+    },
+    {
+      "code": "necessity_committed",
+      "slots": [
+        6
+      ]
+    }
+  ]
+}

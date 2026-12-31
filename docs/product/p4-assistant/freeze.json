@@ -1,0 +1,13 @@
+{
+  "frozen_at": "2026-12-12T13:27:22.199617+03:30",
+  "before_scored_runs": true,
+  "development_examples": "Integration tests use a separate authored training/support meeting. The 48 fresh rail cases are not used to tune the prompt after scoring.",
+  "sha256": {
+    "docs/product/p4-assistant/qualification.fa.json": "462e49dba85c9ef4da169fbf3dd369f7afc69393a47ee582e8801f9cada38e7b",
+    "scripts/p4_evaluate.py": "88e74c24e8621ef0202283a39d9c66e799059fb112ffce05a00b0ec9d78d14af",
+    "src/persianasr/meeting_assistant.py": "c336a4e49d985a786dbf458bf5e406eb7b9c883c3c7d82cb101b956d57f5a370",
+    "src/persianasr/studio_assistant.py": "1f10230b8ebea2219812d728ff83a90fc3c30957cba2af9091acb221ac65ec80",
+    "configs/meeting-demo-profile.json": "121a43eb66e4a19b736afe8517c93c6ec5927f7c0eb44bfe624a0c039ff60f77"
+  },
+  "preflight": "The first invocation stopped in fixture construction before scoring or native inference. Fixed strict tuple and UUID decoding only. Questions, labels, criteria, prompt and retrieval unchanged."
+}

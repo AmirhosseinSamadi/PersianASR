@@ -96,12 +96,28 @@ def test_page_and_installed_models(studio):
     status, body = request(studio, "GET", "/", token=False)
     assert status == 200 and b'lang="fa"' in body and studio[1].token.encode() in body
     assert b"__TOKEN__" not in body
+    assert b'<base href="/canvas/">' in body
+    status, original = request(studio, "GET", "/classic", token=False)
+    assert status == 200 and b'id="intelligence"' in original
+    assert studio[1].token.encode() in original
+    assert request(studio, "GET", "/canvas/fixture.js", token=False)[0] == 404
+    assert request(studio, "GET", "/canvas/assets/garden.wav", token=False)[0] == 404
     status, body = request(studio, "GET", "/api/info")
     assert status == 200 and json.loads(body)["models"][0]["id"] == "mock"
 
 
 @pytest.mark.parametrize(
-    "asset", ["recorder.js", "capture-worklet.js", "drafts.js", "studio.js", "studio.css"]
+    "asset",
+    [
+        "recorder.js",
+        "capture-worklet.js",
+        "drafts.js",
+        "studio.js",
+        "studio.css",
+        "canvas/controls.js",
+        "canvas/assets/cover-crocus.jpg",
+        "canvas/assets/Vazirmatn-Regular.woff2",
+    ],
 )
 def test_recording_assets_served_locally(studio, asset):
     status, body = request(studio, "GET", "/" + asset, token=False)
@@ -258,6 +274,31 @@ def test_busy_job_is_rejected_without_queue_growth(studio, wav_factory):
     finally:
         release.set()
     assert wait_job(studio, json.loads(first)["id"])["status"] == "done"
+
+
+def test_busy_analysis_returns_conflict_for_multiblock_upload(studio, wav_factory):
+    state = studio[1]
+    body = wav_factory(frames=160000).read_bytes()
+    state.analysis_busy = True
+    try:
+        status, payload = request(studio, "POST", "/api/jobs?backend=mock&mode=short", body)
+        assert status == 409 and "worker" in json.loads(payload)["error"]
+        assert not state.jobs and state.active is None
+    finally:
+        state.analysis_busy = False
+
+
+def test_library_without_edits_does_not_open_transcript(studio, wav_factory, monkeypatch):
+    job = submit(studio, wav_factory())
+    assert job["status"] == "done"
+
+    def unexpected_read(*args):
+        pytest.fail("Loading the meeting list read an unedited transcript")
+
+    monkeypatch.setattr("persianasr.studio_transcript.read_transcript", unexpected_read)
+    row = studio[1].info()["jobs"][0]
+    assert row["id"] == job["id"]
+    assert row["title"] is None
 
 
 def test_history_and_draft_survive_restart_without_altering_original(studio, wav_factory):
@@ -959,6 +1000,38 @@ def test_c11_meeting_request_limits(studio, wav_factory):
         )[0]
         == 413
     )
+
+
+def test_c13b_generation_origin_survives_edits_and_tracks_regeneration(studio, wav_factory):
+    from persianasr.meeting import AnalysisContent, MockAnalysisProvider, ReportWrite
+    from persianasr.studio_meeting import generate, read_report, update_report
+
+    class Provider(MockAnalysisProvider):
+        mode = "fallback_needs_review"
+
+        def infer(self, source, source_chunks):
+            return AnalysisContent(
+                executive_summary="Test only", synthesis_status=self.mode
+            ).model_dump_json()
+
+    job = submit(studio, wav_factory())
+    assert read_report(studio[1], job["id"])["generation_synthesis_status"] is None
+    provider = Provider()
+    original = generate(studio[1], job["id"], provider=provider)
+    body = {key: original[key] for key in ReportWrite.model_fields}
+    # A client can edit synthesis_status; it cannot rewrite the original generation record.
+    body.update(synthesis_status="draft", review_status="edited")
+    update_report(studio[1], job["id"], ReportWrite.model_validate_json(json.dumps(body)))
+    result = read_report(studio[1], job["id"])
+    assert result["report"]["synthesis_status"] == "draft"
+    assert result["generation_synthesis_status"] == "fallback_needs_review"
+    assert result["generation_revision"] == 1
+    provider.mode = "draft"
+    generated = generate(studio[1], job["id"], provider=provider)
+    result = read_report(studio[1], job["id"])
+    assert generated["report_id"] != original["report_id"]
+    assert result["generation_synthesis_status"] == "draft"
+    assert result["generation_revision"] == 3
 
 
 def test_c12b_async_report_progress_and_worker_admission(studio, wav_factory, monkeypatch):

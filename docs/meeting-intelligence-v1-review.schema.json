@@ -1,0 +1,54 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "expected_revision": {
+      "minimum": 0,
+      "title": "Expected Revision",
+      "type": "integer"
+    },
+    "expected_source_fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Expected Source Fingerprint",
+      "type": "string"
+    },
+    "acknowledge_uncertainty": {
+      "title": "Acknowledge Uncertainty",
+      "type": "boolean"
+    },
+    "reviewer_label": {
+      "anyOf": [
+        {
+          "maxLength": 20000,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reviewer Label"
+    },
+    "note": {
+      "anyOf": [
+        {
+          "maxLength": 20000,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Note"
+    }
+  },
+  "required": [
+    "expected_revision",
+    "expected_source_fingerprint",
+    "acknowledge_uncertainty"
+  ],
+  "title": "ReviewWrite",
+  "type": "object"
+}

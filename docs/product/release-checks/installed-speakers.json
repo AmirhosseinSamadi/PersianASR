@@ -1,0 +1,62 @@
+{
+  "scope": "First two distinct speakers joined with digital silence. No dialogue or DER claim.",
+  "requested_count": null,
+  "chunks": 3,
+  "model": "faster-whisper/small",
+  "compute_type": "int8_float32",
+  "speaker": {
+    "status": "completed",
+    "phase": "diarizing",
+    "attempt": "5c5738c8-8bcd-4df7-8850-7fda4cf4821e",
+    "metrics": {
+      "peak_gpu_mib": 9.0,
+      "peak_ram_bytes": 189431808,
+      "peak_private_bytes": 184995840,
+      "minimum_system_available_bytes": 3991408640,
+      "ram_sample_count": 42,
+      "gpu_sample_count": 41,
+      "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+    },
+    "error": null
+  },
+  "regions": 10,
+  "detected": 2,
+  "rate": 16000,
+  "spans": [
+    [
+      0,
+      385176
+    ],
+    [
+      401176,
+      729712
+    ]
+  ],
+  "intersection_frames": [
+    [
+      354780,
+      0
+    ],
+    [
+      0,
+      304020
+    ]
+  ],
+  "distinct_dominant": true,
+  "states": {
+    "single": 9,
+    "unknown": 1,
+    "ambiguous": 0,
+    "overlap": 0
+  },
+  "seconds": 20.92200000002049,
+  "resources": {
+    "peak_gpu_mib": 9.0,
+    "peak_ram_bytes": 642138112,
+    "peak_private_bytes": 973389824,
+    "minimum_system_available_bytes": 3726471168,
+    "ram_sample_count": 103,
+    "gpu_sample_count": 103,
+    "memory_note": "200 ms target; whole-device GPU and child working set/private RAM; sampled peaks, not allocator peaks."
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>داوری مستقل گزارش جلسه — C1.2J</title>
+<style>/* REVIEW_CSS */</style>
+</head>
+<body>
+<header><div><p class="eyebrow">ارزیابی آفلاین · C1.2J</p><h1>داوری مستقل گزارش جلسه</h1>
+<p>داوری از متن منبع آغاز می‌شود. هیچ نمره یا پاسخ انسانی از پیش ثبت نشده است.</p></div>
+<span id="role" class="badge"></span></header>
+<div id="qa" hidden>آزمون نرم‌افزار با دادهٔ ساختگی — پاسخ این صفحه داوری انسانی محسوب نمی‌شود.</div>
+<section class="toolbar" aria-label="مدیریت پاسخ‌ها">
+<button id="export">دریافت پاسخ JSON</button><button id="save">ذخیره در این مرورگر</button>
+<label class="file">بازیابی فایل پاسخ <input id="import" type="file" accept=".json,application/json"></label>
+<button id="print">چاپ این مورد</button><span id="save-status" role="status" aria-live="polite"></span>
+</section>
+<section class="identity" aria-label="هویت و استقلال داور">
+<label>نام داور <input id="reviewer-name" autocomplete="off"></label>
+<label><input id="independent" type="checkbox"> در ساخت مدل، تنظیم آن و نوشتن مراجع این ارزیابی دخالت نداشته‌ام.</label>
+<label><input id="persian" type="checkbox"> توان داوری متن فارسی را دارم.</label>
+</section>
+<main><aside><h2>موارد ارزیابی</h2><p id="progress"></p><nav id="case-list" aria-label="انتخاب مورد"></nav>
+<p class="muted">فقط پوشهٔ خودتان را دریافت کنید. پاسخ‌ها و برچسب‌های هماهنگ‌کننده را تا پایان داوری نبینید.</p>
+<a href="راهنمای-داوری.fa.md">راهنمای فارسی</a></aside><article id="case"></article></main>
+<footer>هیچ داده‌ای به شبکه ارسال نمی‌شود. ذخیرهٔ مرورگر تضمین‌شده نیست؛ فایل JSON را دریافت و نسخه‌های قبلی را نگه دارید.
+این ابزار مدل، ASR یا تولید عادی گزارش را اجرا یا فعال نمی‌کند.</footer>
+<script type="application/json" id="review-data">REVIEW_DATA_JSON</script>
+<script>/* REVIEW_JS */</script>
+</body></html>

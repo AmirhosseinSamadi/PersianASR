@@ -1,0 +1,307 @@
+[
+  {
+    "id": "unknown_citation",
+    "index": 0,
+    "error": "invalid_evidence",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.0.outcomes.0.facts.0.evidence.0.region_id",
+        "value": "r-00000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "id": "incorrect_quote",
+    "index": 0,
+    "error": "invalid_evidence",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.0.outcomes.0.facts.0.evidence.0.quote",
+        "value": "متن دیگری"
+      }
+    ]
+  },
+  {
+    "id": "wrong_snapshot_fingerprint",
+    "index": 0,
+    "error": "source_mismatch",
+    "changes": [
+      {
+        "op": "set",
+        "path": "source.fingerprint",
+        "value": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "id": "wrong_draft_revision",
+    "index": 0,
+    "error": "source_mismatch",
+    "changes": [
+      {
+        "op": "set",
+        "path": "source.draft_revision",
+        "value": 999
+      }
+    ]
+  },
+  {
+    "id": "foreign_transcript",
+    "index": 0,
+    "error": "source_mismatch",
+    "changes": [
+      {
+        "op": "set",
+        "path": "source.transcript_id",
+        "value": "00000000-0000-4000-8000-000000000099"
+      }
+    ]
+  },
+  {
+    "id": "missing_payload",
+    "index": 0,
+    "error": "malformed_extraction",
+    "changes": [
+      {
+        "op": "delete",
+        "path": "presentation"
+      }
+    ]
+  },
+  {
+    "id": "unprocessed_tail",
+    "index": 0,
+    "error": "incomplete_coverage",
+    "changes": [
+      {
+        "op": "delete",
+        "path": "batches.2"
+      }
+    ]
+  },
+  {
+    "id": "missing_owner_key",
+    "index": 0,
+    "error": "malformed_extraction",
+    "changes": [
+      {
+        "op": "delete",
+        "path": "batches.2.outcomes.0.facts.0.owner"
+      }
+    ]
+  },
+  {
+    "id": "missing_deadline_key",
+    "index": 0,
+    "error": "malformed_extraction",
+    "changes": [
+      {
+        "op": "delete",
+        "path": "batches.2.outcomes.0.facts.0.deadline"
+      }
+    ]
+  },
+  {
+    "id": "explicit_null_trigger",
+    "index": 1,
+    "error": "malformed_extraction",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.0.outcomes.3.facts.0.condition",
+        "value": null
+      }
+    ]
+  },
+  {
+    "id": "missing_cross_batch_evidence_authority",
+    "index": 0,
+    "error": "invalid_evidence",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.0.context_region_ids",
+        "value": []
+      }
+    ]
+  },
+  {
+    "id": "proposal_promoted_to_active",
+    "index": 0,
+    "error": "malformed_extraction",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.0.outcomes.1.facts.0.state",
+        "value": "active"
+      }
+    ]
+  },
+  {
+    "id": "explicit_unresolved_conflict_kept_as_two_active_decisions",
+    "index": 1,
+    "error": "unsupported_mapping",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.0.outcomes.3.facts.0.kind",
+        "value": "confirmed_decision"
+      },
+      {
+        "op": "set",
+        "path": "batches.0.outcomes.3.facts.0.state",
+        "value": "active"
+      },
+      {
+        "op": "set",
+        "path": "batches.0.outcomes.3.facts.0.condition",
+        "value": null
+      },
+      {
+        "op": "set",
+        "path": "batches.1.outcomes.1.facts.0.kind",
+        "value": "confirmed_decision"
+      },
+      {
+        "op": "set",
+        "path": "batches.1.outcomes.1.facts.0.state",
+        "value": "active"
+      },
+      {
+        "op": "set",
+        "path": "batches.1.outcomes.1.facts.0.relations",
+        "value": [
+          {
+            "type": "conflicts_with",
+            "target_id": "b-f4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lost_history_link",
+    "index": 0,
+    "error": "unsupported_mapping",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.1.outcomes.1.facts.0.relations",
+        "value": []
+      }
+    ]
+  },
+  {
+    "id": "resolved_question_without_answer",
+    "index": 1,
+    "error": "unsupported_mapping",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.3.outcomes.0.facts.0.relations",
+        "value": []
+      }
+    ]
+  },
+  {
+    "id": "unmatched_summary_reference",
+    "index": 0,
+    "error": "missing_content",
+    "changes": [
+      {
+        "op": "set",
+        "path": "presentation.quick_recap.0.fact_ids",
+        "value": [
+          "absent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "free_prose_summary_in_evidence_mode",
+    "index": 0,
+    "error": "unsupported_mapping",
+    "changes": [
+      {
+        "op": "set",
+        "path": "presentation.quick_recap.0.text",
+        "value": "موضوع جدیدی تصویب شد."
+      }
+    ]
+  },
+  {
+    "id": "duplicate_ownership",
+    "index": 0,
+    "error": "incomplete_coverage",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.2.outcomes.1.region_id",
+        "value": "a8"
+      },
+      {
+        "op": "set",
+        "path": "batches.2.outcomes.1.facts",
+        "value": []
+      }
+    ]
+  },
+  {
+    "id": "foreign_owned_region",
+    "index": 0,
+    "error": "source_mismatch",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.2.outcomes.1.region_id",
+        "value": "r-00000000000000000000000000000000"
+      },
+      {
+        "op": "set",
+        "path": "batches.2.outcomes.1.facts",
+        "value": []
+      }
+    ]
+  },
+  {
+    "id": "declared_incomplete_abstention",
+    "index": 1,
+    "error": "incomplete_coverage",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.3.outcomes.1.abstention.code",
+        "value": "incomplete_coverage"
+      }
+    ]
+  },
+  {
+    "id": "out_of_batch_abstention",
+    "index": 1,
+    "error": "invalid_evidence",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.3.outcomes.1.abstention.region_ids",
+        "value": [
+          "b13",
+          "b1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "duplicate_fact_id",
+    "index": 0,
+    "error": "malformed_extraction",
+    "changes": [
+      {
+        "op": "set",
+        "path": "batches.0.outcomes.1.facts.0.id",
+        "value": "a-f1"
+      }
+    ]
+  }
+]
